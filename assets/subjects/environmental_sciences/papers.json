@@ -86,7 +86,7 @@
       "source_verified": true,
       "review_flags_remaining_count": 0,
       "status": "source_verified_final_key_reconciled_syllabus_mapped",
-      "review_note": "Reconciled manifest against canonical questions.json on 16 November 2026: Q1–Q100 are present for this paper; every record has source_verified=true, answer_key_verified=true, review_flag=false, and syllabus_mapping_status=verified. Official final-key parity is recorded as complete. No review-only records remain for this paper.",
+      "review_note": "Reconciled manifest against canonical questions.json on 16 November 2026: Q1–Q100 are present for this paper; every record has source_verified=true, answer_key_verified=true, review_flag=false, and syllabus_mapping_status=verified. Official final-key parity is recorded as complete. No review-only records remain for this paper. Independent second-pass visual comparison completed for Q1-Q5 on official printed pages 3-4 (PDF indexes 2-3); all five stems and all four options match, Q1 matching table/code rows and Q4 statement set checked, final-key parity 5/5. Cumulative independent second-pass count 210/300; 90 remain.",
       "official_question_paper_url": "https://gujaratset.ac.in/assets/papers/paperII/nov25/nov2526.pdf",
       "official_final_key_url": "https://gujaratset.ac.in/assets/anskey/paperII/nov25/nov2526.pdf",
       "source_reference_status": "official_GSET_URL_resolved",
@@ -94,7 +94,40 @@
       "unit_mapping_provisional_count": 0,
       "unit_mapping_pending_count": 0,
       "unit_mapping_status": "official_syllabus_mapped",
-      "unit_mapping_note": "Question-level mappings reviewed against official Code 26 syllabus; source-page review flags remain independent."
+      "unit_mapping_note": "Question-level mappings reviewed against official Code 26 syllabus; source-page review flags remain independent.",
+      "last_independent_second_pass": {
+        "date": "2026-11-29",
+        "question_range": "Q1-Q5",
+        "printed_pages": [
+          3,
+          4
+        ],
+        "pdf_page_indexes_zero_based": [
+          2,
+          3
+        ],
+        "visual_verified": 5,
+        "all_four_options_verified": 5,
+        "official_final_key_matches": 5,
+        "final_key_letters": [
+          "A",
+          "D",
+          "B",
+          "C",
+          "A"
+        ],
+        "figures": 0,
+        "tables": [
+          1
+        ],
+        "question_ids": [
+          "GSET-ENV26-NOV2025-Q001",
+          "GSET-ENV26-NOV2025-Q002",
+          "GSET-ENV26-NOV2025-Q003",
+          "GSET-ENV26-NOV2025-Q004",
+          "GSET-ENV26-NOV2025-Q005"
+        ]
+      }
     }
   ]
 }
