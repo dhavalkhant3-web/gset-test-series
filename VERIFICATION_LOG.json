@@ -9587,5 +9587,102 @@
     "pr22_merged": false,
     "ci_or_apk_claimed": false,
     "note": "Q96 option A's printed wording “Rear driving emission norms” preserved; Q97 matching table checked. No unreadable content inferred."
+  },
+  {
+    "date": "2026-11-29",
+    "subject": "Environmental Sciences",
+    "subject_code": "26",
+    "session": "November 2025",
+    "question_range": "Q1-Q5",
+    "official_question_paper_url": "https://gujaratset.ac.in/assets/papers/paperII/nov25/nov2526.pdf",
+    "official_final_key_url": "https://gujaratset.ac.in/assets/anskey/paperII/nov2526.pdf",
+    "official_syllabus_url": "https://gujaratset.ac.in/assets/syllabus/26.pdf",
+    "printed_pages": [
+      3,
+      4
+    ],
+    "pdf_page_indexes_zero_based": [
+      2,
+      3
+    ],
+    "final_key_letters": [
+      "A",
+      "D",
+      "B",
+      "C",
+      "A"
+    ],
+    "final_key_parity": {
+      "checked": 5,
+      "matches": 5,
+      "mismatches": 0
+    },
+    "source_visual": {
+      "checked": 5,
+      "stems_match": 5,
+      "all_four_options_match": 5,
+      "tables_checked": [
+        "Q1 matching columns and answer codes"
+      ],
+      "figures_present": 0,
+      "structured_items": [
+        "Q1",
+        "Q4"
+      ]
+    },
+    "syllabus_mapping": {
+      "verified": 5,
+      "provisional": 0,
+      "pending": 0,
+      "unit_distribution": {
+        "Unit X": [
+          1,
+          2
+        ],
+        "Unit II": [
+          3
+        ],
+        "Unit I": [
+          4,
+          5
+        ]
+      }
+    },
+    "question_ids": [
+      "GSET-ENV26-NOV2025-Q001",
+      "GSET-ENV26-NOV2025-Q002",
+      "GSET-ENV26-NOV2025-Q003",
+      "GSET-ENV26-NOV2025-Q004",
+      "GSET-ENV26-NOV2025-Q005"
+    ],
+    "before": {
+      "canonical_questions": 300,
+      "active": 297,
+      "review_flagged": 3,
+      "source_verified": 300,
+      "answer_key_verified": 300,
+      "verified_mappings": 298,
+      "pending_mappings": 2,
+      "independent_second_pass_verified": 205,
+      "independent_second_pass_pending": 95
+    },
+    "after": {
+      "canonical_questions": 300,
+      "active": 297,
+      "review_flagged": 3,
+      "source_verified": 300,
+      "answer_key_verified": 300,
+      "verified_mappings": 298,
+      "pending_mappings": 2,
+      "independent_second_pass_verified": 210,
+      "independent_second_pass_pending": 90
+    },
+    "question_text_options_answers_changed": false,
+    "answer_letters_changed": false,
+    "syllabus_unit_assignments_changed": false,
+    "other_subjects_changed": false,
+    "pr22_merged": false,
+    "ci_or_apk_claimed": false,
+    "note": "Q1-Q5 visually reconciled to official GSET scan and final key; existing units retained. No unreadable content inferred."
   }
 ]
