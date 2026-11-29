@@ -1953,3 +1953,13 @@ Registered all ten units from the official GSET Code 07 syllabus PDF in `assets/
 - Before → after second-pass verified: 195 → 205; remaining: 105 → 95. Active 297, review-only 3, source/key 300/300, verified syllabus mappings 298/300, pending mappings 2.
 - Q97 matching table checked; syllabus mapping Unit VI→Unit X. No answer changes. Official sources: https://gujaratset.ac.in/assets/papers/paperII/dec24/dec2426.pdf ; https://gujaratset.ac.in/assets/anskey/paperII/dec2426.pdf ; https://gujaratset.ac.in/assets/syllabus/26.pdf.
 - Next: Environmental Sciences November 2025 Q1–Q5, after confirming no second-pass marker.
+
+
+## 2026-11-29 — Environmental Sciences Code 26 November 2025 Q1–Q5 independent second-pass
+- Official question paper: https://gujaratset.ac.in/assets/papers/paperII/nov25/nov2526.pdf; official FINAL answer key: https://gujaratset.ac.in/assets/anskey/paperII/nov2526.pdf; official Code 26 syllabus: https://gujaratset.ac.in/assets/syllabus/26.pdf.
+- Before batch: canonical 300; active 297; review-only 3; source verified 300/300; final-key verified 300/300; syllabus mappings verified 298/300 with 2 pending; independent second-pass 205/300 (95 pending).
+- Visually inspected printed page 3 (PDF zero-based index 2) for Q1–Q4 and printed page 4 (PDF index 3) for Q5. All five stems and all four options match canonical records. Q1 matching columns/code rows and Q4 statement set checked; no figures.
+- Official final-key letters A, D, B, C, A match stored answers 5/5. Existing official syllabus mappings retained: Unit X Q1/Q2 (environmental observance dates and SDGs), Unit II Q3 (chemical kinetics), Unit I Q4/Q5 (remote sensing/GIS and thermodynamics). No mapping changes.
+- After batch: canonical 300; active 297; review-only 3; source/key 300/300; mappings verified 298/300; independent second-pass 210/300 (90 pending).
+- Evidence IDs: GSET-ENV26-NOV2025-Q001, GSET-ENV26-NOV2025-Q002, GSET-ENV26-NOV2025-Q003, GSET-ENV26-NOV2025-Q004, GSET-ENV26-NOV2025-Q005. No question text, options, answers or unit assignments changed. No other subject or protected subject changed. PR #22 remains open/unmerged; no CI or Combined Debug APK PASS claimed.
+- Next batch: Environmental Sciences Code 26 November 2025 Q6–Q10 after checking per-question independent second-pass markers.
