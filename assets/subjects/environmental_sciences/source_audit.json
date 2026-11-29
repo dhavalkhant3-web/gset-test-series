@@ -7,7 +7,7 @@
   "official_key_matches": 300,
   "official_key_mismatches": 0,
   "visual_checked": 300,
-  "proofread_pass1_pending_second_pass": 95,
+  "proofread_pass1_pending_second_pass": 90,
   "active_questions": 297,
   "pending_review": 3,
   "syllabus_mapping": {
@@ -107,7 +107,7 @@
     "printed_pages": "Q28-Q33 printed page 9; Q89-Q96 printed page 18; Q97-Q100 printed page 19.",
     "result": "Reconciled active-bank flags with the prior visual review record: all 18 stems and option sets were visually checked against the official scan and all stored answer letters matched the official final key. All 18 records now have source_verified=true and review_flag=false."
   },
-  "last_updated": "2026-11-28",
+  "last_updated": "2026-11-29",
   "live_reconciliation_2026_11_18": {
     "basis": "Direct parse of canonical questions.json and questions_review_pending.json at PR #22 head eaed58933107b6a2bb51dff0358381a23db2716a, cross-checked with supplied v3 staging register.",
     "active_questions": 300,
@@ -126,128 +126,73 @@
     "note": "291 is an independent second-pass proofreading backlog, not 291 review_queue records. All 300 are currently active in questions.json and questions_review_pending.json is an empty array. Keep subject-level source_verified=false until the independent second pass is completed."
   },
   "last_second_pass_visual_review": {
-    "date": "2026-11-28",
-    "session": "December 2024",
+    "date": "2026-11-29",
+    "session": "November 2025",
     "questions": [
-      91,
-      92,
-      93,
-      94,
-      95,
-      96,
-      97,
-      98,
-      99,
-      100
+      1,
+      2,
+      3,
+      4,
+      5
     ],
-    "count": 10,
-    "official_question_paper": "https://gujaratset.ac.in/assets/papers/paperII/dec24/dec2426.pdf",
-    "official_final_key": "https://gujaratset.ac.in/assets/anskey/paperII/dec2426.pdf",
+    "count": 5,
+    "official_question_paper": "https://gujaratset.ac.in/assets/papers/paperII/nov25/nov2526.pdf",
+    "official_final_key": "https://gujaratset.ac.in/assets/anskey/paperII/nov2526.pdf",
     "official_syllabus": "https://gujaratset.ac.in/assets/syllabus/26.pdf",
     "pdf_page_indexes_zero_based": [
-      17,
-      18
+      2,
+      3
     ],
     "printed_pages": [
-      18,
-      19
+      3,
+      4
     ],
     "final_key_letters": [
       "A",
-      "A",
       "D",
-      "D",
+      "B",
       "C",
-      "A",
-      "C",
-      "C",
-      "D",
-      "D"
+      "A"
     ],
-    "final_key_parity": "10/10",
+    "final_key_parity": "5/5",
     "source_visual": {
-      "checked": 10,
-      "stems_match": 10,
-      "all_four_options_match": 10,
+      "checked": 5,
+      "stems_match": 5,
+      "all_four_options_match": 5,
       "figures_present": 0,
       "tables_checked": [
-        97
+        1
       ],
       "structured_items": [
-        97
+        1,
+        4
       ]
     },
     "syllabus_mapping": {
-      "verified": 10,
+      "verified": 5,
       "provisional": 0,
       "pending": 0,
       "unit_distribution": {
         "Unit X": [
-          91,
-          92,
-          93,
-          95,
-          97,
-          100
-        ],
-        "Unit III": [
-          94
-        ],
-        "Unit VI": [
-          96,
-          98
+          1,
+          2
         ],
         "Unit II": [
-          99
+          3
+        ],
+        "Unit I": [
+          4,
+          5
         ]
       }
     },
-    "corrections": [
-      {
-        "question_no": 97,
-        "field": "syllabus_unit",
-        "from": "Unit VI",
-        "to": "Unit X",
-        "basis": "Official syllabus Unit X lists environmental disasters including Chernobyl and Fukushima; question is disaster-year matching."
-      }
-    ],
     "question_ids": [
-      "GSET-ENV26-DEC2024-Q091",
-      "GSET-ENV26-DEC2024-Q092",
-      "GSET-ENV26-DEC2024-Q093",
-      "GSET-ENV26-DEC2024-Q094",
-      "GSET-ENV26-DEC2024-Q095",
-      "GSET-ENV26-DEC2024-Q096",
-      "GSET-ENV26-DEC2024-Q097",
-      "GSET-ENV26-DEC2024-Q098",
-      "GSET-ENV26-DEC2024-Q099",
-      "GSET-ENV26-DEC2024-Q100"
-    ],
-    "before": {
-      "canonical_questions": 300,
-      "active": 297,
-      "review_flagged": 3,
-      "source_verified": 300,
-      "answer_key_verified": 300,
-      "verified_mappings": 298,
-      "pending_mappings": 2,
-      "independent_second_pass_verified": 195,
-      "independent_second_pass_pending": 105
-    },
-    "after": {
-      "canonical_questions": 300,
-      "active": 297,
-      "review_flagged": 3,
-      "source_verified": 300,
-      "answer_key_verified": 300,
-      "verified_mappings": 298,
-      "pending_mappings": 2,
-      "independent_second_pass_verified": 205,
-      "independent_second_pass_pending": 95
-    },
-    "question_text_options_answers_changed": false,
-    "answer_letter_changed": false,
-    "note": "Q91-Q100 independently visually second-pass checked; all stems/options and official final key match. Q97 matching table checked. No figures. Q97 syllabus mapping corrected to Unit X."
+      "GSET-ENV26-NOV2025-Q001",
+      "GSET-ENV26-NOV2025-Q002",
+      "GSET-ENV26-NOV2025-Q003",
+      "GSET-ENV26-NOV2025-Q004",
+      "GSET-ENV26-NOV2025-Q005"
+    ]
   },
   "second_pass_visual_verified_question_ids": [
     "GSET-ENV26-DEC2024-Q001",
@@ -454,9 +399,14 @@
     "GSET-ENV26-DEC2024-Q097",
     "GSET-ENV26-DEC2024-Q098",
     "GSET-ENV26-DEC2024-Q099",
-    "GSET-ENV26-DEC2024-Q100"
+    "GSET-ENV26-DEC2024-Q100",
+    "GSET-ENV26-NOV2025-Q001",
+    "GSET-ENV26-NOV2025-Q002",
+    "GSET-ENV26-NOV2025-Q003",
+    "GSET-ENV26-NOV2025-Q004",
+    "GSET-ENV26-NOV2025-Q005"
   ],
-  "second_pass_visual_verified_count": 205,
+  "second_pass_visual_verified_count": 210,
   "live_reconciliation_2026_11_19": {
     "basis": "Direct parse of the PR #22 branch canonical Environmental Sciences questions.json, cross-checked with the supplied v3 staging register and official GSET PDFs.",
     "canonical_questions": 300,
@@ -762,5 +712,19 @@
     "proofread_second_pass_pending": 95,
     "second_pass_question_ids_not_encoded_in_original_questions_schema": false,
     "note": "December 2024 Q91-Q100 newly independently visually verified. Q97 mapping Unit VI→Unit X based on official syllabus disaster topics. Existing Q88 official-key/math conflict remains review-only; Nov 2023 Q8/Q9 remain mapping holds."
+  },
+  "live_reconciliation_2026_11_29": {
+    "basis": "Canonical Environmental Sciences questions.json plus official GSET November 2025 Paper-II scan, official final answer key and Code 26 syllabus; unique independent second-pass IDs deduplicated.",
+    "canonical_questions": 300,
+    "active_questions": 297,
+    "review_flagged_questions": 3,
+    "source_verified": 300,
+    "answer_key_verified": 300,
+    "syllabus_mapping_verified": 298,
+    "syllabus_mapping_pending": 2,
+    "proofread_second_pass_verified": 210,
+    "proofread_second_pass_pending": 90,
+    "second_pass_question_ids_not_encoded_in_original_questions_schema": false,
+    "note": "November 2025 Q1-Q5 newly independently visually second-pass verified. Existing official syllabus mappings retained. Q88 December 2024 official-key/math conflict remains review-only; November 2023 Q8/Q9 remain mapping holds."
   }
 }
