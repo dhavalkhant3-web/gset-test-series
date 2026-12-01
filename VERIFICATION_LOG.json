@@ -9771,5 +9771,99 @@
     "pr22_merged": false,
     "ci_or_apk_claimed": false,
     "note": "Q7/Q9/Q10 visually reconciled to official GSET scan and final key; mappings retained. Q6 and Q8 were already in audit ledger and were not repeated. No unreadable content inferred."
+  },
+  {
+    "date": "2026-12-01",
+    "subject": "Environmental Sciences",
+    "subject_code": "26",
+    "session": "November 2025",
+    "question_range": "Q11-Q14",
+    "official_question_paper_url": "https://gujaratset.ac.in/assets/papers/paperII/nov25/nov2526.pdf",
+    "official_final_key_url": "https://gujaratset.ac.in/assets/anskey/paperII/nov25/nov2526.pdf",
+    "official_syllabus_url": "https://gujaratset.ac.in/assets/syllabus/26.pdf",
+    "printed_pages": [
+      5,
+      6
+    ],
+    "pdf_page_indexes_zero_based": [
+      4,
+      5
+    ],
+    "final_key_letters": [
+      "C",
+      "A",
+      "A",
+      "B"
+    ],
+    "final_key_parity": {
+      "checked": 4,
+      "matches": 4,
+      "mismatches": 0
+    },
+    "source_visual": {
+      "checked": 4,
+      "stems_match": 4,
+      "all_four_options_match": 4,
+      "tables_checked": [
+        "Q13 matching columns and answer-code rows"
+      ],
+      "figures_present": 0,
+      "structured_items": [
+        "Q11 isotope superscripts",
+        "Q12 Bragg equation",
+        "Q13 occupational-disease matching",
+        "Q14 periodic-table sequence"
+      ]
+    },
+    "syllabus_mapping": {
+      "verified": 4,
+      "provisional": 0,
+      "pending": 0,
+      "unit_distribution": {
+        "Unit II": [
+          11,
+          12,
+          14
+        ],
+        "Unit VI": [
+          13
+        ]
+      }
+    },
+    "question_ids": [
+      "GSET-ENV26-NOV2025-Q011",
+      "GSET-ENV26-NOV2025-Q012",
+      "GSET-ENV26-NOV2025-Q013",
+      "GSET-ENV26-NOV2025-Q014"
+    ],
+    "before": {
+      "canonical_questions": 300,
+      "active": 297,
+      "review_flagged": 3,
+      "source_verified": 300,
+      "answer_key_verified": 300,
+      "verified_mappings": 298,
+      "pending_mappings": 2,
+      "independent_second_pass_verified": 213,
+      "independent_second_pass_pending": 87
+    },
+    "after": {
+      "canonical_questions": 300,
+      "active": 297,
+      "review_flagged": 3,
+      "source_verified": 300,
+      "answer_key_verified": 300,
+      "verified_mappings": 298,
+      "pending_mappings": 2,
+      "independent_second_pass_verified": 217,
+      "independent_second_pass_pending": 83
+    },
+    "question_text_options_answers_changed": false,
+    "answer_letters_changed": false,
+    "syllabus_unit_assignments_changed": false,
+    "other_subjects_changed": false,
+    "pr22_merged": false,
+    "ci_or_apk_claimed": false,
+    "note": "Q11-Q14 visually matched official scan and final key. Q15 was already audited and excluded. No unreadable content inferred."
   }
 ]

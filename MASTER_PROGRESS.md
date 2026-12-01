@@ -1,6 +1,6 @@
 # GSET Test Series — Master Progress
 
-Updated: 2026-11-16
+Updated: 2026-12-01
 
 ## Protected rules
 - Continue the existing Android application; keep one combined APK.
@@ -1974,3 +1974,10 @@ Registered all ten units from the official GSET Code 07 syllabus PDF in `assets/
 - After batch: canonical 300; active 297; review-only 3; source/key 300/300; mappings verified 298/300; independent second-pass 213/300 (87 pending).
 - Evidence IDs: GSET-ENV26-NOV2025-Q007, GSET-ENV26-NOV2025-Q009, GSET-ENV26-NOV2025-Q010. No question text, options, answers or unit assignments changed. No other subject or protected subject changed. PR #22 remains open/unmerged; no CI or Combined Debug APK PASS claimed.
 - Next batch: Environmental Sciences Code 26 November 2025 Q11–Q15; inspect existing second-pass markers before proceeding.
+
+
+## 2026-12-01 — Seven-subject progress (Environmental Sciences Code 26)
+- November 2025 Q11-Q14 visually checked against official pages 5-6; official final-key parity 4/4 (C,A,A,B); mappings retained (Unit II Q11/Q12/Q14; Unit VI Q13). Q13 matching table/code rows checked.
+- Before/after second-pass ledger: 213/300 (87 pending) → 217/300 (83 pending). Canonical unchanged: 300 records, 297 active, 3 review-only, source/key 300/300, mappings 298/300 with 2 pending.
+- Q15 was already in ledger; excluded. No other subject/protected subject changed. PR #22 open/unmerged; current head has no PR-triggered run; no APK PASS claim.
+- Integrity note: aggregate second-pass ledger 217, embedded per-question metadata 132 (85-record pre-existing mismatch); reconcile historical evidence before treating these as equivalent.

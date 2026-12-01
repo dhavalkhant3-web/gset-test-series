@@ -1627,4 +1627,15 @@ Expected question records across these seven subjects: 3,200. Canonical JSON now
 - Q6 and Q8 were already present in the source-audit independent second-pass ID ledger, so they were not repeated or counted as new in this run.
 - After batch: canonical 300; active 297; review-only 3; source/key 300/300; mappings verified 298/300; independent second-pass 213/300 (87 pending).
 - Evidence IDs: GSET-ENV26-NOV2025-Q007, GSET-ENV26-NOV2025-Q009, GSET-ENV26-NOV2025-Q010. No question text, options, answers or unit assignments changed. No other subject or protected subject changed. PR #22 remains open/unmerged; no CI or Combined Debug APK PASS claimed.
-- Next batch: Environmental Sciences Code 26 November 2025 Q11–Q15; inspect existing second-pass markers before proceeding.
+- Next batch after 2026-12-01: Environmental Sciences Code 26 November 2025 Q16–Q20, excluding Q19 because it is already in the independent second-pass ledger; recheck per-question markers first.
+
+
+## 2026-12-01 — Environmental Sciences Code 26 November 2025 Q11–Q14 independent second-pass
+- Before: canonical 300; active 297; review-only 3; source/key 300/300; mappings 298/300 (2 pending); second-pass ledger 213/300 (87 pending).
+- Official sources: https://gujaratset.ac.in/assets/papers/paperII/nov25/nov2526.pdf; https://gujaratset.ac.in/assets/anskey/paperII/nov25/nov2526.pdf; https://gujaratset.ac.in/assets/syllabus/26.pdf.
+- Visually inspected printed page 5 (PDF index 4) for Q11-Q13 and printed page 6 (PDF index 5) for Q14. All four stems/options match. Q11 isotope superscripts, Q12 Bragg equation, Q13 matching columns/code rows and Q14 element-sequence choices checked; no figures.
+- Official key C,A,A,B matches 4/4. Mapping retained: Unit II Q11/Q12/Q14; Unit VI Q13.
+- After: canonical 300; active 297; review-only 3; source/key 300/300; mappings 298/300; second-pass ledger 217/300 (83 pending).
+- Evidence IDs: GSET-ENV26-NOV2025-Q011, GSET-ENV26-NOV2025-Q012, GSET-ENV26-NOV2025-Q013, GSET-ENV26-NOV2025-Q014. Q15 already existed in ledger and was excluded. No question/options/answers/mappings changed. PR #22 open/unmerged; no CI/APK PASS claimed.
+- Audit-integrity blocker: aggregate ledger 217 IDs vs canonical embedded markers 132 (85 pre-existing difference). This batch did not backfill old records without evidence review.
+- Next: November 2025 Q16-Q20 after marker check; exclude Q19 already audited.
