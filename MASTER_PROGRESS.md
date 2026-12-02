@@ -1981,3 +1981,7 @@ Registered all ten units from the official GSET Code 07 syllabus PDF in `assets/
 - Before/after second-pass ledger: 213/300 (87 pending) → 217/300 (83 pending). Canonical unchanged: 300 records, 297 active, 3 review-only, source/key 300/300, mappings 298/300 with 2 pending.
 - Q15 was already in ledger; excluded. No other subject/protected subject changed. PR #22 open/unmerged; current head has no PR-triggered run; no APK PASS claim.
 - Integrity note: aggregate second-pass ledger 217, embedded per-question metadata 132 (85-record pre-existing mismatch); reconcile historical evidence before treating these as equivalent.
+
+
+## 2026-12-02 — GSET seven-subject execution checkpoint
+Environmental Sciences Code 26, November 2025 Q16–Q18 and Q20: visually reconciled official stems/options against scan, final-key parity 4/4 (A,A,A,C), mappings retained (Unit II/VI/II/II). Q19 skipped because already in audit ledger. Second-pass ledger 217→221; remaining 83→79. Canonical 300; active 297; review-only 3; source/key 300/300; syllabus mappings 298 verified, 2 pending. Audit metadata discrepancy remains 85 (ledger 221 vs embedded metadata 136); historical records not bulk backfilled. Sources: https://gujaratset.ac.in/assets/papers/paperII/nov25/nov2526.pdf ; https://gujaratset.ac.in/assets/anskey/paperII/nov25/nov2526.pdf ; https://gujaratset.ac.in/assets/syllabus/26.pdf. PR #22 open/unmerged; no CI/APK pass claim. Next: Nov 2025 Q21–Q25, skip IDs already audited.
