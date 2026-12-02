@@ -1639,3 +1639,15 @@ Expected question records across these seven subjects: 3,200. Canonical JSON now
 - Evidence IDs: GSET-ENV26-NOV2025-Q011, GSET-ENV26-NOV2025-Q012, GSET-ENV26-NOV2025-Q013, GSET-ENV26-NOV2025-Q014. Q15 already existed in ledger and was excluded. No question/options/answers/mappings changed. PR #22 open/unmerged; no CI/APK PASS claimed.
 - Audit-integrity blocker: aggregate ledger 217 IDs vs canonical embedded markers 132 (85 pre-existing difference). This batch did not backfill old records without evidence review.
 - Next: November 2025 Q16-Q20 after marker check; exclude Q19 already audited.
+
+
+## 2026-12-02 — Environmental Sciences Code 26 November 2025 Q16–Q18 and Q20 independent second-pass
+- PR #22 branch head before this batch was inspected; PR remains open, target integration/combined-subject-banks, not merged.
+- Official question-paper PDF printed pages 6–7 (PDF page indexes 5–6) visually checked: Q16 contact pesticide, Q17 photochemical/classical smog statements, Q18 oxygen-demand definition, Q20 temporary hardness and removal statements. All stems and all four options matched the canonical English records. No figures or tables in this range.
+- Official final key letters A, A, A, C match stored answers 4/4. Existing syllabus mappings retained: Q16 Unit II; Q17 Unit VI; Q18 Unit II; Q20 Unit II. Official Code 26 syllabus supports pesticide classification, photochemical smog, BOD/COD and water treatment topics.
+- Q19 was already present in the second-pass ID ledger and was deliberately excluded.
+- Before → after: second-pass ledger 217/300 → 221/300; remaining 83 → 79. Canonical 300; active 297; review-only 3; source verified 300; key verified 300; mappings verified 298; pending mappings 2 (unchanged).
+- Existing ledger-vs-canonical embedded second-pass metadata discrepancy remains 85 (ledger 221; embedded 136). No old records were bulk backfilled.
+- Official sources: https://gujaratset.ac.in/assets/papers/paperII/nov25/nov2526.pdf ; https://gujaratset.ac.in/assets/anskey/paperII/nov25/nov2526.pdf ; https://gujaratset.ac.in/assets/syllabus/26.pdf
+- No other subject modified. PR #22 not merged. No CI or APK PASS claimed.
+- Next batch: Environmental Sciences Code 26 November 2025 Q21–Q25, first exclude any IDs already in the ledger.
