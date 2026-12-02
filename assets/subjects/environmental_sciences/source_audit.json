@@ -7,7 +7,7 @@
   "official_key_matches": 300,
   "official_key_mismatches": 0,
   "visual_checked": 300,
-  "proofread_pass1_pending_second_pass": 83,
+  "proofread_pass1_pending_second_pass": 79,
   "active_questions": 297,
   "pending_review": 3,
   "syllabus_mapping": {
@@ -107,7 +107,7 @@
     "printed_pages": "Q28-Q33 printed page 9; Q89-Q96 printed page 18; Q97-Q100 printed page 19.",
     "result": "Reconciled active-bank flags with the prior visual review record: all 18 stems and option sets were visually checked against the official scan and all stored answer letters matched the official final key. All 18 records now have source_verified=true and review_flag=false."
   },
-  "last_updated": "2026-12-01",
+  "last_updated": "2026-12-02",
   "live_reconciliation_2026_11_18": {
     "basis": "Direct parse of canonical questions.json and questions_review_pending.json at PR #22 head eaed58933107b6a2bb51dff0358381a23db2716a, cross-checked with supplied v3 staging register.",
     "active_questions": 300,
@@ -126,46 +126,46 @@
     "note": "291 is an independent second-pass proofreading backlog, not 291 review_queue records. All 300 are currently active in questions.json and questions_review_pending.json is an empty array. Keep subject-level source_verified=false until the independent second pass is completed."
   },
   "last_second_pass_visual_review": {
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "session": "November 2025",
     "questions": [
-      11,
-      12,
-      13,
-      14
+      16,
+      17,
+      18,
+      20
     ],
     "count": 4,
     "official_question_paper": "https://gujaratset.ac.in/assets/papers/paperII/nov25/nov2526.pdf",
     "official_final_key": "https://gujaratset.ac.in/assets/anskey/paperII/nov25/nov2526.pdf",
     "official_syllabus": "https://gujaratset.ac.in/assets/syllabus/26.pdf",
     "pdf_page_indexes_zero_based": [
-      4,
-      5
-    ],
-    "printed_pages": [
       5,
       6
     ],
-    "final_key_letters": [
-      "C",
-      "A",
-      "A",
-      "B"
+    "printed_pages": [
+      6,
+      7
     ],
-    "final_key_parity": "4/4",
+    "final_key_letters": [
+      "A",
+      "A",
+      "A",
+      "C"
+    ],
+    "final_key_parity": {
+      "checked": 4,
+      "matches": 4,
+      "mismatches": 0
+    },
     "source_visual": {
       "checked": 4,
       "stems_match": 4,
       "all_four_options_match": 4,
+      "tables_checked": [],
       "figures_present": 0,
-      "tables_checked": [
-        "Q13 matching columns and answer-code rows"
-      ],
       "structured_items": [
-        "Q11 isotope superscripts",
-        "Q12 Bragg equation",
-        "Q13 occupational-disease matching",
-        "Q14 periodic-table sequence"
+        "Q17 two statements",
+        "Q20 two statements"
       ]
     },
     "syllabus_mapping": {
@@ -174,33 +174,22 @@
       "pending": 0,
       "unit_distribution": {
         "Unit II": [
-          11,
-          12,
-          14
+          16,
+          18,
+          20
         ],
         "Unit VI": [
-          13
+          17
         ]
       }
     },
     "question_ids": [
-      "GSET-ENV26-NOV2025-Q011",
-      "GSET-ENV26-NOV2025-Q012",
-      "GSET-ENV26-NOV2025-Q013",
-      "GSET-ENV26-NOV2025-Q014"
+      "GSET-ENV26-NOV2025-Q016",
+      "GSET-ENV26-NOV2025-Q017",
+      "GSET-ENV26-NOV2025-Q018",
+      "GSET-ENV26-NOV2025-Q020"
     ],
     "before": {
-      "canonical_questions": 300,
-      "active": 297,
-      "review_flagged": 3,
-      "source_verified": 300,
-      "answer_key_verified": 300,
-      "verified_mappings": 298,
-      "pending_mappings": 2,
-      "independent_second_pass_verified": 213,
-      "independent_second_pass_pending": 87
-    },
-    "after": {
       "canonical_questions": 300,
       "active": 297,
       "review_flagged": 3,
@@ -211,13 +200,24 @@
       "independent_second_pass_verified": 217,
       "independent_second_pass_pending": 83
     },
+    "after": {
+      "canonical_questions": 300,
+      "active": 297,
+      "review_flagged": 3,
+      "source_verified": 300,
+      "answer_key_verified": 300,
+      "verified_mappings": 298,
+      "pending_mappings": 2,
+      "independent_second_pass_verified": 221,
+      "independent_second_pass_pending": 79
+    },
     "question_text_options_answers_changed": false,
     "answer_letters_changed": false,
     "syllabus_unit_assignments_changed": false,
     "other_subjects_changed": false,
     "pr22_merged": false,
     "ci_or_apk_claimed": false,
-    "note": "Q11-Q14 newly visually reconciled to official GSET scan, final key, and official syllabus. Q15 was already in the independent second-pass ledger and was excluded. No unreadable content inferred."
+    "note": "Q19 was already in the independent second-pass ID ledger and was intentionally excluded. Q16, Q17, Q18 and Q20 were newly inspected; existing official answer letters and mappings were retained."
   },
   "second_pass_visual_verified_question_ids": [
     "GSET-ENV26-DEC2024-Q001",
@@ -436,9 +436,13 @@
     "GSET-ENV26-NOV2025-Q011",
     "GSET-ENV26-NOV2025-Q012",
     "GSET-ENV26-NOV2025-Q013",
-    "GSET-ENV26-NOV2025-Q014"
+    "GSET-ENV26-NOV2025-Q014",
+    "GSET-ENV26-NOV2025-Q016",
+    "GSET-ENV26-NOV2025-Q017",
+    "GSET-ENV26-NOV2025-Q018",
+    "GSET-ENV26-NOV2025-Q020"
   ],
-  "second_pass_visual_verified_count": 217,
+  "second_pass_visual_verified_count": 221,
   "live_reconciliation_2026_11_19": {
     "basis": "Direct parse of the PR #22 branch canonical Environmental Sciences questions.json, cross-checked with the supplied v3 staging register and official GSET PDFs.",
     "canonical_questions": 300,
@@ -795,5 +799,31 @@
       "GSET-ENV26-NOV2025-Q014"
     ],
     "note": "Aggregate audit ID ledger is 217; embedded independent_second_pass metadata is 132 (pre-existing 85-record mismatch). This batch added nested evidence only for Q11-Q14; no historical records were bulk backfilled."
+  },
+  "live_reconciliation_2026_12_02": {
+    "basis": "Direct canonical JSON and second-pass ID-ledger audit at PR #22 head before this batch; official PDF pages inspected and final key/syllabus checked.",
+    "canonical_questions": 300,
+    "active_questions": 297,
+    "review_only": 3,
+    "source_verified": 300,
+    "answer_key_verified": 300,
+    "syllabus_mapping_verified": 298,
+    "syllabus_mapping_pending": 2,
+    "independent_second_pass_ledger_before": 217,
+    "independent_second_pass_ledger_after": 221,
+    "independent_second_pass_pending_after": 79,
+    "canonical_embedded_independent_second_pass_before": 132,
+    "canonical_embedded_independent_second_pass_after": 136,
+    "ledger_vs_embedded_marker_discrepancy": 85,
+    "new_question_ids": [
+      "GSET-ENV26-NOV2025-Q016",
+      "GSET-ENV26-NOV2025-Q017",
+      "GSET-ENV26-NOV2025-Q018",
+      "GSET-ENV26-NOV2025-Q020"
+    ],
+    "excluded_already_verified_question_ids": [
+      "GSET-ENV26-NOV2025-Q019"
+    ],
+    "note": "Only Q16, Q17, Q18 and Q20 were added. Q19 was already recorded in the audit ID ledger. Existing 85-record aggregate-ledger vs embedded-metadata discrepancy remains unresolved; no historical bulk backfill performed."
   }
 }
