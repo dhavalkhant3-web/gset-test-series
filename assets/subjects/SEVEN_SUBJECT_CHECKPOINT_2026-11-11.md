@@ -1651,3 +1651,16 @@ Expected question records across these seven subjects: 3,200. Canonical JSON now
 - Official sources: https://gujaratset.ac.in/assets/papers/paperII/nov25/nov2526.pdf ; https://gujaratset.ac.in/assets/anskey/paperII/nov25/nov2526.pdf ; https://gujaratset.ac.in/assets/syllabus/26.pdf
 - No other subject modified. PR #22 not merged. No CI or APK PASS claimed.
 - Next batch: Environmental Sciences Code 26 November 2025 Q21–Q25, first exclude any IDs already in the ledger.
+
+
+## 2026-12-03 — Environmental Sciences Code 26 November 2025 Q21–Q25 independent second-pass
+- Pre-batch PR #22 head: 1d6c47334ca3244e583452345eb133f6ad10363a; PR #22 open, base `integration/combined-subject-banks`, not merged.
+- Before: canonical 300; active 297; review-only 3; source/key verified 300/300; syllabus mappings 298/300 (2 pending); independent second-pass ledger 221/300 (79 pending); embedded per-question second-pass metadata 136.
+- Official question paper: https://gujaratset.ac.in/assets/papers/paperII/nov25/nov2526.pdf; official FINAL answer key: https://gujaratset.ac.in/assets/anskey/paperII/nov25/nov2526.pdf; official Code 26 syllabus: https://gujaratset.ac.in/assets/syllabus/26.pdf.
+- Visually inspected printed page 7 (PDF index 6) for Q21–Q23 and printed page 8 (PDF index 7) for Q24–Q25. All five stems and all four options match the canonical records. No figures or tables occur in this range.
+- Official final-key letters D, B, C, C, D match 5/5.
+- Q21 (k-selected species), Q22 (keystone species), Q23 (ecotone), and Q25 (biodiversity hotspot) retain explicit Unit III mapping. Q24 (fermentation products) is source/key verified but moved to review-only: fermentation is not explicitly named in the official Code 26 syllabus, so no unit was inferred. Q24 review_flag=true, review_note records the mapping blocker, syllabus_mapping_status=pending.
+- After: canonical 300; active 296; review-only 4; source/key verified 300/300; syllabus mappings 297/300 (3 pending); independent second-pass ledger 226/300 (74 pending); embedded metadata 141. Ledger-vs-embedded discrepancy remains 85.
+- Evidence IDs: GSET-ENV26-NOV2025-Q021, GSET-ENV26-NOV2025-Q022, GSET-ENV26-NOV2025-Q023, GSET-ENV26-NOV2025-Q024, GSET-ENV26-NOV2025-Q025. No answer letters or question text changed. No other subject or protected subject changed.
+- Next batch: Environmental Sciences Code 26 November 2025 Q26–Q30; first recheck per-question second-pass IDs before inspection.
+- PR #22 remains open/unmerged; no CI or Combined Debug APK PASS claimed.
