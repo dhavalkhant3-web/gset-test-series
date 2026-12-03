@@ -126,98 +126,39 @@
     "note": "291 is an independent second-pass proofreading backlog, not 291 review_queue records. All 300 are currently active in questions.json and questions_review_pending.json is an empty array. Keep subject-level source_verified=false until the independent second pass is completed."
   },
   "last_second_pass_visual_review": {
-    "date": "2026-12-02",
-    "session": "November 2025",
-    "questions": [
-      16,
-      17,
-      18,
-      20
-    ],
-    "count": 4,
-    "official_question_paper": "https://gujaratset.ac.in/assets/papers/paperII/nov25/nov2526.pdf",
-    "official_final_key": "https://gujaratset.ac.in/assets/anskey/paperII/nov25/nov2526.pdf",
-    "official_syllabus": "https://gujaratset.ac.in/assets/syllabus/26.pdf",
+    "date": "2026-12-03",
+    "paper_id": "environmental_sciences_nov2025",
+    "question_range": "Q21-Q25",
     "pdf_page_indexes_zero_based": [
-      5,
-      6
-    ],
-    "printed_pages": [
       6,
       7
     ],
+    "printed_pages": [
+      7,
+      8
+    ],
+    "visual_verified": 5,
+    "all_four_options_verified": 5,
+    "official_final_key_matches": 5,
     "final_key_letters": [
-      "A",
-      "A",
-      "A",
-      "C"
+      "D",
+      "B",
+      "C",
+      "C",
+      "D"
     ],
-    "final_key_parity": {
-      "checked": 4,
-      "matches": 4,
-      "mismatches": 0
-    },
-    "source_visual": {
-      "checked": 4,
-      "stems_match": 4,
-      "all_four_options_match": 4,
-      "tables_checked": [],
-      "figures_present": 0,
-      "structured_items": [
-        "Q17 two statements",
-        "Q20 two statements"
-      ]
-    },
-    "syllabus_mapping": {
-      "verified": 4,
-      "provisional": 0,
-      "pending": 0,
-      "unit_distribution": {
-        "Unit II": [
-          16,
-          18,
-          20
-        ],
-        "Unit VI": [
-          17
-        ]
-      }
-    },
+    "figures": 0,
+    "tables": [],
     "question_ids": [
-      "GSET-ENV26-NOV2025-Q016",
-      "GSET-ENV26-NOV2025-Q017",
-      "GSET-ENV26-NOV2025-Q018",
-      "GSET-ENV26-NOV2025-Q020"
+      "GSET-ENV26-NOV2025-Q021",
+      "GSET-ENV26-NOV2025-Q022",
+      "GSET-ENV26-NOV2025-Q023",
+      "GSET-ENV26-NOV2025-Q024",
+      "GSET-ENV26-NOV2025-Q025"
     ],
-    "before": {
-      "canonical_questions": 300,
-      "active": 297,
-      "review_flagged": 3,
-      "source_verified": 300,
-      "answer_key_verified": 300,
-      "verified_mappings": 298,
-      "pending_mappings": 2,
-      "independent_second_pass_verified": 217,
-      "independent_second_pass_pending": 83
-    },
-    "after": {
-      "canonical_questions": 300,
-      "active": 297,
-      "review_flagged": 3,
-      "source_verified": 300,
-      "answer_key_verified": 300,
-      "verified_mappings": 298,
-      "pending_mappings": 2,
-      "independent_second_pass_verified": 221,
-      "independent_second_pass_pending": 79
-    },
-    "question_text_options_answers_changed": false,
-    "answer_letters_changed": false,
-    "syllabus_unit_assignments_changed": false,
-    "other_subjects_changed": false,
-    "pr22_merged": false,
-    "ci_or_apk_claimed": false,
-    "note": "Q19 was already in the independent second-pass ID ledger and was intentionally excluded. Q16, Q17, Q18 and Q20 were newly inspected; existing official answer letters and mappings were retained."
+    "mapping_verified": 4,
+    "mapping_pending": 1,
+    "note": "Q21, Q22, Q23 and Q25 retained explicit Unit III mapping. Q24 source and answer key verified, but mapping held because fermentation is not explicitly named in the official syllabus."
   },
   "second_pass_visual_verified_question_ids": [
     "GSET-ENV26-DEC2024-Q001",
@@ -440,9 +381,14 @@
     "GSET-ENV26-NOV2025-Q016",
     "GSET-ENV26-NOV2025-Q017",
     "GSET-ENV26-NOV2025-Q018",
-    "GSET-ENV26-NOV2025-Q020"
+    "GSET-ENV26-NOV2025-Q020",
+    "GSET-ENV26-NOV2025-Q021",
+    "GSET-ENV26-NOV2025-Q022",
+    "GSET-ENV26-NOV2025-Q023",
+    "GSET-ENV26-NOV2025-Q024",
+    "GSET-ENV26-NOV2025-Q025"
   ],
-  "second_pass_visual_verified_count": 221,
+  "second_pass_visual_verified_count": 226,
   "live_reconciliation_2026_11_19": {
     "basis": "Direct parse of the PR #22 branch canonical Environmental Sciences questions.json, cross-checked with the supplied v3 staging register and official GSET PDFs.",
     "canonical_questions": 300,
@@ -825,5 +771,37 @@
       "GSET-ENV26-NOV2025-Q019"
     ],
     "note": "Only Q16, Q17, Q18 and Q20 were added. Q19 was already recorded in the audit ID ledger. Existing 85-record aggregate-ledger vs embedded-metadata discrepancy remains unresolved; no historical bulk backfill performed."
+  },
+  "live_reconciliation_2026_12_03": {
+    "basis": "Direct PR #22 canonical JSON and audit-ledger check; official GSET November 2025 paper page images, official final answer key and official Code 26 syllabus.",
+    "canonical_questions": 300,
+    "active_questions": 296,
+    "review_only": 4,
+    "source_verified": 300,
+    "answer_key_verified": 300,
+    "syllabus_mapping_verified": 297,
+    "syllabus_mapping_pending": 3,
+    "independent_second_pass_ledger_before": 221,
+    "independent_second_pass_ledger_after": 226,
+    "independent_second_pass_pending_after": 74,
+    "canonical_embedded_independent_second_pass_before": 136,
+    "canonical_embedded_independent_second_pass_after": 141,
+    "ledger_vs_embedded_marker_discrepancy": 85,
+    "new_question_ids": [
+      "GSET-ENV26-NOV2025-Q021",
+      "GSET-ENV26-NOV2025-Q022",
+      "GSET-ENV26-NOV2025-Q023",
+      "GSET-ENV26-NOV2025-Q024",
+      "GSET-ENV26-NOV2025-Q025"
+    ],
+    "official_final_key_letters": [
+      "D",
+      "B",
+      "C",
+      "C",
+      "D"
+    ],
+    "official_final_key_matches": 5,
+    "note": "Q21-Q25 added after confirming no prior ledger IDs. Q24 is source/key verified but moved to review-only because fermentation is not explicitly named in the official syllabus; no unit inferred. Existing 85-record aggregate-ledger versus embedded-marker discrepancy remains unchanged."
   }
 }
