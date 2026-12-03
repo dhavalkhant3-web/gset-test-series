@@ -12331,7 +12331,24 @@
     "evaluation_status": "official_answer_letter_preserved",
     "language": "en",
     "syllabus_unit": "Unit III",
-    "syllabus_mapping_note": "Official Code 26 Unit III covers environmental biology, ecosystems, biodiversity, population/community ecology, toxicology, microbiology and environmental biotechnology. Question stem/options directly address this unit. Official syllabus: https://gujaratset.ac.in/assets/syllabus/26.pdf."
+    "syllabus_mapping_note": "Official Code 26 Unit III covers environmental biology, ecosystems, biodiversity, population/community ecology, toxicology, microbiology and environmental biotechnology. Question stem/options directly address this unit. Official syllabus: https://gujaratset.ac.in/assets/syllabus/26.pdf.",
+    "independent_second_pass": {
+      "status": "verified",
+      "date": "2026-12-03",
+      "official_question_paper_url": "https://gujaratset.ac.in/assets/papers/paperII/nov25/nov2526.pdf",
+      "official_final_key_url": "https://gujaratset.ac.in/assets/anskey/paperII/nov25/nov2526.pdf",
+      "official_syllabus_url": "https://gujaratset.ac.in/assets/syllabus/26.pdf",
+      "pdf_page_index_zero_based": 6,
+      "printed_page": 7,
+      "checks": [
+        "question stem",
+        "all four options",
+        "official final answer-key parity",
+        "syllabus placement"
+      ],
+      "official_final_answer": "D",
+      "note": "Stem and all four options visually matched the official scan; official final key matches. Existing Unit III syllabus placement retained based on the explicit ecology/biodiversity/population ecology coverage. No figure or table."
+    }
   },
   {
     "id": "GSET-ENV26-NOV2025-Q022",
@@ -12374,7 +12391,24 @@
     "evaluation_status": "official_answer_letter_preserved",
     "language": "en",
     "syllabus_unit": "Unit III",
-    "syllabus_mapping_note": "Official Code 26 Unit III covers environmental biology, ecosystems, biodiversity, population/community ecology, toxicology, microbiology and environmental biotechnology. Question stem/options directly address this unit. Official syllabus: https://gujaratset.ac.in/assets/syllabus/26.pdf."
+    "syllabus_mapping_note": "Official Code 26 Unit III covers environmental biology, ecosystems, biodiversity, population/community ecology, toxicology, microbiology and environmental biotechnology. Question stem/options directly address this unit. Official syllabus: https://gujaratset.ac.in/assets/syllabus/26.pdf.",
+    "independent_second_pass": {
+      "status": "verified",
+      "date": "2026-12-03",
+      "official_question_paper_url": "https://gujaratset.ac.in/assets/papers/paperII/nov25/nov2526.pdf",
+      "official_final_key_url": "https://gujaratset.ac.in/assets/anskey/paperII/nov25/nov2526.pdf",
+      "official_syllabus_url": "https://gujaratset.ac.in/assets/syllabus/26.pdf",
+      "pdf_page_index_zero_based": 6,
+      "printed_page": 7,
+      "checks": [
+        "question stem",
+        "all four options",
+        "official final answer-key parity",
+        "syllabus placement"
+      ],
+      "official_final_answer": "B",
+      "note": "Stem and all four options visually matched the official scan; official final key matches. Existing Unit III syllabus placement retained based on the explicit ecology/biodiversity/population ecology coverage. No figure or table."
+    }
   },
   {
     "id": "GSET-ENV26-NOV2025-Q023",
@@ -12417,7 +12451,24 @@
     "evaluation_status": "official_answer_letter_preserved",
     "language": "en",
     "syllabus_unit": "Unit III",
-    "syllabus_mapping_note": "Official Code 26 Unit III covers environmental biology, ecosystems, biodiversity, population/community ecology, toxicology, microbiology and environmental biotechnology. Question stem/options directly address this unit. Official syllabus: https://gujaratset.ac.in/assets/syllabus/26.pdf."
+    "syllabus_mapping_note": "Official Code 26 Unit III covers environmental biology, ecosystems, biodiversity, population/community ecology, toxicology, microbiology and environmental biotechnology. Question stem/options directly address this unit. Official syllabus: https://gujaratset.ac.in/assets/syllabus/26.pdf.",
+    "independent_second_pass": {
+      "status": "verified",
+      "date": "2026-12-03",
+      "official_question_paper_url": "https://gujaratset.ac.in/assets/papers/paperII/nov25/nov2526.pdf",
+      "official_final_key_url": "https://gujaratset.ac.in/assets/anskey/paperII/nov25/nov2526.pdf",
+      "official_syllabus_url": "https://gujaratset.ac.in/assets/syllabus/26.pdf",
+      "pdf_page_index_zero_based": 6,
+      "printed_page": 7,
+      "checks": [
+        "question stem",
+        "all four options",
+        "official final answer-key parity",
+        "syllabus placement"
+      ],
+      "official_final_answer": "C",
+      "note": "Stem and all four options visually matched the official scan; official final key matches. Existing Unit III syllabus placement retained based on the explicit ecology/biodiversity/population ecology coverage. No figure or table."
+    }
   },
   {
     "id": "GSET-ENV26-NOV2025-Q024",
@@ -12437,10 +12488,10 @@
     "official_answer": "C",
     "answer_key_verified": true,
     "source_verified": true,
-    "review_flag": false,
-    "review_note": "",
-    "topic": "Unit III — Environmental Biology",
-    "syllabus_mapping_status": "verified",
+    "review_flag": true,
+    "review_note": "Syllabus mapping unresolved: fermentation is not explicitly named in the official Code 26 syllabus. Official final answer C is verified and preserved; keep review-only until syllabus placement is explicitly established.",
+    "topic": "Syllabus mapping pending",
+    "syllabus_mapping_status": "pending",
     "difficulty": "not_rated",
     "exam_session": "November 2025 (exam date 16 Nov 2025)",
     "exam_date": "2025-11-16",
@@ -12459,8 +12510,25 @@
     "verification_status": "key_verified_visual_checked",
     "evaluation_status": "official_answer_letter_preserved",
     "language": "en",
-    "syllabus_unit": "Unit III",
-    "syllabus_mapping_note": "Official Code 26 Unit III covers environmental biology, ecosystems, biodiversity, population/community ecology, toxicology, microbiology and environmental biotechnology. Question stem/options directly address this unit. Official syllabus: https://gujaratset.ac.in/assets/syllabus/26.pdf."
+    "syllabus_unit": "",
+    "syllabus_mapping_note": "Official Code 26 Unit III includes microbiology and environmental biotechnology, but fermentation is not explicitly named. No unit is assigned by inference; mapping remains pending.",
+    "independent_second_pass": {
+      "status": "verified",
+      "date": "2026-12-03",
+      "official_question_paper_url": "https://gujaratset.ac.in/assets/papers/paperII/nov25/nov2526.pdf",
+      "official_final_key_url": "https://gujaratset.ac.in/assets/anskey/paperII/nov25/nov2526.pdf",
+      "official_syllabus_url": "https://gujaratset.ac.in/assets/syllabus/26.pdf",
+      "pdf_page_index_zero_based": 7,
+      "printed_page": 8,
+      "checks": [
+        "question stem",
+        "all four options",
+        "official final answer-key parity",
+        "syllabus placement"
+      ],
+      "official_final_answer": "C",
+      "note": "Stem and all four options visually matched the official scan; final key C matches. Fermentation is not explicitly named in the official Code 26 syllabus, so the existing Unit III placement is not treated as verified; retained review-only pending an explicit syllabus mapping decision. No figure or table."
+    }
   },
   {
     "id": "GSET-ENV26-NOV2025-Q025",
@@ -12503,7 +12571,24 @@
     "evaluation_status": "official_answer_letter_preserved",
     "language": "en",
     "syllabus_unit": "Unit III",
-    "syllabus_mapping_note": "Official Code 26 Unit III covers environmental biology, ecosystems, biodiversity, population/community ecology, toxicology, microbiology and environmental biotechnology. Question stem/options directly address this unit. Official syllabus: https://gujaratset.ac.in/assets/syllabus/26.pdf."
+    "syllabus_mapping_note": "Official Code 26 Unit III covers environmental biology, ecosystems, biodiversity, population/community ecology, toxicology, microbiology and environmental biotechnology. Question stem/options directly address this unit. Official syllabus: https://gujaratset.ac.in/assets/syllabus/26.pdf.",
+    "independent_second_pass": {
+      "status": "verified",
+      "date": "2026-12-03",
+      "official_question_paper_url": "https://gujaratset.ac.in/assets/papers/paperII/nov25/nov2526.pdf",
+      "official_final_key_url": "https://gujaratset.ac.in/assets/anskey/paperII/nov25/nov2526.pdf",
+      "official_syllabus_url": "https://gujaratset.ac.in/assets/syllabus/26.pdf",
+      "pdf_page_index_zero_based": 7,
+      "printed_page": 8,
+      "checks": [
+        "question stem",
+        "all four options",
+        "official final answer-key parity",
+        "syllabus placement"
+      ],
+      "official_final_answer": "D",
+      "note": "Stem and all four options visually matched the official scan; official final key matches. Existing Unit III syllabus placement retained based on the explicit ecology/biodiversity/population ecology coverage. No figure or table."
+    }
   },
   {
     "id": "GSET-ENV26-NOV2025-Q026",
