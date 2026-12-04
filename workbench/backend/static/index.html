@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="gu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GSET Master Automation Workbench</title>
+<style>
+:root{font-family:Inter,Segoe UI,Arial,sans-serif;color:#172033;background:#f4f6fa}*{box-sizing:border-box}
+body{margin:0}.top{background:#15243b;color:white;padding:22px 5vw}.top h1{margin:0 0 5px;font-size:23px}.top p{margin:0;color:#c7d3e5}
+main{max-width:1180px;margin:24px auto;padding:0 18px}.grid{display:grid;grid-template-columns:330px 1fr;gap:18px}
+.card{background:white;border:1px solid #e2e7ef;border-radius:14px;padding:18px;margin-bottom:16px;box-shadow:0 2px 10px #1b2c4510}
+h2{font-size:17px;margin:0 0 14px}label{display:block;font-size:13px;font-weight:600;margin:10px 0 5px}
+input,select,textarea{width:100%;padding:10px;border:1px solid #ccd5e2;border-radius:8px;font:inherit}
+button{border:0;border-radius:8px;background:#2459a6;color:white;padding:10px 14px;font-weight:650;cursor:pointer;margin:8px 5px 0 0}
+button.secondary{background:#eaf0f8;color:#1d3d67}button:disabled{opacity:.5}
+.small{font-size:12px;color:#68778c}.pill{display:inline-block;background:#fff1d9;color:#865500;padding:4px 8px;border-radius:30px;font-size:11px}
+.paper{padding:10px;border:1px solid #e1e6ee;border-radius:9px;margin:7px 0;cursor:pointer}.paper.active{border-color:#2459a6;background:#f1f6ff}
+.stats{display:flex;gap:10px;flex-wrap:wrap}.stat{background:#f4f7fb;border-radius:9px;padding:12px;min-width:120px}.stat b{display:block;font-size:21px}
+.q{border:1px solid #e1e6ee;border-radius:10px;padding:13px;margin:10px 0}.qhead{display:flex;justify-content:space-between;gap:10px}
+textarea{min-height:65px}.row{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+@media(max-width:800px){.grid{grid-template-columns:1fr}}
+</style></head><body>
+<header class="top"><h1>GSET Master Automation Workbench</h1><p>PDF → Draft extraction → Official-key verification → Syllabus mapping → JSON export</p></header>
+<main><div class="grid">
+<section>
+<div class="card"><h2>નવું Subject Workspace</h2>
+<label>Subject Code</label><input id="code" placeholder="જેમ કે 04">
+<label>Subject Name</label><input id="name" placeholder="Life Science">
+<label>Exam Session</label><input id="session" placeholder="November 2025">
+<label>Paper</label><select id="paper"><option>Paper-II</option><option>Paper-III</option></select>
+<button onclick="createPaper()">Create Workspace</button><div class="small" id="createMsg"></div></div>
+<div class="card"><h2>Workspaces</h2><div id="papers">Loading…</div></div>
+</section>
+<section>
+<div class="card"><h2>⚡ Bulk Upload — બધા વર્ષ એકસાથે</h2>
+<p class="small">એક subjectનાં Paper-II અને Paper-IIIનાં તમામ Question Papers, Official Final Answer Keys અને Syllabus PDF અહીં એકસાથે પસંદ કરો. Paper-II અને Paper-III અલગ Workspaceમાં રહેશે. સિસ્ટમ filename અને PDF text પરથી પ્રકાર/વર્ષ ઓળખવાનો પ્રયાસ કરશે; પરિણામ તપાસ્યા પછી જ extraction કરો.</p>
+<label>Subject Code</label><input id="bulkCode" value="04">
+<label>Subject Name</label><input id="bulkName" value="Life Science">
+<label>All PDF files (multiple selection)</label><input type="file" id="bulkFiles" accept=".pdf,application/pdf" multiple>
+<button onclick="uploadAndProcess()">⚡ Upload + Complete Processing (automatic)</button>
+<button class="secondary" onclick="bulkUpload()">Upload only</button>
+<button class="secondary" onclick="reclassifyExisting()">Re-check PDFs — separate Paper-II & Paper-III (V1.5)</button>
+<div id="bulkResult" class="small"></div>
+</div>
+<div class="card"><h2 id="workspaceTitle">Workspace પસંદ કરો</h2><div class="stats" id="stats"></div>
+<label>Question Paper PDF</label><input type="file" id="questionFile" accept=".pdf">
+<label>Official Final Answer Key PDF</label><input type="file" id="keyFile" accept=".pdf">
+<label>Official Syllabus PDF</label><input type="file" id="syllabusFile" accept=".pdf">
+<button onclick="upload('question')">Upload Question PDF</button><button class="secondary" onclick="upload('key')">Upload Answer Key</button><button class="secondary" onclick="upload('syllabus')">Upload Syllabus</button>
+<button onclick="extract()">Extract Question Drafts</button><button class="secondary" onclick="exportJson()">Export JSON</button>
+<p class="small">Scanned PDFs, equations, tables and diagrams require visual verification. Extraction never marks a question as verified.</p></div>
+<div class="card"><h2>Question Review Queue</h2><div id="questions" class="small">Workspace પસંદ કરો.</div></div>
+</section></div></main>
+<script>
+let current=null;
+async function api(url,opt={}){let r=await fetch(url,opt);let d=await r.json().catch(()=>({detail:r.statusText}));if(!r.ok)throw Error(d.detail||"Request failed");return d}
+async function loadPapers(){let ps=await api('/api/papers');papers.innerHTML=ps.map(p=>`<div class="paper ${current===p.id?'active':''}" onclick="selectPaper('${p.id}')"><b>${esc(p.subject_code)} — ${esc(p.subject_name)}</b><div class="small">${esc(p.exam_session||'')} · ${esc(p.status||'Draft')}</div></div>`).join('')||'<span class="small">હજુ કોઈ workspace નથી.</span>'}
+async function reclassifyExisting(){
+ const fd=new FormData();fd.append('subject_code',bulkCode.value.trim()||'04');fd.append('subject_name',bulkName.value.trim()||'Life Science');
+ bulkResult.textContent='Reading previously uploaded PDFs on this computer and re-checking their type/session…';
+ try{
+  const d=await api('/api/bulk/reclassify',{method:'POST',body:fd});
+  bulkResult.innerHTML=`<b>Re-check complete:</b> ${d.unique_pdfs_reviewed} unique PDFs reviewed · ${d.year_workspaces} year workspaces · ${d.unresolved_count} need review<br>`+
+   d.documents.map(x=>`${esc(x.name)} → <b>${esc(x.kind)}</b> · ${esc(x.session)} · ${esc(x.paper_type||'Paper not identified')}${x.paired_key_candidate?' · paired-key candidate':''}`).join('<br>')+
+   '<br><b>Review each classification before extraction.</b>';
+  await loadPapers();
+ }catch(e){bulkResult.textContent='Re-check failed: '+e.message}
+}
+async function bulkUpload(){
+ const files=[...bulkFiles.files];
+ if(!files.length)return alert('એક અથવા વધુ PDF પસંદ કરો');
+ const fd=new FormData();fd.append('subject_code',bulkCode.value.trim());fd.append('subject_name',bulkName.value.trim());
+ files.forEach(f=>fd.append('files',f));
+ bulkResult.textContent='Uploading and reading PDFs…';
+ try{
+  const d=await api('/api/bulk-upload',{method:'POST',body:fd});
+  bulkResult.innerHTML=`<b>Upload complete:</b> ${d.pdfs_saved} PDFs · ${d.workspaces_created.length} workspaces created<br>`+
+   d.documents.map(x=>`${esc(x.filename)} → ${esc(x.kind)} · ${esc(x.session)}`).join('<br>')+
+   '<br><b>દરેક વર્ષ/પ્રકાર સાચો છે તેની ખાતરી કરો.</b>';
+  await loadPapers();
+ }catch(e){bulkResult.textContent='Upload failed: '+e.message}
+}
+async function uploadAndProcess(){
+ const files=[...bulkFiles.files];
+ if(!files.length)return alert('એક અથવા વધુ PDF પસંદ કરો');
+ const fd=new FormData();fd.append('subject_code',bulkCode.value.trim()||'AUTO');fd.append('subject_name',bulkName.value.trim());
+ files.forEach(f=>fd.append('files',f));
+ bulkResult.textContent='Uploading…';
+ try{
+  const d=await api('/api/process/upload',{method:'POST',body:fd});
+  bulkResult.innerHTML=`<b>Upload complete:</b> ${d.new_unique_files_saved} new PDFs · ${d.duplicate_files_in_operation} duplicates · ${d.rejected_or_skipped} rejected<br>`+
+   d.files.map(x=>`${esc(x.filename)} → ${esc(x.doc_type||x.result)} · ${esc(x.session||'')} · ${esc(x.paper_type||'')}${x.status==='REVIEW_REQUIRED'?' <span class="pill">review</span>':''}`).join('<br>')+
+   (d.processing_started?'<br><b>Complete processing started.</b> <span id="pipeState"></span> — <a href="/review">Review dashboard</a>':'');
+  await loadPapers();
+  if(d.processing_started)setTimeout(pollState,1000);
+ }catch(e){bulkResult.textContent='Upload failed: '+e.message}
+}
+async function pollState(){
+ try{const s=await api('/api/pipeline/status');const el=document.getElementById('pipeState');
+  const r=s.report||{};const q=r.questions||{};
+  if(el)el.textContent=s.running?('running… '+Object.entries(s.steps||{}).map(([k,v])=>k+':'+v.status).join(' · ')):
+   (s.status+' — '+(q.questions_extracted??0)+' questions, '+(q.official_key_matched??0)+' key matched, '+(q.tips_generated??0)+' tips'+((r.blockers||[]).length?' · ⚠ '+r.blockers.map(b=>b.blocker).join('; '):''));
+  if(s.running)setTimeout(pollState,2000);else{await loadPapers();if(current)refresh()}
+ }catch(e){}
+}
+async function createPaper(){try{let fd=new FormData();fd.append('subject_code',code.value);fd.append('subject_name',name.value);fd.append('exam_session',session.value);fd.append('paper_type',paper.value);let d=await api('/api/papers',{method:'POST',body:fd});createMsg.textContent='Workspace created';await loadPapers();selectPaper(d.id)}catch(e){alert(e.message)}}
+async function selectPaper(id){current=id;await loadPapers();let p=(await api('/api/papers')).find(x=>x.id===id);workspaceTitle.textContent=p.subject_code+' — '+p.subject_name;await refresh()}
+async function upload(kind){if(!current)return alert('પહેલાં workspace પસંદ કરો');let el={question:questionFile,key:keyFile,syllabus:syllabusFile}[kind];if(!el.files[0])return alert('PDF પસંદ કરો');let fd=new FormData();fd.append('file',el.files[0]);try{await api(`/api/papers/${current}/upload/${kind}`,{method:'POST',body:fd});alert('Upload complete')}catch(e){alert(e.message)}}
+async function extractAll(){if(!current)return;try{let d=await api(`/api/papers/${current}/extract-all`,{method:'POST'});alert(`${d.draft_questions_created} draft questions; ${d.answer_key_pairs_imported} key pairs imported. Review all records.`);refresh()}catch(e){alert(e.message)}}
+async function extract(){if(!current)return;try{let d=await api(`/api/papers/${current}/extract`,{method:'POST'});alert(`${d.candidates_created} draft candidates created. All require review.`);refresh()}catch(e){alert(e.message)}}
+async function refresh(){if(!current)return;let [s,qs,docs]=await Promise.all([api(`/api/papers/${current}/summary`),api(`/api/papers/${current}/questions`),api(`/api/papers/${current}/documents`)]);stats.innerHTML=[['Questions',s.total],['Approved',s.approved],['Review flags',s.review_flags],['Missing answers',s.missing_official_answers]].map(x=>`<div class="stat"><b>${x[1]}</b><span class="small">${x[0]}</span></div>`).join('');questions.innerHTML='<div class="small"><b>Attached PDFs:</b> '+(docs.length?docs.map(d=>esc(d.original_name)+' ('+esc(d.kind)+')').join(' · '):'Legacy single-file workspace')+'</div><button class="secondary" onclick="extractAll()">Extract All Attached Question PDFs + Import Keys</button>'+qs.map(q=>`<div class="q"><div class="qhead"><b>Q${esc(q.qno)}</b><span class="pill">${q.approved?'Approved':'Review required'}</span></div>
+<label>Question</label><textarea id="question_${q.id}">${esc(q.question||'')}</textarea>
+<div class="row">${['a','b','c','d'].map(k=>`<div><label>Option ${k.toUpperCase()}</label><input id="option_${k}_${q.id}" value="${esc(q['option_'+k]||'')}"></div>`).join('')}</div>
+<div class="row"><div><label>Official final-key answer</label><input id="answer_${q.id}" value="${esc(q.official_answer||'')}" placeholder="A / B / C / D"></div><div><label>Syllabus Unit</label><input id="unit_${q.id}" value="${esc(q.syllabus_unit||'')}"></div></div>
+<div class="small">Source: ${esc(q.source_file||'')} · Page ${q.source_page||'?'} · Confidence ${q.confidence}</div><label>Review note</label><input id="note_${q.id}" value="${esc(q.review_note||'')}">
+<label>Tip / Hint (study hint, separate from the answer) <span class="pill">${esc(q.tip_status||'NOT_GENERATED')}</span></label><textarea id="tip_${q.id}">${esc(q.tip||'')}</textarea>
+<button class="secondary" onclick="saveTip('${q.id}',false)">Save Tip</button><button class="secondary" onclick="saveTip('${q.id}',true)">Approve Tip</button><br>
+<button onclick="saveQuestion('${q.id}',false)">Save Draft</button><button class="secondary" onclick="saveQuestion('${q.id}',true)">Approve after source check</button></div>`).join('')||'કોઈ પ્રશ્ન મળ્યો નથી. PDF upload કરીને extraction ચલાવો.'}
+async function saveQuestion(id,approve){let p={question:document.getElementById('question_'+id).value,official_answer:document.getElementById('answer_'+id).value.trim().toUpperCase(),syllabus_unit:document.getElementById('unit_'+id).value,review_note:document.getElementById('note_'+id).value,approved:approve?1:0};['a','b','c','d'].forEach(k=>p['option_'+k]=document.getElementById('option_'+k+'_'+id).value);try{await api('/api/questions/'+id,{method:'PATCH',headers:{'Content-Type':'application/json'},body:JSON.stringify(p)});await refresh()}catch(e){alert(e.message)}}
+async function saveTip(id,approve){try{await api('/api/questions/'+id+'/tip',{method:'PATCH',headers:{'Content-Type':'application/json'},body:JSON.stringify({tip:document.getElementById('tip_'+id).value,approve})});await refresh()}catch(e){alert(e.message)}}
+function exportJson(){if(current)location.href=`/api/papers/${current}/export`}
+function esc(x){return String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+loadPapers();
+</script></body></html>

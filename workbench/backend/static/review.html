@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GSET Workbench - Review Dashboard</title>
+<style>
+  :root { --bg:#f6f7f9; --card:#fff; --ink:#1d2430; --muted:#5b6575; --line:#dde1e7; --ok:#1f7a4a; --warn:#a15c00; --bad:#b42318; --accent:#2457c5; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:14px/1.45 system-ui, "Segoe UI", Roboto, sans-serif; background:var(--bg); color:var(--ink); }
+  header { background:#fff; border-bottom:1px solid var(--line); padding:14px 22px; display:flex; gap:16px; align-items:center; flex-wrap:wrap; }
+  header h1 { font-size:18px; margin:0 12px 0 0; }
+  main { padding:18px 22px 60px; max-width:1400px; margin:auto; }
+  .row { display:flex; gap:10px; flex-wrap:wrap; align-items:center; }
+  .cards { display:grid; grid-template-columns:repeat(auto-fill,minmax(170px,1fr)); gap:10px; margin:14px 0 22px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:10px 12px; }
+  .card .n { font-size:22px; font-weight:600; font-variant-numeric:tabular-nums; }
+  .card .l { color:var(--muted); font-size:12px; }
+  h2 { font-size:15px; margin:26px 0 8px; }
+  table { width:100%; border-collapse:collapse; background:#fff; border:1px solid var(--line); border-radius:8px; overflow:hidden; }
+  th, td { text-align:left; padding:7px 9px; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { background:#eef1f5; font-weight:600; font-size:12px; color:var(--muted); }
+  td.num { text-align:right; font-variant-numeric:tabular-nums; }
+  .tag { display:inline-block; padding:1px 7px; border-radius:10px; font-size:12px; font-weight:600; }
+  .OK { background:#e3f4ea; color:var(--ok); } .REVIEW_REQUIRED { background:#fff1dc; color:var(--warn); }
+  .p2 { background:#e5edff; color:#1f46a6; } .p3 { background:#f1e6ff; color:#6a2aa8; }
+  select, input, button { font:inherit; padding:5px 8px; border:1px solid var(--line); border-radius:6px; background:#fff; }
+  button { cursor:pointer; } button.primary { background:var(--accent); color:#fff; border-color:var(--accent); }
+  .muted { color:var(--muted); } .small { font-size:12px; }
+  #msg { margin-left:auto; font-size:13px; }
+  details summary { cursor:pointer; }
+  .conf { font-variant-numeric:tabular-nums; font-weight:600; } .conf.hi { color:var(--ok); } .conf.lo { color:var(--bad); } .conf.mid { color:var(--warn); }
+  .conflict { color:var(--bad); font-weight:600; }
+  .ev { max-width:460px; word-break:break-word; }
+  #dryrun { background:#fff; border:1px solid var(--line); border-radius:8px; padding:10px 12px; margin:10px 0; display:none; }
+  .table-wrap { overflow-x:auto; }
+  .blk { color:var(--bad); font-size:12px; } .tipbox { width:100%; min-width:260px; min-height:64px; font:inherit; font-size:13px; padding:5px 7px; border:1px solid var(--line); border-radius:6px; }
+  .DRAFT { background:#e5edff; color:#1f46a6; } .APPROVED, .VERIFIED { background:#e3f4ea; color:var(--ok); } .NOT_GENERATED { background:#eef1f5; color:var(--muted); }
+  .qtext { max-width:420px; } .opts { color:var(--muted); font-size:12px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>GSET Review Dashboard</h1>
+  <label>Subject <input id="subject" value="04" size="3"></label>
+  <label>Paper <select id="fPaper"><option value="">All</option><option>Paper-II</option><option>Paper-III</option><option>Paper-I</option></select></label>
+  <label>Session <select id="fSession"><option value="">All</option></select></label>
+  <label>Doc type <select id="fType"><option value="">All</option><option>QUESTION_PAPER</option><option>ANSWER_KEY</option><option>SYLLABUS</option><option>UNIDENTIFIED</option></select></label>
+  <label>Status <select id="fStatus"><option value="">All</option><option>OK</option><option>REVIEW_REQUIRED</option></select></label>
+  <label>Method <select id="fMethod"><option value="">All</option><option>combined</option><option>pdf_text</option><option>OCR</option><option>filename</option><option>manual</option></select></label>
+  <button onclick="load()">Refresh</button>
+  <button onclick="recheckAll(true)" title="Classifies every stored PDF and shows what would change. Writes nothing.">Re-check all PDFs (dry run)</button>
+  <button onclick="recheckAll(false)" title="Backs up the database, then re-classifies every PDF except manual corrections.">Apply re-check all PDFs</button>
+  <button class="primary" onclick="recheck()">Re-check stored PDFs</button>
+  <button class="primary" onclick="runPipeline()" title="Classify, pair, extract, recover, reconcile official keys, map syllabus, auto-approve validated records, verify, export. Safe, resumable.">RUN COMPLETE GSET PROCESSING</button>
+  <span id="msg" class="muted"></span>
+</header>
+<main>
+  <div class="card" style="margin-top:14px;border:2px solid var(--accent)">
+    <b>⚡ PDF upload → badhu automatic</b>
+    <div class="small muted">Question papers, official final answer keys ane syllabus PDF — game te kram ma, ek sathe pasand karo. Upload pachhi classify, pair, extract (OCR sathe), official key match, syllabus, tips, verification ane JSON export automatic chale chhe.</div>
+    <div class="row" style="margin-top:8px">
+      <input type="file" id="autoFiles" accept=".pdf,application/pdf" multiple>
+      <label class="small">Subject <select id="autoMode"><option value="SUBJECT">Upar no subject code</option><option value="AUTO">Auto (filename/PDF parthi)</option></select></label>
+      <button class="primary" onclick="uploadAndProcess()">Upload + Process</button>
+    </div>
+    <div id="autoResult" class="small"></div>
+    <div id="autoState" class="small muted" style="margin-top:6px"></div>
+  </div>
+  <h2>Exceptions — could not be resolved from official sources <span id="nExc" class="muted"></span></h2>
+  <p class="small muted">Everything else is processed, verified and exported automatically. Only these need attention (or a better source PDF).</p>
+  <div class="table-wrap"><table><thead><tr><th>Session</th><th>Paper</th><th>Q</th><th>Source</th><th>Reason</th></tr></thead>
+  <tbody id="exceptions"></tbody></table></div>
+  <div class="cards" id="cards"></div>
+  <div id="dryrun"></div>
+  <div id="pipeline" class="small muted"></div>
+
+  <h2>Progress by paper <span id="ocrState" class="small muted"></span></h2>
+  <div class="table-wrap"><table><thead><tr><th>Paper</th><th class="num">PDFs scanned</th><th class="num">Unique</th><th class="num">OCR pages</th><th class="num">Questions</th><th class="num">Options complete</th><th class="num">Official-key matches</th><th class="num">Syllabus (official / provisional)</th><th class="num">Tips</th><th class="num">Tips to review</th><th class="num">Approved</th><th class="num">Verified</th><th class="num">Remaining</th><th>Blockers</th></tr></thead>
+  <tbody id="progress"></tbody></table></div>
+  <div id="subjectBlockers" class="blk"></div>
+
+  <h2>Question review queue (with tips) <span id="nQueue" class="muted"></span></h2>
+  <div class="row small">
+    <label>Paper <select id="qPaper"><option value="">All</option><option>Paper-II</option><option>Paper-III</option></select></label>
+    <label>Tip status <select id="qTip"><option value="">All</option><option>REVIEW_REQUIRED</option><option>DRAFT</option><option>APPROVED</option><option>NOT_GENERATED</option></select></label>
+    <button onclick="loadQueue()">Show</button>
+    <button onclick="generateTips()" title="Creates/refreshes automatic tips. Human-edited or approved tips are never overwritten.">Generate tips</button>
+    <button onclick="approveSelected()" title="Approves the selected tips as written. Does not approve or verify the questions.">Approve selected tips</button>
+    <span class="muted">Tips are study hints, separate from the official answer; approving a tip never verifies a question.</span>
+  </div>
+  <div class="table-wrap"><table><thead><tr><th><input type="checkbox" id="qAll" onclick="toggleAll(this)"></th><th>Session</th><th>Paper</th><th>Q</th><th>Question</th><th>Answer / verification</th><th>Tip</th><th>Tip status</th><th>Actions</th></tr></thead>
+  <tbody id="queue"></tbody></table></div>
+
+  <h2>Documents needing review <span id="nReview" class="muted"></span></h2>
+  <div class="table-wrap"><table><thead><tr><th>File</th><th>Detected session</th><th>Paper</th><th>Type</th><th>Confidence / method</th><th>Reason and evidence</th><th>Suggestion</th><th>Manual correction</th></tr></thead>
+  <tbody id="review"></tbody></table></div>
+
+  <h2>Automatic classification — all PDFs <span id="nClass" class="muted"></span></h2>
+  <p class="small muted" id="classNote"></p>
+  <div class="table-wrap"><table><thead><tr><th>File</th><th>Type</th><th>Subject</th><th>Paper</th><th>Session</th><th>Confidence</th><th>Method</th><th>Status</th><th>Evidence</th></tr></thead>
+  <tbody id="classified"></tbody></table></div>
+
+  <h2>Workspaces (Paper-II and Paper-III kept separate)</h2>
+  <table><thead><tr><th>Session</th><th>Paper</th><th>Pairing</th><th class="num">Docs</th><th class="num">Questions</th><th class="num">Approved</th><th class="num">Missing answers</th><th class="num">Conflicts</th><th class="num">OCR flags</th><th>Export</th></tr></thead>
+  <tbody id="ws"></tbody></table>
+
+  <h2>All documents</h2>
+  <table><thead><tr><th>File</th><th>Type</th><th>Session</th><th>Paper</th><th>Status</th><th>SHA-256</th></tr></thead>
+  <tbody id="docs"></tbody></table>
+
+  <h2>Exports</h2>
+  <div class="row" id="exports"></div>
+  <p class="small muted">Verified exports contain only approved questions with an official answer. Draft exports include review-required records, labelled as such.</p>
+
+  <details><summary class="small">Merged / superseded workspaces</summary><div id="merged" class="small"></div></details>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+const esc = s => (s ?? "").toString().replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const paperTag = p => p === "Paper-II" ? `<span class="tag p2">${p}</span>` : p === "Paper-III" ? `<span class="tag p3">${p}</span>` : esc(p || "—");
+const statusTag = s => `<span class="tag ${esc(s)}">${esc(s || "—")}</span>`;
+const MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+
+async function api(url, opts) {
+  const r = await fetch(url, opts);
+  const t = await r.text();
+  let j; try { j = JSON.parse(t); } catch { j = t; }
+  if (!r.ok) throw new Error((j && j.detail) || t);
+  return j;
+}
+const confTag = v => v == null ? '<span class="muted">—</span>' : `<span class="conf ${v >= 0.85 ? "hi" : v >= 0.5 ? "mid" : "lo"}">${Number(v).toFixed(2)}</span>`;
+const conflictsHtml = cs => (cs || []).map(c => `<div class="conflict">CONFLICT ${esc(c.attribute)}: ${esc(Object.entries(c).filter(([k]) => k !== "attribute").map(([k, v]) => k + "=" + v).join(" vs "))}</div>`).join("");
+function setOptions(id, values) {
+  const el = $(id), cur = el.value;
+  el.innerHTML = `<option value="">All</option>` + (values || []).map(v => `<option>${esc(v)}</option>`).join("");
+  el.value = cur;
+}
+function card(n, l) { return `<div class="card"><div class="n">${n ?? 0}</div><div class="l">${l}</div></div>`; }
+
+async function load() {
+  const subj = $("subject").value.trim();
+  $("msg").textContent = "Loading…";
+  try {
+    const d = await api(`/api/review/dashboard?subject=${encodeURIComponent(subj)}`);
+    const c = d.counts;
+    $("cards").innerHTML = [
+      card(c.pdf_files_on_disk, "PDF files on disk"), card(c.unique_physical_files_sha256, "Unique files (SHA-256)"),
+      card(c.duplicate_physical_copies, "Duplicate copies"), card(c.document_records, "Document records"),
+      card(c.question_papers, "Question papers"), card(c.answer_keys, "Answer keys"), card(c.syllabi, "Syllabi"),
+      card(c.unidentified, "Unidentified"), card(c.paper_II_documents, "Paper-II documents"),
+      card(c.paper_III_documents, "Paper-III documents"), card(d.correctly_classified_documents, "Correctly classified"),
+      card(c.review_required_documents, "Review required"), card(c.workspaces_active, "Active workspaces"),
+      card(d.pairing.ok + " / " + (d.pairing.ok + d.pairing.review), "Pairs OK / workspaces"),
+      card(d.extraction.questions, "Questions extracted"), card(d.extraction.ocr_flagged_questions, "OCR-flagged questions"),
+      card((d.questions || {}).verified, "Verified questions (all 8 gates)"), card((d.questions || {}).pending_review, "Questions pending review"),
+      card((d.questions || {}).official_key_matched, "Official-key matched"), card((d.questions || {}).missing_answers, "Missing answers"),
+      card((d.questions || {}).missing_options, "Missing options"), card((d.questions || {}).missing_syllabus_mapping, "Missing syllabus mapping"),
+      card((d.questions || {}).syllabus_provisional, "Provisional syllabus suggestions"), card((d.questions || {}).review_flags, "Review flags"),
+      card(d.syllabus.auto_extracted_units, "Syllabus units"), card(d.syllabus.questions_unmapped, "Questions not mapped"),
+      card((d.questions || {}).tips_generated, "Tips generated"), card((d.questions || {}).tips_review_required, "Tips requiring review"),
+      card((d.questions || {}).tips_approved, "Tips approved"),
+      card(d.duplicates.merged_workspaces, "Merged duplicate workspaces"), card(d.export_ready_workspaces, "Export-ready workspaces"),
+    ].join("");
+    const cl = d.classification || { counts: {}, files: [], filters: {} };
+    if (cl.filters && cl.filters.sessions) setOptions("fSession", cl.filters.sessions);
+    const fP = $("fPaper").value, fS = ($("fSession").value || "").trim(), fT = $("fType").value, fSt = $("fStatus").value, fM = $("fMethod").value;
+    const keep = x => (!fP || x.detected_paper_type === fP) && (!fS || x.detected_session === fS) && (!fT || x.detected_document_type === fT)
+      && (!fSt || fSt === "REVIEW_REQUIRED") && (!fM || x.classification_method === fM);
+    const items = d.review_items.filter(keep);
+    $("nReview").textContent = `(${items.length})`;
+    $("review").innerHTML = items.map(x => `<tr>
+      <td>${esc(x.filename)}${x.all_names.length > 1 ? `<div class="small muted">also: ${esc(x.all_names.join(", "))}</div>` : ""}</td>
+      <td>${esc(x.detected_session || "—")}</td><td>${paperTag(x.detected_paper_type)}</td>
+      <td>${esc(x.detected_document_type)}</td>
+      <td class="small">${confTag(x.confidence_score)}<div class="muted">${esc(x.classification_method || "")}${x.text_source === "OCR" ? " (OCR)" : ""}</div></td>
+      <td class="small ev">${esc(x.reason)}${conflictsHtml(x.conflicts)}${x.evidence_text ? `<div class="muted">${esc(x.evidence_text)}</div>` : ""}</td>
+      <td class="small">${esc(x.suggested_correction || "—")}</td>
+      <td class="small">
+        <select id="t_${x.sha256}"><option>QUESTION_PAPER</option><option>ANSWER_KEY</option><option>SYLLABUS</option><option>UNIDENTIFIED</option></select>
+        <select id="m_${x.sha256}"><option value="">month</option>${MONTHS.map(m => `<option>${m}</option>`).join("")}</select>
+        <input id="y_${x.sha256}" size="4" placeholder="year">
+        <select id="p_${x.sha256}"><option value="">paper</option><option>Paper-II</option><option>Paper-III</option><option>Paper-I</option></select>
+        <input id="c_${x.sha256}" size="2" value="${esc(x.subject_code || subj)}">
+        <input id="n_${x.sha256}" size="12" placeholder="evidence / note">
+        <button onclick="correct('${x.sha256}')">Save</button>
+      </td></tr>`).join("") || `<tr><td colspan="8" class="muted">No documents need review.</td></tr>`;
+    for (const x of items) {
+      $("t_" + x.sha256).value = x.detected_document_type;
+      if (x.detected_session) { const [m, y] = x.detected_session.split(" "); $("m_" + x.sha256).value = m; $("y_" + x.sha256).value = y; }
+      if (x.detected_paper_type) $("p_" + x.sha256).value = x.detected_paper_type;
+    }
+    const cf = cl.files.filter(x => (!fP || x.paper_type === fP) && (!fS || x.session === fS) && (!fT || x.document_type === fT)
+      && (!fSt || x.status === fSt) && (!fM || x.classification_method === fM));
+    const cc = cl.counts || {};
+    $("nClass").textContent = `(${cf.length} shown · ${cc.auto_classified ?? 0} auto-classified · ${cc.review_required ?? 0} review required · ${cc.with_conflicts ?? 0} with conflicts)`;
+    $("classNote").textContent = `Auto-classified only when the PDF's own content confirms the document type, filename and content agree on the paper, nothing conflicts and confidence ≥ ${cl.auto_threshold ?? 0.85}. OCR: ${cl.ocr && cl.ocr.available ? "available" : "not installed (scanned PDFs go to review)"}.`;
+    $("classified").innerHTML = cf.map(x => `<tr><td>${esc(x.filename)}${x.copies_on_disk > 1 ? `<div class="small muted">${x.copies_on_disk} identical copies</div>` : ""}</td>
+      <td>${esc(x.document_type)}${x.key_kind ? `<div class="small muted">${esc(x.key_kind)} key</div>` : ""}</td>
+      <td>${esc(x.subject_code || "—")}<div class="small muted">${esc(x.detected_subject || "")}</div></td>
+      <td>${paperTag(x.paper_type)}</td><td>${esc(x.session || "—")}</td><td>${confTag(x.confidence_score)}</td>
+      <td class="small">${esc(x.classification_method || "")}</td><td>${statusTag(x.status)}${x.manual_override ? '<div class="small muted">manual</div>' : ""}</td>
+      <td class="small ev">${conflictsHtml(x.conflicts)}<span class="muted">${esc(x.evidence_text || x.reason || "")}</span></td></tr>`).join("")
+      || `<tr><td colspan="9" class="muted">No classified files match the filters.</td></tr>`;
+    const ws = d.workspaces.filter(w => (!fP || w.paper_type === fP) && (!fS || w.exam_session === fS));
+    $("ws").innerHTML = ws.map(w => `<tr><td>${esc(w.exam_session)}</td><td>${paperTag(w.paper_type)}</td>
+      <td>${statusTag(w.pairing_status)}<div class="small muted">${esc(w.pairing_reason || "")}</div></td>
+      <td class="num">${w.document_count ?? ""}</td><td class="num">${w.total}</td><td class="num">${w.approved}</td>
+      <td class="num">${w.missing}</td><td class="num">${w.conflicts}</td><td class="num">${w.ocr}</td>
+      <td>${w.export_ready ? statusTag("OK") : '<span class="muted small">not ready</span>'}
+          <a class="small" href="/api/papers/${w.id}/export">draft</a>
+          ${w.total && w.approved < w.total ? `<br><button class="small" onclick="approveClean('${w.id}', '${esc(w.exam_session)} ${esc(w.paper_type)}')" title="After you checked this paper against its source PDF: approves every question without any automated problem. Others are listed with reasons.">Approve clean questions</button>` : ""}</td></tr>`).join("");
+    const docs = await api(`/api/documents?subject=${encodeURIComponent(subj)}` + (fP ? `&paper_type=${fP}` : "") + (fS ? `&session=${encodeURIComponent(fS)}` : "") + (fT ? `&doc_type=${fT}` : ""));
+    $("docs").innerHTML = docs.map(x => `<tr><td>${esc(x.original_name)}</td><td>${esc(x.doc_type || x.kind)}</td>
+      <td>${esc(x.exam_session || "—")}</td><td>${paperTag(x.paper_type)}</td><td>${statusTag(x.status)}</td>
+      <td class="small muted">${esc((x.sha256 || "").slice(0, 12))}</td></tr>`).join("");
+    $("exports").innerHTML = ["Paper-II", "Paper-III"].map(p =>
+      `<a href="/api/export/${subj}/${p}"><button>${p} verified JSON</button></a>
+       <a href="/api/export/${subj}/${p}?include_review=true"><button>${p} draft JSON (incl. review)</button></a>`).join("") +
+      `<a href="/api/export/${subj}/syllabus/json"><button>Syllabus JSON</button></a>
+       <a href="/api/reports/${subj}/reconciliation"><button>Answer-key reconciliation</button></a>
+       <a href="/api/reports/${subj}/review"><button>Review-required report</button></a>`;
+    $("merged").innerHTML = d.merged_workspaces.map(m => `${esc(m.exam_session)} ${esc(m.paper_type)} → ${esc(m.merged_into.slice(0, 8))} (${m.question_count} questions)`).join("<br>") || "None";
+    $("msg").textContent = "Loaded " + new Date().toLocaleTimeString();
+  } catch (e) { $("msg").textContent = "Error: " + e.message; }
+  await loadProgress();
+  await loadQueue();
+  await loadAutonomous();
+}
+
+async function loadProgress() {
+  const subj = $("subject").value.trim();
+  try {
+    const r = await api(`/api/progress?subject=${encodeURIComponent(subj)}`);
+    const s = ((r && r.subjects) || [])[0] || { papers: [], subject_blockers: [] };
+    const n = v => `<td class="num">${v ?? 0}</td>`;
+    $("progress").innerHTML = (s.papers || []).map(x => `<tr><td>${paperTag(x.paper_type)}</td>${n(x.pdfs_scanned)}${n(x.unique_pdfs)}${n(x.ocr_pages_processed)}
+      ${n(x.questions_extracted)}${n(x.questions_options_complete)}${n(x.official_key_matches)}<td class="num">${x.syllabus_mapped_official ?? 0} / ${x.syllabus_provisional ?? 0}</td>
+      ${n(x.tips_generated)}${n(x.tips_review_required)}${n(x.questions_approved)}${n(x.questions_verified)}${n(x.questions_remaining)}
+      <td class="blk">${(x.blockers || []).map(esc).join("<br>") || '<span class="muted">none</span>'}</td></tr>`).join("")
+      || `<tr><td colspan="14" class="muted">No progress data.</td></tr>`;
+    const o = (r && r.ocr) || {};
+    $("ocrState").textContent = o.usable ? `OCR ready: ${o.tesseract} (${o.ocr_language_arg || "eng"})` : `OCR not usable: ${(o.problems || []).join("; ")}`;
+    const pb = (r && r.pipeline) || null;
+    $("subjectBlockers").innerHTML = (s.subject_blockers || []).map(b => "⚠ " + esc(b)).join("<br>")
+      + (pb && pb.failed_steps && pb.failed_steps.length ? `<br>⚠ last run failed at: ${esc(pb.failed_steps.join(", "))}` : "");
+  } catch (e) { $("progress").innerHTML = `<tr><td colspan="14" class="blk">Progress error: ${esc(e.message)}</td></tr>`; }
+}
+
+let QUEUE = [];
+async function loadQueue() {
+  const subj = $("subject").value.trim();
+  const qs = `subject=${encodeURIComponent(subj)}` + ($("qPaper").value ? `&paper_type=${$("qPaper").value}` : "") + ($("qTip").value ? `&tip_status=${$("qTip").value}` : "");
+  try {
+    const r = await api(`/api/review/questions?${qs}&limit=300`);
+    QUEUE = (r && Array.isArray(r.questions)) ? r.questions : [];
+    $("nQueue").textContent = `(${QUEUE.length} shown of ${(r && r.total) ?? 0})`;
+    $("queue").innerHTML = QUEUE.map(q => `<tr>
+      <td><input type="checkbox" class="qsel" id="sel_${q.id}"></td>
+      <td>${esc(q.exam_session)}</td><td>${paperTag(q.paper_type)}</td><td>${esc(q.qno)}</td>
+      <td class="qtext small">${esc((q.question || "").slice(0, 300))}<div class="opts">A ${esc(q.option_a)} · B ${esc(q.option_b)} · C ${esc(q.option_c)} · D ${esc(q.option_d)}</div>
+        ${mediaHtml(q)}
+        <div class="muted small">${esc(q.source_file || "")} p.${esc(q.source_page)}</div></td>
+      <td class="small">${esc(q.official_answer || "—")} <span class="muted">${esc(q.answer_status || "")}</span><div>${statusTag(q.verification_status || "REVIEW_REQUIRED")}</div></td>
+      <td><textarea class="tipbox" id="tip_${q.id}">${esc(q.tip || "")}</textarea>${(q.tip_reasons || []).length ? `<div class="blk">${q.tip_reasons.map(esc).join("; ")}</div>` : ""}</td>
+      <td>${statusTag(q.tip_status)}<div class="small muted">${esc(q.tip_source || "")}</div></td>
+      <td class="small"><button onclick="saveTip('${q.id}', false)">Save tip</button><br><button onclick="saveTip('${q.id}', true)">Save + approve tip</button></td>
+    </tr>`).join("") || `<tr><td colspan="9" class="muted">No questions match.</td></tr>`;
+  } catch (e) { $("queue").innerHTML = `<tr><td colspan="9" class="blk">Queue error: ${esc(e.message)}</td></tr>`; }
+}
+function mediaHtml(q) {
+  let figs = [];
+  try { figs = JSON.parse(q.figures || "[]"); } catch (e) { figs = []; }
+  const imgs = figs.map(f => `<a href="/api/figures/${encodeURIComponent(f)}" target="_blank"><img src="/api/figures/${encodeURIComponent(f)}" style="max-height:90px;max-width:220px;border:1px solid var(--line);margin:4px 4px 0 0" alt="figure"></a>`).join("");
+  const snap = q.question_image ? `<a class="small" href="/api/figures/${encodeURIComponent(q.question_image)}" target="_blank">📄 question as printed</a>` : "";
+  const math = q.math_level && q.math_level !== "none" ? `<span class="tag" title="${esc(q.question_latex || "")}">math: ${esc(q.math_level)}</span>` : "";
+  return (imgs || snap || math) ? `<div>${imgs}</div><div class="small">${snap} ${math}</div>` : "";
+}
+function toggleAll(box) { for (const q of QUEUE) { const el = $("sel_" + q.id); if (el) el.checked = box.checked; } }
+async function saveTip(id, approve) {
+  try {
+    await api(`/api/questions/${id}/tip`, { method: "PATCH", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ tip: $("tip_" + id).value, approve }) });
+    $("msg").textContent = approve ? "Tip approved (question approval unchanged)." : "Tip saved.";
+    await loadQueue(); await loadProgress();
+  } catch (e) { $("msg").textContent = "Error: " + e.message; }
+}
+async function approveSelected() {
+  const ids = QUEUE.filter(q => { const el = $("sel_" + q.id); return el && el.checked; }).map(q => q.id);
+  if (!ids.length) { $("msg").textContent = "Select tips first."; return; }
+  try {
+    const r = await api("/api/tips/approve", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ ids }) });
+    $("msg").textContent = `${r.approved} tip(s) approved; ${r.skipped.length} skipped` + (r.skipped.length ? ` (${r.skipped.slice(0, 3).map(s => s.reason).join("; ")})` : "");
+    await loadQueue(); await loadProgress();
+  } catch (e) { $("msg").textContent = "Error: " + e.message; }
+}
+async function generateTips() {
+  const fd = new FormData(); fd.append("subject_code", $("subject").value.trim() || "04");
+  try {
+    const r = await api("/api/tips/generate", { method: "POST", body: fd });
+    $("msg").textContent = `Tips: ${r.with_tip} with tip, ${r.tip_review_required} need review, ${r.kept_human_tips || 0} human tips kept.`;
+    await loadQueue(); await loadProgress();
+  } catch (e) { $("msg").textContent = "Error: " + e.message; }
+}
+
+async function recheck() {
+  $("msg").textContent = "Re-checking stored PDFs…";
+  const fd = new FormData(); fd.append("subject_code", $("subject").value.trim());
+  try {
+    const r = await api("/api/recheck", { method: "POST", body: fd });
+    $("msg").textContent = `Re-check done: ${r.after.unique_physical_files_sha256} unique files, ${r.after.workspaces_active} workspaces, ${r.db_changes} DB changes, backup ${r.backup || "not needed"}`;
+    await load();
+  } catch (e) { $("msg").textContent = "Error: " + e.message; }
+}
+
+async function recheckAll(dryRun) {
+  if (!dryRun && !confirm("Re-classify every stored PDF? The database is backed up first; manual corrections are kept; no PDF is changed or deleted.")) return;
+  $("msg").textContent = dryRun ? "Dry run: classifying all PDFs (nothing is written)…" : "Re-checking all PDFs…";
+  const fd = new FormData(); fd.append("dry_run", dryRun ? "true" : "false"); fd.append("subject_code", $("subject").value.trim());
+  try {
+    const r = await api("/api/classification/recheck-all", { method: "POST", body: fd });
+    const c = r.counts || {};
+    const box = $("dryrun");
+    box.style.display = "block";
+    box.innerHTML = `<b>${dryRun ? "Dry run (nothing written)" : "Applied"}</b>: ${c.unique_files} unique PDFs · ${c.auto_classified} auto-classified · ${c.review_required} review required · ${c.with_conflicts} with conflicts`
+      + `<div class="small muted">By type: ${esc(JSON.stringify(c.by_document_type))} · by paper: ${esc(JSON.stringify(c.by_paper))} · by method: ${esc(JSON.stringify(c.by_method))}</div>`
+      + (dryRun ? `<div class="small">${(r.would_change || []).length} file(s) would change in the database.</div>` +
+         (r.would_change || []).slice(0, 50).map(w => `<div class="small muted">${esc(w.filename)}: ${esc(typeof w.changes === "string" ? w.changes : Object.entries(w.changes).map(([k, v]) => k + " " + (v.current ?? "∅") + " → " + (v.proposed ?? "∅")).join(", "))}</div>`).join("")
+       : `<div class="small">Backup: ${esc(r.backup || "not needed")} · DB changes: ${r.db_changes}</div>`);
+    $("msg").textContent = dryRun ? "Dry run finished" : "Re-check applied";
+    if (!dryRun) await load();
+  } catch (e) { $("msg").textContent = "Error: " + e.message; }
+}
+
+async function runPipeline() {
+  const fd = new FormData(); fd.append("subject_code", $("subject").value.trim() || "04");
+  try {
+    await api("/api/pipeline/run", { method: "POST", body: fd });
+    $("msg").textContent = "Complete processing started…";
+    pollPipeline();
+  } catch (e) { $("msg").textContent = "Error: " + e.message; }
+}
+async function pollPipeline() {
+  try {
+    const s = await api("/api/pipeline/status");
+    const steps = Object.entries(s.steps || {}).map(([k, v]) => `${k}: ${v.status}${v.seconds != null ? " (" + v.seconds + "s)" : ""}`).join(" · ");
+    const bl = ((s.report || {}).blockers || []).map(b => `⚠ ${b.step}: ${b.blocker}`).join("\n");
+    $("pipeline").textContent = `Complete processing: ${s.status}${s.running ? " (running)" : ""} — ${steps}` + (bl ? "\n" + bl : "");
+    $("pipeline").style.whiteSpace = "pre-wrap";
+    $("pipeline").style.color = (s.status === "INCOMPLETE" || s.status === "FAILED") ? "var(--bad)" : "";
+    if (s.running) { setTimeout(pollPipeline, 2000); } else { await load(); }
+  } catch (e) { $("pipeline").textContent = "Status error: " + e.message; }
+}
+
+async function loadAutonomous() {
+  try {
+    const a = await api("/api/autonomous/status");
+    const r = (a.pipeline && a.pipeline.report) || {}, au = r.autonomous || {};
+    $("autoState").innerHTML = `Mode: <b>${a.autonomous ? "AUTONOMOUS" : "REVIEW"}</b>`
+      + (a.watch && a.watch.enabled ? ` · Inbox folder watched: <code>${esc(a.watch.dir)}</code> (PDF copy karo — automatic process thashe)` : "")
+      + (a.pipeline && a.pipeline.status ? ` · Last run: ${esc(a.pipeline.status)}${a.pipeline.running ? " (running)" : ""}` : "")
+      + (au.questions_total != null ? ` · Verified ${au.verified}/${au.questions_total} · auto-approved ${au.auto_approved} · recovered ${au.recovered} · exceptions ${(au.exceptions || {}).questions ?? 0}` : "");
+    const subj = $("subject").value.trim();
+    const ex = await api(`/api/autonomous/exceptions?subject=${encodeURIComponent(subj)}`);
+    const rows = (ex.questions || []).map(q => `<tr><td>${esc(q.session)}</td><td>${paperTag(q.paper)}</td><td>${esc(q.qno)}</td>
+      <td class="small">${esc(q.source)}</td><td class="small blk">${(q.reasons || []).map(esc).join("<br>")}</td></tr>`)
+      .concat((ex.files || []).map(f => `<tr><td colspan="3">${esc(f.file)}</td><td class="small">${esc(f.doc_type || "")}</td><td class="small blk">${esc(f.reason || "")}</td></tr>`));
+    $("nExc").textContent = `(${(ex.questions || []).length} questions, ${(ex.files || []).length} files)`;
+    $("exceptions").innerHTML = rows.join("") || `<tr><td colspan="5" class="muted">No exceptions.</td></tr>`;
+  } catch (e) { $("autoState").textContent = "Autonomous status error: " + e.message; }
+}
+
+async function uploadAndProcess() {
+  const files = [...$("autoFiles").files];
+  if (!files.length) { $("autoResult").textContent = "Pehla PDF pasand karo."; return; }
+  const fd = new FormData();
+  files.forEach(f => fd.append("files", f));
+  fd.append("subject_code", $("autoMode").value === "AUTO" ? "AUTO" : ($("subject").value.trim() || "04"));
+  $("autoResult").textContent = `${files.length} PDF upload thai rahi chhe…`;
+  try {
+    const r = await api("/api/process/upload", { method: "POST", body: fd });
+    const by = {};
+    (r.files || []).forEach(f => { const k = f.result === "SAVED" ? (f.doc_type || "UNKNOWN") : f.result; by[k] = (by[k] || 0) + 1; });
+    const review = (r.files || []).filter(f => f.status === "REVIEW_REQUIRED" || f.result === "REJECTED");
+    $("autoResult").innerHTML = `<b>Upload thai gayu:</b> ${r.new_unique_files_saved} navi PDF · ${r.duplicate_files_in_operation} duplicate · ${r.rejected_or_skipped} rejected — ${esc(Object.entries(by).map(([k, v]) => k + ": " + v).join(", "))}`
+      + (review.length ? `<div class="blk">Tapas joiye: ${review.slice(0, 20).map(f => esc(f.filename) + " (" + esc(f.reason || f.status) + ")").join("<br>")}</div>` : "")
+      + (r.processing_started ? "<div>Complete processing chalu thayu — progress niche dekhashe.</div>" : "");
+    $("autoFiles").value = "";
+    if (r.processing_started) { setTimeout(pollPipeline, 800); }
+    await load();
+  } catch (e) { $("autoResult").textContent = "Upload error: " + e.message; }
+}
+async function approveClean(pid, label) {
+  try {
+    const pre = await api("/api/questions/approve-clean", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ workspace_id: pid, dry_run: true }) });
+    if (!pre.approved) { $("msg").textContent = `${label}: koi clean question nathi (${pre.skipped} ne manual check joiye).`; return; }
+    if (!confirm(`${label}: ${pre.approved} clean question approve thashe (${pre.skipped} skip thashe, karan sathe).\n\nShu tame aa paper source PDF sathe tapasi lidhu chhe?`)) return;
+    const r = await api("/api/questions/approve-clean", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ workspace_id: pid }) });
+    await load();
+    $("msg").textContent = `${label}: ${r.approved} approved, ${r.skipped} skipped` + (r.skipped ? ` (e.g. Q${r.skipped_items[0].qno}: ${r.skipped_items[0].reasons.join("; ")})` : "") + ". Verified export updated.";
+  } catch (e) { $("msg").textContent = "Error: " + e.message; }
+}
+
+async function correct(sha) {
+  const m = $("m_" + sha).value, y = $("y_" + sha).value.trim();
+  const body = { doc_type: $("t_" + sha).value, subject_code: $("c_" + sha).value.trim(),
+                 exam_session: m && y ? `${m} ${y}` : null, paper_type: $("p_" + sha).value || null, note: $("n_" + sha).value };
+  try {
+    await api(`/api/review/files/${sha}`, { method: "PATCH", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+    $("msg").textContent = "Correction saved and re-check applied."; await load();
+  } catch (e) { $("msg").textContent = "Error: " + e.message; }
+}
+load();
+</script>
+</body>
+</html>

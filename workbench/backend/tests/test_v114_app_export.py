@@ -1,0 +1,75 @@
+"""V1.14: export straight into the GSET Test Series app format; sessions already in the app repository are
+kept and not exported again; --apply writes into the repository with backups."""
+import json
+
+import pytest
+
+import gset_export_app as ex
+import messy_set as ms
+import workbench_core as core
+
+pytest.importorskip("fitz")
+
+
+@pytest.fixture(scope="module")
+def processed(tmp_path_factory):
+    d = tmp_path_factory.mktemp("appx")
+    names = ms.build(str(d / "src"))
+    w = core.Workbench(d / "data", autonomous=True)
+    w.ingest([(n, open(d / "src" / n, "rb")) for n in names], "04", "Life Sciences")
+    w.run_complete_processing("04", "Life Sciences")
+    return d
+
+
+def _fake_repo(root, papers=()):
+    sub = root / "assets" / "subjects" / "life_sciences"
+    sub.mkdir(parents=True)
+    (sub / "papers.json").write_text(json.dumps({"papers": list(papers)}), encoding="utf-8")
+    (sub / "questions.json").write_text(json.dumps([{"id": "KEEP-ME", "paper_id": p["paper_id"]} for p in papers]),
+                                        encoding="utf-8")
+    (root / "assets" / "subjects" / "subjects.json").write_text(json.dumps(
+        {"subjects": [{"code": "04", "id": "life_sciences", "papers_loaded": 0, "questions_loaded": 0}]}), encoding="utf-8")
+    (root / "pubspec.yaml").write_text("flutter:\n  assets:\n    - assets/subjects/\n", encoding="utf-8")
+    return root
+
+
+def test_export_matches_the_app_schema(processed, tmp_path):
+    out = tmp_path / "out"
+    assert ex.main(["--data", str(processed / "data"), "--out", str(out)]) == 0
+    q = json.loads((out / "assets/subjects/life_sciences/questions.json").read_text(encoding="utf-8"))
+    assert q and all(set(x["options_en"]) and len(x["options_en"]) == 4 for x in q)
+    for x in q:
+        assert x["answer"] in ("A", "B", "C", "D", "Z") and x["paper_id"].startswith("life_sciences_")
+        assert x["review_flag"] is False                       # default export: verified records only
+        assert x["source_verified"] is (x["verification_status"] == "auto_verified_text_layer")
+        if x["image_asset"]:
+            assert (out / x["image_asset"]).exists()
+    ids = [x["id"] for x in q]
+    assert len(ids) == len(set(ids))
+    papers = json.loads((out / "assets/subjects/life_sciences/papers.json").read_text(encoding="utf-8"))["papers"]
+    assert {p["paper_id"] for p in papers} >= {x["paper_id"] for x in q}
+    assert "assets/subjects/life_sciences/" in (out / "pubspec_assets_to_add.txt").read_text()
+
+
+def test_sessions_already_in_the_repository_are_not_exported_again(processed, tmp_path):
+    repo = _fake_repo(tmp_path / "repo", [{"paper_id": "life_sciences_dec15", "exam": "December 2015"}])
+    out = tmp_path / "out"
+    ex.main(["--data", str(processed / "data"), "--out", str(out), "--repo", str(repo)])
+    q = json.loads((out / "assets/subjects/life_sciences/questions.json").read_text(encoding="utf-8"))
+    assert q[0]["id"] == "KEEP-ME"                              # repository record kept as it was
+    assert not any(x.get("paper_id") == "life_sciences_dec15" and x["id"] != "KEEP-ME" for x in q)
+    meta = json.loads((out / "assets/subjects/life_sciences/subject_metadata.json").read_text(encoding="utf-8"))
+    assert "December 2015 Paper-II" in meta["sessions_already_in_repository_not_exported"]
+
+
+def test_apply_writes_into_repo_with_backup(processed, tmp_path):
+    repo = _fake_repo(tmp_path / "repo")
+    before = (repo / "assets/subjects/life_sciences/questions.json").read_text(encoding="utf-8")
+    ex.main(["--data", str(processed / "data"), "--out", str(tmp_path / "out"), "--repo", str(repo), "--apply"])
+    after = json.loads((repo / "assets/subjects/life_sciences/questions.json").read_text(encoding="utf-8"))
+    assert len(after) > 0
+    backups = list(repo.glob("_workbench_backup_*"))
+    assert backups and (backups[0] / "assets/subjects/life_sciences/questions.json").read_text(encoding="utf-8") == before
+    s = json.loads((repo / "assets/subjects/subjects.json").read_text(encoding="utf-8"))["subjects"][0]
+    assert s["questions_loaded"] == len(after)
+    assert "assets/subjects/life_sciences/" in (repo / "pubspec.yaml").read_text()

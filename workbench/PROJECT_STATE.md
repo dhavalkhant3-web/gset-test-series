@@ -1,0 +1,77 @@
+# GSET project state — checkpoint 2026-12-04
+
+Read this first. Everything needed to continue is in this file and the paths it names.
+User language: Gujarati (Gujarati script preferred; short, step-by-step answers). User runs everything on
+Windows; code lives in `G:\GSET\v19_2_update\backend` (Workbench), real PDFs in
+`G:\GSET\New folder (3)\04 life science` (55 PDFs, Life Sciences test subject).
+
+## 1. Two code bases
+| | Where | What |
+|---|---|---|
+| **App** | repo `dhavalkhant3-web/gset-test-series`, branch `main` | Flutter app; data in `assets/subjects/<subject_id>/{questions,papers,subject_metadata}.json`, Paper-I in `assets/questions.json` |
+| **Workbench** | same repo, branch **`workbench-automation`**, folder `workbench/backend/` (copy of the user's `backend`) | Python pipeline: PDF → classified, extracted, key-matched, verified → app JSON. Current version **1.14.0** |
+
+Branch `workbench-automation` = `main` + `workbench/` + `CLAUDE.md`. It is NOT merged into main (needs user OK).
+
+## 2. Workbench — how it works (v1.14.0)
+* Entry points (Windows .bat in `workbench/backend/`): `process_and_export.bat` (PDF folder → `app_export\`),
+  `export_to_app.bat` (merge into app repo with backup, `--apply`), `run_tests.bat`, `dry_run.bat`,
+  `start_workbench.bat` (web UI http://127.0.0.1:8000/review, watches `data\inbox`).
+* CLI: `gset_run.py --data data --pdfs <folder> --subject ALL [--dry-run] [--allow-production-data]`;
+  `gset_export_app.py --data data --out app_export [--repo <app repo> --apply] [--include-review] [--ocr-as-verified]`.
+* Pipeline steps (`workbench_core.PIPELINE_STEPS`): scan_classify_pair → auto_resolve_classification →
+  extract_questions → reconcile_keys → recover_and_resolve → figures_and_math → map_syllabus → auto_map_syllabus →
+  generate_tips → auto_approve → verify_and_audit → exports → app_data_check → integrity_check → report.
+* Key modules: `workbench_core.py` (DB schema 7, parsers, key reader, gate), `autonomous.py` (classification
+  resolution, recovery, consensus, auto-approve), `ocr_engine.py`, `scan_layout.py` (scanned-page layout),
+  `figures_math.py` (figures, math, snapshots), `gset_export_app.py` (app format), `tip_generator.py`,
+  `auto_classifier.py`, `gset_classifier.py`.
+* Release notes per version: `*_V1_*.md`; upgrade steps: `UPDATE_INSTRUCTIONS.md`.
+
+## 3. Safety decisions (do not undo)
+1. Nothing is invented; answers only from the official FINAL key; uncertain → exception with reason.
+2. Auto-approve only with authoritative validation (`autonomous.auto_validation_reasons`): text layer or two
+   agreeing OCR readings, 4 distinct options, official key answer, unique qno with neighbours, key coverage ≥90 %
+   of the paper's real range, no glued/garbled text, figure attached if referenced, snapshot for scans.
+3. Scanned keys: GSET table read by structure (`parse_key_table`), two OCR readings must agree per answer; never
+   number-by-number (misread numbers attach answers to wrong questions).
+4. Human edits / human rejections are never overwritten; every automatic decision in `audit_log`; duplicates
+   archived (`question_archive`), never deleted; DB backup before every run.
+5. OCR: English subjects `eng` only; psm 6 first pass, psm 4 / 400 dpi cross-checks; pages rendered with 300-dpi
+   metadata. OCR'd records exported with `source_verified:false` + `image_asset` (printed question).
+6. Folder naming of the user: `dec0204.pdf` = Paper-II (no "p"), `dec02p304.pdf` = Paper-III, `<name> (1).pdf` =
+   answer key (often untitled table). A cover reading "Paper-I" is not decided automatically.
+
+## 4. Validation results (latest)
+* Tests: **336 passed** (Linux) — user's Windows PC: 326 passed + 1 skipped (Node.js) on v1.13.0.
+* Real PDFs vs independent transcription (`benchmarks/life_sciences_paper2_transcription_950.json`, 950 Paper-II
+  questions, 13 sessions; tool `tools/compare.py`): Nov 2025 98/100 verified, **0 wrong answers**; Dec 2024
+  88/100, **0 wrong answers**. Text differences only β/α/₂ symbols on scans.
+* Paper-III real: Aug 2017 54/75, Oct 2014 55/75 (scanned key read 75/75 correct).
+* Full Life Sciences folder on user PC (v1.13.1 dry run): 597 / 1491 verified. v1.13.2+ not yet run there.
+* App repo audit (`tools/repo_audit.py`, result `state/repo_audit_2026-12-04.txt`): 10,659 Paper-II records,
+  class A 0, B 7,206, C 3,313, E 140; 22 subjects not started; Life Sciences not in repo.
+* App CI: "Build Universal Debug APK" green (2026-12-04); "Build GSET Android APK", "Flutter app validation",
+  "Restore Subject Banks and Build Debug APK" red since 2026-11-27 (log: "Paper-I visual asset validation failed");
+  official site downloads fail in CI (gujaratset.ac.in certificate/timeouts).
+
+## 5. Pending (in order)
+1. User: install v1.14.0, run `process_and_export.bat` on the Life Sciences folder, send
+   `app_export\EXPORT_REPORT.md` + `exceptions_ALL.json` (data\exports).
+2. User: send remaining Life Sciences Paper-II PDFs + keys for benchmarking: jan0204, dec0204, dec0304, jy0404,
+   jy0604, dec0804, aug1704, dec1904, dec2104, nov2204, nov2304 (each with "(1)" key). Already here: nov2504,
+   dec2404, aug17p304, oct14p304.
+3. Open question to user: is `sept1604.pdf` Paper-II? (cover OCR says Paper-I).
+4. Fix red app CI workflows (start with Paper-I visual asset validation).
+5. Other subject types: one paper + key each — bilingual (History/Economics), Hindi/Gujarati/Sanskrit, Maths.
+   `g18_data2-4.py` (Gujarati 2018 partial transcription, needs missing `g18_data.py`) received, unused.
+6. App: load `questions_paper_iii_archive.json` for all subjects; merge `workbench-automation` → main (user OK).
+7. Repo B→A: syllabus mapping / source verification for existing banks.
+
+## 6. Resume procedure for a new session
+1. Clone `dhavalkhant3-web/gset-test-series`, `git checkout workbench-automation`.
+2. Read `CLAUDE.md` and this file only. Do NOT re-audit, re-read big JSON or re-run real PDFs unless needed.
+3. Tests: `cd workbench/backend && pip install -r requirements.txt -r requirements-dev.txt && python -m pytest -q tests`
+   (Tesseract with eng, guj, hin, san needed for OCR tests; apt: tesseract-ocr tesseract-ocr-{eng,guj,hin,san}).
+4. Continue with section 5. After each change: bump `APP_VERSION` in `workbench_core.py`, add a release note,
+   run tests, zip `workbench/backend` for the user, update this file, commit + push the branch.

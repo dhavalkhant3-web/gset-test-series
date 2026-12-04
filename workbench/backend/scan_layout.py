@@ -1,0 +1,199 @@
+"""
+GSET Workbench V1.12 - layout of SCANNED pages (no text layer), from Tesseract word boxes.
+
+* is_two_column: words form two blocks with an empty gutter in the middle (almost no line crosses it).
+* column_text: OCR of the left and right half separately (reading order: left column, then right column),
+  so a two-column scan is not read line-by-line across both columns.
+* question_starts: where each question number sits (in PDF points), used to cut a snapshot of a scanned
+  question - including its figure - from the page image.
+Every result is cached in `recovery_attempts` (one Tesseract run per page and purpose, ever).
+"""
+from __future__ import annotations
+
+import json
+import os
+import re
+import subprocess
+import tempfile
+from typing import Optional
+
+import ocr_engine
+
+DPI = 300
+LAYOUT_VERSION = "l4"
+_QNO = re.compile(r"^(?:Q\.?)?([0-9०-९૦-૯]{1,3})[.):।]$|^(?:Q\.?)?([0-9०-९૦-૯]{1,3})[.):।]\S")
+_DIG = str.maketrans("०१२३४५६७८९૦૧૨૩૪૫૬૭૮૯", "01234567890123456789")
+
+
+def _render(path, page_no, clip=None) -> tuple:
+    import fitz  # type: ignore
+    doc = fitz.open(str(path))
+    try:
+        page = doc[page_no - 1]
+        pix = page.get_pixmap(dpi=DPI, clip=clip)
+        pix.set_dpi(DPI, DPI)
+        fd, png = tempfile.mkstemp(suffix=".png", prefix="gset_lay_")
+        os.close(fd)
+        pix.save(png)
+        size = (page.rect.width, page.rect.height)
+        del pix, page
+    finally:
+        doc.close()
+    return png, size
+
+
+def words(cmd, path, page_no, lang, psm="3", clip=None) -> dict:
+    """{"W", "H" (points), "words": [[x0, y0, x1, y1, text, line_key], ...]} - coordinates in PDF points
+    (of the whole page, also when only a clip of it is OCRed)."""
+    png, (W, H) = _render(path, page_no, clip)
+    ox, oy = (clip.x0, clip.y0) if clip is not None else (0.0, 0.0)
+    try:
+        env = dict(os.environ, OMP_THREAD_LIMIT="1")
+        p = subprocess.run([cmd, png, "stdout", "-l", lang, "--psm", psm, "tsv"], capture_output=True, text=True,
+                           timeout=300, encoding="utf-8", errors="replace", env=env)
+    finally:
+        os.unlink(png)
+    k = 72.0 / DPI
+    out = []
+    for row in p.stdout.splitlines()[1:]:
+        c = row.split("\t")
+        if len(c) < 12 or not c[11].strip():
+            continue
+        try:
+            x, y, w, h = (int(c[6]), int(c[7]), int(c[8]), int(c[9]))
+        except ValueError:
+            continue
+        out.append([ox + x * k, oy + y * k, ox + (x + w) * k, oy + (y + h) * k, c[11],
+                    f"{int(ox)}.{c[2]}.{c[3]}.{c[4]}"])
+    return {"W": W, "H": H, "words": out}
+
+
+def _lines(lay) -> list:
+    lines = {}
+    for w in lay["words"]:
+        lines.setdefault(w[5], []).append(w)
+    return [sorted(v, key=lambda w: w[0]) for v in lines.values()]
+
+
+def is_two_column(lay) -> bool:
+    W = lay["W"]
+    mid = W / 2
+    lines = _lines(lay)
+    if len(lines) < 8:
+        return False
+    crossing = sum(1 for ln in lines if ln[0][0] < mid - 8 and ln[-1][2] > mid + 8)
+    left = sum(1 for w in lay["words"] if w[2] <= mid + 4)
+    right = sum(1 for w in lay["words"] if w[0] >= mid - 4)
+    n = len(lay["words"])
+    return crossing <= 0.1 * len(lines) and left >= 0.25 * n and right >= 0.25 * n
+
+
+def column_text(cmd, path, page_no, lang, psm) -> str:
+    """Left half then right half, each OCRed on its own."""
+    import fitz  # type: ignore
+    doc = fitz.open(str(path))
+    try:
+        r = doc[page_no - 1].rect
+    finally:
+        doc.close()
+    parts = []
+    for clip in (fitz.Rect(0, 0, r.width / 2, r.height), fitz.Rect(r.width / 2, 0, r.width, r.height)):
+        png, _ = _render(path, page_no, clip)
+        try:
+            parts.append(ocr_engine._run_tesseract(cmd, png, lang, psm)["text"])
+        finally:
+            os.unlink(png)
+    return "\n".join(parts)
+
+
+def question_starts(lay, two: bool) -> list:
+    """[(qno, column, y_top_points)] for lines that begin with a question number."""
+    W = lay["W"]
+    out = []
+    for ln in _lines(lay):
+        # skip scan noise in front of the number ("|", "'", "." from the binding edge)
+        ln = [w for i, w in enumerate(ln) if any(ch.isalnum() for ch in w[4]) or i > 0 and
+              any(any(ch.isalnum() for ch in x[4]) for x in ln[:i])]
+        if not ln:
+            continue
+        m = _QNO.match(ln[0][4].lstrip("|'‘’\".,:;`~*•"))
+        if not m:
+            continue
+        col = (1 if ln[0][0] >= W * 0.45 else 0) if two else 0
+        out.append((str(int((m.group(1) or m.group(2)).translate(_DIG))), col, min(w[1] for w in ln)))
+    return sorted(out, key=lambda t: (t[1], t[2]))
+
+
+def cached(c, key, compute):
+    row = c.execute("SELECT result_json FROM recovery_attempts WHERE key=?", (key,)).fetchone()
+    if row:
+        return json.loads(row[0])
+    val = compute()
+    c.execute("INSERT OR REPLACE INTO recovery_attempts(key,paper_id,sha256,method,version,at,result_json) "
+              "VALUES(?,?,?,?,?,datetime('now'),?)", (key, None, key.split(":")[0], key.split(":")[1],
+                                                       LAYOUT_VERSION, json.dumps(val, ensure_ascii=False)))
+    return val
+
+
+def page_layout(wb, c, path, sha, page_no, lang) -> Optional[dict]:
+    """Automatic page segmentation (psm 3): finds the column structure."""
+    svc = wb.ocr_service()
+    if not svc.available:
+        return None
+    lang = lang or svc.lang
+    return cached(c, f"{sha}:layout:{page_no}:{lang}:{LAYOUT_VERSION}",
+                  lambda: words(svc.cmd, path, page_no, lang))
+
+
+def line_layout(wb, c, path, sha, page_no, lang, two: bool) -> Optional[dict]:
+    """Line boxes read as uniform text blocks (psm 6), per column on two-column pages. Measured on real GSET
+    scans: automatic segmentation splits bold question numbers away from their lines; psm 6 keeps them."""
+    import fitz  # type: ignore
+    svc = wb.ocr_service()
+    if not svc.available:
+        return None
+    lang = lang or svc.lang
+
+    def compute():
+        doc = fitz.open(str(path))
+        try:
+            r = doc[page_no - 1].rect
+        finally:
+            doc.close()
+        clips = [fitz.Rect(0, 0, r.width / 2, r.height), fitz.Rect(r.width / 2, 0, r.width, r.height)] if two \
+            else [None]
+        out = None
+        for clip in clips:
+            part = words(svc.cmd, path, page_no, lang, "6", clip)
+            out = part if out is None else dict(out, words=out["words"] + part["words"])
+        return out
+    return cached(c, f"{sha}:lines:{page_no}:{lang}:{int(two)}:{LAYOUT_VERSION}", compute)
+
+
+def is_two_column_lines(lay) -> bool:
+    """Two columns, judged from uniform-block (psm 6) line boxes: lines that have words on both halves keep a
+    clear gap in the middle, and almost no line runs across the middle. (A single-column page with options
+    printed two per line still has its question lines running across the middle.)"""
+    W = lay["W"]
+    mid = W / 2
+    lines = [ln for ln in _lines(lay) if len(ln) >= 2]
+    if len(lines) < 8:
+        return False
+    both = [ln for ln in lines if any(w[2] < mid for w in ln) and any(w[0] > mid for w in ln)]
+    crossing = [ln for ln in lines if any(w[0] < mid - 4 and w[2] > mid + 4 for w in ln)]
+    gap = [ln for ln in both if ln not in crossing]
+    # a real second column begins with question numbers ("6.", "7."); options printed two per line on a
+    # single-column page begin with "(B)" / "(D)" there instead
+    right_q = sum(1 for ln in gap if (lambda r: r and _QNO.match(r[0][4].lstrip("|'‘’\".,:;`~*•")))(
+        sorted([w for w in ln if w[0] > mid], key=lambda w: w[0])))
+    return len(both) >= 8 and len(gap) >= 0.85 * len(both) and len(crossing) <= 0.15 * len(lines) and right_q >= 2
+
+
+def page_structure(wb, c, path, sha, page_no, lang):
+    """(two_column, line_layout) of a scanned page with ONE uniform-block OCR run (psm 6), shared by recovery
+    and the figures step; a second, per-column run only for real two-column pages. Cached per page."""
+    full = line_layout(wb, c, path, sha, page_no, lang, False)
+    if not full or not full["words"]:
+        return False, full
+    two = is_two_column_lines(full)
+    return two, (line_layout(wb, c, path, sha, page_no, lang, True) if two else full)

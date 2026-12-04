@@ -1,0 +1,320 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "gset-workbench/paper-export/1.0",
+  "title": "GSET Workbench paper export",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "generated_at",
+    "subject_code",
+    "subject_name",
+    "paper_type",
+    "export_kind",
+    "questions",
+    "summary"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "generated_at": {
+      "type": "string"
+    },
+    "subject_code": {
+      "type": "string",
+      "pattern": "^[0-9]{2}$"
+    },
+    "subject_name": {
+      "type": "string"
+    },
+    "paper_type": {
+      "enum": [
+        "Paper-I",
+        "Paper-II",
+        "Paper-III"
+      ]
+    },
+    "export_kind": {
+      "enum": [
+        "VERIFIED_ONLY",
+        "DRAFT_REVIEW_REQUIRED"
+      ]
+    },
+    "summary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "exported",
+        "verified",
+        "review_required",
+        "excluded",
+        "excluded_by_reason"
+      ],
+      "properties": {
+        "exported": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "verified": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "review_required": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "excluded": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "excluded_by_reason": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "integer"
+          }
+        }
+      }
+    },
+    "questions": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/question"
+      }
+    }
+  },
+  "$defs": {
+    "question": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "subject_code",
+        "paper_type",
+        "exam_session",
+        "question_no",
+        "question",
+        "options",
+        "official_answer",
+        "answer_source",
+        "syllabus_unit",
+        "source",
+        "verification_status",
+        "review_reasons",
+        "tip",
+        "tip_status",
+        "tip_source",
+        "tip_review_required"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "subject_code": {
+          "type": "string",
+          "pattern": "^[0-9]{2}$"
+        },
+        "paper_type": {
+          "enum": [
+            "Paper-I",
+            "Paper-II",
+            "Paper-III"
+          ]
+        },
+        "exam_session": {
+          "type": "string"
+        },
+        "question_no": {
+          "type": "string",
+          "pattern": "^[0-9]{1,3}$"
+        },
+        "question": {
+          "type": "string"
+        },
+        "options": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "properties": {
+            "A": {
+              "type": "string"
+            },
+            "B": {
+              "type": "string"
+            },
+            "C": {
+              "type": "string"
+            },
+            "D": {
+              "type": "string"
+            }
+          }
+        },
+        "official_answer": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "answer_source": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "file",
+            "page",
+            "status"
+          ],
+          "properties": {
+            "file": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "page": {
+              "type": [
+                "integer",
+                "null"
+              ]
+            },
+            "status": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          }
+        },
+        "syllabus_unit": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "source": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "file",
+            "sha256",
+            "page"
+          ],
+          "properties": {
+            "file": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "sha256": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "page": {
+              "type": [
+                "integer",
+                "null"
+              ]
+            }
+          }
+        },
+        "verification_status": {
+          "enum": [
+            "VERIFIED",
+            "REVIEW_REQUIRED"
+          ]
+        },
+        "review_reasons": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "tip": {
+          "type": "string"
+        },
+        "tip_status": {
+          "enum": [
+            "DRAFT",
+            "REVIEW_REQUIRED",
+            "APPROVED",
+            "NOT_GENERATED"
+          ]
+        },
+        "tip_source": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "tip_review_required": {
+          "type": "boolean"
+        },
+        "media": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "figures",
+            "question_image",
+            "question_latex",
+            "options_latex",
+            "math"
+          ],
+          "properties": {
+            "figures": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "question_image": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "question_latex": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "options_latex": {
+              "type": [
+                "object",
+                "null"
+              ]
+            },
+            "math": {
+              "enum": [
+                "none",
+                "inline",
+                "complex"
+              ]
+            },
+            "text_source": {
+              "enum": [
+                "pdf_text",
+                "OCR_CONSENSUS"
+              ]
+            },
+            "display": {
+              "enum": [
+                "text",
+                "image"
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

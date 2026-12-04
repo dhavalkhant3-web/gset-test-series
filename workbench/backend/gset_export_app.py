@@ -1,0 +1,362 @@
+"""
+Export the Workbench results straight into the GSET Test Series app format
+(assets/subjects/<subject_id>/questions.json, papers.json, subject_metadata.json, figures/).
+
+  python gset_export_app.py --data <workbench data folder> [--out app_export]
+                            [--repo <gset-test-series folder>] [--apply] [--include-review]
+
+* Paper-II -> questions.json; Paper-III -> questions_paper_iii_archive.json (+ papers in papers.json).
+* --repo: sessions the repository ALREADY has for a subject are kept as they are and NOT exported again
+  (completed work is never redone); only new sessions are added to the existing records.
+* --apply: write the result into the repository folder (replaced files are backed up first to
+  <repo>/_workbench_backup_<time>/), add new figure folders to pubspec.yaml, update counts in subjects.json.
+  Commit / push yourself afterwards (e.g. GitHub Desktop).
+* Default export = VERIFIED records only. --include-review adds the others with review_flag=true,
+  answer 'Z' when no official answer exists (the app does not score 'Z').
+* source_verified=true only for records whose text came from the PDF's own text layer. Records read by OCR
+  (scans) are verified against the official key by two agreeing OCR readings and carry the printed question
+  as image_asset; their source_verified stays false (pass --ocr-as-verified to change that).
+"""
+from __future__ import annotations
+
+import argparse
+import datetime as _dt
+import json
+import re
+import shutil
+import sys
+from collections import Counter, defaultdict
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+
+# subject code -> app subject id (assets/subjects/subjects.json of the app)
+APP_IDS = {"01": "mathematical_sciences", "02": "physical_sciences", "03": "chemical_sciences", "04": "life_sciences",
+           "05": "hindi", "06": "gujarati", "07": "sanskrit", "08": "history", "09": "sociology", "10": "economics",
+           "11": "political_science", "12": "english", "13": "education", "14": "psychology",
+           "15": "library_information_science", "16": "law", "17": "commerce", "18": "management",
+           "19": "computer_science_applications", "20": "earth_sciences", "21": "physical_education",
+           "22": "philosophy", "23": "home_science", "24": "geography", "25": "social_work",
+           "26": "environmental_sciences", "27": "forensic_science", "28": "hindu_studies",
+           "29": "indian_knowledge_system", "30": "music", "31": "performing_art_dance_drama_theatre",
+           "32": "public_administration", "33": "visual_art", "34": "indian_culture", "35": "yoga",
+           "36": "statistics"}
+MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October",
+          "November", "December"]
+_GUJ = re.compile(r"[઀-૿]")
+_DEVA = re.compile(r"[ऀ-ॿ]")
+_LAT = re.compile(r"[A-Za-z]")
+
+
+def _script(t: str) -> str:
+    g, d, l = len(_GUJ.findall(t or "")), len(_DEVA.findall(t or "")), len(_LAT.findall(t or ""))
+    return "gu" if g > max(d, l) else "hi" if d > max(g, l) else "en"
+
+
+def _lang(medium: str) -> str:
+    return {"Hindi": "hi", "Gujarati": "gu", "Sanskrit": "sa"}.get(medium, "en+gu" if "Gujarati" in medium else "en")
+
+
+def _split_bilingual(text: str) -> tuple:
+    """'English line\\nગુજરાતી લીટી' -> (english, gujarati); an option 'eng / ગુજ' -> (eng, ગુજ)."""
+    text = text or ""
+    if " / " in text and "\n" not in text:
+        a, b = text.split(" / ", 1)
+        if _script(b) == "gu" and _script(a) != "gu":
+            return a.strip(), b.strip()
+    en = [ln for ln in text.splitlines() if _script(ln) != "gu"]
+    gu = [ln for ln in text.splitlines() if _script(ln) == "gu"]
+    return " ".join(en).strip() or text.strip(), " ".join(gu).strip() or text.strip()
+
+
+def _session_key(session: str):
+    m = re.match(r"([A-Za-z]+)\s+(\d{4})", session or "")
+    return (int(m.group(2)), MONTHS.index(m.group(1).title()) + 1) if m and m.group(1).title() in MONTHS else None
+
+
+def _repo_sessions(papers: list) -> set:
+    """(year, month or None, paper) the app repository already has."""
+    out = set()
+    for p in papers:
+        pid = str(p.get("paper_id", "")).lower()
+        txt = f"{p.get('exam', '')} {pid}"
+        year = None
+        m = re.search(r"(19|20)\d{2}", txt)
+        if m:
+            year = int(m.group(0))
+        else:
+            m2 = re.search(r"_([a-z]{3,4})(\d{2})(?:_|$)", pid)
+            if m2:
+                year = 2000 + int(m2.group(2))
+        month = None
+        for i, mo in enumerate(MONTHS, 1):
+            if re.search(rf"\b{mo[:3].lower()}", txt.lower()) or re.search(rf"_{mo[:3].lower()}t?\d", pid):
+                month = i
+        paper = "Paper-III" if re.search(r"p3|paper[-_ ]?iii", txt.lower()) else "Paper-II"
+        if year:
+            out.add((year, month, paper))
+    return out
+
+
+def _already(repo_sessions: set, key, paper: str) -> bool:
+    if not key:
+        return False
+    y, m = key
+    return (y, m, paper) in repo_sessions or (y, None, paper) in repo_sessions
+
+
+def build(data: Path, include_review: bool, ocr_as_verified: bool, repo: Path = None) -> dict:
+    import workbench_core as core
+    from subject_catalog import BY_CODE
+    wb = core.Workbench(data)
+    wb.migrate()
+    with wb.connect() as c:
+        codes = sorted({r[0] for r in c.execute(
+            "SELECT DISTINCT p.subject_code FROM papers p JOIN questions q ON q.paper_id=p.id "
+            "WHERE p.merged_into IS NULL AND COALESCE(p.archived,0)=0") if r[0] in APP_IDS})
+    result = {}
+    for code in codes:
+        sid, info = APP_IDS[code], BY_CODE.get(code, {})
+        medium = info.get("medium", "English")
+        name = info.get("name", sid)
+        tag = re.sub(r"[^A-Z]", "", name.upper())[:4] + code
+        repo_dir = (repo / "assets" / "subjects" / sid) if repo else None
+        repo_papers, repo_q, repo_p3 = [], [], []
+        if repo_dir and (repo_dir / "papers.json").exists():
+            pj = json.loads((repo_dir / "papers.json").read_text(encoding="utf-8"))
+            repo_papers = pj["papers"] if isinstance(pj, dict) else pj
+        if repo_dir and (repo_dir / "questions.json").exists():
+            qj = json.loads((repo_dir / "questions.json").read_text(encoding="utf-8"))
+            repo_q = qj if isinstance(qj, list) else next((v for v in qj.values() if isinstance(v, list)), [])
+        if repo_dir and (repo_dir / "questions_paper_iii_archive.json").exists():
+            repo_p3 = json.loads((repo_dir / "questions_paper_iii_archive.json").read_text(encoding="utf-8"))
+        have = _repo_sessions(repo_papers)
+        new_q = {"Paper-II": [], "Paper-III": []}
+        new_papers, figures, skipped = [], [], []
+        for pt in ("Paper-II", "Paper-III"):
+            doc = wb.export_paper(code, pt, include_review=True)
+            by_session = defaultdict(list)
+            for q in doc["questions"]:
+                by_session[q["exam_session"]].append(q)
+            for session, items in sorted(by_session.items(), key=lambda kv: _session_key(kv[0]) or (0, 0)):
+                key = _session_key(session)
+                if _already(have, key, pt):
+                    skipped.append(f"{session} {pt}")
+                    continue
+                mon = (session.split()[0][:3]).lower()
+                yy = session.split()[-1][-2:]
+                paper_id = f"{sid}_{mon}{yy}" + ("_p3" if pt == "Paper-III" else "")
+                exported = []
+                for it in sorted(items, key=lambda x: int(x["question_no"])):
+                    verified = it["verification_status"] == "VERIFIED"
+                    if not verified and not include_review:
+                        continue
+                    media = it.get("media") or {}
+                    ocr = media.get("text_source") == "OCR_CONSENSUS"
+                    if "Gujarati" in medium and medium != "Gujarati":
+                        q_en, q_gu = _split_bilingual(it["question"])
+                        opts = [_split_bilingual(it["options"][k]) for k in "ABCD"]
+                        o_en, o_gu = [a for a, _b in opts], [b for _a, b in opts]
+                    else:
+                        q_en = q_gu = it["question"]
+                        o_en = o_gu = [it["options"][k] for k in "ABCD"]
+                    status = (it["answer_source"] or {}).get("status")
+                    ans = it["official_answer"] if it["official_answer"] in ("A", "B", "C", "D") else "Z"
+                    if status == "DELETED_OR_BONUS":
+                        ans = "Z"
+                    img = ""
+                    if media.get("display") == "image" and media.get("question_image"):
+                        img = media["question_image"]
+                    elif media.get("figures"):
+                        img = media["figures"][0]
+                    image_asset = ""
+                    if img:
+                        fname = Path(img).name
+                        figures.append(fname)
+                        image_asset = f"assets/subjects/{sid}/figures/{fname}"
+                    sv = verified and (not ocr or ocr_as_verified)
+                    tip = it.get("tip") or ""
+                    tip_lang = _script(tip)
+                    rec = {
+                        "id": f"GSET-{tag}-{session.split()[0][:3].upper()}{session.split()[-1]}"
+                              + ("-P3" if pt == "Paper-III" else "") + f"-Q{int(it['question_no']):03d}",
+                        "paper_id": paper_id, "paperId": paper_id, "paper_type": pt,
+                        "question_no": int(it["question_no"]),
+                        "question_en": q_en, "question_gu": q_gu, "options_en": o_en, "options_gu": o_gu,
+                        "answer": ans, "official_answer": ans, "topic": it.get("syllabus_unit") or "",
+                        "difficulty": "", "passage_en": "", "passage_gu": "", "explanation_en": "", "explanation_gu": "",
+                        "tip_en": tip if tip_lang == "en" else "", "tip_gu": tip if tip_lang in ("gu", "hi") else "",
+                        "source_verified": bool(sv),
+                        "review_flag": not verified,
+                        "review_note": "" if verified and not ocr else
+                        ("Text read by OCR from the scanned paper (two agreeing readings); the image shows the "
+                         "printed question." if verified else "; ".join(it.get("review_reasons") or [])),
+                        "question_type": "single_choice",
+                        "answer_source": "Official final answer key ({}{}){}".format(
+                            (it["answer_source"] or {}).get("file") or "",
+                            f" p.{(it['answer_source'] or {}).get('page')}" if (it["answer_source"] or {}).get("page") else "",
+                            "" if ans != "Z" or status == "DELETED_OR_BONUS" else " - no official answer"),
+                        "source_exam": "Gujarat State Eligibility Test (GSET)",
+                        "source_pdf": (it.get("source") or {}).get("file") or "",
+                        "source_pdf_page": (it.get("source") or {}).get("page"),
+                        "has_figure": bool(media.get("figures")), "image_asset": image_asset,
+                        "verification_status": ("auto_verified_ocr_consensus" if ocr else "auto_verified_text_layer")
+                        if verified else "review_required",
+                        "syllabus_unit": it.get("syllabus_unit") or "",
+                        "unit_mapping_status": "auto_mapped_provisional" if it.get("syllabus_unit") else "unmapped",
+                        "language": _lang(medium),
+                    }
+                    exported.append(rec)
+                if not exported:
+                    continue
+                new_q[pt].extend(exported)
+                nmax = max(int(x["question_no"]) for x in items)
+                new_papers.append({
+                    "paper_id": paper_id, "exam": session, "year": session.split()[-1], "subject_code": code,
+                    "paper_type": pt, "question_count": nmax, "marks": 2 * nmax,
+                    "question_paper_pdf": next((x["source"]["file"] for x in items if (x.get("source") or {}).get("file")), ""),
+                    "answer_key_pdf": next(((x["answer_source"] or {}).get("file") for x in items
+                                            if (x["answer_source"] or {}).get("file")), ""),
+                    "questions_loaded": len(exported), "questions_loaded_count": len(exported),
+                    "answer_key_verified": True,
+                    "question_source_verified": all(x["source_verified"] for x in exported),
+                    "source_verified": all(x["source_verified"] for x in exported) and len(exported) == nmax,
+                    "status": ("auto_verified" if len(exported) == nmax else "auto_verified_partial")
+                    if all(not x["review_flag"] for x in exported) else "partially_verified",
+                    "review_count": sum(1 for x in exported if x["review_flag"]),
+                    "source": "GSET Workbench automatic processing (official question paper + official final key)"})
+        if not (new_q["Paper-II"] or new_q["Paper-III"]):
+            result[code] = {"sid": sid, "skipped_sessions": skipped, "new": 0}
+            continue
+        papers_doc = {"schema_version": 1, "subject_id": sid, "subject_code": code, "name_en": name, "medium": medium,
+                      "paper_pattern": {"questions": 100, "marks": 200, "duration_minutes": 120},
+                      "papers": repo_papers + new_papers}
+        questions = repo_q + new_q["Paper-II"]
+        p3 = (repo_p3 if isinstance(repo_p3, list) else []) + new_q["Paper-III"]
+        meta = {"subjectName": name, "subjectCode": code,
+                "status": "AUTO_EXPORTED_BY_WORKBENCH",
+                "papers_loaded": len({x["paper_id"] for x in questions}),
+                "questions_loaded": len(questions),
+                "paper_iii_archive_questions": len(p3),
+                "review_flagged": sum(1 for x in questions + p3 if x.get("review_flag")),
+                "kept_from_repository": {"questions": len(repo_q), "paper_iii": len(repo_p3) if isinstance(repo_p3, list) else 0},
+                "added_by_workbench": {"Paper-II": len(new_q["Paper-II"]), "Paper-III": len(new_q["Paper-III"])},
+                "sessions_already_in_repository_not_exported": skipped,
+                "generated_by": f"GSET Workbench {core.APP_VERSION}",
+                "generated_at": _dt.datetime.now().isoformat(timespec="seconds")}
+        result[code] = {"sid": sid, "questions": questions, "p3": p3, "papers": papers_doc, "meta": meta,
+                        "figures": sorted(set(figures)), "skipped_sessions": skipped,
+                        "new": len(new_q["Paper-II"]) + len(new_q["Paper-III"])}
+    return result
+
+
+def write(result: dict, data: Path, out: Path) -> list:
+    lines = []
+    for code, r in result.items():
+        if not r.get("new"):
+            continue
+        d = out / "assets" / "subjects" / r["sid"]
+        d.mkdir(parents=True, exist_ok=True)
+        (d / "questions.json").write_text(json.dumps(r["questions"], ensure_ascii=False, indent=1), encoding="utf-8")
+        (d / "papers.json").write_text(json.dumps(r["papers"], ensure_ascii=False, indent=1), encoding="utf-8")
+        (d / "subject_metadata.json").write_text(json.dumps(r["meta"], ensure_ascii=False, indent=1), encoding="utf-8")
+        if r["p3"]:
+            (d / "questions_paper_iii_archive.json").write_text(json.dumps(r["p3"], ensure_ascii=False, indent=1),
+                                                                encoding="utf-8")
+        if r["figures"]:
+            (d / "figures").mkdir(exist_ok=True)
+            for f in r["figures"]:
+                src = data / "figures" / f
+                if src.exists():
+                    shutil.copy2(src, d / "figures" / f)
+        lines.append(f"    - assets/subjects/{r['sid']}/")
+        if r["figures"]:
+            lines.append(f"    - assets/subjects/{r['sid']}/figures/")
+    (out / "pubspec_assets_to_add.txt").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    return lines
+
+
+def apply_to_repo(result: dict, out: Path, repo: Path, pub_lines: list) -> Path:
+    stamp = _dt.datetime.now().strftime("%Y%m%d_%H%M%S")
+    backup = repo / f"_workbench_backup_{stamp}"
+    for code, r in result.items():
+        if not r.get("new"):
+            continue
+        src = out / "assets" / "subjects" / r["sid"]
+        dst = repo / "assets" / "subjects" / r["sid"]
+        for f in src.rglob("*"):
+            if f.is_file():
+                target = dst / f.relative_to(src)
+                if target.exists():
+                    b = backup / target.relative_to(repo)
+                    b.parent.mkdir(parents=True, exist_ok=True)
+                    shutil.copy2(target, b)
+                target.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copy2(f, target)
+    # pubspec.yaml: add the asset folders that are not listed yet
+    pub = repo / "pubspec.yaml"
+    if pub.exists():
+        text = pub.read_text(encoding="utf-8")
+        missing = [ln for ln in pub_lines if ln.strip() not in text]
+        if missing:
+            (backup).mkdir(parents=True, exist_ok=True)
+            shutil.copy2(pub, backup / "pubspec.yaml")
+            text = re.sub(r"(\n\s*assets:\s*\n)", lambda m: m.group(1) + "\n".join(missing) + "\n", text, count=1)
+            pub.write_text(text, encoding="utf-8")
+    # subjects.json counts
+    sj = repo / "assets" / "subjects" / "subjects.json"
+    if sj.exists():
+        doc = json.loads(sj.read_text(encoding="utf-8"))
+        backup.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(sj, backup / "subjects.json")
+        for s in doc.get("subjects", []):
+            r = result.get(s.get("code"))
+            if r and r.get("new"):
+                s["papers_loaded"] = r["meta"]["papers_loaded"]
+                s["questions_loaded"] = r["meta"]["questions_loaded"]
+                s["data_status"] = (f"{r['meta']['questions_loaded']} Paper-II questions; "
+                                    f"{r['meta']['added_by_workbench']['Paper-II']} added automatically by the GSET "
+                                    f"Workbench (official question paper + official final key).")
+        sj.write_text(json.dumps(doc, ensure_ascii=False, indent=2), encoding="utf-8")
+    return backup
+
+
+def main(argv=None) -> int:
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--data", required=True)
+    ap.add_argument("--out", default=str(HERE / "app_export"))
+    ap.add_argument("--repo", help="gset-test-series folder: keep its sessions, add only new ones")
+    ap.add_argument("--apply", action="store_true", help="write the result into --repo (backup first)")
+    ap.add_argument("--include-review", action="store_true")
+    ap.add_argument("--ocr-as-verified", action="store_true")
+    a = ap.parse_args(argv)
+    data, out = Path(a.data).resolve(), Path(a.out).resolve()
+    repo = Path(a.repo).resolve() if a.repo else None
+    if a.apply and not repo:
+        print("REFUSED: --apply needs --repo")
+        return 1
+    if out.exists():
+        shutil.rmtree(out)
+    out.mkdir(parents=True)
+    result = build(data, a.include_review, a.ocr_as_verified, repo)
+    pub = write(result, data, out)
+    rep = ["# Workbench -> app export", ""]
+    for code, r in sorted(result.items()):
+        m = r.get("meta") or {}
+        rep.append(f"* {code} {r['sid']}: added {r.get('new', 0)} question(s)"
+                   + (f"; kept from repository {m.get('kept_from_repository')}" if m else "")
+                   + (f"; sessions already in the repository (not exported again): {', '.join(r['skipped_sessions'])}"
+                      if r["skipped_sessions"] else ""))
+    (out / "EXPORT_REPORT.md").write_text("\n".join(rep) + "\n", encoding="utf-8")
+    print("\n".join(rep))
+    if a.apply:
+        b = apply_to_repo(result, out, repo, pub)
+        print(f"\nApplied to {repo} (replaced files backed up in {b}). Check with GitHub Desktop, then commit.")
+    else:
+        print(f"\nExported to {out}. pubspec lines: {out / 'pubspec_assets_to_add.txt'}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
