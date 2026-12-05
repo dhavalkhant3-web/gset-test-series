@@ -1664,3 +1664,14 @@ Expected question records across these seven subjects: 3,200. Canonical JSON now
 - Evidence IDs: GSET-ENV26-NOV2025-Q021, GSET-ENV26-NOV2025-Q022, GSET-ENV26-NOV2025-Q023, GSET-ENV26-NOV2025-Q024, GSET-ENV26-NOV2025-Q025. No answer letters or question text changed. No other subject or protected subject changed.
 - Next batch: Environmental Sciences Code 26 November 2025 Q26–Q30; first recheck per-question second-pass IDs before inspection.
 - PR #22 remains open/unmerged; no CI or Combined Debug APK PASS claimed.
+
+
+## 2026-12-05 — Environmental Sciences Code 26 November 2025 Q26–Q30 independent second-pass
+- Pre-batch PR #22 head: 0a4f46b568c4d8b609cfb59ceb2dfc18f315cf42; PR #22 open, base integration/combined-subject-banks, unmerged.
+- Before: canonical 300; active 296; review-only 4; source/key verified 300/300; syllabus mappings 297/300 (3 pending); independent second-pass ledger 226/300 (74 pending); embedded markers 141; ledger/embedded discrepancy 85.
+- Official question paper: https://gujaratset.ac.in/assets/papers/paperII/nov25/nov2526.pdf; official FINAL answer key: https://gujaratset.ac.in/assets/anskey/paperII/nov25/nov2526.pdf; official Code 26 syllabus: https://gujaratset.ac.in/assets/syllabus/26.pdf.
+- Visually inspected printed page 8 (PDF index 7) for Q26–Q27 and printed page 9 (PDF index 8) for Q28–Q30. All five stems and all four options match canonical records. Q26 matching table and all four answer-code rows were inspected; no other figures/tables.
+- Official final-key letters A, B, B, C, C match stored official answers 5/5. Q26 answer A was not altered, but its apparent semantic/code inconsistency is recorded for subject-expert review; it remains review-only. Q26 mapping corrected Unit VI→Unit III because the official syllabus explicitly covers community ecology/species interactions. Q27–Q30 existing Unit III/Unit X mappings retained.
+- After: canonical 300; active 295; review-only 5; source/key verified 300/300; mappings 297/300 (3 pending); independent second-pass ledger 231/300 (69 pending); embedded markers 146; discrepancy 85.
+- Evidence IDs: GSET-ENV26-NOV2025-Q026, GSET-ENV26-NOV2025-Q027, GSET-ENV26-NOV2025-Q028, GSET-ENV26-NOV2025-Q029, GSET-ENV26-NOV2025-Q030. No answer letter or stem/option text changed. No other subject or protected subject changed. PR #22 remains open/unmerged; no CI or Combined Debug APK PASS claimed.
+- Next batch: Environmental Sciences Code 26 November 2025 Q31–Q35, after checking the source-audit ledger and per-question markers first.
