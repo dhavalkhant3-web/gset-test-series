@@ -381,16 +381,16 @@
       "source_verified": false,
       "papers_loaded": 3,
       "questions_loaded": 300,
-      "questions_pending_review": 2,
-      "data_status": "Live reconciliation 2026-11-21: 300 canonical questions; 298 active and 2 review-only (November 2023 Q8/Q9 held for unsupported syllabus mappings). All 300 source-verified and official-final-key matched. Verified Code 26 syllabus mappings: 298; pending: 2. Q55 is Unit VI; Q63/Q65/Q67 are Unit VII; Q91 Unit VIII; Q95 Unit X. Independent second-pass proofreading: 109/300 complete, 191 pending. Subject-level source_verified remains false until the independent second pass is complete.",
-      "unit_mapping_status": "298/300 question-level mappings verified against official GSET Code 26 syllabus",
+      "questions_pending_review": 5,
+      "data_status": "Live reconciliation 2026-12-05: 300 canonical questions; 295 active and 5 review-only (Nov 2023 Q8/Q9 mapping holds, Dec 2024 Q88 official-key/math conflict, Nov 2025 Q24 syllabus mapping hold, Nov 2025 Q26 matching-code ambiguity). All 300 source-verified and official-final-key matched. Verified Code 26 syllabus mappings: 297; pending: 3. Independent second-pass proofreading: 231/300 complete, 69 pending.",
+      "unit_mapping_status": "297/300 question-level mappings verified against official GSET Code 26 syllabus",
       "unit_mapping_counts": {
-        "verified": 298,
+        "verified": 297,
         "provisional": 0,
-        "pending": 2
+        "pending": 3
       },
-      "proofread_second_pass_pending": 191,
-      "proofread_second_pass_verified": 109
+      "proofread_second_pass_pending": 69,
+      "proofread_second_pass_verified": 231
     },
     {
       "code": "27",
