@@ -96,15 +96,15 @@
       "unit_mapping_status": "official_syllabus_mapping_partially_verified",
       "unit_mapping_note": "Question-level mappings reviewed against official Code 26 syllabus; source-page review flags remain independent.",
       "last_independent_second_pass": {
-        "date": "2026-12-03",
-        "question_range": "Q21-Q25",
+        "date": "2026-12-06",
+        "question_range": "Q31-Q35",
         "printed_pages": [
-          7,
-          8
+          9,
+          10
         ],
         "pdf_page_indexes_zero_based": [
-          6,
-          7
+          8,
+          9
         ],
         "visual_verified": 5,
         "all_four_options_verified": 5,
@@ -112,21 +112,21 @@
         "final_key_letters": [
           "D",
           "B",
-          "C",
-          "C",
-          "D"
+          "A",
+          "D",
+          "B"
         ],
         "figures": 0,
         "tables": [],
         "question_ids": [
-          "GSET-ENV26-NOV2025-Q021",
-          "GSET-ENV26-NOV2025-Q022",
-          "GSET-ENV26-NOV2025-Q023",
-          "GSET-ENV26-NOV2025-Q024",
-          "GSET-ENV26-NOV2025-Q025"
+          "GSET-ENV26-NOV2025-Q031",
+          "GSET-ENV26-NOV2025-Q032",
+          "GSET-ENV26-NOV2025-Q033",
+          "GSET-ENV26-NOV2025-Q034",
+          "GSET-ENV26-NOV2025-Q035"
         ],
-        "mapping_verified": 4,
-        "mapping_pending": 1
+        "mapping_verified": 5,
+        "mapping_pending": 0
       }
     }
   ]

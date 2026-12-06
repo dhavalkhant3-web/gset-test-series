@@ -9865,5 +9865,100 @@
     "pr22_merged": false,
     "ci_or_apk_claimed": false,
     "note": "Q11-Q14 visually matched official scan and final key. Q15 was already audited and excluded. No unreadable content inferred."
+  },
+  {
+    "date": "2026-12-06",
+    "subject": "Environmental Sciences",
+    "subject_code": "26",
+    "session": "November 2025",
+    "question_range": "Q31-Q35",
+    "official_question_paper_url": "https://gujaratset.ac.in/assets/papers/paperII/nov25/nov2526.pdf",
+    "official_final_key_url": "https://gujaratset.ac.in/assets/anskey/paperII/nov2526.pdf",
+    "official_syllabus_url": "https://gujaratset.ac.in/assets/syllabus/26.pdf",
+    "printed_pages": [
+      9,
+      10
+    ],
+    "pdf_page_indexes_zero_based": [
+      8,
+      9
+    ],
+    "final_key_letters": [
+      "D",
+      "B",
+      "A",
+      "D",
+      "B"
+    ],
+    "final_key_parity": {
+      "checked": 5,
+      "matches": 5,
+      "mismatches": 0
+    },
+    "source_visual": {
+      "checked": 5,
+      "stems_match": 5,
+      "all_four_options_match": 5,
+      "tables_checked": [],
+      "figures_present": 0,
+      "structured_items": [
+        "Q32 three-statement NOT-true set",
+        "Q34 chemical formula subscripts"
+      ]
+    },
+    "syllabus_mapping": {
+      "verified": 5,
+      "provisional": 0,
+      "pending": 0,
+      "unit_distribution": {
+        "Unit I": [
+          32
+        ],
+        "Unit IV": [
+          31,
+          33,
+          34,
+          35
+        ]
+      }
+    },
+    "question_ids": [
+      "GSET-ENV26-NOV2025-Q031",
+      "GSET-ENV26-NOV2025-Q032",
+      "GSET-ENV26-NOV2025-Q033",
+      "GSET-ENV26-NOV2025-Q034",
+      "GSET-ENV26-NOV2025-Q035"
+    ],
+    "before": {
+      "canonical_questions": 300,
+      "active": 295,
+      "review_flagged": 5,
+      "source_verified": 300,
+      "answer_key_verified": 300,
+      "verified_mappings": 297,
+      "pending_mappings": 3,
+      "independent_second_pass_verified": 231,
+      "independent_second_pass_pending": 69,
+      "embedded_markers": 146
+    },
+    "after": {
+      "canonical_questions": 300,
+      "active": 295,
+      "review_flagged": 5,
+      "source_verified": 300,
+      "answer_key_verified": 300,
+      "verified_mappings": 297,
+      "pending_mappings": 3,
+      "independent_second_pass_verified": 236,
+      "independent_second_pass_pending": 64,
+      "embedded_markers": 151
+    },
+    "question_text_options_answers_changed": true,
+    "answer_letters_changed": false,
+    "syllabus_unit_assignments_changed": true,
+    "other_subjects_changed": false,
+    "pr22_merged": false,
+    "ci_or_apk_claimed": false,
+    "note": "Q34 formula subscripts normalized to match the official scan and syllabus mapping corrected Unit II→Unit IV. All five official final-key letters matched; no figures/tables. Existing 85-record aggregate ledger vs embedded-marker discrepancy remains."
   }
 ]

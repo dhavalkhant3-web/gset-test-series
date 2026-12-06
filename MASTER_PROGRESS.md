@@ -1989,3 +1989,15 @@ Environmental Sciences Code 26, November 2025 Q16–Q18 and Q20: visually reconc
 
 ## 2026-12-03 — GSET seven-subject execution checkpoint
 Environmental Sciences Code 26, November 2025 Q21–Q25: visually reconciled five stems and all four options against official printed pages 7–8 (PDF indexes 6–7); final-key parity 5/5 (D,B,C,C,D). Q21, Q22, Q23 and Q25 retain Unit III; Q24 remains source/key verified but review-only because fermentation is not explicitly named in the official Code 26 syllabus. Before/after: second-pass ledger 221→226/300 (79→74 remaining); active 297→296; review-only 3→4; syllabus mappings 298→297 verified, pending 2→3; source/key 300/300. The historical ledger-vs-embedded metadata discrepancy remains 85 (226 ledger IDs vs 141 embedded markers); no historical bulk backfill. Sources: https://gujaratset.ac.in/assets/papers/paperII/nov25/nov2526.pdf ; https://gujaratset.ac.in/assets/anskey/paperII/nov25/nov2526.pdf ; https://gujaratset.ac.in/assets/syllabus/26.pdf. PR #22 open/unmerged; no CI/APK PASS claim. Next: Nov 2025 Q26–Q30 after duplicate-ID check.
+
+
+## 2026-12-06 — Environmental Sciences Code 26 November 2025 Q31–Q35 independent second-pass
+- Pre-batch PR #22 head: 490addf91efbf24e1242d95956428cbf55a506af; PR #22 open, base integration/combined-subject-banks, unmerged.
+- Before: canonical 300; active 295; review-only 5; source/key verified 300/300; syllabus mappings 297/300 (3 pending); independent second-pass ledger 231/300 (69 pending); embedded markers 146; ledger/embedded discrepancy 85.
+- Official question paper: https://gujaratset.ac.in/assets/papers/paperII/nov25/nov2526.pdf; official FINAL answer key: https://gujaratset.ac.in/assets/anskey/paperII/nov2526.pdf; official Code 26 syllabus: https://gujaratset.ac.in/assets/syllabus/26.pdf.
+- Visually inspected printed page 9 (PDF index 8) for Q31–Q33 and printed page 10 (PDF index 9) for Q34–Q35. All five stems and all four options match canonical records. Q32's three statements/NOT-true prompt and Q34's chemical-formula subscripts were checked. No figures or tables occur.
+- Official final-key letters D, B, A, D, B match stored official answers 5/5. Q31, Q33 and Q35 retain Unit IV; Q32 retains Unit I. Q34 corrected from Unit II to Unit IV because official Unit IV explicitly covers minerals and rocks; formula options normalized to printed subscripts (SiO₄, Si₂O₃, Al₂O₃, SiO₂).
+- After: canonical 300; active 295; review-only 5; source/key verified 300/300; syllabus mappings 297/300 (3 pending); independent second-pass ledger 236/300 (64 pending); embedded markers 151; discrepancy 85.
+- Evidence IDs: GSET-ENV26-NOV2025-Q031, GSET-ENV26-NOV2025-Q032, GSET-ENV26-NOV2025-Q033, GSET-ENV26-NOV2025-Q034, GSET-ENV26-NOV2025-Q035. No answer letters changed. No other subject or protected subject changed.
+- PR #22 remains open/unmerged; no CI or Combined Debug APK PASS claimed.
+- Next batch: Environmental Sciences Code 26 November 2025 Q36–Q40 after rechecking the live second-pass ID ledger and embedded markers.
