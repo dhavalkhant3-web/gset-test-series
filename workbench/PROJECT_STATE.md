@@ -60,6 +60,10 @@ Branch `workbench-automation` = `main` + `workbench/` + `CLAUDE.md`. It is NOT m
 * v1.14.1 (2026-12-07): statement lists kept inside their question, key-table columns anchored by printed
   numbers, OCR key consensus with neighbour check + 2 extra readings, out-of-sequence duplicates archived.
   Tested synthetically only; real effect needs the user's next run.
+* v1.14.1 on user PC (2026-12-07, run dea92314; Windows tests 350 passed + 1 skipped Node.js): 1442 extracted,
+  1322 key-matched, **954 verified** (+336 vs 618), 954 exported. Paper-II: 117 incomplete, 280 exceptions
+  (was 613); Paper-III: 76 incomplete, 208 exceptions (was 259). One paper still at 38 % key coverage.
+  Not yet checked against the 950-question transcription (tools/compare.py) - do that before export_to_app.
 * App repo audit (`tools/repo_audit.py`, result `state/repo_audit_2026-12-04.txt`): 10,659 Paper-II records,
   class A 0, B 7,206, C 3,313, E 140; 22 subjects not started; Life Sciences not in repo.
 * App CI: "Build Universal Debug APK" green (2026-12-04); "Build GSET Android APK", "Flutter app validation",
@@ -67,8 +71,8 @@ Branch `workbench-automation` = `main` + `workbench/` + `CLAUDE.md`. It is NOT m
   official site downloads fail in CI (gujaratset.ac.in certificate/timeouts).
 
 ## 5. Pending (in order)
-1. User: install v1.14.1 (ZIP), rename old `data` → `data_v1_14_0`, run `process_and_export.bat` on Life Sciences
-   again, send the same 3 report files. Compare with run 175d1052 (618 verified). If oct10p3 / jan02p3 / oct11p3
+1. User ran v1.14.1 (run dea92314, 954 verified). Waiting for the 3 report files; then run tools/compare.py
+   against the transcription benchmark (0 wrong answers required) before export_to_app; then next exception groups. Compare with run 175d1052 (618 verified). If oct10p3 / jan02p3 / oct11p3
    still have no paper+key pair: ask for `gset_diagnose.py` output for those files.
 2. User: send remaining Life Sciences Paper-II PDFs + keys for benchmarking: jan0204, dec0204, dec0304, jy0404,
    jy0604, dec0804, aug1704, dec1904, dec2104, nov2204, nov2304 (each with "(1)" key). Already here: nov2504,
