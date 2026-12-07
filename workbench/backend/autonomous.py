@@ -39,7 +39,7 @@ import scan_layout
 import workbench_core as core
 
 AUTO_VERSION = "1.10.0"
-RECOVERY_VERSION = "r6"
+RECOVERY_VERSION = "r7"   # V1.14.1: parser keeps statement lists inside their question
 NATIVE_METHODS = ("text_rows", "text_sorted", "text_columns")
 # independent OCR readings besides the first pass (psm 6 @ 300 dpi): (dpi, page-segmentation mode).
 # Measured on real GSET scans: no single setting reads every page completely; two agreeing readings are needed.
@@ -605,6 +605,7 @@ def resolve_duplicates(wb, pid) -> dict:
     with wb.connect() as c:
         rows = c.execute("SELECT * FROM questions WHERE paper_id=?", (pid,)).fetchall()
         groups = defaultdict(list)
+        pending = []
         for r in rows:
             groups[str(r["qno"]).lstrip("0") or "0"].append(r)
         for qno, g in groups.items():
@@ -644,8 +645,51 @@ def resolve_duplicates(wb, pid) -> dict:
                     out["bilingual_merged"] += 1
                     continue
             if len(rest) > 1:
+                pending.append((qno, rest))
+        # V1.14.1: a number that occurs more than once where only ONE record sits in the paper's question
+        # sequence (between the pages of the nearest uniquely numbered questions before and after it): the
+        # others are numbered lines elsewhere (statement lists, instruction lines) - archived, never deleted.
+        unique = {}
+        for r in c.execute("SELECT qno, source_page, end_page FROM questions WHERE paper_id=?", (pid,)).fetchall():
+            if str(r["qno"]).isdigit():
+                unique.setdefault(int(r["qno"]), []).append(r)
+        unique = {n: v[0] for n, v in unique.items() if len(v) == 1}
+        for qno, rest in pending:
+            keep, why = _in_sequence(qno, rest, unique)
+            if keep is None:
                 out["unresolved_groups"] += 1
+                continue
+            for r in rest:
+                if r["id"] != keep["id"]:
+                    _archive(wb, c, r, why, keep["id"])
+                    out["archived_out_of_sequence"] += 1
     return dict(out)
+
+
+def _in_sequence(qno, rest, unique):
+    """(record to keep, archive reason) or (None, None). Strict: same script, no locked record, exactly one
+    record inside the page window of its unique neighbours - or, inside the window, exactly one complete
+    record and only incomplete others."""
+    if not str(qno).isdigit() or any(r["approved"] or r["human_edited"] for r in rest):
+        return None, None
+    if len({_script(_row_text(r)) for r in rest}) > 1:       # bilingual halves are not out-of-sequence copies
+        return None, None
+    n = int(qno)
+    lower = [k for k in unique if k < n]
+    upper = [k for k in unique if k > n]
+    if not lower and not upper:
+        return None, None
+    lo = (unique[max(lower)]["end_page"] or unique[max(lower)]["source_page"] or 0) if lower else 0
+    hi = (unique[min(upper)]["source_page"] or 10 ** 6) if upper else 10 ** 6
+    inside = [r for r in rest if r["source_page"] is not None and lo <= r["source_page"] <= hi]
+    if len(inside) > 1:
+        full = [r for r in inside if _complete(dict(r))]
+        inside = full if len(full) == 1 else inside
+    if len(inside) != 1:
+        return None, None
+    span = (f"Q{max(lower)}" if lower else "start") + "-" + (f"Q{min(upper)}" if upper else "end")
+    return inside[0], (f"numbered line outside the question sequence (questions {span} are on pages "
+                       f"{lo or 1}-{hi if hi < 10 ** 6 else 'end'}) or incomplete copy of the number")
 
 
 def step_recover_and_resolve(wb, code):

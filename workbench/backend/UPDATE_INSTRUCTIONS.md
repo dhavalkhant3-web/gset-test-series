@@ -1,3 +1,11 @@
+# V1.14.0 → V1.14.1 (fixes for the biggest exception groups)
+1. Copy as before (robocopy). 2. `run_tests.bat`. 3. Rename the old `backend\data` folder to `data_v1_14_0`
+(backup; the first-pass records of the old run contain the split statement questions). 4. `process_and_export.bat`
+on the Life Sciences folder again. 5. Send `app_export\EXPORT_REPORT.md`, `data\exports\exceptions_ALL.json`,
+`data\exports\autonomous_report_ALL.md`. See EXCEPTION_FIXES_V1_14_1.md.
+
+---
+
 # V1.13.x → V1.14 (faster + direct export to the app)
 Copy as before (robocopy). Then: `process_and_export.bat` (PDF folder → app JSON) and `export_to_app.bat`
 (copy into your app repository, with backup). See APP_EXPORT_V1_14.md.

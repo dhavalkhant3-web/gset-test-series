@@ -48,7 +48,7 @@ _PIPELINE_LOCK = threading.Lock()
 _EXTRACT_LOCKS: dict = {}                 # workspace id -> lock; one extraction per workspace at a time
 _EXTRACT_LOCKS_GUARD = threading.Lock()
 CLASSIFIER_VERSION = ac.AUTO_CLASSIFIER_VERSION   # bump => every non-manual file is re-classified
-APP_VERSION = "1.14.0"
+APP_VERSION = "1.14.1"
 
 PAPER_TYPES = ("Paper-I", "Paper-II", "Paper-III")
 KIND_BY_TYPE = {gc.QUESTION_PAPER: "question", gc.ANSWER_KEY: "key",
@@ -676,6 +676,34 @@ def _script_of(text: str) -> str:
     return "guj" if g > 2 * l and g >= 5 else "lat" if l > 2 * g and l >= 5 else "mixed"
 
 
+_LIST_CUE = re.compile(r"(?::|statements?|following|below|list\s*[-–]?\s*(?:i{1,2}|1|2)|column\s*[-–]?\s*(?:i{1,2}|1|2)|"
+                       r"assertion|reason|sequence)\W{0,3}$", re.I)
+
+
+def _sub_item(cur: dict, n: int, page_no: int, out: list) -> bool:
+    """True when a numbered line "n. ..." is an item of a list inside the current question (statements 1-4,
+    List-II 1-4) and not the start of the next question. Strict: same page, the list must start at 1 (or 2:
+    OCR may lose the first line) right after a stem that announces it (ends with ':' / 'statements' /
+    'following' / 'List-II' ...), continues one by one, never the next question number before the list
+    started, and never on an instruction-like page (several numbered lines without options)."""
+    if page_no != cur["end"] or cur.get("sub_done"):
+        return False
+    if cur.get("sub") is not None:
+        return n in (cur["sub"] + 1, cur["sub"] + 2)
+    try:
+        q = int(cur["qno"])
+    except ValueError:
+        return False
+    if n not in (1, 2) or n == q + 1:
+        return False
+    if sum(1 for x in out if x["source_page"] == page_no and len(x["missing_options"]) >= 3) >= 3:
+        return False
+    body = " ".join(cur["body"]).strip()
+    if any(cur["opts"].values()):     # lettered List-I already read as options: only a matching question
+        return bool(re.search(r"\b(?:list|column|match)", body, re.I))
+    return bool(_LIST_CUE.search(body))
+
+
 def parse_candidates_from_pages(pages: list[tuple[int, str, int]]) -> list[dict]:
     """Question candidates across all pages. A question that continues on the next page keeps its
     options: lines before the first question on a page are attached to the previous question only
@@ -728,6 +756,17 @@ def parse_candidates_from_pages(pages: list[tuple[int, str, int]]) -> list[dict]
             m = _Q_START.match(ln)
             om = _OPT.match(ln)
             on = None if om else _OPT_NUM.match(ln)
+            if m and not om and cur is not None and _sub_item(cur, int(m.group(1)), page_no, out):
+                # V1.14.1: "1. ... 2. ... 3. ..." statements / List-II items INSIDE a question are stem text,
+                # not new questions (they used to split the real question and create fake duplicates)
+                if any(cur["opts"].values()):          # the lettered lines before were List-I, not options
+                    cur["body"].extend(f"({x}) {cur['opts'][x]}" for x in "ABCD" if cur["opts"][x])
+                    cur["opts"] = dict.fromkeys("ABCD", "")
+                    cur["last"] = None
+                cur["sub"] = int(m.group(1))
+                cur["body"].append(ln)
+                cur["end"] = page_no
+                continue
             if m and not om:
                 close(cur)
                 cur = {"qno": str(int(m.group(1))), "body": [m.group(2)], "opts": dict.fromkeys("ABCD", ""),
@@ -762,6 +801,8 @@ def parse_candidates_from_pages(pages: list[tuple[int, str, int]]) -> list[dict]
                     cur["opts"] = dict.fromkeys("ABCD", "")
                 cur["opts"][key] = val
                 cur["last"] = key
+                if cur.get("sub") is not None:
+                    cur["sub"], cur["sub_done"] = None, True   # options after the list: the list is over
                 cur["end"] = page_no
             elif carry:
                 if not any(cur["opts"].values()):
@@ -835,6 +876,43 @@ def _ans_token(tok: str, after_number: bool) -> Optional[str]:
     return None
 
 
+def _align_key_column(readable: list, length: int, base: int) -> tuple[dict, int]:
+    """V1.14.1: question numbers of one key-table column: {position: qno}, and the next column's first number.
+    A scan that loses (or doubles) one row used to shift every later answer of the column (and every later
+    column) by one, so answers were attached to the wrong question numbers. Now the readable printed numbers
+    anchor the structure: an isolated misread number is ignored, but two or more consecutive readable numbers
+    with the same offset prove a shift; rows between two anchors that disagree get NO number (the lost row
+    is somewhere there), rows after a proven shift follow the new offset."""
+    offs = [(pos, n - pos) for pos, n in readable]
+    # an anchor whose offset differs from both neighbours is a misread number, not evidence of a shift
+    good = [offs[i] for i in range(len(offs))
+            if len(offs) < 3 or offs[i][1] == base or
+            (i > 0 and offs[i - 1][1] == offs[i][1]) or (i + 1 < len(offs) and offs[i + 1][1] == offs[i][1])]
+    runs: list = []                         # [first_pos, last_pos, offset]
+    for pos, o in good:
+        if runs and runs[-1][2] == o:
+            runs[-1][1] = pos
+        else:
+            runs.append([pos, pos, o])
+    # a shifted run needs two readable numbers; a single exact number may stand alone
+    runs = [r for r in runs if r[2] == base or r[1] > r[0]] or [[0, 0, base]]
+    nums, cur = {}, base
+    first = runs[0]
+    if first[2] == base:
+        for pos in range(0, first[0]):
+            nums[pos] = base + pos
+    for i, (a, b, o) in enumerate(runs):
+        for pos in range(a, b + 1):
+            nums[pos] = o + pos
+        nxt = runs[i + 1] if i + 1 < len(runs) else None
+        stop = nxt[0] if nxt else length
+        if nxt is None or nxt[2] == o:      # same offset up to the next anchor / the end of the column
+            for pos in range(b + 1, stop):
+                nums[pos] = o + pos
+        cur = o
+    return nums, cur + length
+
+
 def parse_key_table(text: str) -> Optional[dict]:
     """{qno: 'A'..'D' or 'Z'} from the standard GSET final-key table, or None when the text is not such a table
     or fails a check. Question numbers come from the table STRUCTURE (column 1 starts at 1, each next column
@@ -881,15 +959,19 @@ def parse_key_table(text: str) -> Optional[dict]:
     out, base = {}, 1
     for j, col in enumerate(cols):
         readable = [(pos, clean(e[0])) for pos, e in enumerate(col) if clean(e[0]) is not None]
-        exact = sum(1 for pos, n in readable if n == base + pos)
-        tens_ok = sum(1 for pos, n in readable if str(n)[0] == str(base + pos)[0])
+        if not readable:
+            return None
+        nums, end = _align_key_column(readable, len(col), base)
+        exact = sum(1 for pos, n in readable if nums.get(pos) == n)
+        tens_ok = sum(1 for pos, n in readable if str(n)[0] == str(nums.get(pos, base + pos))[0])
         # every column needs real confirmation: most readable numbers exact, or (garbled scans) a few exact
         # and the leading digit right for nearly all of them
-        if not readable or not (exact >= 0.8 * len(readable) or (exact >= 3 and tens_ok >= 0.8 * len(readable))):
+        if not (exact >= 0.8 * len(readable) or (exact >= 3 and tens_ok >= 0.8 * len(readable))):
             return None
         for pos, (_n, a) in enumerate(col):
-            out[base + pos] = a
-        base += len(col)
+            if pos in nums:
+                out[nums[pos]] = a
+        base = end
     # the note under the table ("Question Number 3, 4 and 71 are not considered") must agree with the Z's
     note = " ".join(lines[start:])
     m = re.search(r"Question\s+Num\w*\s+([\d,\sand&]+?)\s+(?:is|are)\s+not\s+considered", note, re.I)
@@ -898,6 +980,31 @@ def parse_key_table(text: str) -> Optional[dict]:
         if listed and listed != {q for q, a in out.items() if a == "Z"}:
             return None
     return out
+
+
+KEY_LOCAL_WINDOW = 4          # questions on each side
+KEY_LOCAL_AGREEMENT = 0.75    # share of neighbouring answers two readings must share
+
+
+def key_table_consensus(tables: list) -> tuple[dict, list]:
+    """V1.14.1: ({qno: answer}, [qno without agreement]) from independent OCR readings of one key table.
+    An answer is accepted only where two readings give the same answer AND those two readings also agree on
+    most of the neighbouring answers (a reading that lost a row is shifted against the other one: there the
+    answers agree only by chance, about one time in four, and such chance matches are never accepted). If two
+    trusted pairs give different answers for a question, it stays without an answer."""
+    vals: dict = defaultdict(set)
+    allq = set().union(*[set(t) for t in tables]) if tables else set()
+    for i in range(len(tables)):
+        for j in range(i + 1, len(tables)):
+            a, b = tables[i], tables[j]
+            both = sorted(set(a) & set(b))
+            same = {q for q in both if a[q] == b[q]}
+            for q in same:
+                near = [x for x in both if abs(x - q) <= KEY_LOCAL_WINDOW]
+                if sum(1 for x in near if x in same) >= KEY_LOCAL_AGREEMENT * len(near):
+                    vals[q].add(a[q])
+    out = {q: next(iter(v)) for q, v in vals.items() if len(v) == 1}
+    return out, sorted(q for q in allq if q not in out)
 
 
 def _table_to_parsed(tab: dict, page: int) -> dict:
@@ -2333,17 +2440,30 @@ class Workbench:
                 alt = {}
             agreed: dict = {}
             disagree = []
+            extra_readings = 0
             for pg in sorted(ocr_pages):
-                t1, t2 = parse_key_table(texts.get(pg, "")), parse_key_table(alt.get(pg, ""))
-                if t1 and t2:
-                    for q in sorted(set(t1) | set(t2)):
-                        if t1.get(q) == t2.get(q):
-                            agreed.update(_table_to_parsed({q: t1[q]}, pg))
-                        else:
-                            disagree.append(q)
+                tabs = [t for t in (parse_key_table(texts.get(pg, "")), parse_key_table(alt.get(pg, ""))) if t]
+                got, bad = key_table_consensus(tabs)
+                if len(tabs) < 2 or bad:
+                    # V1.14.1: the two readings disagree (or one is not a readable table): two more independent
+                    # readings (400 dpi, psm 4 and 6); an answer still needs two readings that agree
+                    for dpi, psm in ((400, "4"), (400, "6")):
+                        try:
+                            r = ocr_engine.ocr_pages_alt(svc.cmd, kpath, [pg], dpi=dpi, psm=psm, lang=lang).get(pg)
+                        except Exception:
+                            r = None
+                        t = parse_key_table(clean_ocr_text((r or {}).get("text") or "")) if r else None
+                        if t:
+                            tabs.append(t)
+                            extra_readings += 1
+                    got, bad = key_table_consensus(tabs)
+                for q, a in got.items():
+                    agreed.update(_table_to_parsed({q: a}, pg))
+                disagree += bad
             if agreed:
                 report["key_read_mode"] = "table_ocr_consensus"
-                report["key_answers_disagreeing_readings"] = disagree
+                report["key_extra_ocr_readings"] = extra_readings
+                report["key_answers_disagreeing_readings"] = sorted(set(disagree) - set(int(q) for q in agreed))
                 text_pages = [x for x in pages if x[0] not in ocr_pages]
                 if text_pages:
                     for q, e in parse_answer_key(text_pages, max_qno=maxq).items():
