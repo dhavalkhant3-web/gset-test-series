@@ -48,7 +48,11 @@ Branch `workbench-automation` = `main` + `workbench/` + `CLAUDE.md`. It is NOT m
   questions, 13 sessions; tool `tools/compare.py`): Nov 2025 98/100 verified, **0 wrong answers**; Dec 2024
   88/100, **0 wrong answers**. Text differences only β/α/₂ symbols on scans.
 * Paper-III real: Aug 2017 54/75, Oct 2014 55/75 (scanned key read 75/75 correct).
-* Full Life Sciences folder on user PC (v1.13.1 dry run): 597 / 1491 verified. v1.13.2+ not yet run there.
+* Full Life Sciences folder on user PC (v1.13.1 dry run): 597 / 1491 verified.
+* v1.14.0 `process_and_export.bat` on user PC (2026-12-07, run 175d1052, ~83 min, recover_and_resolve 3573 s):
+  1490 extracted, 1084 key-matched, **618 verified**, 618 exported to app_export (life_sciences). Paper-II: 153
+  incomplete options, 613 exceptions; Paper-III: 76 incomplete, 259 exceptions; several papers with key coverage
+  75-77 % (paper/key mismatch suspected); extraction OCR status INCOMPLETE. Report files requested from user.
 * App repo audit (`tools/repo_audit.py`, result `state/repo_audit_2026-12-04.txt`): 10,659 Paper-II records,
   class A 0, B 7,206, C 3,313, E 140; 22 subjects not started; Life Sciences not in repo.
 * App CI: "Build Universal Debug APK" green (2026-12-04); "Build GSET Android APK", "Flutter app validation",
@@ -56,8 +60,8 @@ Branch `workbench-automation` = `main` + `workbench/` + `CLAUDE.md`. It is NOT m
   official site downloads fail in CI (gujaratset.ac.in certificate/timeouts).
 
 ## 5. Pending (in order)
-1. User: install v1.14.0, run `process_and_export.bat` on the Life Sciences folder, send
-   `app_export\EXPORT_REPORT.md` + `exceptions_ALL.json` (data\exports).
+1. User ran v1.14.0 (see section 4). Waiting for `app_export\EXPORT_REPORT.md`, `data\exports\exceptions_ALL.json`,
+   `data\exports\autonomous_report_ALL.md`; then fix the biggest exception groups (key mismatch papers, incomplete options).
 2. User: send remaining Life Sciences Paper-II PDFs + keys for benchmarking: jan0204, dec0204, dec0304, jy0404,
    jy0604, dec0804, aug1704, dec1904, dec2104, nov2204, nov2304 (each with "(1)" key). Already here: nov2504,
    dec2404, aug17p304, oct14p304.
