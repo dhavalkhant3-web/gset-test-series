@@ -1687,3 +1687,15 @@ Expected question records across these seven subjects: 3,200. Canonical JSON now
 - Evidence IDs: GSET-ENV26-NOV2025-Q031, GSET-ENV26-NOV2025-Q032, GSET-ENV26-NOV2025-Q033, GSET-ENV26-NOV2025-Q034, GSET-ENV26-NOV2025-Q035. No answer letters changed. No other subject or protected subject changed.
 - PR #22 remains open/unmerged; no CI or Combined Debug APK PASS claimed.
 - Next batch: Environmental Sciences Code 26 November 2025 Q36–Q40 after rechecking the live second-pass ID ledger and embedded markers.
+
+
+## 2026-12-07 — Environmental Sciences Code 26 November 2025 Q36–Q40 independent second-pass
+- Pre-batch branch/PR #22 head verified as 03bfa51ab659433804962496509bb9f89bbe61e8; PR #22 remains open, base integration/combined-subject-banks, unmerged.
+- Before: canonical 300; active 295; review-only 5; source/key verified 300/300; syllabus mappings 297/300 (3 pending); independent second-pass ledger 236/300 (64 pending); embedded markers 151; ledger/embedded discrepancy 85.
+- Official question paper: https://gujaratset.ac.in/assets/papers/paperII/nov25/nov2526.pdf; official FINAL answer key: https://gujaratset.ac.in/assets/anskey/paperII/nov2526.pdf; official Code 26 syllabus: https://gujaratset.ac.in/assets/syllabus/26.pdf.
+- Visually inspected printed page 10 (PDF zero-based index 9). All five stems and all four options for Q36–Q40 match the canonical records. No figures or tables occur.
+- Official final-key letters A, A, D, B, D match stored answers 5/5. All five existing Unit IV mappings retained: soil-water availability/soil properties (Q36), Uttarakhand cloudburst/natural hazards (Q37), crustal composition/geochemistry (Q38), chalcophile geochemical affinity (Q39), and elastic rebound/earthquake mechanics (Q40).
+- After: canonical 300; active 295; review-only 5; source/key verified 300/300; syllabus mappings 297/300 (3 pending); independent second-pass ledger 241/300 (59 pending); embedded markers 156; discrepancy 85.
+- Evidence IDs: GSET-ENV26-NOV2025-Q036, GSET-ENV26-NOV2025-Q037, GSET-ENV26-NOV2025-Q038, GSET-ENV26-NOV2025-Q039, GSET-ENV26-NOV2025-Q040. No question text, options, answers, mapping assignments or review flags changed. No other subject or protected subject changed.
+- PR #22 remains open/unmerged; no CI or Combined Debug APK PASS claimed.
+- Next batch: Environmental Sciences Code 26 November 2025 Q41–Q45 after checking the live second-pass ID ledger and embedded markers first.
