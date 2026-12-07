@@ -193,3 +193,29 @@ def ocr_pages_alt(cmd: str, path, pages: list, dpi: int = 300, psm: str = "4", l
             for p, r in ex.map(lambda j: (j[0], _run_tesseract(cmd, j[1], lang, psm)), jobs):
                 out[p] = r
     return out
+
+
+def ocr_pages_alt_cached(c, cmd: str, path, sha: str, pages: list, dpi: int = 300, psm: str = "4",
+                         lang: Optional[str] = None) -> dict:
+    """V1.14.2: ocr_pages_alt with the raw Tesseract result of every page stored in the workspace database
+    (table recovery_attempts, key '<sha>:rawocr:<dpi>:<psm>:<lang>:<page>'). Independent of parser versions:
+    a page is OCRed with one setting once, ever; parser improvements re-parse the stored text. Pages that are
+    not cached are OCRed together (in parallel). OCR errors are not cached."""
+    import json
+    lang = lang or lang_arg(cmd)
+    key = lambda p: f"{sha}:rawocr:{dpi}:{psm}:{lang}:{p}"
+    out, todo = {}, []
+    for p in pages:
+        row = c.execute("SELECT result_json FROM recovery_attempts WHERE key=?", (key(p),)).fetchone()
+        if row:
+            out[p] = json.loads(row[0])
+        else:
+            todo.append(p)
+    if todo:
+        for p, r in ocr_pages_alt(cmd, path, todo, dpi=dpi, psm=psm, lang=lang).items():
+            out[p] = r
+            if not r.get("error"):
+                c.execute("INSERT OR REPLACE INTO recovery_attempts(key,paper_id,sha256,method,version,at,result_json) "
+                          "VALUES(?,?,?,?,?,datetime('now'),?)",
+                          (key(p), None, sha, "rawocr", f"{dpi}/{psm}", json.dumps(r, ensure_ascii=False)))
+    return out

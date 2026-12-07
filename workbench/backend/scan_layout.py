@@ -197,3 +197,61 @@ def page_structure(wb, c, path, sha, page_no, lang):
         return False, full
     two = is_two_column_lines(full)
     return two, (line_layout(wb, c, path, sha, page_no, lang, True) if two else full)
+
+
+def _workers() -> int:
+    return ocr_engine.default_workers()
+
+
+def prefetch_structures(wb, c, path, sha, pages, lang) -> None:
+    """V1.14.2: compute the page_structure OCR runs of many scanned pages IN PARALLEL (they used to run one
+    page after another); results go to the same cache, so page_structure afterwards only reads the cache.
+    Threads only run Tesseract; every database write happens here, in the calling thread."""
+    from concurrent.futures import ThreadPoolExecutor
+    import fitz  # type: ignore
+    svc = wb.ocr_service()
+    if not svc.available or not pages:
+        return
+    lang = lang or svc.lang
+    key = lambda pg, two: f"{sha}:lines:{pg}:{lang}:{int(two)}:{LAYOUT_VERSION}"
+    have = lambda k: c.execute("SELECT 1 FROM recovery_attempts WHERE key=?", (k,)).fetchone() is not None
+    doc = fitz.open(str(path))
+    try:
+        rects = {pg: doc[pg - 1].rect for pg in pages if 1 <= pg <= len(doc)}
+    finally:
+        doc.close()
+
+    def run(pg, two):
+        r = rects[pg]
+        clips = [fitz.Rect(0, 0, r.width / 2, r.height), fitz.Rect(r.width / 2, 0, r.width, r.height)] if two \
+            else [None]
+        out = None
+        for clip in clips:
+            part = words(svc.cmd, path, pg, lang, "6", clip)
+            out = part if out is None else dict(out, words=out["words"] + part["words"])
+        return out
+
+    def store(k, val):
+        c.execute("INSERT OR REPLACE INTO recovery_attempts(key,paper_id,sha256,method,version,at,result_json) "
+                  "VALUES(?,?,?,?,?,datetime('now'),?)", (k, None, sha, "lines", LAYOUT_VERSION,
+                                                           json.dumps(val, ensure_ascii=False)))
+    todo = [pg for pg in rects if not have(key(pg, False))]
+    with ThreadPoolExecutor(max_workers=_workers()) as ex:
+        for pg, val in zip(todo, ex.map(lambda pg: run(pg, False), todo)):
+            store(key(pg, False), val)
+        two = []
+        for pg in rects:
+            row = c.execute("SELECT result_json FROM recovery_attempts WHERE key=?", (key(pg, False),)).fetchone()
+            full = json.loads(row[0]) if row else None
+            if full and full["words"] and is_two_column_lines(full) and not have(key(pg, True)):
+                two.append(pg)
+        for pg, val in zip(two, ex.map(lambda pg: run(pg, True), two)):
+            store(key(pg, True), val)
+
+
+def column_texts(cmd, path, pages, lang, psm) -> dict:
+    """V1.14.2: column_text of several pages in parallel: {page: text}."""
+    from concurrent.futures import ThreadPoolExecutor
+    pages = list(pages)
+    with ThreadPoolExecutor(max_workers=_workers()) as ex:
+        return dict(zip(pages, ex.map(lambda pg: column_text(cmd, path, pg, lang, psm), pages)))

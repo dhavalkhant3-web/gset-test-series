@@ -342,7 +342,8 @@ def _method_candidates(wb, c, pid, sha, path, method, pages_hint=None, subject=N
             if svc.available and pages_hint:
                 lang = wb.ocr_profile(subject)[0] if subject else None
                 dpi, psm = OCR_ALT_SETTINGS[method]
-                res = ocr_engine.ocr_pages_alt(svc.cmd, path, list(pages_hint), dpi=dpi, psm=psm, lang=lang or svc.lang)
+                res = ocr_engine.ocr_pages_alt_cached(c, svc.cmd, path, sha, list(pages_hint), dpi=dpi, psm=psm,
+                                                      lang=lang or svc.lang)
                 pages = [(p, core.clean_ocr_text(r["text"] or ""), 0) for p, r in sorted(res.items())]
                 cands = [_slim(q) for q in core.parse_candidates_from_pages(pages)]
     except Exception as e:   # unreadable page / OCR failure: recorded, never retried in a loop
@@ -472,6 +473,7 @@ def recover_workspace(wb, pid) -> dict:
                 out["methods_run"] += ran
                 # two-column scans: full-page readings interleave the columns - read each column on its own
                 lang = wb.ocr_profile(p["subject_code"])[0] or wb.ocr_service().lang
+                scan_layout.prefetch_structures(wb, c, path, sha, ocr_pages, lang)   # V1.14.2: parallel
                 for pg in ocr_pages:
                     two, _lines = scan_layout.page_structure(wb, c, path, sha, pg, lang)
                     if two:
@@ -481,8 +483,8 @@ def recover_workspace(wb, pid) -> dict:
                         key = f"{sha}:{name}:{RECOVERY_VERSION}:{','.join(map(str, sorted(two_col)))}"
                         cmd = wb.ocr_service().cmd
                         reads[name] = scan_layout.cached(c, key, lambda: [_slim(q) for q in core.parse_candidates_from_pages(
-                            [(pg, core.clean_ocr_text(scan_layout.column_text(cmd, path, pg, lang, psm)), 0)
-                             for pg in sorted(two_col)])])
+                            [(pg, core.clean_ocr_text(t), 0) for pg, t in
+                             sorted(scan_layout.column_texts(cmd, path, sorted(two_col), lang, psm).items())])])
                     out["two_column_scan_pages"] += len(two_col)
             by = {m: defaultdict(list) for m in reads}
             for m, cands in reads.items():

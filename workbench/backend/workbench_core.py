@@ -48,7 +48,7 @@ _PIPELINE_LOCK = threading.Lock()
 _EXTRACT_LOCKS: dict = {}                 # workspace id -> lock; one extraction per workspace at a time
 _EXTRACT_LOCKS_GUARD = threading.Lock()
 CLASSIFIER_VERSION = ac.AUTO_CLASSIFIER_VERSION   # bump => every non-manual file is re-classified
-APP_VERSION = "1.14.1"
+APP_VERSION = "1.14.2"
 
 PAPER_TYPES = ("Paper-I", "Paper-II", "Paper-III")
 KIND_BY_TYPE = {gc.QUESTION_PAPER: "question", gc.ANSWER_KEY: "key",
@@ -2429,13 +2429,18 @@ class Workbench:
         # (misread numbers would attach answers to the wrong questions).
         ocr_pages = set(report.get("_key_ocr_page_numbers") or [])
         if ocr_pages:
+            try:
+                ksha = gc.sha256_file(str(kpath))
+            except Exception:
+                ksha = str(kpath)
             texts = {pno: t for pno, t, _i in pages if pno in ocr_pages}
             alt = {}
             try:
                 svc = self.ocr_service()
                 lang = self.ocr_profile(p["subject_code"])[0] or svc.lang
                 alt = {pg: clean_ocr_text(r["text"] or "") for pg, r in
-                       ocr_engine.ocr_pages_alt(svc.cmd, kpath, sorted(ocr_pages), lang=lang).items()}
+                       ocr_engine.ocr_pages_alt_cached(c, svc.cmd, kpath, ksha, sorted(ocr_pages),
+                                                       lang=lang).items()}
             except Exception:
                 alt = {}
             agreed: dict = {}
@@ -2449,7 +2454,8 @@ class Workbench:
                     # readings (400 dpi, psm 4 and 6); an answer still needs two readings that agree
                     for dpi, psm in ((400, "4"), (400, "6")):
                         try:
-                            r = ocr_engine.ocr_pages_alt(svc.cmd, kpath, [pg], dpi=dpi, psm=psm, lang=lang).get(pg)
+                            r = ocr_engine.ocr_pages_alt_cached(c, svc.cmd, kpath, ksha, [pg], dpi=dpi, psm=psm,
+                                                                lang=lang).get(pg)
                         except Exception:
                             r = None
                         t = parse_key_table(clean_ocr_text((r or {}).get("text") or "")) if r else None

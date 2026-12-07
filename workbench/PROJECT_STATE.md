@@ -9,11 +9,11 @@ Windows; code lives in `G:\GSET\v19_2_update\backend` (Workbench), real PDFs in
 | | Where | What |
 |---|---|---|
 | **App** | repo `dhavalkhant3-web/gset-test-series`, branch `main` | Flutter app; data in `assets/subjects/<subject_id>/{questions,papers,subject_metadata}.json`, Paper-I in `assets/questions.json` |
-| **Workbench** | same repo, branch **`workbench-automation`**, folder `workbench/backend/` (copy of the user's `backend`) | Python pipeline: PDF → classified, extracted, key-matched, verified → app JSON. Current version **1.14.1** |
+| **Workbench** | same repo, branch **`workbench-automation`**, folder `workbench/backend/` (copy of the user's `backend`) | Python pipeline: PDF → classified, extracted, key-matched, verified → app JSON. Current version **1.14.2** |
 
 Branch `workbench-automation` = `main` + `workbench/` + `CLAUDE.md`. It is NOT merged into main (needs user OK).
 
-## 2. Workbench — how it works (v1.14.1)
+## 2. Workbench — how it works (v1.14.2)
 * Entry points (Windows .bat in `workbench/backend/`): `process_and_export.bat` (PDF folder → `app_export\`),
   `export_to_app.bat` (merge into app repo with backup, `--apply`), `run_tests.bat`, `dry_run.bat`,
   `start_workbench.bat` (web UI http://127.0.0.1:8000/review, watches `data\inbox`).
@@ -43,7 +43,7 @@ Branch `workbench-automation` = `main` + `workbench/` + `CLAUDE.md`. It is NOT m
    answer key (often untitled table). A cover reading "Paper-I" is not decided automatically.
 
 ## 4. Validation results (latest)
-* Tests: **351 passed, 0 skipped** on v1.14.1 (Linux, Tesseract 5.3.4 + Noto fonts) — user's Windows PC: 326 passed + 1 skipped (Node.js) on v1.13.0.
+* Tests: **354 passed, 0 skipped** on v1.14.2 (Linux, Tesseract 5.3.4 + Noto fonts) — user's Windows PC: 326 passed + 1 skipped (Node.js) on v1.13.0.
 * Real PDFs vs independent transcription (`benchmarks/life_sciences_paper2_transcription_950.json`, 950 Paper-II
   questions, 13 sessions; tool `tools/compare.py`): Nov 2025 98/100 verified, **0 wrong answers**; Dec 2024
   88/100, **0 wrong answers**. Text differences only β/α/₂ symbols on scans.
@@ -68,6 +68,9 @@ Branch `workbench-automation` = `main` + `workbench/` + `CLAUDE.md`. It is NOT m
   jan02, aug17), key coverage < 90 %: oct1404 38 % (Q1-30 mostly no answer) and sept13p3 83 %; no paper+key
   pair 40 (oct10p3, jan02p3, oct11p3 - also only 11-17 of 75 questions extracted); dec21 Q4 duplicate.
 * `tools/compare_export.py <app_export questions.json>`: wrong answers vs transcription without the DB.
+* v1.14.2 (speed only, results unchanged): raw OCR per page+setting cached in DB (key readings were redone
+  3x per paper), scanned-page layout and column readings in parallel (12 pages: 14.6 s → 6.3 s on 4 cores).
+  User decision 2026-12-07: NO paid Claude API reader; continue with free OCR only. Do not rename `data` again.
 * App repo audit (`tools/repo_audit.py`, result `state/repo_audit_2026-12-04.txt`): 10,659 Paper-II records,
   class A 0, B 7,206, C 3,313, E 140; 22 subjects not started; Life Sciences not in repo.
 * App CI: "Build Universal Debug APK" green (2026-12-04); "Build GSET Android APK", "Flutter app validation",
@@ -76,7 +79,8 @@ Branch `workbench-automation` = `main` + `workbench/` + `CLAUDE.md`. It is NOT m
 
 ## 5. Pending (in order)
 1. User ran v1.14.1 (run dea92314, 954 verified); report files received. Waiting for
-   `app_export\assets\subjects\life_sciences\questions.json`; run tools/compare_export.py on it (0 wrong answers required) before export_to_app; then next exception groups. Compare with run 175d1052 (618 verified). If oct10p3 / jan02p3 / oct11p3
+   `app_export\assets\subjects\life_sciences\questions.json`; run tools/compare_export.py on it. Also asked for
+   real PDFs of the stuck papers (oct1404, sept13p304, oct10p304, jan02p304, oct11p304 + their '(1)' keys) (0 wrong answers required) before export_to_app; then next exception groups. Compare with run 175d1052 (618 verified). If oct10p3 / jan02p3 / oct11p3
    still have no paper+key pair: ask for `gset_diagnose.py` output for those files.
 2. User: send remaining Life Sciences Paper-II PDFs + keys for benchmarking: jan0204, dec0204, dec0304, jy0404,
    jy0604, dec0804, aug1704, dec1904, dec2104, nov2204, nov2304 (each with "(1)" key). Already here: nov2504,

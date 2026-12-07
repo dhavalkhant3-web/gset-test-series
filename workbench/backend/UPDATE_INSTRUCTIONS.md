@@ -1,3 +1,9 @@
+# V1.14.1 → V1.14.2 (faster)
+Copy as before (unzip, copy the files INTO backend, Replace all). Run run_tests.bat. Keep the `data` folder
+(do not rename it): OCR results are now reused. See SPEED_V1_14_2.md.
+
+---
+
 # V1.14.0 → V1.14.1 (fixes for the biggest exception groups)
 1. Copy as before (robocopy). 2. `run_tests.bat`. 3. Rename the old `backend\data` folder to `data_v1_14_0`
 (backup; the first-pass records of the old run contain the split statement questions). 4. `process_and_export.bat`

@@ -201,3 +201,76 @@ def test_locked_or_bilingual_groups_are_never_touched():
     g = _row(3, 3, 13, text="કોષ વિશે કયું વિધાન સાચું છે અને કેમ?")
     g.update(option_a="ક", option_b="ખ", option_c="ગ", option_d="ઘ")
     assert auto._in_sequence("3", [_row(1, 3, 3), g], unique) == (None, None)
+
+
+# ------------------------------------------------------------------ V1.14.2 speed: cache + parallel layout
+import sqlite3
+import threading
+
+import ocr_engine
+import scan_layout
+
+
+def _db():
+    c = sqlite3.connect(":memory:", check_same_thread=False)
+    c.execute("CREATE TABLE recovery_attempts(key TEXT PRIMARY KEY, paper_id TEXT, sha256 TEXT, method TEXT, "
+              "version TEXT, at TEXT, result_json TEXT)")
+    return c
+
+
+def test_alt_ocr_of_a_page_runs_once_ever(monkeypatch):
+    calls = []
+
+    def fake(cmd, path, pages, dpi=300, psm="4", lang=None):
+        calls.append(list(pages))
+        return {p: {"text": f"page {p}", "conf": 90, "words": 3, "error": None} for p in pages}
+    monkeypatch.setattr(ocr_engine, "ocr_pages_alt", fake)
+    c = _db()
+    a = ocr_engine.ocr_pages_alt_cached(c, "tess", "k.pdf", "sha1", [1, 2], dpi=400, psm="6", lang="eng")
+    b = ocr_engine.ocr_pages_alt_cached(c, "tess", "k.pdf", "sha1", [1, 2, 3], dpi=400, psm="6", lang="eng")
+    assert calls == [[1, 2], [3]]                      # page 1 and 2 not OCRed again
+    assert a[1]["text"] == b[1]["text"] == "page 1" and b[3]["text"] == "page 3"
+    ocr_engine.ocr_pages_alt_cached(c, "tess", "k.pdf", "sha1", [1], dpi=300, psm="4", lang="eng")
+    assert calls[-1] == [1]                            # another setting is another reading
+
+
+def test_failed_ocr_is_not_cached(monkeypatch):
+    monkeypatch.setattr(ocr_engine, "ocr_pages_alt",
+                        lambda *a, **k: {1: {"text": "", "conf": None, "words": 0, "error": "timeout"}})
+    c = _db()
+    ocr_engine.ocr_pages_alt_cached(c, "tess", "k.pdf", "sha1", [1])
+    assert c.execute("SELECT COUNT(*) FROM recovery_attempts").fetchone()[0] == 0
+
+
+class _Svc:
+    available, cmd, lang = True, "tess", "eng"
+
+
+class _WB:
+    def ocr_service(self):
+        return _Svc()
+
+
+def test_parallel_prefetch_gives_the_same_structure(monkeypatch, tmp_path):
+    from conftest import make_pdf
+    pdf = tmp_path / "scan.pdf"
+    make_pdf(pdf, [["page"] for _ in range(6)])
+    threads = set()
+
+    def fake_words(cmd, path, page_no, lang, psm="3", clip=None):
+        threads.add(threading.get_ident())
+        x = 0 if clip is None else clip.x0
+        ws = [[x + 10, 20 * i, x + 60, 20 * i + 10, f"{i}." if i % 5 == 0 else "w", f"{int(x)}.1.{i}.1"]
+              for i in range(12)]
+        if page_no % 2 == 0 and clip is None:        # even pages: two columns with question numbers
+            ws += [[400, 20 * i, 450, 20 * i + 10, f"{i + 20}.", f"0.1.{i}.1"] for i in range(12)]
+            ws = [[*w[:5], f"0.1.{int(w[1] // 20)}.1"] for w in ws]
+        return {"W": 595.0, "H": 842.0, "words": ws}
+    monkeypatch.setattr(scan_layout, "words", fake_words)
+    serial_db, par_db = _db(), _db()
+    serial = [scan_layout.page_structure(_WB(), serial_db, pdf, "s", pg, "eng") for pg in range(1, 7)]
+    scan_layout.prefetch_structures(_WB(), par_db, pdf, "s", list(range(1, 7)), "eng")
+    n = par_db.execute("SELECT COUNT(*) FROM recovery_attempts").fetchone()[0]
+    monkeypatch.setattr(scan_layout, "words", lambda *a, **k: (_ for _ in ()).throw(AssertionError("not cached")))
+    parallel = [scan_layout.page_structure(_WB(), par_db, pdf, "s", pg, "eng") for pg in range(1, 7)]
+    assert parallel == serial and n >= 6
