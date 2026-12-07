@@ -63,7 +63,11 @@ Branch `workbench-automation` = `main` + `workbench/` + `CLAUDE.md`. It is NOT m
 * v1.14.1 on user PC (2026-12-07, run dea92314; Windows tests 350 passed + 1 skipped Node.js): 1442 extracted,
   1322 key-matched, **954 verified** (+336 vs 618), 954 exported. Paper-II: 117 incomplete, 280 exceptions
   (was 613); Paper-III: 76 incomplete, 208 exceptions (was 259). One paper still at 38 % key coverage.
-  Not yet checked against the 950-question transcription (tools/compare.py) - do that before export_to_app.
+  Not yet checked against the 950-question transcription - do that before export_to_app.
+  Exceptions of run dea92314 (488 q): options missing 193, OCR not consensus 281 (scanned: sept18p3, dec19,
+  jan02, aug17), key coverage < 90 %: oct1404 38 % (Q1-30 mostly no answer) and sept13p3 83 %; no paper+key
+  pair 40 (oct10p3, jan02p3, oct11p3 - also only 11-17 of 75 questions extracted); dec21 Q4 duplicate.
+* `tools/compare_export.py <app_export questions.json>`: wrong answers vs transcription without the DB.
 * App repo audit (`tools/repo_audit.py`, result `state/repo_audit_2026-12-04.txt`): 10,659 Paper-II records,
   class A 0, B 7,206, C 3,313, E 140; 22 subjects not started; Life Sciences not in repo.
 * App CI: "Build Universal Debug APK" green (2026-12-04); "Build GSET Android APK", "Flutter app validation",
@@ -71,8 +75,8 @@ Branch `workbench-automation` = `main` + `workbench/` + `CLAUDE.md`. It is NOT m
   official site downloads fail in CI (gujaratset.ac.in certificate/timeouts).
 
 ## 5. Pending (in order)
-1. User ran v1.14.1 (run dea92314, 954 verified). Waiting for the 3 report files; then run tools/compare.py
-   against the transcription benchmark (0 wrong answers required) before export_to_app; then next exception groups. Compare with run 175d1052 (618 verified). If oct10p3 / jan02p3 / oct11p3
+1. User ran v1.14.1 (run dea92314, 954 verified); report files received. Waiting for
+   `app_export\assets\subjects\life_sciences\questions.json`; run tools/compare_export.py on it (0 wrong answers required) before export_to_app; then next exception groups. Compare with run 175d1052 (618 verified). If oct10p3 / jan02p3 / oct11p3
    still have no paper+key pair: ask for `gset_diagnose.py` output for those files.
 2. User: send remaining Life Sciences Paper-II PDFs + keys for benchmarking: jan0204, dec0204, dec0304, jy0404,
    jy0604, dec0804, aug1704, dec1904, dec2104, nov2204, nov2304 (each with "(1)" key). Already here: nov2504,
