@@ -71,6 +71,7 @@ Branch `workbench-automation` = `main` + `workbench/` + `CLAUDE.md`. It is NOT m
 * v1.14.2 (speed only, results unchanged): raw OCR per page+setting cached in DB (key readings were redone
   3x per paper), scanned-page layout and column readings in parallel (12 pages: 14.6 s → 6.3 s on 4 cores).
   User decision 2026-12-07: NO paid Claude API reader; continue with free OCR only. Do not rename `data` again.
+  Installed on user PC 2026-12-07: run_tests 353 passed + 1 skipped (Node.js).
 * App repo audit (`tools/repo_audit.py`, result `state/repo_audit_2026-12-04.txt`): 10,659 Paper-II records,
   class A 0, B 7,206, C 3,313, E 140; 22 subjects not started; Life Sciences not in repo.
 * App CI: "Build Universal Debug APK" green (2026-12-04); "Build GSET Android APK", "Flutter app validation",
