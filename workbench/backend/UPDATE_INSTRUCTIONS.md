@@ -1,3 +1,10 @@
+# V1.14.3 → V1.14.4 (scanned keys safer)
+Copy as before, run_tests.bat, then process_and_export.bat on the same folder (do NOT rename data): wrong
+automatic Paper-III answers (Sept 2013 Q31, Oct 2014 Q34/Q36) are withdrawn/corrected. Send questions.json,
+questions_paper_iii_archive.json and the reports. Do NOT run export_to_app.bat before the check. See KEY_SAFETY_V1_14_4.md.
+
+---
+
 # V1.14.2 → V1.14.3 (accuracy fixes from the real files)
 Copy as before (unzip, copy the files INTO backend, Replace). run_tests.bat. Then process_and_export.bat on the
 same folder WITHOUT renaming `data`: earlier automatic approvals are checked again (5 records with incomplete

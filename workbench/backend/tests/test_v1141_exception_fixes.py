@@ -151,7 +151,9 @@ def test_third_reading_resolves_a_disagreement():
     got, _bad = core.key_table_consensus([good, misread])
     assert 20 not in got                               # two readings that disagree: no answer
     got, bad = core.key_table_consensus([good, misread, dict(good)])
-    assert got[20] == TRUTH[19] and 20 not in bad      # two of three agree, neighbours agree
+    assert 20 not in got                               # V1.14.4: two against one is not enough
+    got, bad = core.key_table_consensus([good, misread, dict(good), dict(good)])
+    assert got[20] == TRUTH[19] and 20 not in bad      # three of four agree, neighbours agree
 
 
 def test_two_trusted_pairs_with_different_answers_give_nothing():

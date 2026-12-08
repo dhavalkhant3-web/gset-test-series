@@ -96,3 +96,43 @@ def test_mcq_paper_is_never_descriptive():
     rows = [(f"Explain why enzyme {i} works?", "a", "b", "c", "d") for i in range(8)] + \
            [("Discuss the following:", "", "", "", "")]
     assert auto.descriptive_papers(_db(rows), "04") == {}
+
+
+# ------------------------------------------------------------------ V1.14.4: shared errors of two readings
+import re
+
+
+def _damaged_variants(text):
+    lines = core.clean_ocr_text(text).split("\n")
+    for i in range(len(lines)):
+        yield lines[:i] + lines[i + 1:]                                      # one row lost
+        L = lines[:i] + lines[i + 1:]
+        yield L[:i] + [re.sub(r"^\s*\S+", "3q", x, count=1) for x in L[i:i + 6]] + L[i + 6:]   # + numbers garbled
+
+
+def test_two_readings_with_the_same_lost_row_never_give_a_wrong_answer():
+    """Run 23748e40 exported Sept 2013 P-III Q31 and Oct 2014 P-III Q34/Q36 wrong: two readings on the user's PC
+    lost the same row. Every row of every real reading is removed in TWO readings at once (with the numbers
+    after it unreadable); the other real readings are added: consensus must never give a wrong answer."""
+    raw = json.load(open(os.path.join(HERE, "data_sept13p3_key_ocr.json"), encoding="utf-8"))
+    good = {k: core.parse_key_table(core.clean_ocr_text(v)) for k, v in raw.items()}
+    n = 0
+    for k, v in raw.items():
+        for lines in _damaged_variants(v):
+            t = core.parse_key_table("\n".join(lines))
+            if not t:
+                continue
+            got, _ = core.key_table_consensus([t, dict(t)] + [o for kk, o in good.items() if kk != k and o])
+            assert all(q <= 75 and SEPT13_P3[q - 1] == a for q, a in got.items()), (k, lines[:3])
+            n += 1
+    assert n > 200
+
+
+def test_two_against_one_is_not_enough():
+    a = {q: SEPT13_P3[q - 1] for q in range(1, 76)}
+    wrong = dict(a)
+    wrong[31] = "D"
+    got, bad = core.key_table_consensus([wrong, dict(wrong), a])
+    assert 31 not in got and 31 in bad
+    got, _ = core.key_table_consensus([a, dict(a), dict(a), wrong])
+    assert got[31] == "C"

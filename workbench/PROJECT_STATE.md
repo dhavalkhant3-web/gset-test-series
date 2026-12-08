@@ -9,11 +9,11 @@ Windows; code lives in `G:\GSET\v19_2_update\backend` (Workbench), real PDFs in
 | | Where | What |
 |---|---|---|
 | **App** | repo `dhavalkhant3-web/gset-test-series`, branch `main` | Flutter app; data in `assets/subjects/<subject_id>/{questions,papers,subject_metadata}.json`, Paper-I in `assets/questions.json` |
-| **Workbench** | same repo, branch **`workbench-automation`**, folder `workbench/backend/` (copy of the user's `backend`) | Python pipeline: PDF → classified, extracted, key-matched, verified → app JSON. Current version **1.14.3** |
+| **Workbench** | same repo, branch **`workbench-automation`**, folder `workbench/backend/` (copy of the user's `backend`) | Python pipeline: PDF → classified, extracted, key-matched, verified → app JSON. Current version **1.14.4** |
 
 Branch `workbench-automation` = `main` + `workbench/` + `CLAUDE.md`. It is NOT merged into main (needs user OK).
 
-## 2. Workbench — how it works (v1.14.3)
+## 2. Workbench — how it works (v1.14.4)
 * Entry points (Windows .bat in `workbench/backend/`): `process_and_export.bat` (PDF folder → `app_export\`),
   `export_to_app.bat` (merge into app repo with backup, `--apply`), `run_tests.bat`, `dry_run.bat`,
   `start_workbench.bat` (web UI http://127.0.0.1:8000/review, watches `data\inbox`).
@@ -43,7 +43,7 @@ Branch `workbench-automation` = `main` + `workbench/` + `CLAUDE.md`. It is NOT m
    answer key (often untitled table). A cover reading "Paper-I" is not decided automatically.
 
 ## 4. Validation results (latest)
-* Tests: **363 passed, 0 skipped** on v1.14.3 (Linux, Tesseract 5.3.4 + Noto fonts) — user's Windows PC: 326 passed + 1 skipped (Node.js) on v1.13.0.
+* Tests: **365 passed, 0 skipped** on v1.14.4 (Linux, Tesseract 5.3.4 + Noto fonts) — user's Windows PC: 326 passed + 1 skipped (Node.js) on v1.13.0.
 * Real PDFs vs independent transcription (`benchmarks/life_sciences_paper2_transcription_950.json`, 950 Paper-II
   questions, 13 sessions; tool `tools/compare.py`): Nov 2025 98/100 verified, **0 wrong answers**; Dec 2024
   88/100, **0 wrong answers**. Text differences only β/α/₂ symbols on scans.
@@ -80,7 +80,12 @@ Branch `workbench-automation` = `main` + `workbench/` + `CLAUDE.md`. It is NOT m
   jan02p3 too). Details: backend/REAL_FILES_FIXES_V1_14_3.md.
 * v1.14.3 on user PC (2026-12-08, run 23748e40, same data folder, 0 pages OCRed / 952 from cache, ~17 min
   instead of ~85): 1442 extracted, 1338 key-matched, **1021 verified** (+67), 1021 exported. Paper-II 279
-  exceptions, Paper-III 142 (was 208). Waiting for questions.json to run compare_export.py.
+  exceptions, Paper-III 142 (was 208). Check: Paper-II 748 exported, 0 wrong; the 5 bad-text records gone;
+  descriptive papers oct10p3/oct11p3/jan02p3 reported as such. BUT Paper-III wrong answers found vs keys read by
+  eye: sept13 Q31 (D, key C), oct14 Q34 (A, key B), Q36 (A, key D) - two readings on the user's PC lost the same
+  key row. v1.14.4: bracketed answers, 3-of-4 when any reading disagrees, 4 readings always, stale automatic
+  answers withdrawn. ALWAYS check Paper-III too: sept13 truth in tests/test_v1143..., oct14 truth in
+  tests/test_v113_real_naming.py (OCT14_TRUTH).
 * App repo audit (`tools/repo_audit.py`, result `state/repo_audit_2026-12-04.txt`): 10,659 Paper-II records,
   class A 0, B 7,206, C 3,313, E 140; 22 subjects not started; Life Sciences not in repo.
 * App CI: "Build Universal Debug APK" green (2026-12-04); "Build GSET Android APK", "Flutter app validation",
@@ -88,9 +93,10 @@ Branch `workbench-automation` = `main` + `workbench/` + `CLAUDE.md`. It is NOT m
   official site downloads fail in CI (gujaratset.ac.in certificate/timeouts).
 
 ## 5. Pending (in order)
-1. User: install v1.14.3, run_tests, process_and_export.bat on Life Sciences WITHOUT renaming data; send 3 report
-   files + questions.json; run tools/compare_export.py (0 wrong required) before export_to_app. Still to look at:
-   oct1404 key (38 %, Q1-30) - ask for oct1404.pdf + 'oct1404 (1).pdf' (not received yet).
+1. User: install v1.14.4, run_tests, process_and_export.bat (same data folder); send questions.json +
+   questions_paper_iii_archive.json + reports; check Paper-II with compare_export.py AND Paper-III sept13/oct14
+   against the keys read by eye (0 wrong required) before export_to_app. Still: oct1404 key (38 %) needs
+   oct1404.pdf + 'oct1404 (1).pdf'.
 2. User: send remaining Life Sciences Paper-II PDFs + keys for benchmarking: jan0204, dec0204, dec0304, jy0404,
    jy0604, dec0804, aug1704, dec1904, dec2104, nov2204, nov2304 (each with "(1)" key). Already here: nov2504,
    dec2404, aug17p304, oct14p304.

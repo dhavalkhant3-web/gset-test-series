@@ -48,7 +48,7 @@ _PIPELINE_LOCK = threading.Lock()
 _EXTRACT_LOCKS: dict = {}                 # workspace id -> lock; one extraction per workspace at a time
 _EXTRACT_LOCKS_GUARD = threading.Lock()
 CLASSIFIER_VERSION = ac.AUTO_CLASSIFIER_VERSION   # bump => every non-manual file is re-classified
-APP_VERSION = "1.14.3"
+APP_VERSION = "1.14.4"
 
 PAPER_TYPES = ("Paper-I", "Paper-II", "Paper-III")
 KIND_BY_TYPE = {gc.QUESTION_PAPER: "question", gc.ANSWER_KEY: "key",
@@ -981,7 +981,7 @@ def parse_key_table(text: str) -> Optional[dict]:
                     cols[min(cand)[1]].append(e)
                 elif not full_after[i] and n is None:
                     cols[k].append(e)
-    out, base = {}, 1
+    out, base, aligned = {}, 1, []
     for j, col in enumerate(cols):
         readable = [(pos, clean(e[0])) for pos, e in enumerate(col) if clean(e[0]) is not None]
         if not readable:
@@ -1002,10 +1002,33 @@ def parse_key_table(text: str) -> Optional[dict]:
         if not (exact >= 0.8 * rest and exact >= min(3, rest) and exact >= 0.5 * len(readable)
                 or (exact >= 3 and tens_ok >= 0.8 * rest)):
             return None
-        for pos, (_n, a) in enumerate(col):
-            if pos in nums:
-                out[nums[pos]] = a
+        aligned.append((col, nums, sorted(pos for pos, n in readable if nums.get(pos) == n)))
         base = end
+    # V1.14.4: every answer must be BRACKETED by printed numbers that were read: rows between two confirming
+    # anchors (row count = number difference), rows before a column's first anchor only when that anchor
+    # continues the previous column exactly, rows after its last anchor only when the next column's first
+    # anchor continues it exactly. Two readings that lost the same row (and could not read the numbers after
+    # it) used to agree on shifted answers; now those rows have no answer at all.
+    def start_of(j):        # first number of column j, proven by its first anchor (or 1 for column 1)
+        col, nums, conf = aligned[j]
+        return nums[conf[0]] - conf[0] if conf else None
+
+    def end_of(j):          # number after column j's last row, proven by its last anchor
+        col, nums, conf = aligned[j]
+        return nums[conf[-1]] + (len(col) - conf[-1]) if conf else None
+    for j, (col, nums, conf) in enumerate(aligned):
+        if not conf:
+            continue
+        head_ok = start_of(j) == (1 if j == 0 else end_of(j - 1))
+        tail_ok = j + 1 < len(aligned) and end_of(j) == start_of(j + 1)
+        for pos, (_n, a) in enumerate(col):
+            if pos not in nums:
+                continue
+            if pos < conf[0] and not head_ok:
+                continue
+            if pos > conf[-1] and not tail_ok:
+                continue
+            out[nums[pos]] = a
     # the note under the table ("Question Number 3, 4 and 71 are not considered") must agree with the Z's
     note = " ".join(lines[start:])
     m = re.search(r"Question\s+Num\w*\s+([\d,\sand&]+?)\s+(?:is|are)\s+not\s+considered", note, re.I)
@@ -1037,7 +1060,17 @@ def key_table_consensus(tables: list) -> tuple[dict, list]:
                 near = [x for x in both if abs(x - q) <= KEY_LOCAL_WINDOW]
                 if sum(1 for x in near if x in same) >= KEY_LOCAL_AGREEMENT * len(near):
                     vals[q].add(a[q])
-    out = {q: next(iter(v)) for q, v in vals.items() if len(v) == 1}
+    out = {}
+    for q, v in vals.items():
+        if len(v) != 1:
+            continue
+        a = next(iter(v))
+        # V1.14.4: any reading that gives ANOTHER answer for q blocks it unless at least three readings agree
+        # and outnumber the others two to one (two readings that lost the same row can agree on a wrong answer)
+        same = sum(1 for t in tables if t.get(q) == a)
+        other = sum(1 for t in tables if q in t and t[q] != a)
+        if other == 0 or (same >= 3 and same >= 2 * other):
+            out[q] = a
     return out, sorted(q for q in allq if q not in out)
 
 
@@ -2325,6 +2358,31 @@ class Workbench:
                    q["id"]))
         report["imported"] += 1
 
+    def _drop_unsupported_key_answer(self, c, q, e, key_file):
+        """V1.14.4: an answer that came AUTOMATICALLY from this key file (auto-approved or not approved) but that
+        the current reading of the key no longer gives (no answer, deleted/bonus, several answers or another
+        letter) is withdrawn: approval removed, answer cleared, history + audit kept. Human-approved or
+        human-edited answers are never touched (they become a CONFLICT as before). Returns the fresh row."""
+        if not q["official_answer"] or q["answer_source_file"] != key_file:
+            return q
+        auto = (not q["approved"]) or q["approval_source"] == "AUTO_VALIDATED"
+        if not auto or q["human_edited"]:
+            return q
+        same = e and not e["special"] and e["answers"] == {q["official_answer"]}
+        if same:
+            return q
+        why = ("current reading of the official key gives "
+               + ("no answer" if not e else "deleted/bonus" if e["special"] else ",".join(sorted(e["answers"])))
+               + f" for Q{q['qno']} (was {q['official_answer']})")
+        c.execute("INSERT INTO answer_history(id,question_id,old_answer,new_answer,changed_at,source,reason) "
+                  "VALUES(?,?,?,?,?,?,?)", (str(uuid.uuid4()), q["id"], q["official_answer"], None, now(),
+                                            "key re-read (automatic answer withdrawn)", why))
+        c.execute("""UPDATE questions SET official_answer=NULL, answer_status='MISSING', approved=0, review_flag=1,
+                     approval_source=NULL, approved_at=NULL, review_note=? WHERE id=?""",
+                  ("Automatic answer withdrawn: " + why, q["id"]))
+        self.audit(c, "AUTO", "automatic_answer_withdrawn", "question", q["id"], {"reason": why})
+        return c.execute("SELECT * FROM questions WHERE id=?", (q["id"],)).fetchone()
+
     def _mark(self, c, q, status, note):
         if q["approved"]:
             return
@@ -2395,6 +2453,7 @@ class Workbench:
                 return report
             for qno, rows in by_qno.items():
                 e = parsed.get(qno)
+                rows = [self._drop_unsupported_key_answer(c, q, e, k["original_name"]) for q in rows]
                 if len(rows) > 1:
                     report["ambiguous"].append({"qno": qno, "reason": f"{len(rows)} extracted questions share this number"})
                     for q in rows:
@@ -2483,7 +2542,7 @@ class Workbench:
             for pg in sorted(ocr_pages):
                 tabs = [t for t in (parse_key_table(texts.get(pg, "")), parse_key_table(alt.get(pg, ""))) if t]
                 got, bad = key_table_consensus(tabs)
-                if len(tabs) < 2 or bad:
+                if True:    # V1.14.4: a scanned key always gets four readings (cached; a key has 1-2 pages)
                     # V1.14.1: the two readings disagree (or one is not a readable table): two more independent
                     # readings (400 dpi, psm 4 and 6); an answer still needs two readings that agree
                     for dpi, psm in ((400, "4"), (400, "6")):
