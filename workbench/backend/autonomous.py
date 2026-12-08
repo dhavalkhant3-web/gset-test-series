@@ -74,13 +74,59 @@ _EMBEDDED_QNO = re.compile(r"\s\d{1,3}\s*\.\s+[A-Z\u0A80-\u0AFF(]")
 _EMBEDDED_OPT = re.compile(r"(?:^|\s)\(\s*(?:[A-Da-d]|[1-4])\s*\)\s")
 
 
+_LIST_NO = re.compile(r"(?:^|\s)(\d{1,2})\s*[.)]\s+(?=[A-Z\u0A80-\u0AFF(])")
+_CODE_TOK = re.compile(r"(?:[A-Da-d]|[1-9]|i{1,3}|iv|vi{0,3}|ix|x)")
+
+
+def _numbered_list(text) -> bool:
+    """V1.14.3: the embedded numbers are a list 1, 2, 3 ... (statements / List-II kept in the question), not
+    the number of a following question glued to this one."""
+    nums = [int(m.group(1)) for m in _LIST_NO.finditer(text)]
+    return len(nums) >= 2 and nums == list(range(1, len(nums) + 1))
+
+
+def _option_labels(o):
+    """Labels referred to by a code-only option ('2, 1, 5, 3', 'A-1, B-3', 'i-a; ii-c', '1 – iv'), else None."""
+    t = re.sub(r"[\s,;:.\-–—=>()&]+|\band\b|\bonly\b|\bboth\b|\ball\b|\bnone\b", " ", o or "", flags=re.I).strip()
+    toks = t.split()
+    if len(toks) < 2 or not all(_CODE_TOK.fullmatch(x) or re.fullmatch(r"[A-Da-d][1-9]|[1-9][A-Da-d]", x)
+                                for x in toks):
+        return None
+    out = set()
+    for x in toks:
+        out |= {x} if _CODE_TOK.fullmatch(x) else set(re.findall(r"[1-9]|[A-Da-d]", x))
+    return out
+
+
+def missing_list_items(stem, opts) -> list:
+    """V1.14.3: options such as '2, 1, 5, 3, 4, 6' or 'A-1, B-3, C-4, D-2' need the numbered / lettered items in
+    the question text. Labels the stem does not contain (more than a quarter of them) are returned: the stem
+    is incomplete (match columns not read) or belongs to another question. [] = fine or not such options."""
+    labs = [_option_labels(o) for o in opts]
+    if sum(x is not None for x in labs) < 3:
+        return []
+    refs = set().union(*[x for x in labs if x])
+
+    def present(lab):
+        e = re.escape(lab)
+        return re.search(rf"(?:^|[\s(\[]){e}\s*[.)\]:]|\(\s*{e}\s*\)", stem or "",
+                         0 if lab.isdigit() else re.I) is not None
+    miss = sorted(x for x in refs if not present(x))
+    return miss if len(miss) > 0.25 * len(refs) else []
+
+
 def sanity_problems(q) -> list:
     """Signs that a reading glued two questions / columns together. Used for every recovered candidate
     and for every record before automatic approval."""
     out = []
     stem = q.get("question") or ""
-    if _EMBEDDED_QNO.search(" " + stem.split("\n")[0][8:] if len(stem) > 8 else ""):
+    head = " " + stem.split("\n")[0][8:] if len(stem) > 8 else ""
+    if _EMBEDDED_QNO.search(head) and not _numbered_list(head):
         out.append("question text contains another question number (two questions or columns merged)")
+    miss = missing_list_items(stem, [q.get("option_" + k) or "" for k in "abcd"])
+    if miss:
+        out.append("options refer to list items that are not in the question text (" + ", ".join(miss[:6]) +
+                   ") - question text incomplete or taken from another question")
     if _CORRUPT.search(" ".join(q.get(k) or "" for k in ("question", "option_a", "option_b", "option_c", "option_d"))):
         out.append("corrupted / unmapped characters in the text")
     if any((q.get("option_" + k) or "").rstrip().endswith("?") and len(q.get("option_" + k) or "") > 25 for k in "abcd"):
@@ -901,8 +947,44 @@ def step_auto_approve(wb, code):
                       "answer": r["official_answer"], "text_source": r["extraction_method"],
                       "validator": AUTO_VERSION})
             approved += 1
-    return {"auto_approved": approved, "not_auto_approved": held,
+        withdrawn = _recheck_auto_approved(wb, c, code, dup, gctx, pctx)
+    return {"auto_approved": approved, "not_auto_approved": held, "auto_approval_withdrawn": withdrawn,
             "exception_reasons": dict(reasons.most_common()), "blockers": []}
+
+
+def _recheck_auto_approved(wb, c, code, dup, gctx, pctx) -> int:
+    """V1.14.3: records approved automatically by an EARLIER version are checked again with the current
+    validation; one that fails now (e.g. a new check for options that refer to list items missing from the
+    question text) loses its automatic approval and becomes an exception again. Human approvals and human
+    edits are never touched. Every withdrawal is in the audit log."""
+    rows = c.execute("""SELECT q.*, p.subject_code AS ws_code, p.exam_session AS ws_session,
+                          p.paper_type AS ws_paper, p.pairing_status AS ws_pairing
+                        FROM questions q JOIN papers p ON p.id=q.paper_id
+                        WHERE p.merged_into IS NULL AND COALESCE(p.archived,0)=0 AND q.approved=1
+                        AND q.approval_source='AUTO_VALIDATED' AND COALESCE(q.human_edited,0)=0""" +
+                     (" AND p.subject_code=?" if code else ""), (code,) if code else ()).fetchall()
+    n = 0
+    for r in rows:
+        if r["ws_code"] not in gctx:
+            gctx[r["ws_code"]] = wb._gate_context(c, r["ws_code"])
+        if r["paper_id"] not in pctx:
+            pctx[r["paper_id"]] = _paper_context(c, r["paper_id"])
+        ok_src, medium = gctx[r["ws_code"]]
+        x = dict(r)
+        x.update(answer_status="OFFICIAL_KEY", approved=0, review_flag=1)   # judged as before its approval
+        why = [w for w in auto_validation_reasons(wb, x, r["source_sha256"] in ok_src,
+                                                  dup[(r["paper_id"], str(r["qno"]).lstrip("0"))] > 1, medium,
+                                                  pctx[r["paper_id"]])
+               if w not in ("not approved by human reviewer", "review flag set")]
+        if not why:
+            continue
+        c.execute("""UPDATE questions SET approved=0, review_flag=1, answer_status='OFFICIAL_KEY', approval_source=NULL,
+                     approved_at=NULL, auto_validation_reasons=?, review_note=? WHERE id=?""",
+                  (json.dumps(why), "Automatic approval withdrawn by a stricter check: " + "; ".join(why), r["id"]))
+        wb.audit(c, "AUTO", "auto_approval_withdrawn", "question", r["id"],
+                 {"qno": r["qno"], "reasons": why, "validator": AUTO_VERSION})
+        n += 1
+    return n
 
 
 # ----------------------------------------------------------------------------- integrity + report
@@ -936,6 +1018,32 @@ def step_integrity_check(wb, code, steps):
             "problems": problems, "blockers": [f"integrity: {p}" for p in problems]}
 
 
+_ESSAY = re.compile(r"\b(?:discuss|explain|describe|comment|differentiate|elaborate|write\s+(?:a\s+)?(?:short\s+)?notes?|"
+                    r"in\s+\d+\s+words|justify|illustrate|give\s+an\s+account)\b", re.I)
+
+
+def descriptive_papers(c, code=None) -> dict:
+    """V1.14.3: {paper_id: (file, records)} of old descriptive (essay) papers - e.g. Paper-III before 2012:
+    'answer in 500 words', no options. Strict: at most 1 in 10 records with four options (essay sub-parts
+    "(a) (b)" can look like options), at least 5 records, at least half
+    of them read like essay instructions, and no record was verified."""
+    out = {}
+    rows = c.execute("""SELECT q.paper_id, q.source_file, q.question, q.option_a, q.option_b, q.option_c, q.option_d,
+                               q.verification_status FROM questions q JOIN papers p ON p.id=q.paper_id
+                        WHERE p.merged_into IS NULL AND COALESCE(p.archived,0)=0""" +
+                     (" AND p.subject_code=?" if code else ""), (code,) if code else ()).fetchall()
+    by = defaultdict(list)
+    for r in rows:
+        by[r["paper_id"]].append(r)
+    for pid, g in by.items():
+        full = sum(1 for r in g if all((r["option_" + k] or "").strip() for k in "abcd"))
+        if len(g) >= 5 and full <= 0.1 * len(g) \
+                and not any(r["verification_status"] == "VERIFIED" for r in g) \
+                and sum(1 for r in g if _ESSAY.search(r["question"] or "")) >= 0.5 * len(g):
+            out[pid] = (g[0]["source_file"], len(g))
+    return out
+
+
 def exceptions(wb, code) -> dict:
     """Everything the system could NOT resolve from authoritative sources, with reasons."""
     out = {"files": [], "questions": []}
@@ -945,12 +1053,20 @@ def exceptions(wb, code) -> dict:
             if f["sha256"] in disk and (not code or f["subject_code"] in (code, None)):
                 out["files"].append({"file": f["original_name"], "doc_type": f["doc_type"],
                                      "reason": f["review_reason"]})
+        descriptive = descriptive_papers(c, code)
+        for pid, (fname, n) in descriptive.items():
+            out["files"].append({"file": fname, "doc_type": "DESCRIPTIVE_PAPER",
+                                 "reason": f"descriptive (essay) paper - no multiple-choice options, no MCQ answer key; "
+                                           f"not usable for the app ({n} numbered essay questions not counted as "
+                                           "question exceptions)"})
         for r in c.execute("""SELECT q.id, q.qno, q.source_file, q.source_page, q.verification_reasons,
-                                q.auto_validation_reasons,
+                                q.auto_validation_reasons, q.paper_id,
                                 p.exam_session, p.paper_type FROM questions q JOIN papers p ON p.id=q.paper_id
                               WHERE p.merged_into IS NULL AND COALESCE(p.archived,0)=0
                               AND COALESCE(q.verification_status,'')!='VERIFIED'""" +
                            (" AND p.subject_code=?" if code else ""), (code,) if code else ()):
+            if r["paper_id"] in descriptive:
+                continue
             out["questions"].append({"id": r["id"], "session": r["exam_session"], "paper": r["paper_type"],
                                      "qno": r["qno"], "source": f"{r['source_file']} p.{r['source_page']}",
                                      "reasons": [x for x in json.loads(r["auto_validation_reasons"] or "[]")

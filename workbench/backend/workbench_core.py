@@ -48,7 +48,7 @@ _PIPELINE_LOCK = threading.Lock()
 _EXTRACT_LOCKS: dict = {}                 # workspace id -> lock; one extraction per workspace at a time
 _EXTRACT_LOCKS_GUARD = threading.Lock()
 CLASSIFIER_VERSION = ac.AUTO_CLASSIFIER_VERSION   # bump => every non-manual file is re-classified
-APP_VERSION = "1.14.2"
+APP_VERSION = "1.14.3"
 
 PAPER_TYPES = ("Paper-I", "Paper-II", "Paper-III")
 KIND_BY_TYPE = {gc.QUESTION_PAPER: "question", gc.ANSWER_KEY: "key",
@@ -677,7 +677,7 @@ def _script_of(text: str) -> str:
 
 
 _LIST_CUE = re.compile(r"(?::|statements?|following|below|list\s*[-–]?\s*(?:i{1,2}|1|2)|column\s*[-–]?\s*(?:i{1,2}|1|2)|"
-                       r"assertion|reason|sequence)\W{0,3}$", re.I)
+                       r"assertion|reason|sequence|order|arrange|events|steps|stages)\W{0,3}$", re.I)
 
 
 def _sub_item(cur: dict, n: int, page_no: int, out: list) -> bool:
@@ -868,7 +868,7 @@ _ANS_TOKEN = {"A": "A", "B": "B", "C": "C", "D": "D", "Z": "Z", "a": "A", "b": "
 
 
 def _ans_token(tok: str, after_number: bool) -> Optional[str]:
-    t = tok.strip(".,;:'\"`")
+    t = tok.strip(".,;:'\"`-–—·•~_*°^")       # V1.14.3: scan specks after the letter ("D-", "B·", "Cc:")
     if t in _ANS_TOKEN and (after_number or t.isupper()):   # lower-case noise ("a") only right after a number
         return _ANS_TOKEN[t]
     if after_number and t == "2":            # 'Z' read as '2' - only directly after a question number
@@ -894,8 +894,13 @@ def _align_key_column(readable: list, length: int, base: int) -> tuple[dict, int
             runs[-1][1] = pos
         else:
             runs.append([pos, pos, o])
-    # a shifted run needs two readable numbers; a single exact number may stand alone
-    runs = [r for r in runs if r[2] == base or r[1] > r[0]] or [[0, 0, base]]
+    # a shifted run needs two readable numbers, and a shift of a few rows at most (S82 / 652 are misreads)
+    kept, prev = [], base
+    for r in runs:
+        if (r[2] == prev and (r[2] == base or r[1] > r[0] or kept)) or (r[1] > r[0] and abs(r[2] - prev) <= 5):
+            kept.append(r)
+            prev = r[2]
+    runs = kept or [[0, 0, base]]
     nums, cur = {}, base
     first = runs[0]
     if first[2] == base:
@@ -910,6 +915,15 @@ def _align_key_column(readable: list, length: int, base: int) -> tuple[dict, int
             for pos in range(b + 1, stop):
                 nums[pos] = o + pos
         cur = o
+    # V1.14.3: a readable number 1-3 away from the number given to its row proves a lost / doubled row near it:
+    # no number for the rows between the closest confirming anchors on each side (fail closed)
+    agree = sorted(pos for pos, n in readable if nums.get(pos) == n)
+    for pos, n in readable:
+        if pos in nums and 0 < abs(nums[pos] - n) <= 3:
+            lo = max([a for a in agree if a < pos], default=-1)
+            hi = min([a for a in agree if a > pos], default=length)
+            for x in range(lo + 1, hi):
+                nums.pop(x, None)
     return nums, cur + length
 
 
@@ -946,27 +960,47 @@ def parse_key_table(text: str) -> Optional[dict]:
         return None
     clean = lambda t: int(t) if t and t.isdigit() else None
     cols = [[] for _ in range(ncol)]
-    for g in rows:
+    full_after = [any(len(g) == ncol for g in rows[i + 1:]) for i in range(len(rows))]
+    for i, g in enumerate(rows):
         if len(g) == ncol:
             for j, e in enumerate(g):
                 cols[j].append(e)
-        else:                                   # short row (end of a column): place by readable numbers
+        else:
+            # short row: one cell was lost (scan) or a column ended. V1.14.3: placed only by a readable number
+            # that continues a column (its last readable number + 1..3), or - at the end of the table, where
+            # the shorter columns end - by position. Otherwise the cell is dropped: placed in the wrong column
+            # it gave answers to wrong question numbers.
             for k, e in enumerate(g):
                 n = clean(e[0])
-                j = next((j for j in range(ncol) if n is not None and cols[j] and
-                          clean(cols[j][-1][0]) is not None and clean(cols[j][-1][0]) + 1 == n), k)
-                cols[j].append(e)
+                cand = []
+                for j in range(ncol):
+                    last = next((clean(x[0]) for x in reversed(cols[j]) if clean(x[0]) is not None), None)
+                    if n is not None and last is not None and 0 < n - last <= 3:
+                        cand.append((n - last, j))
+                if cand:
+                    cols[min(cand)[1]].append(e)
+                elif not full_after[i] and n is None:
+                    cols[k].append(e)
     out, base = {}, 1
     for j, col in enumerate(cols):
         readable = [(pos, clean(e[0])) for pos, e in enumerate(col) if clean(e[0]) is not None]
+        if not readable:
+            return None
+        # V1.14.3: a number read on several rows of the column ("34" for 32-36 under a scanner line) is noise
+        seen = Counter(n for _p, n in readable)
+        readable = [(pos, n) for pos, n in readable if seen[n] == 1]
         if not readable:
             return None
         nums, end = _align_key_column(readable, len(col), base)
         exact = sum(1 for pos, n in readable if nums.get(pos) == n)
         tens_ok = sum(1 for pos, n in readable if str(n)[0] == str(nums.get(pos, base + pos))[0])
         # every column needs real confirmation: most readable numbers exact, or (garbled scans) a few exact
-        # and the leading digit right for nearly all of them
-        if not (exact >= 0.8 * len(readable) or (exact >= 3 and tens_ok >= 0.8 * len(readable))):
+        # and the leading digit right for nearly all of them; rows dropped around a proven lost row (V1.14.3)
+        # do not count against the column
+        shifted = sum(1 for pos, n in readable if pos not in nums)
+        rest = len(readable) - shifted
+        if not (exact >= 0.8 * rest and exact >= min(3, rest) and exact >= 0.5 * len(readable)
+                or (exact >= 3 and tens_ok >= 0.8 * rest)):
             return None
         for pos, (_n, a) in enumerate(col):
             if pos in nums:

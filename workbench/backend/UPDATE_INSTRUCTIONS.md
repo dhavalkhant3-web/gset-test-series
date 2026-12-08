@@ -1,3 +1,10 @@
+# V1.14.2 → V1.14.3 (accuracy fixes from the real files)
+Copy as before (unzip, copy the files INTO backend, Replace). run_tests.bat. Then process_and_export.bat on the
+same folder WITHOUT renaming `data`: earlier automatic approvals are checked again (5 records with incomplete
+text lose their approval). Send the 3 report files + questions.json. See REAL_FILES_FIXES_V1_14_3.md.
+
+---
+
 # V1.14.1 → V1.14.2 (faster)
 Copy as before (unzip, copy the files INTO backend, Replace all). Run run_tests.bat. Keep the `data` folder
 (do not rename it): OCR results are now reused. See SPEED_V1_14_2.md.
