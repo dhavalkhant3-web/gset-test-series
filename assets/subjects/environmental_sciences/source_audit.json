@@ -7,7 +7,7 @@
   "official_key_matches": 300,
   "official_key_mismatches": 0,
   "visual_checked": 300,
-  "proofread_pass1_pending_second_pass": 59,
+  "proofread_pass1_pending_second_pass": 54,
   "active_questions": 295,
   "pending_review": 5,
   "syllabus_mapping": {
@@ -107,7 +107,7 @@
     "printed_pages": "Q28-Q33 printed page 9; Q89-Q96 printed page 18; Q97-Q100 printed page 19.",
     "result": "Reconciled active-bank flags with the prior visual review record: all 18 stems and option sets were visually checked against the official scan and all stored answer letters matched the official final key. All 18 records now have source_verified=true and review_flag=false."
   },
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-08",
   "live_reconciliation_2026_11_18": {
     "basis": "Direct parse of canonical questions.json and questions_review_pending.json at PR #22 head eaed58933107b6a2bb51dff0358381a23db2716a, cross-checked with supplied v3 staging register.",
     "active_questions": 300,
@@ -399,9 +399,14 @@
     "GSET-ENV26-NOV2025-Q037",
     "GSET-ENV26-NOV2025-Q038",
     "GSET-ENV26-NOV2025-Q039",
-    "GSET-ENV26-NOV2025-Q040"
+    "GSET-ENV26-NOV2025-Q040",
+    "GSET-ENV26-NOV2025-Q041",
+    "GSET-ENV26-NOV2025-Q042",
+    "GSET-ENV26-NOV2025-Q043",
+    "GSET-ENV26-NOV2025-Q044",
+    "GSET-ENV26-NOV2025-Q045"
   ],
-  "second_pass_visual_verified_count": 241,
+  "second_pass_visual_verified_count": 246,
   "live_reconciliation_2026_11_19": {
     "basis": "Direct parse of the PR #22 branch canonical Environmental Sciences questions.json, cross-checked with the supplied v3 staging register and official GSET PDFs.",
     "canonical_questions": 300,
@@ -912,5 +917,45 @@
     ],
     "official_final_key_matches": 5,
     "note": "November 2025 Q36-Q40 visually checked on printed page 10 (PDF index 9). All stems and four options match; final-key parity 5/5. All five map to Unit IV. No answer, stem, option, active/review count or existing review flag changed. The pre-existing 85-record ledger/embedded-marker discrepancy remains; no historical bulk backfill."
+  },
+  "live_reconciliation_2026_12_08": {
+    "basis": "Direct PR #22 canonical records and deduplicated ledger; official GSET November 2025 Paper-II printed page 11, final key and Code 26 syllabus.",
+    "canonical_questions": 300,
+    "active_questions": 295,
+    "review_only": 5,
+    "source_verified": 300,
+    "answer_key_verified": 300,
+    "syllabus_mapping_verified": 298,
+    "syllabus_mapping_pending": 2,
+    "independent_second_pass_ledger_before": 241,
+    "independent_second_pass_ledger_after": 246,
+    "independent_second_pass_pending_after": 54,
+    "canonical_embedded_independent_second_pass_before": 156,
+    "canonical_embedded_independent_second_pass_after": 161,
+    "ledger_vs_embedded_marker_discrepancy": 85,
+    "new_question_ids": [
+      "GSET-ENV26-NOV2025-Q041",
+      "GSET-ENV26-NOV2025-Q042",
+      "GSET-ENV26-NOV2025-Q043",
+      "GSET-ENV26-NOV2025-Q044",
+      "GSET-ENV26-NOV2025-Q045"
+    ],
+    "official_final_key_letters": [
+      "D",
+      "D",
+      "D",
+      "D",
+      "B"
+    ],
+    "official_final_key_matches": 5,
+    "printed_page": 11,
+    "pdf_page_index_zero_based": 10,
+    "visual_stems_and_options_verified": 5,
+    "all_four_options_verified": 5,
+    "figures": 0,
+    "tables": [],
+    "mapping_verified": 5,
+    "mapping_pending": 0,
+    "note": "Q41-Q44 Unit V; Q45 Unit III Environmental Biotechnology/biofuels. No answer or question wording changed. Existing review-only records retained; no historical bulk backfill."
   }
 }
