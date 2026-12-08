@@ -78,6 +78,9 @@ Branch `workbench-automation` = `main` + `workbench/` + `CLAUDE.md`. It is NOT m
   v1.14.3: 4 readings 0 wrong, consensus 71/75 0 wrong; pipeline on sept13p304: 58 verified, all correct.
   oct10p304 = descriptive (essay) Paper-III -> reported as DESCRIPTIVE_PAPER file exception (likely oct11p3,
   jan02p3 too). Details: backend/REAL_FILES_FIXES_V1_14_3.md.
+* v1.14.3 on user PC (2026-12-08, run 23748e40, same data folder, 0 pages OCRed / 952 from cache, ~17 min
+  instead of ~85): 1442 extracted, 1338 key-matched, **1021 verified** (+67), 1021 exported. Paper-II 279
+  exceptions, Paper-III 142 (was 208). Waiting for questions.json to run compare_export.py.
 * App repo audit (`tools/repo_audit.py`, result `state/repo_audit_2026-12-04.txt`): 10,659 Paper-II records,
   class A 0, B 7,206, C 3,313, E 140; 22 subjects not started; Life Sciences not in repo.
 * App CI: "Build Universal Debug APK" green (2026-12-04); "Build GSET Android APK", "Flutter app validation",
