@@ -13,7 +13,7 @@ Windows; code lives in `G:\GSET\v19_2_update\backend` (Workbench), real PDFs in
 
 Branch `workbench-automation` = `main` + `workbench/` + `CLAUDE.md`. It is NOT merged into main (needs user OK).
 
-## 2. Workbench — how it works (v1.14.4)
+## 2. Workbench — how it works (v1.14.5)
 * Entry points (Windows .bat in `workbench/backend/`): `process_and_export.bat` (PDF folder → `app_export\`),
   `export_to_app.bat` (merge into app repo with backup, `--apply`), `run_tests.bat`, `dry_run.bat`,
   `start_workbench.bat` (web UI http://127.0.0.1:8000/review, watches `data\inbox`).
@@ -91,6 +91,12 @@ Branch `workbench-automation` = `main` + `workbench/` + `CLAUDE.md`. It is NOT m
   exported (key coverage 46 % on the user's OCR -> blocked; was 51 with 2 wrong). NOT independently checked:
   Paper-II oct10/oct11/sept13 (35+36+32), P3 sept16/aug17/sept18 (69+53+35) -> asked user for their 6 key PDFs
   to read by eye before export_to_app.
+* Key check by eye (2026-12-08, run 3a93421a export): oct1004 key (P-II, 50) vs OCT2010 P-II 35 exported: 0 wrong.
+  sept1804 key (P-II, 100) vs "SEP2018-P3" 35 exported: 0 wrong answers BUT the label was wrong - sept1804.pdf is
+  Paper-II (cover, page 3 and key say so); the user's PC read the cover by OCR as Paper-III. v1.14.5: a question
+  paper whose OCR cover disagrees with its key's own text, or a key whose text disagrees with its paper, stays an
+  exception; earlier AUTOMATIC decisions with that conflict are withdrawn (audit auto_classification_withdrawn).
+  Human decision needed in the UI: sept1804.pdf = Paper-II. Key truth strings: backend/PAPER_LABEL_V1_14_5.md.
 * App repo audit (`tools/repo_audit.py`, result `state/repo_audit_2026-12-04.txt`): 10,659 Paper-II records,
   class A 0, B 7,206, C 3,313, E 140; 22 subjects not started; Life Sciences not in repo.
 * App CI: "Build Universal Debug APK" green (2026-12-04); "Build GSET Android APK", "Flutter app validation",
@@ -98,7 +104,9 @@ Branch `workbench-automation` = `main` + `workbench/` + `CLAUDE.md`. It is NOT m
   official site downloads fail in CI (gujaratset.ac.in certificate/timeouts).
 
 ## 5. Pending (in order)
-1. Waiting for key PDFs oct1004 (1), oct1104 (1), sept1304 (1), sept16p304 (1), aug17p304 (1), sept18p304 (1):
+1. Done: oct1004, sept1804 (0 wrong). Still waiting for key PDFs oct1104 (1), sept1304 (1), sept16p304 (1),
+   aug17p304 (1) (aug1704 key received, Aug 2017 P-II already checked by transcription). User runs v1.14.5,
+   marks sept1804.pdf as Paper-II in the UI (or leaves it an exception). Previously:
    read by eye, compare with run 5ac3ffa8 export (questions.json / questions_paper_iii_archive.json in uploads of
    that session - user may need to resend). Only then export_to_app. Still: oct1404 key (38 %).
 2. User: send remaining Life Sciences Paper-II PDFs + keys for benchmarking: jan0204, dec0204, dec0304, jy0404,

@@ -1,3 +1,10 @@
+# V1.14.4 → V1.14.5 (Paper-II/III label safety)
+Copy as before, run_tests.bat, then process_and_export.bat on the same folder (do NOT rename data).
+sept1804.pdf (Sept 2018 Paper-II, exported as Paper-III before) becomes an exception: mark it Paper-II in the UI.
+Do NOT run export_to_app.bat yet. See PAPER_LABEL_V1_14_5.md.
+
+---
+
 # V1.14.3 → V1.14.4 (scanned keys safer)
 Copy as before, run_tests.bat, then process_and_export.bat on the same folder (do NOT rename data): wrong
 automatic Paper-III answers (Sept 2013 Q31, Oct 2014 Q34/Q36) are withdrawn/corrected. Send questions.json,

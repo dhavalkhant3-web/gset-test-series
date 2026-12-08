@@ -178,6 +178,7 @@ def step_auto_resolve_classification(wb, code, name):
     if not wb.autonomous:
         return _off("auto_resolve_classification")
     resolved, left = [], []
+    withdrawn = _recheck_auto_resolved(wb, code)
     with wb.connect() as c:
         files = [dict(r) for r in c.execute("SELECT * FROM pdf_files WHERE status=? AND COALESCE(manual_override,0)=0",
                                             (gc.REVIEW,))]
@@ -249,9 +250,52 @@ def step_auto_resolve_classification(wb, code, name):
                          "basis": basis})
         done.add(f["sha256"])
     left += [v for k, v in left_by.items() if k not in done]
-    if resolved:
+    if resolved or withdrawn:
         wb.recheck(code or "00", name if code else "Unassigned", trigger="auto_classification_resolution")
-    return {"resolved": resolved, "still_review_required": left, "blockers": []}
+    return {"resolved": resolved, "still_review_required": left, "auto_classification_withdrawn": withdrawn,
+            "blockers": []}
+
+
+def _recheck_auto_resolved(wb, code):
+    """V1.14.5: an earlier AUTOMATIC paper decision that the evidence now contradicts goes back to review.
+    A question paper whose filename has no paper number and whose cover reading disagrees with its answer key's own
+    text, or an answer key whose own text disagrees with the paper it was given. Human decisions are never touched."""
+    with wb.connect() as c:
+        allf = [dict(r) for r in c.execute("SELECT * FROM pdf_files")]
+    by_name = {(x["original_name"] or "").lower(): x for x in allf}
+    out = []
+    for f in allf:
+        if f.get("override_source") != "AUTO_RESOLVED" or f["doc_type"] not in (gc.QUESTION_PAPER, gc.ANSWER_KEY) \
+                or (code and f["subject_code"] not in (code, None)):
+            continue
+        name = f["original_name"] or ""
+        fi = gc.parse_filename(name)
+        if fi.paper is not None:
+            continue
+        try:
+            src = json.loads(f["evidence_json"] or "{}").get("sources", {})
+        except ValueError:
+            src = {}
+        own = _content_value(src, "paper")
+        why = None
+        if f["doc_type"] == gc.QUESTION_PAPER and not fi.duplicate_suffix:
+            kp = _key_own_paper(name, by_name)
+            if own in ("Paper-II", "Paper-III") and kp in ("Paper-II", "Paper-III") and own != kp:
+                why = f"the cover was read as {own}, but its answer key states {kp} - not decided automatically"
+        elif f["doc_type"] == gc.ANSWER_KEY and own in ("Paper-II", "Paper-III") and f["paper_type"] \
+                and own != f["paper_type"]:
+            why = f"the key's own text says {own}, but it was resolved as {f['paper_type']} - not decided automatically"
+        if not why:
+            continue
+        wb.backup("before_auto_classification_withdrawal")
+        with wb.connect() as c:
+            c.execute("""UPDATE pdf_files SET status=?, manual_override=0, override_source=NULL, paper_type=NULL,
+                         classification_source='auto_withdrawn', review_reason=?, updated_at=? WHERE sha256=?""",
+                      (gc.REVIEW, why, core.now(), f["sha256"]))
+            wb.audit(c, "AUTO", "auto_classification_withdrawn", "pdf_file", f["sha256"],
+                     {"file": name, "paper_type": f["paper_type"], "reason": why})
+        out.append({"file": name, "was": f["paper_type"], "reason": why})
+    return out
 
 
 _DUP = re.compile(r"\s*\(\d+\)(?=\.pdf$)", re.I)
@@ -265,6 +309,22 @@ def _key_sibling(name, by_name, meta):
         if k and k["sha256"] in meta and meta[k["sha256"]]["doc_type"] == gc.ANSWER_KEY \
                 and meta[k["sha256"]].get("paper_type") in ("Paper-II", "Paper-III"):
             return meta[k["sha256"]]
+    return None
+
+
+def _key_own_paper(name, by_name):
+    """V1.14.5: what the '<name> (1).pdf' answer key's OWN text says about the paper (Paper-II / III), or None."""
+    stem = re.sub(r"\.pdf$", "", name, flags=re.I)
+    for n in (f"{stem} (1).pdf", f"{stem}(1).pdf", f"{stem} (2).pdf"):
+        k = by_name.get(n.lower())
+        if k:
+            try:
+                ev = json.loads(k.get("evidence_json") or "{}")
+            except ValueError:
+                ev = {}
+            v = _content_value(ev.get("sources", {}), "paper")
+            if v:
+                return v
     return None
 
 
@@ -299,6 +359,12 @@ def _resolve_paper_or_key(f, ev, src, by_name, p3_sessions, meta):
         return (gc.ANSWER_KEY, sib["paper_type"], sib["exam_session"], sib["subject_code"], None,
                 f"answer table in the PDF + question paper {sib['original_name']} of the same name")
     if dtype == gc.ANSWER_KEY and not paper and sib and sib["doc_type"] == gc.QUESTION_PAPER:
+        own = _content_value(src, "paper")
+        if own in ("Paper-II", "Paper-III") and own != sib["paper_type"]:
+            # V1.14.5: Sept 2018 - the key's own text says Paper-II, its question paper was taken as Paper-III
+            return dtype, paper, session, subject, (f"the key's own text says {own}, but its question paper "
+                                                    f"{sib['original_name']} was resolved as {sib['paper_type']} - "
+                                                    "not decided automatically"), ""
         return (gc.ANSWER_KEY, sib["paper_type"], sib["exam_session"], sib["subject_code"], None,
                 f"answer key + question paper {sib['original_name']} of the same name")
     if dtype not in (gc.QUESTION_PAPER, gc.ANSWER_KEY):
@@ -314,6 +380,10 @@ def _resolve_paper_or_key(f, ev, src, by_name, p3_sessions, meta):
     basis = "values from filename and PDF content"
     if not paper:
         cp = _content_value(src, "paper")
+        kp = _key_own_paper(name, by_name) if dtype == gc.QUESTION_PAPER and not fi.duplicate_suffix else None
+        if cp in ("Paper-II", "Paper-III") and kp in ("Paper-II", "Paper-III") and kp != cp:
+            return dtype, paper, session, subject, (f"the cover was read as {cp}, but its answer key states {kp} - "
+                                                    "not decided automatically"), ""
         if cp in ("Paper-II", "Paper-III"):
             paper, basis = cp, f"the PDF's cover says {cp} (filename has no paper number)"
         elif cp == "Paper-I":
