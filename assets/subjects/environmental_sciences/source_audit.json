@@ -925,8 +925,8 @@
     "review_only": 5,
     "source_verified": 300,
     "answer_key_verified": 300,
-    "syllabus_mapping_verified": 298,
-    "syllabus_mapping_pending": 2,
+    "syllabus_mapping_verified": 297,
+    "syllabus_mapping_pending": 3,
     "independent_second_pass_ledger_before": 241,
     "independent_second_pass_ledger_after": 246,
     "independent_second_pass_pending_after": 54,
@@ -956,6 +956,6 @@
     "tables": [],
     "mapping_verified": 5,
     "mapping_pending": 0,
-    "note": "Q41-Q44 Unit V; Q45 Unit III Environmental Biotechnology/biofuels. No answer or question wording changed. Existing review-only records retained; no historical bulk backfill."
+    "note": "Q41-Q44 Unit V; Q45 Unit III Environmental Biotechnology/biofuels. No answer or question wording changed. Existing review-only records retained; no historical bulk backfill. Aggregate canonical status remains 297/300 mapped; Q45's unit label was refined within an already verified mapping and does not increase the aggregate count."
   }
 }
