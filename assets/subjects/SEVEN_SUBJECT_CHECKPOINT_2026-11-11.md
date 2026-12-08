@@ -1707,7 +1707,7 @@ Expected question records across these seven subjects: 3,200. Canonical JSON now
 - Official question paper: https://gujaratset.ac.in/assets/papers/paperII/nov25/nov2526.pdf; official FINAL answer key: https://gujaratset.ac.in/assets/anskey/paperII/nov25/nov2526.pdf; official Code 26 syllabus: https://gujaratset.ac.in/assets/syllabus/26.pdf.
 - Visually inspected printed page 11 (PDF index 10). Q41–Q45 stems and all four options match canonical records. No figures or tables. Official final-key letters D, D, D, D, B match stored answers 5/5.
 - Q41–Q44 mappings retained as Unit V. Q45 mapped to Unit III (Environmental Biotechnology/biofuels), directly supported by the official syllabus.
-- After: canonical 300; active 295; review-only 5; source/key verified 300/300; mappings 298/300 (2 pending); independent second-pass ledger 246/300 (54 pending); embedded markers 161; discrepancy 85.
+- After: canonical 300; active 295; review-only 5; source/key verified 300/300; mappings 297/300 (3 pending); independent second-pass ledger 246/300 (54 pending); embedded markers 161; discrepancy 85.
 - Evidence IDs: GSET-ENV26-NOV2025-Q041, GSET-ENV26-NOV2025-Q042, GSET-ENV26-NOV2025-Q043, GSET-ENV26-NOV2025-Q044, GSET-ENV26-NOV2025-Q045. No answer letters or question text/options changed. No other subject or protected subject changed.
 - PR #22 remains open/unmerged. No current CI or Combined Debug APK PASS claimed.
 - Next batch: Environmental Sciences Code 26 November 2025 Q46–Q50, after checking live IDs and markers.
