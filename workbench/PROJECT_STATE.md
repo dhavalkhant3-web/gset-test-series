@@ -104,8 +104,9 @@ Branch `workbench-automation` = `main` + `workbench/` + `CLAUDE.md`. It is NOT m
   official site downloads fail in CI (gujaratset.ac.in certificate/timeouts).
 
 ## 5. Pending (in order)
-1. Done: oct1004, sept1804 (0 wrong). Still waiting for key PDFs oct1104 (1), sept1304 (1), sept16p304 (1),
-   aug17p304 (1) (aug1704 key received, Aug 2017 P-II already checked by transcription). User runs v1.14.5,
+1. Done: oct1004, sept1804, sept16p304 (P3 69 exported, 0 wrong), aug17p304 (P3 53 exported, 0 wrong; Q21 'Z'
+   not exported). Still waiting for KEY PDFs oct1104 (1).pdf, sept1304 (1).pdf (user sent the question papers
+   oct1104.pdf / sept1304.pdf instead; aug1704 key received, Aug 2017 P-II already checked by transcription). User runs v1.14.5,
    marks sept1804.pdf as Paper-II in the UI (or leaves it an exception). Previously:
    read by eye, compare with run 5ac3ffa8 export (questions.json / questions_paper_iii_archive.json in uploads of
    that session - user may need to resend). Only then export_to_app. Still: oct1404 key (38 %).
