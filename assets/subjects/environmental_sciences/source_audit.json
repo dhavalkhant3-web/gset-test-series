@@ -107,7 +107,7 @@
     "printed_pages": "Q28-Q33 printed page 9; Q89-Q96 printed page 18; Q97-Q100 printed page 19.",
     "result": "Reconciled active-bank flags with the prior visual review record: all 18 stems and option sets were visually checked against the official scan and all stored answer letters matched the official final key. All 18 records now have source_verified=true and review_flag=false."
   },
-  "last_updated": "2026-12-08",
+  "last_updated": "2026-12-09",
   "live_reconciliation_2026_11_18": {
     "basis": "Direct parse of canonical questions.json and questions_review_pending.json at PR #22 head eaed58933107b6a2bb51dff0358381a23db2716a, cross-checked with supplied v3 staging register.",
     "active_questions": 300,
@@ -126,37 +126,37 @@
     "note": "291 is an independent second-pass proofreading backlog, not 291 review_queue records. All 300 are currently active in questions.json and questions_review_pending.json is an empty array. Keep subject-level source_verified=false until the independent second pass is completed."
   },
   "last_second_pass_visual_review": {
-    "date": "2026-12-07",
+    "date": "2026-12-09",
     "paper_id": "environmental_sciences_nov2025",
-    "question_range": "Q36-Q40",
+    "question_range": "Q46-Q50",
     "pdf_page_indexes_zero_based": [
-      9
+      11
     ],
     "printed_pages": [
-      10
+      12
     ],
     "visual_verified": 5,
     "all_four_options_verified": 5,
     "official_final_key_matches": 5,
     "final_key_letters": [
       "A",
-      "A",
       "D",
       "B",
-      "D"
+      "B",
+      "C"
     ],
     "figures": 0,
     "tables": [],
     "question_ids": [
-      "GSET-ENV26-NOV2025-Q036",
-      "GSET-ENV26-NOV2025-Q037",
-      "GSET-ENV26-NOV2025-Q038",
-      "GSET-ENV26-NOV2025-Q039",
-      "GSET-ENV26-NOV2025-Q040"
+      "GSET-ENV26-NOV2025-Q046",
+      "GSET-ENV26-NOV2025-Q047",
+      "GSET-ENV26-NOV2025-Q048",
+      "GSET-ENV26-NOV2025-Q049",
+      "GSET-ENV26-NOV2025-Q050"
     ],
     "mapping_verified": 5,
     "mapping_pending": 0,
-    "note": "All five stems and four options visually matched the official scan. Official final-key parity 5/5 (A,A,D,B,D). All five mappings retained as Unit IV based on the official Code 26 Environmental Geosciences syllabus."
+    "note": "All five English stems and four options were visually checked against official printed page 12. Final-key parity 5/5. Existing Unit V mappings retained; no text, answer, or mapping changed."
   },
   "second_pass_visual_verified_question_ids": [
     "GSET-ENV26-DEC2024-Q001",
@@ -404,9 +404,14 @@
     "GSET-ENV26-NOV2025-Q042",
     "GSET-ENV26-NOV2025-Q043",
     "GSET-ENV26-NOV2025-Q044",
-    "GSET-ENV26-NOV2025-Q045"
+    "GSET-ENV26-NOV2025-Q045",
+    "GSET-ENV26-NOV2025-Q046",
+    "GSET-ENV26-NOV2025-Q047",
+    "GSET-ENV26-NOV2025-Q048",
+    "GSET-ENV26-NOV2025-Q049",
+    "GSET-ENV26-NOV2025-Q050"
   ],
-  "second_pass_visual_verified_count": 246,
+  "second_pass_visual_verified_count": 251,
   "live_reconciliation_2026_11_19": {
     "basis": "Direct parse of the PR #22 branch canonical Environmental Sciences questions.json, cross-checked with the supplied v3 staging register and official GSET PDFs.",
     "canonical_questions": 300,
