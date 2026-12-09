@@ -1711,3 +1711,14 @@ Expected question records across these seven subjects: 3,200. Canonical JSON now
 - Evidence IDs: GSET-ENV26-NOV2025-Q041, GSET-ENV26-NOV2025-Q042, GSET-ENV26-NOV2025-Q043, GSET-ENV26-NOV2025-Q044, GSET-ENV26-NOV2025-Q045. No answer letters or question text/options changed. No other subject or protected subject changed.
 - PR #22 remains open/unmerged. No current CI or Combined Debug APK PASS claimed.
 - Next batch: Environmental Sciences Code 26 November 2025 Q46–Q50, after checking live IDs and markers.
+
+
+## 2026-12-09 — Environmental Sciences Code 26 November 2025 Q46–Q50 independent second-pass
+- Pre-batch PR #22 head: 506d6bef48d2bff5b940be6c6c36de7c3b2f9ee2; PR #22 remains open, base integration/combined-subject-banks, unmerged.
+- Before: canonical 300; active 295; review-only 5; source/key verified 300/300; syllabus mappings 297/300 (3 pending); independent second-pass ledger 246/300 (54 pending).
+- Official question paper: https://gujaratset.ac.in/assets/papers/paperII/nov25/nov2526.pdf; official FINAL answer key: https://gujaratset.ac.in/assets/anskey/paperII/nov25/nov2526.pdf; official Code 26 syllabus: https://gujaratset.ac.in/assets/syllabus/26.pdf.
+- Visually inspected official printed page 12 (PDF zero-based index 11). Q46–Q50 stems and all four options match canonical English records. No figures or tables occur.
+- Official final-key letters A, D, B, B, C match stored answers 5/5. Existing Unit V mappings retained; no text, answer, or mapping changes.
+- After: canonical 300; active 295; review-only 5; source/key verified 300/300; mappings 297/300 (3 pending); independent second-pass ledger 251/300 (49 pending).
+- Evidence IDs: GSET-ENV26-NOV2025-Q046, GSET-ENV26-NOV2025-Q047, GSET-ENV26-NOV2025-Q048, GSET-ENV26-NOV2025-Q049, GSET-ENV26-NOV2025-Q050. No other subject or protected subject changed. PR #22 remains open/unmerged; no CI or Combined Debug APK PASS claimed.
+- Next batch: Environmental Sciences Code 26 November 2025 Q51–Q55, after checking per-question second-pass IDs first.
