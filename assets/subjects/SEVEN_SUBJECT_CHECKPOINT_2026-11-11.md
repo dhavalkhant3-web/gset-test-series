@@ -1722,3 +1722,16 @@ Expected question records across these seven subjects: 3,200. Canonical JSON now
 - After: canonical 300; active 295; review-only 5; source/key verified 300/300; mappings 297/300 (3 pending); independent second-pass ledger 251/300 (49 pending).
 - Evidence IDs: GSET-ENV26-NOV2025-Q046, GSET-ENV26-NOV2025-Q047, GSET-ENV26-NOV2025-Q048, GSET-ENV26-NOV2025-Q049, GSET-ENV26-NOV2025-Q050. No other subject or protected subject changed. PR #22 remains open/unmerged; no CI or Combined Debug APK PASS claimed.
 - Next batch: Environmental Sciences Code 26 November 2025 Q51–Q55, after checking per-question second-pass IDs first.
+
+
+
+## 2026-12-10 — Environmental Sciences Code 26 November 2025 Q51–Q55 independent second-pass
+- Pre-batch PR #22 head: 6cb64730972b7b256a604c9e094c90aae37c94fa; PR #22 open, base integration/combined-subject-banks, unmerged.
+- Before: canonical 300; active 295; review-only 5; source/key verified 300/300; syllabus mappings 297/300 (3 pending); independent second-pass ledger 251/300 (49 pending).
+- Official question paper: https://gujaratset.ac.in/assets/papers/paperII/nov25/nov2526.pdf; official FINAL answer key: https://gujaratset.ac.in/assets/anskey/paperII/nov25/nov2526.pdf; official Code 26 syllabus: https://gujaratset.ac.in/assets/syllabus/26.pdf.
+- Visually inspected official printed page 12 (PDF zero-based index 11) for Q51–Q53 and printed page 13 (PDF zero-based index 12) for Q54–Q55. All five English stems and all four options match the canonical records. No figures or tables occur.
+- Official final-key letters A, B, D, A, C match stored answers 5/5. Q51, Q52, Q53 and Q55 map directly to Unit VI (noise/air pollution and pollution control); Q54 maps to Unit II (radioisotopes). All five mappings retained.
+- After: canonical 300; active 295; review-only 5; source/key verified 300/300; mappings 297/300 (3 pending); independent second-pass ledger 256/300 (44 pending).
+- Evidence IDs: GSET-ENV26-NOV2025-Q051, GSET-ENV26-NOV2025-Q052, GSET-ENV26-NOV2025-Q053, GSET-ENV26-NOV2025-Q054, GSET-ENV26-NOV2025-Q055. No question text, options, answers, mappings or review flags changed. No other subject or protected subject changed.
+- PR #22 remains open/unmerged. No CI or Combined Debug APK PASS claimed.
+- Next batch: Environmental Sciences Code 26 November 2025 Q56–Q60, after checking the live second-pass ID ledger first.
