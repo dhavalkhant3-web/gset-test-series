@@ -103,6 +103,12 @@ Branch `workbench-automation` = `main` + `workbench/` + `CLAUDE.md`. It is NOT m
   "Restore Subject Banks and Build Debug APK" red since 2026-11-27 (log: "Paper-I visual asset validation failed");
   official site downloads fail in CI (gujaratset.ac.in certificate/timeouts).
 
+* 2026-12-10: user ran export_to_app.bat into G:\GSET\gset-test-series (after Discard + Pull), committed and
+  pushed to main as 26d6f06 "Life Sciences: 932 verified questions" (746 P-II in questions.json, 186 P-III in
+  questions_paper_iii_archive.json, 932 question images, pubspec + subjects.json updated). Universal Debug APK
+  run 48524315276 green. The app (lib/main.dart) loads the Paper-III archive only for History, so the 186
+  Life Sciences P-III questions are not shown yet (pending 6). sept1804 (35, Sept 2018 P-II) not yet exported.
+
 ## 5. Pending (in order)
 1. Done: oct1004, sept1804, sept16p304 (P3 69 exported, 0 wrong), aug17p304 (P3 53 exported, 0 wrong; Q21 'Z'
    not exported), oct1104 key (P-II 36 exported, 0 wrong: BACBBABDBBCBBBDBBACACCDDDDDADDADDCBDAABDCDBCACDDCC),
