@@ -7,7 +7,7 @@
   "official_key_matches": 300,
   "official_key_mismatches": 0,
   "visual_checked": 300,
-  "proofread_pass1_pending_second_pass": 54,
+  "proofread_pass1_pending_second_pass": 44,
   "active_questions": 295,
   "pending_review": 5,
   "syllabus_mapping": {
@@ -107,7 +107,7 @@
     "printed_pages": "Q28-Q33 printed page 9; Q89-Q96 printed page 18; Q97-Q100 printed page 19.",
     "result": "Reconciled active-bank flags with the prior visual review record: all 18 stems and option sets were visually checked against the official scan and all stored answer letters matched the official final key. All 18 records now have source_verified=true and review_flag=false."
   },
-  "last_updated": "2026-12-09",
+  "last_updated": "2026-12-10",
   "live_reconciliation_2026_11_18": {
     "basis": "Direct parse of canonical questions.json and questions_review_pending.json at PR #22 head eaed58933107b6a2bb51dff0358381a23db2716a, cross-checked with supplied v3 staging register.",
     "active_questions": 300,
@@ -126,37 +126,39 @@
     "note": "291 is an independent second-pass proofreading backlog, not 291 review_queue records. All 300 are currently active in questions.json and questions_review_pending.json is an empty array. Keep subject-level source_verified=false until the independent second pass is completed."
   },
   "last_second_pass_visual_review": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "paper_id": "environmental_sciences_nov2025",
-    "question_range": "Q46-Q50",
+    "question_range": "Q51-Q55",
     "pdf_page_indexes_zero_based": [
-      11
+      11,
+      12
     ],
     "printed_pages": [
-      12
+      12,
+      13
     ],
     "visual_verified": 5,
     "all_four_options_verified": 5,
     "official_final_key_matches": 5,
     "final_key_letters": [
       "A",
+      "B",
       "D",
-      "B",
-      "B",
+      "A",
       "C"
     ],
     "figures": 0,
     "tables": [],
     "question_ids": [
-      "GSET-ENV26-NOV2025-Q046",
-      "GSET-ENV26-NOV2025-Q047",
-      "GSET-ENV26-NOV2025-Q048",
-      "GSET-ENV26-NOV2025-Q049",
-      "GSET-ENV26-NOV2025-Q050"
+      "GSET-ENV26-NOV2025-Q051",
+      "GSET-ENV26-NOV2025-Q052",
+      "GSET-ENV26-NOV2025-Q053",
+      "GSET-ENV26-NOV2025-Q054",
+      "GSET-ENV26-NOV2025-Q055"
     ],
     "mapping_verified": 5,
     "mapping_pending": 0,
-    "note": "All five English stems and four options were visually checked against official printed page 12. Final-key parity 5/5. Existing Unit V mappings retained; no text, answer, or mapping changed."
+    "note": "All five English stems and all four options were visually compared with official printed pages 12-13. Q51-Q53 and Q55 map directly to official Code 26 Unit VI (noise/air pollution and control); Q54 maps to Unit II (radioisotopes). Official final-key parity 5/5. No figures or tables in this range. No question text, options, answer letters, mappings or review flags required changes."
   },
   "second_pass_visual_verified_question_ids": [
     "GSET-ENV26-DEC2024-Q001",
@@ -409,7 +411,12 @@
     "GSET-ENV26-NOV2025-Q047",
     "GSET-ENV26-NOV2025-Q048",
     "GSET-ENV26-NOV2025-Q049",
-    "GSET-ENV26-NOV2025-Q050"
+    "GSET-ENV26-NOV2025-Q050",
+    "GSET-ENV26-NOV2025-Q051",
+    "GSET-ENV26-NOV2025-Q052",
+    "GSET-ENV26-NOV2025-Q053",
+    "GSET-ENV26-NOV2025-Q054",
+    "GSET-ENV26-NOV2025-Q055"
   ],
   "second_pass_visual_verified_count": 251,
   "live_reconciliation_2026_11_19": {
