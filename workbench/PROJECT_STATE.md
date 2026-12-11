@@ -13,7 +13,7 @@ Windows; code lives in `G:\GSET\v19_2_update\backend` (Workbench), real PDFs in
 
 Branch `workbench-automation` = `main` + `workbench/` + `CLAUDE.md`. It is NOT merged into main (needs user OK).
 
-## 2. Workbench — how it works (v1.14.5)
+## 2. Workbench — how it works (v1.14.6)
 * Entry points (Windows .bat in `workbench/backend/`): `process_and_export.bat` (PDF folder → `app_export\`),
   `export_to_app.bat` (merge into app repo with backup, `--apply`), `run_tests.bat`, `dry_run.bat`,
   `start_workbench.bat` (web UI http://127.0.0.1:8000/review, watches `data\inbox`).
@@ -108,6 +108,12 @@ Branch `workbench-automation` = `main` + `workbench/` + `CLAUDE.md`. It is NOT m
   questions_paper_iii_archive.json, 932 question images, pubspec + subjects.json updated). Universal Debug APK
   run 48524315276 green. The app (lib/main.dart) loads the Paper-III archive only for History, so the 186
   Life Sciences P-III questions are not shown yet (pending 6). sept1804 (35, Sept 2018 P-II) not yet exported.
+
+* 2026-12-11 phone check: question pictures were partly incomplete, shown twice, and the 3 P3 papers showed
+  0 questions. User: no picture of the printed question (repeats the text); real figures OK. v1.14.6 export
+  writes only real figures (--with-images for question pictures). App fix on branch
+  claude/life-sciences-app-fix (192df74): Life Sciences data without images, Paper-II/Paper-III sections like
+  History, no duplicate image. NOT merged into main - needs the user's OK after testing the APK.
 
 ## 5. Pending (in order)
 1. Done: oct1004, sept1804, sept16p304 (P3 69 exported, 0 wrong), aug17p304 (P3 53 exported, 0 wrong; Q21 'Z'

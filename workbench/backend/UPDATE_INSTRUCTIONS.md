@@ -1,3 +1,9 @@
+# V1.14.5 → V1.14.6 (app export: text only)
+Copy as before, run_tests.bat. Nothing to re-run: Life Sciences is already in the app (fixed on the app branch).
+Future export_to_app.bat runs write no question images. See APP_TEXT_ONLY_V1_14_6.md.
+
+---
+
 # V1.14.4 → V1.14.5 (Paper-II/III label safety)
 Copy as before, run_tests.bat, then process_and_export.bat on the same folder (do NOT rename data).
 sept1804.pdf (Sept 2018 Paper-II, exported as Paper-III before) becomes an exception: mark it Paper-II in the UI.

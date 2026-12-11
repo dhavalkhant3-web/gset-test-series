@@ -106,7 +106,8 @@ def _already(repo_sessions: set, key, paper: str) -> bool:
     return (y, m, paper) in repo_sessions or (y, None, paper) in repo_sessions
 
 
-def build(data: Path, include_review: bool, ocr_as_verified: bool, repo: Path = None) -> dict:
+def build(data: Path, include_review: bool, ocr_as_verified: bool, repo: Path = None,
+          with_images: bool = False) -> dict:
     import workbench_core as core
     from subject_catalog import BY_CODE
     wb = core.Workbench(data)
@@ -165,8 +166,10 @@ def build(data: Path, include_review: bool, ocr_as_verified: bool, repo: Path = 
                     ans = it["official_answer"] if it["official_answer"] in ("A", "B", "C", "D") else "Z"
                     if status == "DELETED_OR_BONUS":
                         ans = "Z"
+                    # V1.14.6: a picture of the printed question repeats the text (and some crops were incomplete):
+                    # only a real figure of the question is exported; the question picture only with --with-images
                     img = ""
-                    if media.get("display") == "image" and media.get("question_image"):
+                    if with_images and media.get("display") == "image" and media.get("question_image"):
                         img = media["question_image"]
                     elif media.get("figures"):
                         img = media["figures"][0]
@@ -211,7 +214,7 @@ def build(data: Path, include_review: bool, ocr_as_verified: bool, repo: Path = 
                 if not exported:
                     continue
                 new_q[pt].extend(exported)
-                nmax = max(int(x["question_no"]) for x in items)
+                nmax = max(int(x["question_no"]) for x in exported)   # V1.14.6: not review records (bad OCR numbers)
                 new_papers.append({
                     "paper_id": paper_id, "exam": session, "year": session.split()[-1], "subject_code": code,
                     "paper_type": pt, "question_count": nmax, "marks": 2 * nmax,
@@ -330,6 +333,9 @@ def main(argv=None) -> int:
     ap.add_argument("--apply", action="store_true", help="write the result into --repo (backup first)")
     ap.add_argument("--include-review", action="store_true")
     ap.add_argument("--ocr-as-verified", action="store_true")
+    ap.add_argument("--with-images", action="store_true",
+                    help="also export the picture of the whole printed question (off by default: it repeats the text; "
+                         "real figures are always exported)")
     a = ap.parse_args(argv)
     data, out = Path(a.data).resolve(), Path(a.out).resolve()
     repo = Path(a.repo).resolve() if a.repo else None
@@ -339,7 +345,7 @@ def main(argv=None) -> int:
     if out.exists():
         shutil.rmtree(out)
     out.mkdir(parents=True)
-    result = build(data, a.include_review, a.ocr_as_verified, repo)
+    result = build(data, a.include_review, a.ocr_as_verified, repo, a.with_images)
     pub = write(result, data, out)
     rep = ["# Workbench -> app export", ""]
     for code, r in sorted(result.items()):

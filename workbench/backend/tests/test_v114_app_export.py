@@ -73,3 +73,26 @@ def test_apply_writes_into_repo_with_backup(processed, tmp_path):
     s = json.loads((repo / "assets/subjects/subjects.json").read_text(encoding="utf-8"))["subjects"][0]
     assert s["questions_loaded"] == len(after)
     assert "assets/subjects/life_sciences/" in (repo / "pubspec.yaml").read_text()
+
+
+def test_text_only_by_default_images_on_request(processed, tmp_path):
+    """V1.14.6: no picture of the printed question (it repeats the text) unless --with-images; real figures stay."""
+    out = tmp_path / "plain"
+    ex.main(["--data", str(processed / "data"), "--out", str(out)])
+    q = json.loads((out / "assets/subjects/life_sciences/questions.json").read_text(encoding="utf-8"))
+    assert q and all(bool(x["image_asset"]) == x["has_figure"] for x in q)   # only real figures, no question pictures
+    if not any(x["has_figure"] for x in q):
+        assert not (out / "assets/subjects/life_sciences/figures").exists()
+        assert "figures" not in (out / "pubspec_assets_to_add.txt").read_text()
+    papers = json.loads((out / "assets/subjects/life_sciences/papers.json").read_text(encoding="utf-8"))["papers"]
+    p3f = out / "assets/subjects/life_sciences/questions_paper_iii_archive.json"
+    allq = q + (json.loads(p3f.read_text(encoding="utf-8")) if p3f.exists() else [])
+    for p in papers:
+        nos = [int(x["question_no"]) for x in allq if x["paper_id"] == p["paper_id"]]
+        assert p["question_count"] == max(nos)
+    out2 = tmp_path / "img"
+    ex.main(["--data", str(processed / "data"), "--out", str(out2), "--with-images"])
+    q2 = json.loads((out2 / "assets/subjects/life_sciences/questions.json").read_text(encoding="utf-8"))
+    for x in q2:
+        if x["image_asset"]:
+            assert (out2 / x["image_asset"]).exists()
