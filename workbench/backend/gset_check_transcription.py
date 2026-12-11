@@ -62,6 +62,22 @@ def similarity(a: str, b: str) -> float:
     return SequenceMatcher(None, n(a), n(b)).ratio()
 
 
+_EYE = {}
+
+
+def eye_key(code: str, session: str, pt: str, qno: str):
+    """reviewed_keys/<code>.json: {"keys": {"OCT2011-P2": {"file": ..., "answers": "BACB..."}}}; letters A-D,
+    any other letter (Z, -) = no single answer. Read by eye from the official key PDF."""
+    if code not in _EYE:
+        f = Path(__file__).resolve().parent / "reviewed_keys" / f"{code}.json"
+        _EYE[code] = json.loads(f.read_text(encoding="utf-8")).get("keys", {}) if f.exists() else {}
+    e = _EYE[code].get(f"{session}-{'P3' if pt == 'Paper-III' else 'P2'}")
+    if not e or not str(qno).isdigit() or int(qno) > len(e["answers"]):
+        return None
+    a = e["answers"][int(qno) - 1].upper()
+    return a if a in "ABCD" else None
+
+
 def paper_of(it: dict, default: str = "") -> str:
     pt = str(it.get("paper_type") or it.get("paper") or "").replace(" ", "-")
     if pt in ("Paper-II", "Paper-III"):
@@ -119,17 +135,33 @@ def check(wb, items: list, subject_code: str = "", paper_type: str = "") -> dict
                                 c.execute("SELECT * FROM questions WHERE paper_id=?", (pid,))}
             k = keys[pid]
             kans = k["answers"].get(qno)
+            # V1.14.17: an official key page read by eye (reviewed_keys/<code>.json) fills a number the automatic
+            # key reading could not give; it never overrides the automatic reading, and a difference is refused
+            eye = eye_key(code, it.get("session", ""), pt, qno)
+            if eye and kans and eye != kans:
+                kans = "CONFLICT"
+            elif eye and not kans:
+                kans = eye
+                if k["status"] != "OK" and k.get("file"):
+                    k = dict(k, status="OK")
+            own = it.get("read_from") == "official_pdf"
+            if own and not it.get("official_answer") and kans in ("A", "B", "C", "D"):
+                it = dict(it, official_answer=kans)
             q = wbq[pid].get(qno)
             text_t = it["question_text"] + " " + " ".join(str(opts[x]) for x in "ABCD")
             if k["status"] != "OK":
                 why = f"official key of {sess} not usable ({k['status']})"
+            elif kans == "CONFLICT":
+                why = "the key read by eye differs from the automatic key reading"
             elif kans is None:
                 why = "official key has no single answer for this number (missing, deleted or several)"
             elif kans != it.get("official_answer"):
                 why = f"answer {it.get('official_answer')} differs from the official key ({kans})"
-            elif not q:
+            elif not q and not own:
                 why = "the workbench found no question with this number in the official paper"
-            else:
+            elif not q:
+                q = {"source_file": it.get("source_pdf") or "", "source_page": it.get("source_page")}
+            elif not own:   # a reading of the official page itself shows its own printed number
                 text_w = " ".join(q.get(x) or "" for x in ("question", "option_a", "option_b", "option_c", "option_d"))
                 ov = overlap(text_w, text_t)
                 if ov < MIN_OVERLAP:
@@ -162,7 +194,8 @@ def check(wb, items: list, subject_code: str = "", paper_type: str = "") -> dict
             "options_en": o, "options_gu": o_gu, "answer": kans, "official_answer": kans,
             "answer_source": {"file": keys[w["id"]]["file"], "status": "OFFICIAL_KEY"},
             "source_pdf": (q.get("source_file") or ""), "source_pdf_page": q.get("source_page"),
-            "text_source": "outside transcription, number and answer checked against the official paper and key",
+            "text_source": ("read from the official question paper page; answer from the official key" if own else
+                            "outside transcription, number and answer checked against the official paper and key"),
             "similarity_to_workbench_text": round(sim, 2),
         })
     return {"accepted": accepted, "exceptions": exceptions,

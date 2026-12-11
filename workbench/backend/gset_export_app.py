@@ -140,6 +140,7 @@ def build(data: Path, include_review: bool, ocr_as_verified: bool, repo: Path = 
         unit_no = {u["name"]: u["number"] for u in units}
         reviewed = reviewed_mappings(code, units)
         reviewed_tip = reviewed_tips(code)
+        reviewed_q = reviewed_questions(code)
         # V1.14.8 --refresh: sessions this workbench wrote earlier are written again (better text, syllabus units,
         # withdrawn answers reach the app). Sessions from anywhere else are never touched, and a workbench session
         # is replaced only when this export has it again - never deleted.
@@ -239,6 +240,7 @@ def build(data: Path, include_review: bool, ocr_as_verified: bool, repo: Path = 
                     _apply_reviewed(rec, reviewed, units)
                     _finish_tip(rec, reviewed_tip.get(rec["id"]))
                     exported.append(rec)
+                exported = merge_reviewed_questions(exported, reviewed_q.get(paper_id) or {}, reviewed, units)
                 if not exported:
                     continue
                 if replace:
@@ -350,6 +352,66 @@ def _finish_tip(rec: dict, written) -> None:
         rec["tip_gu"] = rec["tip_en"]
     if not rec["tip_en"]:
         rec["tip_en"] = rec["tip_gu"]
+
+
+def reviewed_questions(code: str) -> dict:
+    """V1.14.16: questions read again from the official paper (an outside or second reading) that
+    gset_check_transcription.py ACCEPTED: same number in the official paper, recognisably the same question,
+    and the same answer as the official key. reviewed_questions/<code>.json = that tool's accepted list.
+    Returns {paper_id: {id: record}}; a record without an official-key answer A-D or four options is ignored."""
+    f = REVIEWED_DIR.parent / "reviewed_questions" / f"{code}.json"
+    if not f.exists():
+        return {}
+    out = defaultdict(dict)
+    for r in json.loads(f.read_text(encoding="utf-8")):
+        opts = r.get("options_en") or []
+        if (r.get("answer") in ("A", "B", "C", "D") and (r.get("question_en") or "").strip() and len(opts) == 4
+                and all(str(o).strip() for o in opts)
+                and (r.get("answer_source") or {}).get("status") == "OFFICIAL_KEY"):
+            out[r["paper_id"]][r["id"]] = r
+    return out
+
+
+def _reviewed_record(r: dict) -> dict:
+    import tip_generator as tips
+    t = tips.generate_tip({"question": r["question_en"], **{f"option_{k}": o for k, o in
+                                                              zip("abcd", r["options_en"])}})
+    tip = clean_tip(t.get("tip") or "", True)
+    src = r.get("answer_source") or {}
+    return {
+        "id": r["id"], "paper_id": r["paper_id"], "paperId": r["paper_id"], "paper_type": r["paper_type"],
+        "question_no": int(r["question_no"]), "question_en": r["question_en"],
+        "question_gu": r.get("question_gu") or r["question_en"], "options_en": list(r["options_en"]),
+        "options_gu": list(r.get("options_gu") or r["options_en"]), "answer": r["answer"],
+        "official_answer": r["answer"], "topic": "", "difficulty": "", "passage_en": "", "passage_gu": "",
+        "explanation_en": "", "explanation_gu": "", "tip_en": tip, "tip_gu": "", "source_verified": True,
+        "review_flag": False, "review_note": "", "question_type": "single_choice",
+        "answer_source": f"Official final answer key ({src.get('file') or ''})",
+        "source_exam": "Gujarat State Eligibility Test (GSET)", "source_pdf": r.get("source_pdf") or "",
+        "source_pdf_page": r.get("source_pdf_page"), "has_figure": False, "image_asset": "",
+        "verification_status": "verified_second_reading", "syllabus_unit": "", "unit_mapping_status": "unmapped",
+        "unit_id": "", "unit": "", "language": "en",
+    }
+
+
+def merge_reviewed_questions(exported: list, rv: dict, reviewed_units: dict, units: list) -> list:
+    """V1.14.16: a checked second reading fills the questions the automatic run could not verify, and replaces
+    the OCR text of a verified question when both give the same official answer (cleaner text)."""
+    if not rv:
+        return exported
+    by_id = {r["id"]: r for r in exported}
+    for rid, r in rv.items():
+        cur = by_id.get(rid)
+        if cur is None:
+            rec = _reviewed_record(r)
+            _apply_reviewed(rec, reviewed_units, units)
+            _finish_tip(rec, None)
+            by_id[rid] = rec
+        elif cur.get("answer") == r["answer"] and not cur.get("has_figure"):
+            cur.update({"question_en": r["question_en"], "question_gu": r.get("question_gu") or r["question_en"],
+                        "options_en": list(r["options_en"]), "options_gu": list(r.get("options_gu") or r["options_en"]),
+                        "review_note": ""})
+    return sorted(by_id.values(), key=lambda x: x["question_no"])
 
 
 def c_units(wb, code) -> list:
@@ -494,7 +556,7 @@ def check_app_data(result: dict, out: Path) -> list:
                         problems.append(f"{where}: question text missing")
                     if len(opts) != 4 or any(not str(o).strip() for o in opts):
                         problems.append(f"{where}: not four options")
-                    elif len({str(o).strip().lower() for o in opts}) < 4:
+                    elif len({" ".join(str(o).split()) for o in opts}) < 4:   # case matters (RrDd vs RRDD)
                         problems.append(f"{where}: two options are the same")
                     if x.get("answer") not in _LETTER:
                         problems.append(f"{where}: answer {x.get('answer')!r} is not A-D")
