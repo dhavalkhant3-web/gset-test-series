@@ -437,6 +437,10 @@ class PaperIIDataService {
         if (subjectId == 'physical_sciences') {
           papers.removeWhere((paper) => paper['paper_id'] == 'physical_sep16_p3');
         }
+        // Life Sciences Paper-III papers have their own section (see loadPaperIIIPapers).
+        if (subjectId == 'life_sciences') {
+          papers.removeWhere((paper) => paper['paper_type'] == 'Paper-III');
+        }
         return papers;
       }
     } catch (_) {}
@@ -444,6 +448,17 @@ class PaperIIDataService {
   }
 
   static Future<List<Map<String, dynamic>>> loadPaperIIIQuestions(String subjectId) async {
+    if (subjectId == 'life_sciences') {
+      try {
+        final decoded = jsonDecode(await rootBundle.loadString(
+          'assets/subjects/life_sciences/questions_paper_iii_archive.json',
+        ));
+        if (decoded is List) {
+          return decoded.map((e) => Map<String, dynamic>.from(e as Map)).toList();
+        }
+      } catch (_) {}
+      return [];
+    }
     if (subjectId != 'history') return [];
     try {
       final raw = await rootBundle.loadString(
@@ -458,6 +473,17 @@ class PaperIIDataService {
   }
 
   static Future<List<Map<String, dynamic>>> loadPaperIIIPapers(String subjectId) async {
+    if (subjectId == 'life_sciences') {
+      try {
+        final decoded = jsonDecode(await rootBundle.loadString('assets/subjects/life_sciences/papers.json')) as Map;
+        final list = decoded['papers'];
+        if (list is List) {
+          return list.map((e) => Map<String, dynamic>.from(e as Map))
+              .where((paper) => paper['paper_type'] == 'Paper-III').toList();
+        }
+      } catch (_) {}
+      return [];
+    }
     if (subjectId != 'history') return [];
     try {
       final raw = await rootBundle.loadString(
@@ -607,7 +633,7 @@ class _SubjectDetailPageState extends State<SubjectDetailPage> {
           const SizedBox(height: 16),
           const Text('Preparation Hub', style: TextStyle(fontSize: 18, fontWeight: FontWeight.w900)),
           const SizedBox(height: 9),
-          if (widget.subject['id'] == 'history') ...[
+          if (widget.subject['id'] == 'history' || widget.subject['id'] == 'life_sciences') ...[
             _action(
               Icons.description_rounded,
               widget.gu ? 'પેપર-II' : 'Paper-II',
@@ -615,7 +641,9 @@ class _SubjectDetailPageState extends State<SubjectDetailPage> {
                   ? '${papers.length} પેપર • ${questions.length} પ્રશ્નો'
                   : '${papers.length} papers • ${questions.length} questions',
               () { _openPaperPart(
-                widget.gu ? 'ઇતિહાસ • પેપર-II' : 'History • Paper-II',
+                widget.subject['id'] == 'history'
+                    ? (widget.gu ? 'ઇતિહાસ • પેપર-II' : 'History • Paper-II')
+                    : '${widget.subject['name_en']} • ${widget.gu ? 'પેપર-II' : 'Paper-II'}',
                 questions,
                 papers,
               ); },
@@ -627,13 +655,15 @@ class _SubjectDetailPageState extends State<SubjectDetailPage> {
                   ? '${paperIIIPapers.length} પેપર • ${paperIIIQuestions.length} પ્રશ્નો'
                   : '${paperIIIPapers.length} paper • ${paperIIIQuestions.length} questions',
               () { _openPaperPart(
-                widget.gu ? 'ઇતિહાસ • પેપર-III' : 'History • Paper-III',
+                widget.subject['id'] == 'history'
+                    ? (widget.gu ? 'ઇતિહાસ • પેપર-III' : 'History • Paper-III')
+                    : '${widget.subject['name_en']} • ${widget.gu ? 'પેપર-III' : 'Paper-III'}',
                 paperIIIQuestions,
                 paperIIIPapers,
               ); },
             ),
           ],
-          if (widget.subject['id'] != 'history') ...[
+          if (widget.subject['id'] != 'history' && widget.subject['id'] != 'life_sciences') ...[
           _action(Icons.description_rounded, 'Previous Year Papers', papers.isEmpty ? 'Archive pending' : papers.length.toString() + ' official papers mapped', () {
             if (papers.isEmpty) {
               ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(widget.gu ? 'Official paper archive હજુ load થયો નથી.' : 'Official paper archive is not loaded yet.')));
@@ -1928,7 +1958,7 @@ class _TestPageState extends State<TestPage> {
             final imageAsset = (q['image_asset'] ?? '').toString();
             return imageAsset.isNotEmpty ? Padding(padding: const EdgeInsets.only(bottom: 12), child: ClipRRect(borderRadius: BorderRadius.circular(10), child: Image.asset(imageAsset, fit: BoxFit.contain))) : const SizedBox.shrink();
           }),
-          if (_visualAsset != null)
+          if (_visualAsset != null && (q['image_asset'] ?? '').toString().trim().isEmpty)
             Padding(
               padding: const EdgeInsets.only(bottom: 12),
               child: ClipRRect(

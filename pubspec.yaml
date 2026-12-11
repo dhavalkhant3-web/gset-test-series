@@ -20,7 +20,6 @@ flutter:
   uses-material-design: true
   assets:
     - assets/subjects/life_sciences/
-    - assets/subjects/life_sciences/figures/
     - assets/questions.json
     - assets/papers.json
     - assets/verification_status.json
