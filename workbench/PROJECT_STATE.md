@@ -224,3 +224,21 @@ Branch `workbench-automation` = `main` + `workbench/` + `CLAUDE.md`. It is NOT m
   2. Merge `claude/life-sciences-app-fix` into main (only after the OK).
   3. The user pulls, runs process_and_export with v1.14.14, then export_to_app.bat.
   4. Rebuild the APK.
+
+### v1.14.15 (2026-12-11): one click (AUTO_GSET.bat), app data check, run done here
+* The user asked not to send files back and forth. New `AUTO_GSET.bat` / `gset_auto.py` does processing,
+  export, the app data check and the write into the app. Folders are remembered in auto_settings.json.
+  Backups go next to the repository. It stops if the local app copy is behind GitHub.
+* `check_app_data` blocks the app write when it finds: a duplicate id, a missing paper, a Paper-II/III mix,
+  missing text, not 4 options, an answer outside A-D, a question picture, a missing figure, or an unknown unit.
+* The full run was done IN THIS CONTAINER on all 55 PDFs (badhi_pdf.zip): 1067 verified.
+  * 937 of them were already checked earlier.
+  * The 130 new ones were checked against the official keys (8 text keys parsed; oct14p304, dec02, dec03,
+    dec08, oct10, oct11 and sept13 keys read by eye): 0 wrong. The new ones include Sept 2018 (40) and
+    Oct 2014 Paper-III (55).
+* Exported with --refresh into the app branch claude/life-sciences-app-fix (commit 338b66a):
+  * 868 Paper-II questions (36 Jul 2004 kept) and 235 Paper-III;
+  * 0 pictures, 306 questions with unit_id;
+  * syllabus_units.json has the 13 Life Sciences units.
+  APK run 48765249939.
+* NEXT: the user installs that APK and gives an OK; then merge into main (never without the OK).

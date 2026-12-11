@@ -68,7 +68,7 @@ def test_apply_writes_into_repo_with_backup(processed, tmp_path):
     ex.main(["--data", str(processed / "data"), "--out", str(tmp_path / "out"), "--repo", str(repo), "--apply"])
     after = json.loads((repo / "assets/subjects/life_sciences/questions.json").read_text(encoding="utf-8"))
     assert len(after) > 0
-    backups = list(repo.glob("_workbench_backup_*"))
+    backups = list((repo.parent / "gset_app_backups").glob(repo.name + "_*"))
     assert backups and (backups[0] / "assets/subjects/life_sciences/questions.json").read_text(encoding="utf-8") == before
     s = json.loads((repo / "assets/subjects/subjects.json").read_text(encoding="utf-8"))["subjects"][0]
     assert s["questions_loaded"] == len(after)
@@ -155,3 +155,20 @@ def test_units_reach_the_app_unit_wise_test(processed, tmp_path):
     doc = json.loads(su.read_text(encoding="utf-8"))
     assert [u["name"] for u in doc["subjects"]["life_sciences"]["units"]] == names
     assert doc["subjects"]["english"] == {"units": [{"id": "unit_1"}]}
+
+
+def test_app_data_check_blocks_bad_records(processed, tmp_path):
+    """V1.14.15: nothing reaches the app while the check finds a problem."""
+    out = tmp_path / "o"
+    out.mkdir()
+    result = ex.build(processed / "data", False, False)
+    r = next(v for v in result.values() if v.get("new"))
+    assert ex.check_app_data(result, out) == []
+    rec = next(x for x in r["questions"] if not x.get("review_flag"))
+    rec["answer"] = "Z"
+    rec["image_asset"] = "assets/subjects/x/figures/q.png"
+    rec["has_figure"] = False
+    rec["unit_id"] = "unit_99"
+    probs = ex.check_app_data(result, out)
+    assert any("not A-D" in p for p in probs) and any("printed question" in p for p in probs)
+    assert any("unit_99" in p for p in probs)

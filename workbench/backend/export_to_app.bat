@@ -1,7 +1,7 @@
 @echo off
 REM GSET Workbench - copy the verified questions into your app repository (gset-test-series).
 REM Sessions from elsewhere are kept unchanged; sessions this workbench exported earlier are written again.
-REM Replaced files are backed up first to <repository>\_workbench_backup_<time>\ . Commit yourself afterwards.
+REM Replaced files are backed up first to gset_app_backups\ next to the repository. Commit yourself afterwards.
 cd /d "%~dp0"
 if not exist ".venv\Scripts\python.exe" (
   echo .venv not found in %cd%

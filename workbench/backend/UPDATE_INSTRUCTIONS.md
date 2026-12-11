@@ -1,3 +1,8 @@
+# V1.14.14 → V1.14.15 (one click: AUTO_GSET.bat)
+Copy as before. From now on run only AUTO_GSET.bat (see ONE_CLICK_V1_14_15.md).
+
+---
+
 # V1.14.13 → V1.14.14 (units in the app)
 Copy as before, run_tests.bat, process_and_export.bat. See APP_UNITS_V1_14_14.md.
 

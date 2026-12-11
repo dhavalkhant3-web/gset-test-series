@@ -9,7 +9,7 @@ Export the Workbench results straight into the GSET Test Series app format
 * --repo: sessions the repository ALREADY has for a subject are kept as they are and NOT exported again
   (completed work is never redone); only new sessions are added to the existing records.
 * --apply: write the result into the repository folder (replaced files are backed up first to
-  <repo>/_workbench_backup_<time>/), add new figure folders to pubspec.yaml, update counts in subjects.json.
+  ../gset_app_backups/<repo>_<time>/ next to the repository), add new figure folders to pubspec.yaml, update counts in subjects.json.
   Commit / push yourself afterwards (e.g. GitHub Desktop).
 * Default export = VERIFIED records only. --include-review adds the others with review_flag=true,
   answer 'Z' when no official answer exists (the app does not score 'Z').
@@ -326,7 +326,9 @@ def write(result: dict, data: Path, out: Path) -> list:
 
 def apply_to_repo(result: dict, out: Path, repo: Path, pub_lines: list) -> Path:
     stamp = _dt.datetime.now().strftime("%Y%m%d_%H%M%S")
-    backup = repo / f"_workbench_backup_{stamp}"
+    # V1.14.15: backups go NEXT TO the repository, not inside it (inside, GitHub Desktop listed them as changes
+    # and a later run could be pointed at a backup folder by mistake)
+    backup = repo.parent / "gset_app_backups" / f"{repo.name}_{stamp}"
     for code, r in result.items():
         if not r.get("new"):
             continue
@@ -382,6 +384,55 @@ def apply_to_repo(result: dict, out: Path, repo: Path, pub_lines: list) -> Path:
     return backup
 
 
+_LETTER = set("ABCD")
+
+
+def check_app_data(result: dict, out: Path) -> list:
+    """V1.14.15: every subject, before anything is written into the app repository. Returns problems
+    (empty = OK). The app gets nothing while a problem is listed."""
+    problems = []
+    for code, r in result.items():
+        if not r.get("new"):
+            continue
+        sid = r["sid"]
+        pids = {p["paper_id"]: p for p in r["papers"]["papers"]}
+        unit_ids = {u["id"] for u in ((r.get("syllabus_units") or {}).get("units") or [])}
+        seen = set()
+        for kind, recs in (("Paper-II", r["questions"]), ("Paper-III", r["p3"] or [])):
+            for x in recs:
+                if not str(pids.get(x.get("paper_id"), {}).get("source", "")).startswith(WORKBENCH_SOURCE) \
+                        and x.get("paper_id") in pids:
+                    continue                                           # a session from elsewhere: not ours to judge
+                qid = x.get("id")
+                where = f"{sid} {qid}"
+                if qid in seen:
+                    problems.append(f"{where}: id used twice")
+                seen.add(qid)
+                if x.get("paper_id") not in pids:
+                    problems.append(f"{where}: paper {x.get('paper_id')} not in papers.json")
+                if x.get("paper_type") and x["paper_type"] != kind:
+                    problems.append(f"{where}: {x['paper_type']} record in the {kind} file")
+                if not x.get("review_flag"):
+                    q = (x.get("question_en") or x.get("question_gu") or "").strip()
+                    opts = x.get("options_en") or x.get("options_gu") or []
+                    if len(q) < 8:
+                        problems.append(f"{where}: question text missing")
+                    if len(opts) != 4 or any(not str(o).strip() for o in opts):
+                        problems.append(f"{where}: not four options")
+                    elif len({str(o).strip().lower() for o in opts}) < 4:
+                        problems.append(f"{where}: two options are the same")
+                    if x.get("answer") not in _LETTER:
+                        problems.append(f"{where}: answer {x.get('answer')!r} is not A-D")
+                img = x.get("image_asset") or ""
+                if img and not x.get("has_figure"):
+                    problems.append(f"{where}: picture of the printed question (not a figure)")
+                if img and not (out / img).exists():
+                    problems.append(f"{where}: figure file {img} missing")
+                if x.get("unit_id") and x["unit_id"] not in unit_ids:
+                    problems.append(f"{where}: unit {x['unit_id']} not in the official syllabus units")
+    return problems
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--data", required=True)
@@ -417,6 +468,17 @@ def main(argv=None) -> int:
                       if r["skipped_sessions"] else ""))
     (out / "EXPORT_REPORT.md").write_text("\n".join(rep) + "\n", encoding="utf-8")
     print("\n".join(rep))
+    problems = check_app_data(result, out)
+    if problems:
+        (out / "APP_DATA_PROBLEMS.txt").write_text("\n".join(problems) + "\n", encoding="utf-8")
+        print(f"\nAPP DATA CHECK: {len(problems)} problem(s), see {out / 'APP_DATA_PROBLEMS.txt'}")
+        for ln in problems[:20]:
+            print("  " + ln)
+        if a.apply:
+            print("NOTHING was written into the app repository.")
+            return 2
+    else:
+        print("\nAPP DATA CHECK: OK")
     if a.apply:
         b = apply_to_repo(result, out, repo, pub)
         print(f"\nApplied to {repo} (replaced files backed up in {b}). Check with GitHub Desktop, then commit.")
