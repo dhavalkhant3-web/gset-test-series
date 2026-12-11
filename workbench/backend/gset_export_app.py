@@ -136,6 +136,8 @@ def build(data: Path, include_review: bool, ocr_as_verified: bool, repo: Path = 
         if repo_dir and (repo_dir / "questions_paper_iii_archive.json").exists():
             repo_p3 = json.loads((repo_dir / "questions_paper_iii_archive.json").read_text(encoding="utf-8"))
         have = _repo_sessions(repo_papers)
+        units = _trusted_units(c_units(wb, code))
+        unit_no = {u["name"]: u["number"] for u in units}
         # V1.14.8 --refresh: sessions this workbench wrote earlier are written again (better text, syllabus units,
         # withdrawn answers reach the app). Sessions from anywhere else are never touched, and a workbench session
         # is replaced only when this export has it again - never deleted.
@@ -216,6 +218,9 @@ def build(data: Path, include_review: bool, ocr_as_verified: bool, repo: Path = 
                         if verified else "review_required",
                         "syllabus_unit": it.get("syllabus_unit") or "",
                         "unit_mapping_status": "auto_mapped_provisional" if it.get("syllabus_unit") else "unmapped",
+                        # V1.14.14: the app's unit-wise test reads unit_id / unit
+                        "unit_id": f"unit_{unit_no[it['syllabus_unit']]}" if it.get("syllabus_unit") in unit_no else "",
+                        "unit": it.get("syllabus_unit") if it.get("syllabus_unit") in unit_no else "",
                         "language": _lang(medium),
                     }
                     exported.append(rec)
@@ -264,9 +269,30 @@ def build(data: Path, include_review: bool, ocr_as_verified: bool, repo: Path = 
                 "generated_by": f"GSET Workbench {core.APP_VERSION}",
                 "generated_at": _dt.datetime.now().isoformat(timespec="seconds")}
         result[code] = {"sid": sid, "questions": questions, "p3": p3, "papers": papers_doc, "meta": meta,
+                        "syllabus_units": {"code": code, "name_en": name, "units": units,
+                                           "source": "official syllabus PDF, read by the GSET Workbench"}
+                        if units else None,
                         "figures": sorted(set(figures)), "skipped_sessions": skipped,
                         "new": len(new_q["Paper-II"]) + len(new_q["Paper-III"])}
     return result
+
+
+def c_units(wb, code) -> list:
+    with wb.connect() as c:
+        return [dict(r) for r in c.execute(
+            """SELECT u.unit_no, u.unit_name, u.description FROM syllabus_units u LEFT JOIN papers p
+               ON p.id=u.paper_id WHERE COALESCE(u.subject_code, p.subject_code)=?""", (code,))]
+
+
+def _trusted_units(rows: list) -> list:
+    """V1.14.14: the subject's official syllabus units for the app, only when they were read completely
+    (the same check that allows automatic mapping)."""
+    import autonomous
+    if not rows or not autonomous.syllabus_units_trustworthy(rows)[0]:
+        return []
+    out = [{"id": f"unit_{autonomous._unit_number(r['unit_no'])}", "number": autonomous._unit_number(r["unit_no"]),
+            "name": r["unit_name"]} for r in rows]
+    return sorted(out, key=lambda u: u["number"])
 
 
 def write(result: dict, data: Path, out: Path) -> list:
@@ -279,6 +305,9 @@ def write(result: dict, data: Path, out: Path) -> list:
         (d / "questions.json").write_text(json.dumps(r["questions"], ensure_ascii=False, indent=1), encoding="utf-8")
         (d / "papers.json").write_text(json.dumps(r["papers"], ensure_ascii=False, indent=1), encoding="utf-8")
         (d / "subject_metadata.json").write_text(json.dumps(r["meta"], ensure_ascii=False, indent=1), encoding="utf-8")
+        if r.get("syllabus_units"):
+            (out / f"syllabus_units_{r['sid']}.json").write_text(json.dumps(r["syllabus_units"], ensure_ascii=False,
+                                                                     indent=1), encoding="utf-8")
         if r["p3"]:
             (d / "questions_paper_iii_archive.json").write_text(json.dumps(r["p3"], ensure_ascii=False, indent=1),
                                                                 encoding="utf-8")
@@ -322,6 +351,19 @@ def apply_to_repo(result: dict, out: Path, repo: Path, pub_lines: list) -> Path:
             shutil.copy2(pub, backup / "pubspec.yaml")
             text = re.sub(r"(\n\s*assets:\s*\n)", lambda m: m.group(1) + "\n".join(missing) + "\n", text, count=1)
             pub.write_text(text, encoding="utf-8")
+    # V1.14.14: syllabus_units.json - a subject's units are added when the app has none for it yet; units
+    # already in the app (written by people) are never changed
+    su = repo / "assets" / "subjects" / "syllabus_units.json"
+    if su.exists():
+        doc = json.loads(su.read_text(encoding="utf-8"))
+        subs = doc.setdefault("subjects", {})
+        add = {r["sid"]: r["syllabus_units"] for r in result.values()
+               if r.get("new") and r.get("syllabus_units") and not (subs.get(r["sid"]) or {}).get("units")}
+        if add:
+            backup.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(su, backup / "syllabus_units.json")
+            subs.update(add)
+            su.write_text(json.dumps(doc, ensure_ascii=False, indent=2), encoding="utf-8")
     # subjects.json counts
     sj = repo / "assets" / "subjects" / "subjects.json"
     if sj.exists():

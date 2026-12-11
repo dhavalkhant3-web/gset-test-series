@@ -214,3 +214,13 @@ Branch `workbench-automation` = `main` + `workbench/` + `CLAUDE.md`. It is NOT m
 * Run 4b622933 still had 632 mapped questions: old AUTO_MAPPED mappings were never rechecked.
 * Now every AUTO_MAPPED question is checked against the current rules on each run. A stale mapping is
   withdrawn and the question is mapped again only if the result is clear.
+
+### v1.14.14 (2026-12-11): units for the app's unit-wise test
+* Run c74ca5d6: 286 of 1020 verified questions mapped (238 Paper-II + 48 Paper-III); answers unchanged.
+* The export writes `unit_id` and `unit`. `export_to_app` adds the subject's trusted units to
+  syllabus_units.json, only when the app has none for that subject.
+* NEXT:
+  1. The user's OK on APK run 48723898154.
+  2. Merge `claude/life-sciences-app-fix` into main (only after the OK).
+  3. The user pulls, runs process_and_export with v1.14.14, then export_to_app.bat.
+  4. Rebuild the APK.

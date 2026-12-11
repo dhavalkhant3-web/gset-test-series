@@ -126,3 +126,32 @@ def test_refresh_rewrites_only_workbench_sessions(processed, tmp_path):
     assert sorted(x["id"] for x in q3) == sorted(x["id"] for x in q1)     # nothing duplicated or lost
     assert sorted(p["paper_id"] for p in p3) == sorted(p["paper_id"] for p in p1)
     assert [x for x in q3 if x["id"] == "KEEP-ME"] and foreign in p3       # foreign session untouched
+
+
+def test_units_reach_the_app_unit_wise_test(processed, tmp_path):
+    """V1.14.14: questions carry unit_id/unit, and syllabus_units.json gets the subject's units when the app
+    has none for it; units already in the app are never changed."""
+    import shutil
+    import workbench_core as core
+    data = tmp_path / "data"
+    shutil.copytree(processed / "data", data)
+    wb = core.Workbench(data)
+    names = ["Molecules", "Cells", "Processes", "Signaling", "Development"]
+    with wb.connect() as c:
+        c.execute("DELETE FROM syllabus_units WHERE subject_code='04'")
+        for i, n in enumerate(names, 1):
+            c.execute("INSERT INTO syllabus_units(id,unit_name,description,subject_code,unit_no,status,created_at) "
+                      "VALUES(?,?,?,?,?,?,?)", (f"t-u{i}", n, "words " * 30, "04", str(i), "AUTO_EXTRACTED", ""))
+        c.execute("UPDATE questions SET syllabus_unit='Signaling', syllabus_unit_source='AUTO_MAPPED' "
+                  "WHERE paper_id IN (SELECT id FROM papers WHERE subject_code='04')")
+    repo = _fake_repo(tmp_path / "repo")
+    su = repo / "assets/subjects/syllabus_units.json"
+    su.write_text(json.dumps({"schema_version": 1, "subjects": {"english": {"units": [{"id": "unit_1"}]}}}),
+                  encoding="utf-8")
+    assert ex.main(["--data", str(data), "--out", str(tmp_path / "o"), "--repo", str(repo), "--apply"]) == 0
+    q = json.loads((repo / "assets/subjects/life_sciences/questions.json").read_text(encoding="utf-8"))
+    hit = [x for x in q if x.get("unit")]
+    assert hit and all(x["unit_id"] == "unit_4" and x["unit"] == "Signaling" for x in hit)
+    doc = json.loads(su.read_text(encoding="utf-8"))
+    assert [u["name"] for u in doc["subjects"]["life_sciences"]["units"]] == names
+    assert doc["subjects"]["english"] == {"units": [{"id": "unit_1"}]}
