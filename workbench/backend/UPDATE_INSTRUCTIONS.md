@@ -1,3 +1,9 @@
+# V1.14.10 → V1.14.11 (all syllabus units read)
+Copy as before, run_tests.bat, process_and_export.bat on the same folder. The Life Sciences syllabus is read
+again (13 units) and the questions are mapped again. See SYLLABUS_UNITS_V1_14_11.md.
+
+---
+
 # V1.14.9 → V1.14.10 (syllabus mapping safety)
 Copy as before, run_tests.bat, process_and_export.bat on the same folder. The wrong Life Sciences mapping
 is withdrawn (questions stay unmapped until the syllabus is read completely). See SYLLABUS_TRUST_V1_14_10.md.

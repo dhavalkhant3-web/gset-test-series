@@ -186,3 +186,17 @@ Branch `workbench-automation` = `main` + `workbench/` + `CLAUDE.md`. It is NOT m
     the merge to main.
   * sept1804 must be marked as Paper-II in the UI.
   * OCR text quality gate (truncated or garbled text).
+
+### v1.14.11 (2026-12-11): all numbered syllabus units read
+* The user sent all Life Sciences PDFs (badhi_pdf.zip, 55 files; 04.pdf is the syllabus).
+* `parse_numbered_units` now reads all 13 units:
+  * the number on its own line;
+  * any letter case;
+  * contents list vs section headings: the longest 1..n run is used, and among equal runs the one with
+    text under its headings;
+  * sub-lists are not counted as units.
+* Untrusted old automatic units are read again and replaced, and their mappings are redone.
+* On the 834 Paper-II questions: 366 get a provisional unit, spread over all 13 units; mostly right.
+* PENDING: the user runs v1.14.11 on the PC and sends the reports and questions.json; then check the
+  mapping and give the OK for export.
+

@@ -838,32 +838,100 @@ def step_recover_and_resolve(wb, code):
 
 
 # ----------------------------------------------------------------------------- syllabus
-_NUM_UNIT = re.compile(r"^\s*(?:unit\s*)?(\d{1,2}|[IVX]{1,5})\s*[.):\-–]\s+([A-Z][A-Z0-9 ,&'()/\-–]{6,})\s*$")
+_NUM_HEAD = re.compile(r"^\s*(?:unit\s*)?(\d{1,2}|[IVX]{1,5})\s*[.):\-\u2013]\s*(.*)$", re.I)
+_BARE_NUM = re.compile(r"^\s*(?:unit\s*)?(\d{1,2}|[IVX]{1,5})\s*[.):\-\u2013]?\s*$", re.I)
+
+
+def _heading_text(t: str) -> str:
+    t = re.sub(r"\s+", " ", t).strip().rstrip(":").strip()
+    if not (4 <= len(t) <= 80) or not t[0].isalpha() or t.endswith((".", ",", ";")):
+        return ""
+    return t
+
+
+def _title_words(t: str) -> set:
+    return {w for w in re.findall(r"[a-z]{4,}", t.lower())}
 
 
 def parse_numbered_units(pages) -> list:
-    """Official syllabi often head units as '1. MOLECULES AND THEIR INTERACTION ...' (upper case)."""
-    units, cur = [], None
+    """V1.14.11: units headed '1. MOLECULES AND ...' or '4. Cell communication ...', also with the number on its
+    own line ('1.' then the title on the next line, as PDF text extraction often gives it).
+
+    Every subject: a heading is a short numbered line; the units are the longest run numbered 1, 2, 3 ... n in
+    document order. A syllabus that first lists the unit names (contents) and then repeats them as section
+    headings gives two such runs: the one with the text under its headings is used, and its names are the
+    printed ones. Sub-lists numbered 1, 2 ... inside a unit form short runs of their own and are not units."""
+    lines = []  # (page, text)
     for p, t, _i in pages:
-        for ln in (t or "").splitlines():
-            s = ln.strip()
-            if not s:
+        raw = [ln.strip() for ln in (t or "").splitlines()]
+        raw = [x for x in raw if x]
+        i = 0
+        while i < len(raw):
+            m = _BARE_NUM.match(raw[i])
+            if m and i + 1 < len(raw) and not _NUM_HEAD.match(raw[i + 1]) and _heading_text(raw[i + 1]):
+                lines.append((p, f"{m.group(1)}. {raw[i + 1]}"))
+                i += 2
                 continue
-            m = _NUM_UNIT.match(s)
-            if m and sum(ch.isupper() for ch in m.group(2)) >= 0.6 * sum(ch.isalpha() for ch in m.group(2)):
-                cur = {"unit_no": m.group(1), "unit_name": m.group(2).strip().title(), "page": p, "lines": []}
-                units.append(cur)
-            elif cur is not None:
-                cur["lines"].append(s)
-    return [{"unit_no": u["unit_no"], "unit_name": u["unit_name"], "description": "\n".join(u["lines"]),
-             "page": u["page"]} for u in units] if len(units) >= 2 else []
+            lines.append((p, raw[i]))
+            i += 1
+    cands = []  # (line index, number, title)
+    for k, (_p, s) in enumerate(lines):
+        m = _NUM_HEAD.match(s)
+        if not m:
+            continue
+        n = _unit_number(m.group(1))
+        title = _heading_text(m.group(2))
+        if n and title:
+            cands.append((k, n, title))
+    # every way of continuing a run is kept (a sub-list "1. 2." inside unit 2 must not swallow unit 3), at most
+    # MAX_CHAINS runs; the best run is chosen below
+    chains = []
+    for c in cands:
+        if c[1] == 1:
+            chains.append([c])
+            continue
+        grown = [ch + [c] for ch in chains if ch[-1][1] == c[1] - 1]
+        chains.extend(grown[:max(0, 5000 - len(chains))])
+    if not chains:
+        return []
+
+    def body(ch):
+        ends = [x[0] for x in ch[1:]] + [len(lines)]
+        return [lines[a[0] + 1:e] for a, e in zip(ch, ends)]
+
+    def score(ch):
+        # a heading whose text holds the run's own headings again (the contents list above the sections)
+        # is not a section
+        own = [_title_words(x[2]) for x in ch]
+        inside = 0
+        for (k, _n, _t), e in zip(ch, [x[0] for x in ch[1:]] + [len(lines)]):
+            for c in cands:
+                if k < c[0] < e and any(len(_title_words(c[2]) & w) >= max(1, len(w) // 2) for w in own if w):
+                    inside += 1
+        return (len(ch), sum(len(" ".join(t for _p, t in b)) > 40 for b in body(ch)), -inside)
+
+    best = max(chains, key=score)
+    if len(best) < 2:
+        return []
+    out = []
+    for (k, n, title), b in zip(best, body(best)):
+        name = title.title() if sum(ch.isupper() for ch in title) >= 0.6 * sum(ch.isalpha() for ch in title) \
+            else title
+        out.append({"unit_no": str(n), "unit_name": name, "description": "\n".join(t for _p, t in b),
+                    "page": lines[k][0]})
+    return out
 
 
-def _retry_syllabus_units(wb, c, code) -> int:
+def _retry_syllabus_units(wb, c, code, replaced: Optional[set] = None) -> int:
+    """Reads the units of syllabus PDFs that have none yet. V1.14.11: also reads again a syllabus whose
+    automatically read units are not trustworthy (an older reader missed headings); the new units replace them
+    only when they are trustworthy. Units a person edited are never replaced. Subject codes whose units were
+    replaced are added to `replaced`."""
     added = 0
     for f in c.execute("SELECT * FROM pdf_files WHERE doc_type=? AND (? IS NULL OR subject_code=?)",
                        (gc.SYLLABUS, code, code)).fetchall():
-        if c.execute("SELECT 1 FROM syllabus_units WHERE source_sha256=?", (f["sha256"],)).fetchone():
+        old = [dict(r) for r in c.execute("SELECT * FROM syllabus_units WHERE source_sha256=?", (f["sha256"],))]
+        if old and (any(u["status"] != "AUTO_EXTRACTED" for u in old) or syllabus_units_trustworthy(old)[0]):
             continue
         path = wb.uploads / f["stored_name"]
         if not path.exists():
@@ -873,6 +941,16 @@ def _retry_syllabus_units(wb, c, code) -> int:
         except Exception:
             continue
         units = core.parse_syllabus_units(pages) or parse_numbered_units(pages)
+        if old:
+            new_ok = syllabus_units_trustworthy(units)[0]
+            same = [(u["unit_no"], u["unit_name"]) for u in units] == [(u["unit_no"], u["unit_name"]) for u in old]
+            if not new_ok or same:
+                continue
+            c.execute("DELETE FROM syllabus_units WHERE source_sha256=?", (f["sha256"],))
+            wb.audit(c, "AUTO", "syllabus_units_reread", "pdf_file", f["sha256"],
+                     {"old_units": [u["unit_name"] for u in old], "new_units": [u["unit_name"] for u in units]})
+            if replaced is not None:
+                replaced.add(f["subject_code"])
         for i, u in enumerate(units):
             c.execute("""INSERT OR IGNORE INTO syllabus_units(id,paper_id,unit_name,description,subject_code,
                          source_sha256,source_page,unit_no,status,created_at) VALUES(?,?,?,?,?,?,?,?,?,?)""",
@@ -921,14 +999,31 @@ def syllabus_units_trustworthy(units: list) -> tuple:
     return True, ""
 
 
+def _withdraw_auto_mappings(wb, c, sc, why) -> int:
+    """Automatic mappings of subject sc are taken back; human mappings are never touched."""
+    n = 0
+    for r in c.execute("""SELECT q.id, q.syllabus_unit FROM questions q JOIN papers p ON p.id=q.paper_id
+                          WHERE p.subject_code=? AND q.syllabus_unit_source='AUTO_MAPPED'""", (sc,)).fetchall():
+        c.execute("UPDATE questions SET syllabus_unit=NULL, syllabus_unit_source=NULL, "
+                  "syllabus_status='PROVISIONAL' WHERE id=?", (r["id"],))
+        wb.audit(c, "AUTO", "syllabus_mapping_withdrawn", "question", r["id"],
+                 {"unit": r["syllabus_unit"], "reason": why})
+        n += 1
+    return n
+
+
 def step_auto_map_syllabus(wb, code):
     if not wb.autonomous:
         return _off("auto_map_syllabus")
+    replaced, withdrawn = set(), 0
     with wb.connect() as c:
-        units_added = _retry_syllabus_units(wb, c, code)
+        units_added = _retry_syllabus_units(wb, c, code, replaced)
+        # mappings made from the replaced units are taken back and made again from the new units
+        for sc in replaced:
+            withdrawn += _withdraw_auto_mappings(wb, c, sc, "syllabus units read again")
     if units_added:
         wb.map_syllabus(code)
-    mapped, withdrawn, untrusted = 0, 0, {}
+    mapped, untrusted = 0, {}
     with wb.connect() as c:
         codes = [code] if code else [r[0] for r in c.execute(
             "SELECT DISTINCT subject_code FROM papers WHERE subject_code IS NOT NULL")]
@@ -939,15 +1034,7 @@ def step_auto_map_syllabus(wb, code):
             ok, why = syllabus_units_trustworthy(units)
             if not ok:
                 untrusted[sc] = why
-                # earlier automatic mappings of this subject are withdrawn; human mappings are never touched
-                for r in c.execute("""SELECT q.id, q.syllabus_unit FROM questions q JOIN papers p ON p.id=q.paper_id
-                                      WHERE p.subject_code=? AND q.syllabus_unit_source='AUTO_MAPPED'""",
-                                   (sc,)).fetchall():
-                    c.execute("UPDATE questions SET syllabus_unit=NULL, syllabus_unit_source=NULL, "
-                              "syllabus_status='PROVISIONAL' WHERE id=?", (r["id"],))
-                    wb.audit(c, "AUTO", "syllabus_mapping_withdrawn", "question", r["id"],
-                             {"unit": r["syllabus_unit"], "reason": why})
-                    withdrawn += 1
+                withdrawn += _withdraw_auto_mappings(wb, c, sc, why)
                 continue
             rows = c.execute("""SELECT q.id, q.syllabus_suggestion, q.syllabus_suggestion_unit_id,
                                 q.syllabus_confidence FROM questions q JOIN papers p ON p.id=q.paper_id
