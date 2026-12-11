@@ -367,6 +367,16 @@ def _resolve_paper_or_key(f, ev, src, by_name, p3_sessions, meta):
                                                     "not decided automatically"), ""
         return (gc.ANSWER_KEY, sib["paper_type"], sib["exam_session"], sib["subject_code"], None,
                 f"answer key + question paper {sib['original_name']} of the same name")
+    if dtype not in (gc.QUESTION_PAPER, gc.ANSWER_KEY) and "OCR confidence" in reason and not fi.duplicate_suffix:
+        # V1.14.9 (Dec 2024: dec2404.pdf): the scan is too weak for its own cover to count, but its confirmed answer
+        # key '<name> (1).pdf' states the paper, and the filename names the same session and subject. The key
+        # coverage gate (90 %) still checks afterwards that paper and key really belong together.
+        k = _key_sibling(name, by_name, meta)
+        if k and fi.session and fi.subject_code and k["exam_session"] == fi.session \
+                and k["subject_code"] == fi.subject_code:
+            return (gc.QUESTION_PAPER, k["paper_type"], k["exam_session"], k["subject_code"], None,
+                    f"its confirmed answer key {k['original_name']} states {k['paper_type']}; the filename names "
+                    f"the same session and subject; the scan's own OCR was too weak to read the cover")
     if dtype not in (gc.QUESTION_PAPER, gc.ANSWER_KEY):
         return dtype, paper, session, subject, "document type not determinable from filename or content", ""
     if not subject:

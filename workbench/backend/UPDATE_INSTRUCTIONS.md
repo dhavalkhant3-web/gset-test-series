@@ -1,3 +1,10 @@
+# V1.14.8 → V1.14.9 (Dec 2024 weak scan)
+Copy as before, run_tests.bat, then process_and_export.bat on the same folder (do not rename data).
+dec2404.pdf should now be processed. Send the 3 reports + app_export\assets\subjects\life_sciences\questions.json.
+Do NOT run export_to_app.bat before the check. See WEAK_SCAN_V1_14_9.md.
+
+---
+
 # V1.14.7 → V1.14.8 (improvements reach the app)
 Copy as before, run_tests.bat. Put the official SYLLABUS PDF of each subject into the PDF folder, then
 process_and_export.bat and export_to_app.bat. Workbench sessions already in the app are written again

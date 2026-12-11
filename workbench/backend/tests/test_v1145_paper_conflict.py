@@ -78,3 +78,20 @@ def test_earlier_automatic_decision_is_withdrawn_but_human_decision_is_kept(tmp_
     assert rows["sept1804 (1).pdf"]["status"] == gc.OK
     assert rows["oct1004.pdf"]["status"] == gc.OK and rows["oct1004.pdf"]["paper_type"] == "Paper-III"
     assert audit == 1
+
+
+def test_weak_scan_with_confirmed_key_becomes_its_question_paper():
+    """V1.14.9 (dec2404.pdf): cover OCR too weak, but the confirmed '(1)' key states the paper and the filename
+    names the same session + subject -> decided. Any mismatch stays an exception."""
+    reason = "OCR confidence 52.0 below 60.0: content evidence treated as uncertain"
+    paper = dict(_f("dec2404.pdf", "UNIDENTIFIED", sha="p"), review_reason=reason, exam_session=None)
+    key = dict(_f("dec2404 (1).pdf", gc.ANSWER_KEY, paper="Paper-II", sha="k"), exam_session="December 2024",
+               subject_code="04", status=gc.OK)
+    by = {"dec2404.pdf": paper, "dec2404 (1).pdf": key}
+    out = _resolve(paper, by, meta={"k": key})
+    assert out[4] is None and out[:4] == (gc.QUESTION_PAPER, "Paper-II", "December 2024", "04")
+    other = dict(key, exam_session="December 2023")                        # key for another session
+    out = _resolve(paper, {"dec2404.pdf": paper, "dec2404 (1).pdf": other}, meta={"k": other})
+    assert out[4]
+    out = _resolve(paper, by, meta={})                                     # key not confirmed
+    assert out[4]

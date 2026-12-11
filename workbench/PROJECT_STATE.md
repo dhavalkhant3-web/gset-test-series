@@ -13,7 +13,7 @@ Windows; code lives in `G:\GSET\v19_2_update\backend` (Workbench), real PDFs in
 
 Branch `workbench-automation` = `main` + `workbench/` + `CLAUDE.md`. It is NOT merged into main (needs user OK).
 
-## 2. Workbench — how it works (v1.14.8)
+## 2. Workbench — how it works (v1.14.9)
 * Entry points (Windows .bat in `workbench/backend/`): `process_and_export.bat` (PDF folder → `app_export\`),
   `export_to_app.bat` (merge into app repo with backup, `--apply`), `run_tests.bat`, `dry_run.bat`,
   `start_workbench.bat` (web UI http://127.0.0.1:8000/review, watches `data\inbox`).
@@ -137,6 +137,12 @@ Branch `workbench-automation` = `main` + `workbench/` + `CLAUDE.md`. It is NOT m
   withdrawn answers), sessions from elsewhere untouched, never deleted/duplicated. Mapping needs each subject's
   official syllabus PDF in the PDF folder (Life Sciences app records are all 'unmapped' so far). Open: OCR text
   quality of scanned papers (e.g. NOV2022 Q44 cut, NOV2025 Q50 options garbled) - improve gates/reading next.
+
+* Run 0b711a62 (v1.14.8 + syllabus PDF, 2026-12-11): 932 verified, syllabus auto-mapped 586 (of all 1442
+  questions), 470 question exceptions (OCT2014 122, SEP2018 84 = sept1804 needs 'Paper-II' in the UI), 7 file
+  exceptions: dec2404.pdf UNIDENTIFIED (OCR conf 52 < 60) -> v1.14.9 decides a weak scan from its confirmed
+  '(1)' key + same filename session/subject; sept1604 + key (cover says Paper-I, open question); 3 descriptive.
+  Asked user for app_export questions.json to check mapping quality.
 
 ## 5. Pending (in order)
 1. Done: oct1004, sept1804, sept16p304 (P3 69 exported, 0 wrong), aug17p304 (P3 53 exported, 0 wrong; Q21 'Z'
