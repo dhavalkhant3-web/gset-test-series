@@ -122,3 +122,34 @@ def test_paper_and_subject_parsing():
     assert gt.paper_of({"paper_type": "Paper III"}) == "Paper-III"
     assert gt.paper_of({}, "Paper-II") == "Paper-II"
     assert gt.subject_of({"subject_code": "4"}) == "04" and gt.subject_of({}, "8") == "08"
+
+
+def _own(code, qno, **kw):
+    it = {"id": f"OWN-{code}-{qno}", "session": code, "question_number": qno, "subject_code": "04",
+          "paper_type": "Paper-II", "question_text": "Which of the following is a reading of the page ?",
+          "options": {"A": "one", "B": "two", "C": "three", "D": "four"}, "official_answer": None,
+          "read_from": "official_pdf", "review_flag": False}
+    it.update(kw)
+    return it
+
+
+def test_eye_key_without_workspace(wb, monkeypatch):
+    """V1.14.17: a reading of the official page whose key page was read by eye needs no workspace; a key letter
+    other than A-D stays an exception, and an outside transcription still needs the workspace."""
+    monkeypatch.setitem(gt._EYE, "04", {"JAN1990-P2": {"file": "jan9004 (1).pdf", "answers": "BZ"}})
+    r = gt.check(wb, [_own("JAN1990", 1), _own("JAN1990", 2), _own("JAN1990", 3),
+                      _own("JAN1990", 1, id="outside", read_from="")])
+    assert [(x["question_no"], x["answer"]) for x in r["accepted"]] == [(1, "B")]
+    assert r["accepted"][0]["answer_source"] == {"file": "jan9004 (1).pdf", "status": "OFFICIAL_KEY"}
+    reasons = {x["id"]: x["reason"] for x in r["exceptions"]}
+    assert "no single answer" in reasons["OWN-JAN1990-2"] and "no single answer" in reasons["OWN-JAN1990-3"]
+    assert "no Paper-II workspace" in reasons["outside"]
+
+
+def test_eye_key_never_overrides_the_automatic_key(wb, monkeypatch):
+    code, q, a = _keyed(wb)[0]
+    other = next(x for x in "ABCD" if x != a)
+    n = int(q["qno"])
+    monkeypatch.setitem(gt._EYE, "04", {f"{code}-P2": {"file": "k.pdf", "answers": "A" * (n - 1) + other}})
+    r = gt.check(wb, [_own(code, n)])
+    assert not r["accepted"] and "differs from the automatic key" in r["exceptions"][0]["reason"]

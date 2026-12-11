@@ -65,6 +65,12 @@ def similarity(a: str, b: str) -> float:
 _EYE = {}
 
 
+def eye_entry(code: str, session: str, pt: str):
+    """The reviewed_keys/<code>.json entry for one paper, or None."""
+    eye_key(code, session, pt, "1")
+    return _EYE.get(code, {}).get(f"{session}-{'P3' if pt == 'Paper-III' else 'P2'}")
+
+
 def eye_key(code: str, session: str, pt: str, qno: str):
     """reviewed_keys/<code>.json: {"keys": {"OCT2011-P2": {"file": ..., "answers": "BACB..."}}}; letters A-D,
     any other letter (Z, -) = no single answer. Read by eye from the official key PDF."""
@@ -124,7 +130,15 @@ def check(wb, items: list, subject_code: str = "", paper_type: str = "") -> dict
         elif not pt:
             why = "paper (Paper-II / Paper-III) not stated (give --paper)"
         elif not w:
-            why = f"no {pt} workspace for subject {code} {sess or it.get('session')} in this workbench"
+            # V1.14.17: a reading of the official page itself, whose official key page was read by eye, needs no
+            # workspace in this workbench (the paper may be processed on another computer only)
+            e = eye_entry(code, it.get("session", ""), pt)
+            if it.get("read_from") == "official_pdf" and e:
+                w = {"id": f"eye:{code}:{sess}:{pt}"}
+                keys.setdefault(w["id"], {"answers": {}, "status": "OK", "file": e.get("file", "")})
+                wbq.setdefault(w["id"], {})
+            else:
+                why = f"no {pt} workspace for subject {code} {sess or it.get('session')} in this workbench"
         seen.add(rid)
         if not why:
             pid = w["id"]

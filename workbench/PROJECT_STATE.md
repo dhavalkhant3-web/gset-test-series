@@ -151,6 +151,21 @@ Branch `workbench-automation` = `main` + `workbench/` + `CLAUDE.md`. It is NOT m
   Written tips can go in reviewed_tips/<code>.json.
 * App data exported on branch claude/life-sciences-app-fix; main only after the user's OK.
 
+### V1.14.17 (Life Sciences completed from the official pages)
+* Every missing Life Sciences question was read from the official question paper page by eye
+  (reviewed_transcriptions/04_official_page_readings.txt, 337 lines) and checked with gset_check_transcription:
+  answer only from the official key. reviewed_keys/04.json: keys read by eye for JUL2006, DEC2003, OCT2011, OCT2010,
+  SEP2013, JAN2002, DEC2002, DEC2008, JUL2004, OCT2014 (P-II) and SEP2013, OCT2014 (P-III); an eye key only fills a
+  number the automatic key could not give, a difference stays an exception (OCT2014 P-II Q42).
+* gset_check_transcription: an own reading with an eye key needs no workspace (jy0404 is processed only on the
+  user's PC). gset_export_app --refresh adds checked readings to a workbench session that this run does not export
+  again. App check: question text minimum 4 characters ("PCR :").
+* App (branch claude/life-sciences-app-fix, commit ba0cb1e): Paper-II 1236 + Paper-III 296 = 1532 questions,
+  0 images, 13 units (reviewed 1473, auto 8, unmapped 38). 638 answers re-compared with the eye keys: 0 different.
+* Not in the app on purpose: official key Z/'-' (NOV2022 Q69, DEC2024 Q1-4, AUG2017-P3 Q21, OCT2014-P3 Q3, Q4, Q71),
+  key looks wrong or symbols unreadable (JAN2002 Q8, Q45, Q49; DEC2002 Q42, Q48; OCT2010 Q50; OCT2011 Q20;
+  JUL2004 Q33), OCT2014 P-II Q42 (key conflict), Sept 2016 Paper-II (cover says Paper-I), old descriptive Paper-III.
+
 ## 5. Pending (in order)
 1. Done: oct1004, sept1804, sept16p304 (P3 69 exported, 0 wrong), aug17p304 (P3 53 exported, 0 wrong; Q21 'Z'
    not exported), oct1104 key (P-II 36 exported, 0 wrong: BACBBABDBBCBBBDBBACACCDDDDDADDADDCBDAABDCDBCACDDCC),

@@ -265,6 +265,23 @@ def build(data: Path, include_review: bool, ocr_as_verified: bool, repo: Path = 
                     if all(not x["review_flag"] for x in exported) else "partially_verified",
                     "review_count": sum(1 for x in exported if x["review_flag"]),
                     "source": "GSET Workbench automatic processing (official question paper + official final key)"})
+        # V1.14.17: a checked reading also fills a workbench session that this run does not export again (for
+        # example a paper processed on another computer); questions already there are kept, only missing ones join
+        if refresh:
+            done = {p["paper_id"] for p in new_papers}
+            for pid, rv in reviewed_q.items():
+                pool = repo_p3 if pid.endswith("_p3") else repo_q
+                if pid in done or pid not in owned or not isinstance(pool, list):
+                    continue
+                cur = [x for x in pool if str(x.get("paper_id")) == pid]
+                merged = merge_reviewed_questions(cur, rv, reviewed, units)
+                if len(merged) == len(cur):
+                    continue
+                pool[:] = [x for x in pool if str(x.get("paper_id")) != pid] + merged
+                refreshed.append(f"{pid} (+{len(merged) - len(cur)} checked readings)")
+                for p in repo_papers:
+                    if str(p.get("paper_id")) == pid:
+                        p["questions_loaded"] = p["questions_loaded_count"] = len(merged)
         if not (new_q["Paper-II"] or new_q["Paper-III"]):
             result[code] = {"sid": sid, "skipped_sessions": skipped, "new": 0}
             continue
@@ -552,7 +569,7 @@ def check_app_data(result: dict, out: Path) -> list:
                 if not x.get("review_flag"):
                     q = (x.get("question_en") or x.get("question_gu") or "").strip()
                     opts = x.get("options_en") or x.get("options_gu") or []
-                    if len(q) < 8:
+                    if len(q) < 4:
                         problems.append(f"{where}: question text missing")
                     if len(opts) != 4 or any(not str(o).strip() for o in opts):
                         problems.append(f"{where}: not four options")

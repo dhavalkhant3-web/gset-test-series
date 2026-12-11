@@ -216,3 +216,27 @@ def test_tip_cleaning():
     rec = {"tip_en": "a", "tip_gu": "", "unit": ""}
     ex._finish_tip(rec, {"en": "Written tip", "gu": "લખેલી ટીપ"})
     assert (rec["tip_en"], rec["tip_gu"]) == ("Written tip", "લખેલી ટીપ")
+
+
+def test_checked_readings_fill_a_session_processed_elsewhere(processed, tmp_path, monkeypatch):
+    """V1.14.17: --refresh adds checked readings to a workbench session that this run does not export again
+    (processed on another computer); the questions already in the app stay as they are."""
+    pid = "life_sciences_jan90"
+    paper = {"paper_id": pid, "exam": "January 1990", "paper_type": "Paper-II", "source": ex.WORKBENCH_SOURCE,
+             "questions_loaded": 1}
+    repo = _fake_repo(tmp_path / "repo", [paper])
+    sub = repo / "assets/subjects/life_sciences"
+    old = {"id": "GSET-LIFE04-JAN1990-Q001", "paper_id": pid, "question_no": 1, "question_en": "Old question here ?",
+           "options_en": ["a", "b", "c", "d"], "answer": "A", "official_answer": "A", "review_flag": False}
+    (sub / "questions.json").write_text(json.dumps([old]), encoding="utf-8")
+    new = {"id": "GSET-LIFE04-JAN1990-Q002", "paper_id": pid, "paper_type": "Paper-II", "question_no": 2,
+           "question_en": "A second question read from the page ?", "options_en": ["w", "x", "y", "z"],
+           "answer": "C", "answer_source": {"file": "jan9004 (1).pdf", "status": "OFFICIAL_KEY"}}
+    monkeypatch.setattr(ex, "reviewed_questions", lambda code: {pid: {new["id"]: new}} if code == "04" else {})
+    assert ex.main(["--data", str(processed / "data"), "--out", str(tmp_path / "o"), "--repo", str(repo), "--apply",
+                    "--refresh"]) == 0
+    q = {x["id"]: x for x in json.loads((sub / "questions.json").read_text(encoding="utf-8"))}
+    assert q[old["id"]]["question_en"] == "Old question here ?"
+    assert q[new["id"]]["answer"] == "C" and q[new["id"]]["verification_status"] == "verified_second_reading"
+    p = next(x for x in json.loads((sub / "papers.json").read_text(encoding="utf-8"))["papers"] if x["paper_id"] == pid)
+    assert p["questions_loaded"] == 2
