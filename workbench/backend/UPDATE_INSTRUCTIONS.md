@@ -1,3 +1,10 @@
+# V1.14.7 → V1.14.8 (improvements reach the app)
+Copy as before, run_tests.bat. Put the official SYLLABUS PDF of each subject into the PDF folder, then
+process_and_export.bat and export_to_app.bat. Workbench sessions already in the app are written again
+(mapping / better text), other sessions are kept. See REFRESH_V1_14_8.md.
+
+---
+
 # V1.14.6 → V1.14.7 (check the outside transcription)
 Copy as before, run_tests.bat. Then check_transcription.bat: give the full path of files_23.zip.
 Send the 3 files from backend\transcription_check. Nothing in data is changed. See TRANSCRIPTION_CHECK_V1_14_7.md.

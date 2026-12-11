@@ -13,7 +13,7 @@ Windows; code lives in `G:\GSET\v19_2_update\backend` (Workbench), real PDFs in
 
 Branch `workbench-automation` = `main` + `workbench/` + `CLAUDE.md`. It is NOT merged into main (needs user OK).
 
-## 2. Workbench — how it works (v1.14.7)
+## 2. Workbench — how it works (v1.14.8)
 * Entry points (Windows .bat in `workbench/backend/`): `process_and_export.bat` (PDF folder → `app_export\`),
   `export_to_app.bat` (merge into app repo with backup, `--apply`), `run_tests.bat`, `dry_run.bat`,
   `start_workbench.bat` (web UI http://127.0.0.1:8000/review, watches `data\inbox`).
@@ -131,6 +131,12 @@ Branch `workbench-automation` = `main` + `workbench/` + `CLAUDE.md`. It is NOT m
   Paper-III papers in papers.json + questions_paper_iii_archive.json (Hindi archive stays hidden). Next: user
   runs check_transcription.bat with files_23.zip, sends transcription_check\*; then merge accepted records into
   the app branch (better text + new questions), test APK, user OK -> main.
+
+* v1.14.8 (2026-12-11): user wants ONLY official PDFs -> everything automatic (no outside zip). export_to_app.bat
+  now uses --refresh: sessions the workbench exported earlier are written again (better text, syllabus units,
+  withdrawn answers), sessions from elsewhere untouched, never deleted/duplicated. Mapping needs each subject's
+  official syllabus PDF in the PDF folder (Life Sciences app records are all 'unmapped' so far). Open: OCR text
+  quality of scanned papers (e.g. NOV2022 Q44 cut, NOV2025 Q50 options garbled) - improve gates/reading next.
 
 ## 5. Pending (in order)
 1. Done: oct1004, sept1804, sept16p304 (P3 69 exported, 0 wrong), aug17p304 (P3 53 exported, 0 wrong; Q21 'Z'

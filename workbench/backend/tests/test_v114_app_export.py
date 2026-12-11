@@ -96,3 +96,33 @@ def test_text_only_by_default_images_on_request(processed, tmp_path):
     for x in q2:
         if x["image_asset"]:
             assert (out2 / x["image_asset"]).exists()
+
+
+def test_refresh_rewrites_only_workbench_sessions(processed, tmp_path):
+    """V1.14.8: --refresh writes again what this workbench exported earlier (so better text and syllabus units
+    reach the app); sessions from elsewhere stay as they are; nothing is duplicated or deleted."""
+    foreign = {"paper_id": "life_sciences_dec99", "exam": "December 1999", "source": "manual"}
+    repo = _fake_repo(tmp_path / "repo", [foreign])
+    out = tmp_path / "o1"
+    assert ex.main(["--data", str(processed / "data"), "--out", str(out), "--repo", str(repo), "--apply"]) == 0
+    sub = repo / "assets/subjects/life_sciences"
+    q1 = json.loads((sub / "questions.json").read_text(encoding="utf-8"))
+    p1 = json.loads((sub / "papers.json").read_text(encoding="utf-8"))["papers"]
+    mine = [x for x in q1 if x["id"] != "KEEP-ME"]
+    assert mine
+    # simulate an old text in the app, then refresh
+    for x in q1:
+        if x["id"] == mine[0]["id"]:
+            x["question_en"] = "OLD OCR TEXT"
+    (sub / "questions.json").write_text(json.dumps(q1), encoding="utf-8")
+    ex.main(["--data", str(processed / "data"), "--out", str(tmp_path / "o2"), "--repo", str(repo), "--apply"])
+    q2 = json.loads((sub / "questions.json").read_text(encoding="utf-8"))
+    assert any(x.get("question_en") == "OLD OCR TEXT" for x in q2)            # without --refresh: kept
+    ex.main(["--data", str(processed / "data"), "--out", str(tmp_path / "o3"), "--repo", str(repo), "--apply",
+             "--refresh"])
+    q3 = json.loads((sub / "questions.json").read_text(encoding="utf-8"))
+    p3 = json.loads((sub / "papers.json").read_text(encoding="utf-8"))["papers"]
+    assert not any(x.get("question_en") == "OLD OCR TEXT" for x in q3)        # with --refresh: written again
+    assert sorted(x["id"] for x in q3) == sorted(x["id"] for x in q1)     # nothing duplicated or lost
+    assert sorted(p["paper_id"] for p in p3) == sorted(p["paper_id"] for p in p1)
+    assert [x for x in q3 if x["id"] == "KEEP-ME"] and foreign in p3       # foreign session untouched

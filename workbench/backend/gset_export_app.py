@@ -106,8 +106,11 @@ def _already(repo_sessions: set, key, paper: str) -> bool:
     return (y, m, paper) in repo_sessions or (y, None, paper) in repo_sessions
 
 
+WORKBENCH_SOURCE = "GSET Workbench automatic processing"
+
+
 def build(data: Path, include_review: bool, ocr_as_verified: bool, repo: Path = None,
-          with_images: bool = False) -> dict:
+          with_images: bool = False, refresh: bool = False) -> dict:
     import workbench_core as core
     from subject_catalog import BY_CODE
     wb = core.Workbench(data)
@@ -133,8 +136,12 @@ def build(data: Path, include_review: bool, ocr_as_verified: bool, repo: Path = 
         if repo_dir and (repo_dir / "questions_paper_iii_archive.json").exists():
             repo_p3 = json.loads((repo_dir / "questions_paper_iii_archive.json").read_text(encoding="utf-8"))
         have = _repo_sessions(repo_papers)
+        # V1.14.8 --refresh: sessions this workbench wrote earlier are written again (better text, syllabus units,
+        # withdrawn answers reach the app). Sessions from anywhere else are never touched, and a workbench session
+        # is replaced only when this export has it again - never deleted.
+        owned = {str(p.get("paper_id")) for p in repo_papers if str(p.get("source", "")).startswith(WORKBENCH_SOURCE)}
         new_q = {"Paper-II": [], "Paper-III": []}
-        new_papers, figures, skipped = [], [], []
+        new_papers, figures, skipped, refreshed = [], [], [], []
         for pt in ("Paper-II", "Paper-III"):
             doc = wb.export_paper(code, pt, include_review=True)
             by_session = defaultdict(list)
@@ -142,12 +149,13 @@ def build(data: Path, include_review: bool, ocr_as_verified: bool, repo: Path = 
                 by_session[q["exam_session"]].append(q)
             for session, items in sorted(by_session.items(), key=lambda kv: _session_key(kv[0]) or (0, 0)):
                 key = _session_key(session)
-                if _already(have, key, pt):
-                    skipped.append(f"{session} {pt}")
-                    continue
                 mon = (session.split()[0][:3]).lower()
                 yy = session.split()[-1][-2:]
                 paper_id = f"{sid}_{mon}{yy}" + ("_p3" if pt == "Paper-III" else "")
+                replace = refresh and paper_id in owned
+                if _already(have, key, pt) and not replace:
+                    skipped.append(f"{session} {pt}")
+                    continue
                 exported = []
                 for it in sorted(items, key=lambda x: int(x["question_no"])):
                     verified = it["verification_status"] == "VERIFIED"
@@ -213,6 +221,12 @@ def build(data: Path, include_review: bool, ocr_as_verified: bool, repo: Path = 
                     exported.append(rec)
                 if not exported:
                     continue
+                if replace:
+                    refreshed.append(f"{session} {pt}")
+                    repo_papers = [x for x in repo_papers if str(x.get("paper_id")) != paper_id]
+                    repo_q = [x for x in repo_q if str(x.get("paper_id")) != paper_id]
+                    if isinstance(repo_p3, list):
+                        repo_p3 = [x for x in repo_p3 if str(x.get("paper_id")) != paper_id]
                 new_q[pt].extend(exported)
                 nmax = max(int(x["question_no"]) for x in exported)   # V1.14.6: not review records (bad OCR numbers)
                 new_papers.append({
@@ -246,6 +260,7 @@ def build(data: Path, include_review: bool, ocr_as_verified: bool, repo: Path = 
                 "kept_from_repository": {"questions": len(repo_q), "paper_iii": len(repo_p3) if isinstance(repo_p3, list) else 0},
                 "added_by_workbench": {"Paper-II": len(new_q["Paper-II"]), "Paper-III": len(new_q["Paper-III"])},
                 "sessions_already_in_repository_not_exported": skipped,
+                "workbench_sessions_refreshed": refreshed,
                 "generated_by": f"GSET Workbench {core.APP_VERSION}",
                 "generated_at": _dt.datetime.now().isoformat(timespec="seconds")}
         result[code] = {"sid": sid, "questions": questions, "p3": p3, "papers": papers_doc, "meta": meta,
@@ -333,6 +348,8 @@ def main(argv=None) -> int:
     ap.add_argument("--apply", action="store_true", help="write the result into --repo (backup first)")
     ap.add_argument("--include-review", action="store_true")
     ap.add_argument("--ocr-as-verified", action="store_true")
+    ap.add_argument("--refresh", action="store_true",
+                    help="write again the sessions this workbench exported earlier (other sessions are kept)")
     ap.add_argument("--with-images", action="store_true",
                     help="also export the picture of the whole printed question (off by default: it repeats the text; "
                          "real figures are always exported)")
@@ -345,13 +362,15 @@ def main(argv=None) -> int:
     if out.exists():
         shutil.rmtree(out)
     out.mkdir(parents=True)
-    result = build(data, a.include_review, a.ocr_as_verified, repo, a.with_images)
+    result = build(data, a.include_review, a.ocr_as_verified, repo, a.with_images, a.refresh)
     pub = write(result, data, out)
     rep = ["# Workbench -> app export", ""]
     for code, r in sorted(result.items()):
         m = r.get("meta") or {}
         rep.append(f"* {code} {r['sid']}: added {r.get('new', 0)} question(s)"
                    + (f"; kept from repository {m.get('kept_from_repository')}" if m else "")
+                   + (f"; written again (workbench sessions): {', '.join(m['workbench_sessions_refreshed'])}"
+                      if m.get("workbench_sessions_refreshed") else "")
                    + (f"; sessions already in the repository (not exported again): {', '.join(r['skipped_sessions'])}"
                       if r["skipped_sessions"] else ""))
     (out / "EXPORT_REPORT.md").write_text("\n".join(rep) + "\n", encoding="utf-8")
