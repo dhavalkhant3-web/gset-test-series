@@ -144,6 +144,13 @@ Branch `workbench-automation` = `main` + `workbench/` + `CLAUDE.md`. It is NOT m
   '(1)' key + same filename session/subject; sept1604 + key (cover says Paper-I, open question); 3 descriptive.
   Asked user for app_export questions.json to check mapping quality.
 
+### V1.14.16 (reviewed units, tips)
+* reviewed_mappings/04.json: 1027 of 1103 Life Sciences questions placed by reading each question into the
+  13 official units. App data now: Paper-II 816 reviewed + 11 auto + 41 unmapped (868); Paper-III 211 + 4 + 20 (235).
+* Tips: PRELIMINARY mark and wrong provisional "Syllabus area" removed; final unit named; tip_gu never empty.
+  Written tips can go in reviewed_tips/<code>.json.
+* App data exported on branch claude/life-sciences-app-fix; main only after the user's OK.
+
 ## 5. Pending (in order)
 1. Done: oct1004, sept1804, sept16p304 (P3 69 exported, 0 wrong), aug17p304 (P3 53 exported, 0 wrong; Q21 'Z'
    not exported), oct1104 key (P-II 36 exported, 0 wrong: BACBBABDBBCBBBDBBACACCDDDDDADDADDCBDAABDCDBCACDDCC),

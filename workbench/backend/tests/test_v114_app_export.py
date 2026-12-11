@@ -172,3 +172,47 @@ def test_app_data_check_blocks_bad_records(processed, tmp_path):
     probs = ex.check_app_data(result, out)
     assert any("not A-D" in p for p in probs) and any("printed question" in p for p in probs)
     assert any("unit_99" in p for p in probs)
+
+
+def test_reviewed_mapping_overrides_auto(processed, tmp_path, monkeypatch):
+    """V1.14.16: reviewed_mappings/<code>.json gives the unit for listed questions (any subject); a unit number
+    the official syllabus does not have is ignored."""
+    import shutil
+    import workbench_core as core
+    data = tmp_path / "data"
+    shutil.copytree(processed / "data", data)
+    wb = core.Workbench(data)
+    names = ["Molecules", "Cells", "Processes", "Signaling", "Development"]
+    with wb.connect() as c:
+        c.execute("DELETE FROM syllabus_units WHERE subject_code='04'")
+        for i, n in enumerate(names, 1):
+            c.execute("INSERT INTO syllabus_units(id,unit_name,description,subject_code,unit_no,status,created_at) "
+                      "VALUES(?,?,?,?,?,?,?)", (f"t-u{i}", n, "words " * 30, "04", str(i), "AUTO_EXTRACTED", ""))
+    first = ex.build(data, False, False)
+    ids = [x["id"] for r in first.values() for x in r["questions"]]
+    assert len(ids) >= 2
+    rd = tmp_path / "rm"
+    rd.mkdir()
+    (rd / "04.json").write_text(json.dumps({"mappings": {ids[0]: 2, ids[1]: 99}}), encoding="utf-8")
+    monkeypatch.setattr(ex, "REVIEWED_DIR", rd)
+    result = ex.build(data, False, False)
+    recs = {x["id"]: x for r in result.values() for x in r["questions"]}
+    a, b = recs[ids[0]], recs[ids[1]]
+    assert (a["unit_id"], a["unit"], a["unit_mapping_status"]) == ("unit_2", "Cells", "reviewed")
+    assert b["unit_mapping_status"] != "reviewed"
+    out = tmp_path / "o"
+    out.mkdir()
+    assert ex.check_app_data(result, out) == []
+
+
+def test_tip_cleaning():
+    """V1.14.16: no PRELIMINARY mark on a verified question, no provisional syllabus guess, no empty Gujarati tip."""
+    t = "PRELIMINARY (verify against the source page): Key clue: 'x'. Syllabus area: Ecology."
+    assert ex.clean_tip(t, True) == "Key clue: 'x'."
+    assert ex.clean_tip(t, False).startswith("PRELIMINARY")
+    rec = {"tip_en": "Key clue: 'x'.", "tip_gu": "", "unit": "Cells"}
+    ex._finish_tip(rec, None)
+    assert rec["tip_en"].endswith("Syllabus unit: Cells.") and rec["tip_gu"] == rec["tip_en"]
+    rec = {"tip_en": "a", "tip_gu": "", "unit": ""}
+    ex._finish_tip(rec, {"en": "Written tip", "gu": "લખેલી ટીપ"})
+    assert (rec["tip_en"], rec["tip_gu"]) == ("Written tip", "લખેલી ટીપ")

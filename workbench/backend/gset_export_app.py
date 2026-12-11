@@ -138,10 +138,23 @@ def build(data: Path, include_review: bool, ocr_as_verified: bool, repo: Path = 
         have = _repo_sessions(repo_papers)
         units = _trusted_units(c_units(wb, code))
         unit_no = {u["name"]: u["number"] for u in units}
+        reviewed = reviewed_mappings(code, units)
+        reviewed_tip = reviewed_tips(code)
         # V1.14.8 --refresh: sessions this workbench wrote earlier are written again (better text, syllabus units,
         # withdrawn answers reach the app). Sessions from anywhere else are never touched, and a workbench session
         # is replaced only when this export has it again - never deleted.
         owned = {str(p.get("paper_id")) for p in repo_papers if str(p.get("source", "")).startswith(WORKBENCH_SOURCE)}
+        # V1.14.16: workbench sessions that this run does not export again still get the reviewed units and tips
+        if refresh:
+            for x in list(repo_q) + (repo_p3 if isinstance(repo_p3, list) else []):
+                if str(x.get("paper_id")) in owned and isinstance(x.get("id"), str):
+                    x["tip_en"] = clean_tip(x.get("tip_en") or "", not x.get("review_flag"))
+                    x["tip_gu"] = clean_tip(x.get("tip_gu") or "", not x.get("review_flag"))
+                    _apply_reviewed(x, reviewed, units)
+                    if x.get("unit_mapping_status") != "reviewed" and x.get("unit_id") and \
+                            x.get("unit") not in unit_no:
+                        x.update({"unit_id": "", "unit": ""})
+                    _finish_tip(x, reviewed_tip.get(x["id"]))
         new_q = {"Paper-II": [], "Paper-III": []}
         new_papers, figures, skipped, refreshed = [], [], [], []
         for pt in ("Paper-II", "Paper-III"):
@@ -189,7 +202,7 @@ def build(data: Path, include_review: bool, ocr_as_verified: bool, repo: Path = 
                         figures.append(fname)
                         image_asset = f"assets/subjects/{sid}/figures/{fname}"
                     sv = verified and (not ocr or ocr_as_verified)
-                    tip = it.get("tip") or ""
+                    tip = clean_tip(it.get("tip") or "", verified)
                     tip_lang = _script(tip)
                     rec = {
                         "id": f"GSET-{tag}-{session.split()[0][:3].upper()}{session.split()[-1]}"
@@ -223,6 +236,8 @@ def build(data: Path, include_review: bool, ocr_as_verified: bool, repo: Path = 
                         "unit": it.get("syllabus_unit") if it.get("syllabus_unit") in unit_no else "",
                         "language": _lang(medium),
                     }
+                    _apply_reviewed(rec, reviewed, units)
+                    _finish_tip(rec, reviewed_tip.get(rec["id"]))
                     exported.append(rec)
                 if not exported:
                     continue
@@ -275,6 +290,66 @@ def build(data: Path, include_review: bool, ocr_as_verified: bool, repo: Path = 
                         "figures": sorted(set(figures)), "skipped_sessions": skipped,
                         "new": len(new_q["Paper-II"]) + len(new_q["Paper-III"])}
     return result
+
+
+REVIEWED_DIR = Path(__file__).resolve().parent / "reviewed_mappings"
+
+
+def reviewed_mappings(code: str, units: list) -> dict:
+    """V1.14.16: question -> syllabus unit decided by a person (or a reviewed reading of every question),
+    kept in reviewed_mappings/<subject code>.json as {"mappings": {"<app question id>": <unit number>}}.
+    Works for every subject. It is used only when the subject's official units were read completely, and an
+    entry naming a unit number that the official syllabus does not have is ignored."""
+    f = REVIEWED_DIR / f"{code}.json"
+    if not units or not f.exists():
+        return {}
+    numbers = {u["number"] for u in units}
+    raw = json.loads(f.read_text(encoding="utf-8")).get("mappings") or {}
+    return {k: int(v) for k, v in raw.items() if str(v).isdigit() and int(v) in numbers}
+
+
+def _apply_reviewed(rec: dict, reviewed: dict, units: list) -> None:
+    n = reviewed.get(rec["id"])
+    if not n:
+        return
+    name = next(u["name"] for u in units if u["number"] == n)
+    rec.update({"unit_id": f"unit_{n}", "unit": name, "syllabus_unit": name, "topic": name,
+                "unit_mapping_status": "reviewed"})
+
+
+_PRELIM = "PRELIMINARY (verify against the source page): "
+_AREA = re.compile(r"\s*Syllabus (?:area|unit)(?: \(provisional\))?:[^.]*\.?")
+
+
+def clean_tip(tip: str, verified: bool) -> str:
+    """V1.14.16: the generated hint without its syllabus-area sentence (the unit is added later from the final
+    mapping, so a provisional guess never reaches the app) and without the PRELIMINARY mark once the question
+    itself is verified."""
+    if verified and tip.startswith(_PRELIM):
+        tip = tip[len(_PRELIM):]
+    return _AREA.sub("", tip).strip()
+
+
+def reviewed_tips(code: str) -> dict:
+    """V1.14.16: tips written for a subject's questions, reviewed_tips/<code>.json {"tips": {id: {"en":..,"gu":..}}}."""
+    f = REVIEWED_DIR.parent / "reviewed_tips" / f"{code}.json"
+    if not f.exists():
+        return {}
+    return json.loads(f.read_text(encoding="utf-8")).get("tips") or {}
+
+
+def _finish_tip(rec: dict, written) -> None:
+    """V1.14.16: a written tip replaces the generated one; the final unit is named when it is reviewed or
+    trusted; a Gujarati-mode reader sees the English tip rather than an empty line."""
+    if isinstance(written, dict) and (written.get("en") or written.get("gu")):
+        rec["tip_en"], rec["tip_gu"] = written.get("en") or "", written.get("gu") or ""
+    elif rec.get("unit") and rec["tip_en"]:
+        rec["tip_en"] = _AREA.sub("", rec["tip_en"]).strip()
+        rec["tip_en"] = f"{rec['tip_en']} Syllabus unit: {rec['unit']}."
+    if not rec["tip_gu"] or rec["tip_gu"] == _AREA.sub("", rec["tip_en"]).strip():
+        rec["tip_gu"] = rec["tip_en"]
+    if not rec["tip_en"]:
+        rec["tip_en"] = rec["tip_gu"]
 
 
 def c_units(wb, code) -> list:
