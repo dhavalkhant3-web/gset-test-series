@@ -115,6 +115,14 @@ Branch `workbench-automation` = `main` + `workbench/` + `CLAUDE.md`. It is NOT m
   claude/life-sciences-app-fix (192df74): Life Sciences data without images, Paper-II/Paper-III sections like
   History, no duplicate image. NOT merged into main - needs the user's OK after testing the APK.
 
+* 2026-12-11 user sent files_18..23.zip (an outside Life Sciences P-II transcription; 18=19, 20=21, 23 newest):
+  700/950 transcribed (DEC2008, AUG2017, DEC2019, DEC2021, NOV2022, NOV2023, DEC2024, NOV2025), all
+  'single pass pending review', questions.json empty, syllabus mapping 0/700, 33 review flags. Against the app's
+  488 shared questions: 0 answer differences; text 423 same, 49 small, 16 big differences (mostly OCR errors on
+  OUR side, e.g. NOV2022 Q44 sentence cut, NOV2025 Q50 options garbled). 212 questions not in the app (DEC2024
+  all 100). Proposed: take the zip text where answers agree and text is close; check the 16 big ones by eye;
+  add the 212 only after key check; mapping provisional only. Waiting for the user's choice.
+
 ## 5. Pending (in order)
 1. Done: oct1004, sept1804, sept16p304 (P3 69 exported, 0 wrong), aug17p304 (P3 53 exported, 0 wrong; Q21 'Z'
    not exported), oct1104 key (P-II 36 exported, 0 wrong: BACBBABDBBCBBBDBBACACCDDDDDADDADDCBDAABDCDBCACDDCC),
