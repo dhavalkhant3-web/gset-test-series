@@ -1735,3 +1735,17 @@ Expected question records across these seven subjects: 3,200. Canonical JSON now
 - Evidence IDs: GSET-ENV26-NOV2025-Q051, GSET-ENV26-NOV2025-Q052, GSET-ENV26-NOV2025-Q053, GSET-ENV26-NOV2025-Q054, GSET-ENV26-NOV2025-Q055. No question text, options, answers, mappings or review flags changed. No other subject or protected subject changed.
 - PR #22 remains open/unmerged. No CI or Combined Debug APK PASS claimed.
 - Next batch: Environmental Sciences Code 26 November 2025 Q56–Q60, after checking the live second-pass ID ledger first.
+
+
+## 2026-12-11 — Environmental Sciences Code 26 November 2025 Q56–Q60 independent second-pass
+
+- Pre-batch PR #22 head: ee9131678dbd5e42fed9b38a51e9f14bc653ea8f; PR #22 remains open, base `integration/combined-subject-banks`, unmerged.
+- Before: canonical 300; active 295; review-only 5; source/key verified 300/300; syllabus mappings 297/300 (3 pending); independent second-pass ledger 256/300 (44 pending).
+- Official question paper: https://gujaratset.ac.in/assets/papers/paperII/nov25/nov2526.pdf; official FINAL answer key: https://gujaratset.ac.in/assets/anskey/paperII/nov25/nov2526.pdf; official Code 26 syllabus: https://gujaratset.ac.in/assets/syllabus/26.pdf.
+- Visually inspected printed page 13 (PDF index 12) for Q56–Q59 and printed page 14 (PDF index 13) for Q60. All five stems and all four options match canonical records. Q59 matching columns and four code rows were checked; no other figures/tables occur.
+- Official final-key letters B, A, C, A, C match stored answers 5/5. Existing mappings retained: Q56 Unit VI, Q57 Unit I, Q58 Unit VI, Q59 Unit VI, Q60 Unit II.
+- After: canonical 300; active 295; review-only 5; source/key verified 300/300; syllabus mappings 297/300 (3 pending); independent second-pass ledger 261/300 (39 pending).
+- Evidence IDs: GSET-ENV26-NOV2025-Q056, GSET-ENV26-NOV2025-Q057, GSET-ENV26-NOV2025-Q058, GSET-ENV26-NOV2025-Q059, GSET-ENV26-NOV2025-Q060. No question text, options, answers, mappings or review flags changed. No other subject or protected subject changed.
+- Existing aggregate-ledger versus embedded per-question marker discrepancy remains 85; no historical bulk backfill performed.
+- PR #22 remains open/unmerged; no CI or Combined Debug APK PASS claimed.
+- Next batch: Environmental Sciences Code 26 November 2025 Q61–Q65 after checking the live second-pass ID ledger first.
