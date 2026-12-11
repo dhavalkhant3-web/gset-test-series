@@ -1012,6 +1012,34 @@ def _withdraw_auto_mappings(wb, c, sc, why) -> int:
     return n
 
 
+def _withdraw_stale_auto_mappings(wb, c, code) -> int:
+    import syllabus_mapper
+    n = 0
+    codes = [code] if code else [r[0] for r in c.execute(
+        "SELECT DISTINCT subject_code FROM papers WHERE subject_code IS NOT NULL")]
+    for sc in codes:
+        rows = c.execute("""SELECT q.* FROM questions q JOIN papers p ON p.id=q.paper_id
+                            WHERE p.subject_code=? AND q.syllabus_unit_source='AUTO_MAPPED'""", (sc,)).fetchall()
+        if not rows:
+            continue
+        units = [dict(r) for r in c.execute(
+            """SELECT u.id, u.unit_name, u.description, u.unit_no FROM syllabus_units u LEFT JOIN papers p
+               ON p.id=u.paper_id WHERE COALESCE(u.subject_code, p.subject_code)=?""", (sc,))]
+        idx = syllabus_mapper.SyllabusIndex(units)
+        for q in rows:
+            text = " ".join(q[k] or "" for k in ("question", "option_a", "option_b", "option_c", "option_d"))
+            sg = idx.suggest(text)
+            if sg["status"] == "PROVISIONAL" and (sg.get("best") or {}).get("unit_name") == q["syllabus_unit"]:
+                continue
+            c.execute("UPDATE questions SET syllabus_unit=NULL, syllabus_unit_source=NULL, "
+                      "syllabus_status='PROVISIONAL' WHERE id=?", (q["id"],))
+            wb.audit(c, "AUTO", "syllabus_mapping_withdrawn", "question", q["id"],
+                     {"unit": q["syllabus_unit"], "reason": "current mapping rules no longer give this unit",
+                      "now": sg["status"]})
+            n += 1
+    return n
+
+
 def step_auto_map_syllabus(wb, code):
     if not wb.autonomous:
         return _off("auto_map_syllabus")
@@ -1021,7 +1049,12 @@ def step_auto_map_syllabus(wb, code):
         # mappings made from the replaced units are taken back and made again from the new units
         for sc in replaced:
             withdrawn += _withdraw_auto_mappings(wb, c, sc, "syllabus units read again")
-    if units_added:
+    with wb.connect() as c:
+        # V1.14.12: earlier automatic mappings that the current rules would not make again (stricter margin,
+        # other units) are taken back; map_syllabus then gives those questions fresh suggestions
+        stale = _withdraw_stale_auto_mappings(wb, c, code)
+        withdrawn += stale
+    if units_added or stale:
         wb.map_syllabus(code)
     mapped, untrusted = 0, {}
     with wb.connect() as c:

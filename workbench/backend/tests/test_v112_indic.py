@@ -215,3 +215,23 @@ def test_export_marks_ocr_text(indic_run):
 def test_unicode_indic_fonts_are_not_treated_as_legacy(font, legacy):
     """Shruti / Mangal / Nirmala UI are Unicode fonts: their pages must keep the exact text layer."""
     assert bool(core.Workbench.LEGACY_FONTS.search(font)) is legacy
+
+
+def test_stale_auto_mapping_is_withdrawn_and_redone(indic_run):
+    """V1.14.12: an automatic mapping the current rules would not make (here: a wrong unit) is withdrawn."""
+    import autonomous as auto
+    w, _res, rows = indic_run
+    mapped = [r for r in rows if r["sc"] == "05" and r["syllabus_unit_source"] == "AUTO_MAPPED"]
+    if not mapped:
+        pytest.skip("nothing mapped here")
+    qid = mapped[0]["id"]
+    with w.connect() as c:
+        right = c.execute("SELECT syllabus_unit FROM questions WHERE id=?", (qid,)).fetchone()[0]
+        c.execute("UPDATE questions SET syllabus_unit='No such unit' WHERE id=?", (qid,))
+    res = auto.step_auto_map_syllabus(w, "05")
+    with w.connect() as c:
+        now = c.execute("SELECT syllabus_unit, syllabus_unit_source FROM questions WHERE id=?", (qid,)).fetchone()
+        aud = c.execute("SELECT COUNT(*) FROM audit_log WHERE action='syllabus_mapping_withdrawn' AND entity_id=?",
+                        (qid,)).fetchone()[0]
+    assert res["auto_mapping_withdrawn"] >= 1 and aud >= 1
+    assert now[0] == right and now[1] == "AUTO_MAPPED"

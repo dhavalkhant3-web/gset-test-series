@@ -209,3 +209,8 @@ Branch `workbench-automation` = `main` + `workbench/` + `CLAUDE.md`. It is NOT m
   * Export `unit_id`/`unit` and a `syllabus_units.json` entry, so the app's unit-wise test shows the
     Life Sciences units (generic, in gset_export_app).
   * The user's OK on APK run 48723898154, then the merge of the app branch and export_to_app.bat.
+
+### v1.14.13 (2026-12-11): stale automatic mappings are rechecked
+* Run 4b622933 still had 632 mapped questions: old AUTO_MAPPED mappings were never rechecked.
+* Now every AUTO_MAPPED question is checked against the current rules on each run. A stale mapping is
+  withdrawn and the question is mapped again only if the result is clear.
