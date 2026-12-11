@@ -425,6 +425,78 @@
           "name_gu": "Emerging Areas"
         }
       ]
+    },
+    "life_sciences": {
+      "code": "04",
+      "name_en": "Life Sciences",
+      "units": [
+        {
+          "id": "unit_1",
+          "number": 1,
+          "name": "Molecules And Their Interaction Relavent To Biology"
+        },
+        {
+          "id": "unit_2",
+          "number": 2,
+          "name": "Cellular Organization"
+        },
+        {
+          "id": "unit_3",
+          "number": 3,
+          "name": "Fundamental Processes"
+        },
+        {
+          "id": "unit_4",
+          "number": 4,
+          "name": "Cell communication and cell signaling"
+        },
+        {
+          "id": "unit_5",
+          "number": 5,
+          "name": "Developmental Biology"
+        },
+        {
+          "id": "unit_6",
+          "number": 6,
+          "name": "System Physiology - Plant"
+        },
+        {
+          "id": "unit_7",
+          "number": 7,
+          "name": "System Physiology - Animal"
+        },
+        {
+          "id": "unit_8",
+          "number": 8,
+          "name": "Inheritance Biology"
+        },
+        {
+          "id": "unit_9",
+          "number": 9,
+          "name": "Diversity Of Life Forms"
+        },
+        {
+          "id": "unit_10",
+          "number": 10,
+          "name": "Ecological Principles"
+        },
+        {
+          "id": "unit_11",
+          "number": 11,
+          "name": "Evolution And Behaviour"
+        },
+        {
+          "id": "unit_12",
+          "number": 12,
+          "name": "Applied Biology"
+        },
+        {
+          "id": "unit_13",
+          "number": 13,
+          "name": "Methods In Biology"
+        }
+      ],
+      "source": "official syllabus PDF, read by the GSET Workbench"
     }
   }
 }
