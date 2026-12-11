@@ -179,6 +179,7 @@ Branch `workbench-automation` = `main` + `workbench/` + `CLAUDE.md`. It is NOT m
 * New gate for every subject (`syllabus_units_trustworthy`): the syllabus needs >=5 units, numbered 1..n,
   and no unit text larger than 4x the median.
 * Otherwise there is no automatic mapping, and earlier AUTO_MAPPED mappings are withdrawn.
+* Keys checked by eye (2026-12-11): Jul 2006 (30), Nov 2022 (85, Q69 "Z" not exported), Nov 2023 (88): 0 wrong.
 * PENDING:
   * Get the official Life Sciences syllabus PDF from the user and fix the unit-heading parser generically.
   * The user must test APK run 48723898154 (branch claude/life-sciences-app-fix) and give an OK before
