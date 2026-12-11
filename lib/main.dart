@@ -437,10 +437,8 @@ class PaperIIDataService {
         if (subjectId == 'physical_sciences') {
           papers.removeWhere((paper) => paper['paper_id'] == 'physical_sep16_p3');
         }
-        // Life Sciences Paper-III papers have their own section (see loadPaperIIIPapers).
-        if (subjectId == 'life_sciences') {
-          papers.removeWhere((paper) => paper['paper_type'] == 'Paper-III');
-        }
+        // Workbench-exported Paper-III papers have their own section (see loadPaperIIIPapers).
+        papers.removeWhere((paper) => paper['paper_type'] == 'Paper-III');
         return papers;
       }
     } catch (_) {}
@@ -448,10 +446,13 @@ class PaperIIDataService {
   }
 
   static Future<List<Map<String, dynamic>>> loadPaperIIIQuestions(String subjectId) async {
-    if (subjectId == 'life_sciences') {
+    // Any subject: the GSET Workbench writes Paper-III to questions_paper_iii_archive.json and lists its
+    // papers with paper_type 'Paper-III' in papers.json. The section is shown only when both exist, so an
+    // archive kept out of the app on purpose (e.g. Hindi, no Paper-III papers listed) stays hidden.
+    if (subjectId != 'history') {
       try {
         final decoded = jsonDecode(await rootBundle.loadString(
-          'assets/subjects/life_sciences/questions_paper_iii_archive.json',
+          'assets/subjects/' + subjectId + '/questions_paper_iii_archive.json',
         ));
         if (decoded is List) {
           return decoded.map((e) => Map<String, dynamic>.from(e as Map)).toList();
@@ -459,7 +460,6 @@ class PaperIIDataService {
       } catch (_) {}
       return [];
     }
-    if (subjectId != 'history') return [];
     try {
       final raw = await rootBundle.loadString(
         'assets/subjects/history/paper_iii_archive_questions.json',
@@ -473,9 +473,9 @@ class PaperIIDataService {
   }
 
   static Future<List<Map<String, dynamic>>> loadPaperIIIPapers(String subjectId) async {
-    if (subjectId == 'life_sciences') {
+    if (subjectId != 'history') {
       try {
-        final decoded = jsonDecode(await rootBundle.loadString('assets/subjects/life_sciences/papers.json')) as Map;
+        final decoded = jsonDecode(await rootBundle.loadString('assets/subjects/' + subjectId + '/papers.json')) as Map;
         final list = decoded['papers'];
         if (list is List) {
           return list.map((e) => Map<String, dynamic>.from(e as Map))
@@ -484,7 +484,6 @@ class PaperIIDataService {
       } catch (_) {}
       return [];
     }
-    if (subjectId != 'history') return [];
     try {
       final raw = await rootBundle.loadString(
         'assets/subjects/history/paper_iii_archive_papers.json',
@@ -633,7 +632,7 @@ class _SubjectDetailPageState extends State<SubjectDetailPage> {
           const SizedBox(height: 16),
           const Text('Preparation Hub', style: TextStyle(fontSize: 18, fontWeight: FontWeight.w900)),
           const SizedBox(height: 9),
-          if (widget.subject['id'] == 'history' || widget.subject['id'] == 'life_sciences') ...[
+          if (widget.subject['id'] == 'history' || (paperIIIPapers.isNotEmpty && paperIIIQuestions.isNotEmpty)) ...[
             _action(
               Icons.description_rounded,
               widget.gu ? 'પેપર-II' : 'Paper-II',
@@ -663,7 +662,7 @@ class _SubjectDetailPageState extends State<SubjectDetailPage> {
               ); },
             ),
           ],
-          if (widget.subject['id'] != 'history' && widget.subject['id'] != 'life_sciences') ...[
+          if (widget.subject['id'] != 'history' && !(paperIIIPapers.isNotEmpty && paperIIIQuestions.isNotEmpty)) ...[
           _action(Icons.description_rounded, 'Previous Year Papers', papers.isEmpty ? 'Archive pending' : papers.length.toString() + ' official papers mapped', () {
             if (papers.isEmpty) {
               ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(widget.gu ? 'Official paper archive હજુ load થયો નથી.' : 'Official paper archive is not loaded yet.')));
