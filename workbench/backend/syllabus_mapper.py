@@ -24,7 +24,7 @@ from collections import Counter
 
 MIN_SCORE = 0.30
 MIN_TERMS = 2
-MIN_MARGIN = 0.10
+MIN_MARGIN = 0.20  # V1.14.12: 0.10 let ~10% wrong units through (Life Sciences, 80 checked by eye)
 METHOD = "idf_keyword"
 
 _STOP = set("""a about above after again all also an and any are as at be because been before being below between both

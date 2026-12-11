@@ -1,3 +1,8 @@
+# V1.14.11 → V1.14.12 (stricter mapping)
+Copy as before, run_tests.bat, process_and_export.bat. See MAPPING_MARGIN_V1_14_12.md.
+
+---
+
 # V1.14.10 → V1.14.11 (all syllabus units read)
 Copy as before, run_tests.bat, process_and_export.bat on the same folder. The Life Sciences syllabus is read
 again (13 units) and the questions are mapped again. See SYLLABUS_UNITS_V1_14_11.md.

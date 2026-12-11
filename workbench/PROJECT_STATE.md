@@ -200,3 +200,12 @@ Branch `workbench-automation` = `main` + `workbench/` + `CLAUDE.md`. It is NOT m
 * PENDING: the user runs v1.14.11 on the PC and sends the reports and questions.json; then check the
   mapping and give the OK for export.
 
+
+### v1.14.12 (2026-12-11): mapping margin 0.20
+* Run 05ab87c2 (v1.14.11) used all 13 units: 1020 verified, answers unchanged.
+* By eye, 80 mapped questions had about 10% wrong units, mostly with a margin below 0.20.
+* `MIN_MARGIN` is now 0.20, so 286 of 1020 questions are mapped, and a new sample of 50 had no clear error.
+* PENDING:
+  * Export `unit_id`/`unit` and a `syllabus_units.json` entry, so the app's unit-wise test shows the
+    Life Sciences units (generic, in gset_export_app).
+  * The user's OK on APK run 48723898154, then the merge of the app branch and export_to_app.bat.
