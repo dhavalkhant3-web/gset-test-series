@@ -13,7 +13,7 @@ Windows; code lives in `G:\GSET\v19_2_update\backend` (Workbench), real PDFs in
 
 Branch `workbench-automation` = `main` + `workbench/` + `CLAUDE.md`. It is NOT merged into main (needs user OK).
 
-## 2. Workbench — how it works (v1.14.6)
+## 2. Workbench — how it works (v1.14.7)
 * Entry points (Windows .bat in `workbench/backend/`): `process_and_export.bat` (PDF folder → `app_export\`),
   `export_to_app.bat` (merge into app repo with backup, `--apply`), `run_tests.bat`, `dry_run.bat`,
   `start_workbench.bat` (web UI http://127.0.0.1:8000/review, watches `data\inbox`).
@@ -122,6 +122,15 @@ Branch `workbench-automation` = `main` + `workbench/` + `CLAUDE.md`. It is NOT m
   OUR side, e.g. NOV2022 Q44 sentence cut, NOV2025 Q50 options garbled). 212 questions not in the app (DEC2024
   all 100). Proposed: take the zip text where answers agree and text is close; check the 16 big ones by eye;
   add the 212 only after key check; mapping provisional only. Waiting for the user's choice.
+
+* v1.14.7: check_transcription.bat / gset_check_transcription.py (ANY subject, Paper-II and III): an outside
+  transcription is accepted only where the workbench's own official-key reading (Workbench.official_key_answers,
+  read-only) gives the same single answer AND the workbench read the same question under that number (>=50 %
+  word overlap); else exception. User rule (2026-12-11): every change must work for all subjects, never only
+  Life Sciences. App branch claude/life-sciences-app-fix cdf6a24: Paper-III section for any subject with
+  Paper-III papers in papers.json + questions_paper_iii_archive.json (Hindi archive stays hidden). Next: user
+  runs check_transcription.bat with files_23.zip, sends transcription_check\*; then merge accepted records into
+  the app branch (better text + new questions), test APK, user OK -> main.
 
 ## 5. Pending (in order)
 1. Done: oct1004, sept1804, sept16p304 (P3 69 exported, 0 wrong), aug17p304 (P3 53 exported, 0 wrong; Q21 'Z'

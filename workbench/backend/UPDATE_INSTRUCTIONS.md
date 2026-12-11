@@ -1,3 +1,9 @@
+# V1.14.6 → V1.14.7 (check the outside transcription)
+Copy as before, run_tests.bat. Then check_transcription.bat: give the full path of files_23.zip.
+Send the 3 files from backend\transcription_check. Nothing in data is changed. See TRANSCRIPTION_CHECK_V1_14_7.md.
+
+---
+
 # V1.14.5 → V1.14.6 (app export: text only)
 Copy as before, run_tests.bat. Nothing to re-run: Life Sciences is already in the app (fixed on the app branch).
 Future export_to_app.bat runs write no question images. See APP_TEXT_ONLY_V1_14_6.md.

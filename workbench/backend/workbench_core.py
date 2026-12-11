@@ -48,7 +48,7 @@ _PIPELINE_LOCK = threading.Lock()
 _EXTRACT_LOCKS: dict = {}                 # workspace id -> lock; one extraction per workspace at a time
 _EXTRACT_LOCKS_GUARD = threading.Lock()
 CLASSIFIER_VERSION = ac.AUTO_CLASSIFIER_VERSION   # bump => every non-manual file is re-classified
-APP_VERSION = "1.14.6"
+APP_VERSION = "1.14.7"
 
 PAPER_TYPES = ("Paper-I", "Paper-II", "Paper-III")
 KIND_BY_TYPE = {gc.QUESTION_PAPER: "question", gc.ANSWER_KEY: "key",
@@ -2481,6 +2481,43 @@ class Workbench:
             report["status"] = "OK" if not (report["missing"] or report["ambiguous"] or report["conflicts"]
                                             or report["deleted_or_bonus"]) else gc.REVIEW
         return report
+
+    def official_key_answers(self, pid: str) -> dict:
+        """V1.14.7: read-only - what the workspace's single confirmed official key says for every question number:
+        {"status": ..., "file": ..., "answers": {qno: "A".."D" | None (no single answer / deleted)}}.
+        Nothing in the database is changed; the same key reading as reconcile_keys is used."""
+        out = {"status": None, "file": None, "answers": {}}
+        with self.connect() as c:
+            p = self._paper(c, pid)
+            keys = c.execute("""SELECT d.*, f.paper_type AS f_paper, f.exam_session AS f_session,
+                                f.subject_code AS f_code, f.status AS f_status, f.manual_override AS f_mo
+                                FROM documents d LEFT JOIN pdf_files f ON f.sha256=d.sha256
+                                WHERE d.paper_id=? AND d.kind='key' AND COALESCE(d.active,1)=1""", (pid,)).fetchall()
+            good = [k for k in keys if (k["f_paper"], k["f_session"], k["f_code"]) ==
+                    (p["paper_type"], p["exam_session"], p["subject_code"])
+                    and (k["f_status"] == gc.OK or k["f_mo"]) and (self.uploads / k["stored_name"]).exists()]
+            if len(good) != 1:
+                out["status"] = "NO_VERIFIED_KEY" if not good else "MULTIPLE_KEYS"
+                return out
+            k = good[0]
+            out["file"] = k["original_name"]
+            kpath = self.uploads / k["stored_name"]
+            pages, kocr, _kb = self._pages_with_ocr(kpath, k["sha256"] or gc.sha256_file(str(kpath)), p["subject_code"])
+            weak = {pn for pn, cf in kocr.items() if cf is None or cf < ac.OCR_MIN_CONFIDENCE}
+            pages = [(pno, "" if pno in weak else t, im) for pno, t, im in pages]
+            by_qno = defaultdict(list)
+            for q in c.execute("SELECT * FROM questions WHERE paper_id=?", (pid,)).fetchall():
+                by_qno[str(q["qno"]).lstrip("0") or "0"].append(q)
+            report = {}
+            parsed = self._parse_key_best(c, p, kpath, pages, by_qno, 300, report)
+            if parsed is None:
+                out["status"] = "KEY_SERIES_UNKNOWN"
+                return out
+            for qno, e in parsed.items():
+                ok = e and not e["special"] and len(e["answers"]) == 1
+                out["answers"][str(qno)] = next(iter(e["answers"])) if ok else None
+            out["status"] = "OK"
+        return out
 
     def _parse_key_best(self, c, p, kpath, pages, by_qno, maxq, report) -> Optional[dict]:
         """Plain text read first; if it misses questions, the row-by-row read of the same PDF (tables
