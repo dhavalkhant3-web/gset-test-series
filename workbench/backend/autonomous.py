@@ -884,6 +884,43 @@ def _retry_syllabus_units(wb, c, code) -> int:
     return added
 
 
+_ROMAN = {"I": 1, "V": 5, "X": 10, "L": 50}
+
+
+def _unit_number(v) -> Optional[int]:
+    t = str(v or "").strip().upper().rstrip(".")
+    if t.isdigit():
+        return int(t)
+    if t and all(ch in _ROMAN for ch in t):
+        n = 0
+        for i, ch in enumerate(t):
+            val = _ROMAN[ch]
+            n += -val if i + 1 < len(t) and _ROMAN[t[i + 1]] > val else val
+        return n
+    return None
+
+
+MIN_SYLLABUS_UNITS = 5
+MAX_UNIT_TEXT_RATIO = 4.0
+
+
+def syllabus_units_trustworthy(units: list) -> tuple:
+    """V1.14.10: (ok, reason). Questions are mapped automatically only to a syllabus whose units were read
+    completely: at least 5 units, numbered 1..n without gaps, and no unit holding far more text than the others
+    (a sign that the headings of the following units were missed and their text ran into it).
+    Life Sciences, run 560658a5: only 3 headings read, so CRISPR and AIDS drugs landed in 'Ecological Principles'."""
+    if len(units) < MIN_SYLLABUS_UNITS:
+        return False, f"only {len(units)} syllabus unit(s) read (< {MIN_SYLLABUS_UNITS})"
+    nums = sorted(n for n in (_unit_number(u.get("unit_no")) for u in units) if n is not None)
+    if len(nums) != len(units) or nums != list(range(1, len(units) + 1)):
+        return False, f"syllabus unit numbers are not 1..{len(units)} without gaps ({nums})"
+    sizes = sorted(len(u.get("description") or "") for u in units)
+    median = sizes[len(sizes) // 2]
+    if median and sizes[-1] > MAX_UNIT_TEXT_RATIO * median:
+        return False, "one syllabus unit holds far more text than the others (headings of other units missed)"
+    return True, ""
+
+
 def step_auto_map_syllabus(wb, code):
     if not wb.autonomous:
         return _off("auto_map_syllabus")
@@ -891,25 +928,44 @@ def step_auto_map_syllabus(wb, code):
         units_added = _retry_syllabus_units(wb, c, code)
     if units_added:
         wb.map_syllabus(code)
-    mapped = 0
+    mapped, withdrawn, untrusted = 0, 0, {}
     with wb.connect() as c:
-        rows = c.execute("""SELECT q.id, q.syllabus_suggestion, q.syllabus_suggestion_unit_id, q.syllabus_confidence
-                            FROM questions q JOIN papers p ON p.id=q.paper_id
-                            WHERE q.syllabus_status='PROVISIONAL' AND COALESCE(q.syllabus_unit,'')=''
-                            AND COALESCE(q.syllabus_suggestion,'')!=''""" + (" AND p.subject_code=?" if code else ""),
-                         (code,) if code else ()).fetchall()
-        for r in rows:
-            c.execute("UPDATE questions SET syllabus_unit=?, syllabus_unit_source='AUTO_MAPPED', "
-                      "syllabus_status='AUTO_MAPPED' WHERE id=?", (r["syllabus_suggestion"], r["id"]))
-            wb.audit(c, "AUTO", "map_syllabus_unit", "question", r["id"],
-                     {"unit": r["syllabus_suggestion"], "unit_id": r["syllabus_suggestion_unit_id"],
-                      "confidence": r["syllabus_confidence"]})
-            mapped += 1
+        codes = [code] if code else [r[0] for r in c.execute(
+            "SELECT DISTINCT subject_code FROM papers WHERE subject_code IS NOT NULL")]
+        for sc in codes:
+            units = [dict(r) for r in c.execute(
+                """SELECT u.unit_no, u.unit_name, u.description FROM syllabus_units u LEFT JOIN papers p
+                   ON p.id=u.paper_id WHERE COALESCE(u.subject_code, p.subject_code)=?""", (sc,))]
+            ok, why = syllabus_units_trustworthy(units)
+            if not ok:
+                untrusted[sc] = why
+                # earlier automatic mappings of this subject are withdrawn; human mappings are never touched
+                for r in c.execute("""SELECT q.id, q.syllabus_unit FROM questions q JOIN papers p ON p.id=q.paper_id
+                                      WHERE p.subject_code=? AND q.syllabus_unit_source='AUTO_MAPPED'""",
+                                   (sc,)).fetchall():
+                    c.execute("UPDATE questions SET syllabus_unit=NULL, syllabus_unit_source=NULL, "
+                              "syllabus_status='PROVISIONAL' WHERE id=?", (r["id"],))
+                    wb.audit(c, "AUTO", "syllabus_mapping_withdrawn", "question", r["id"],
+                             {"unit": r["syllabus_unit"], "reason": why})
+                    withdrawn += 1
+                continue
+            rows = c.execute("""SELECT q.id, q.syllabus_suggestion, q.syllabus_suggestion_unit_id,
+                                q.syllabus_confidence FROM questions q JOIN papers p ON p.id=q.paper_id
+                                WHERE q.syllabus_status='PROVISIONAL' AND COALESCE(q.syllabus_unit,'')=''
+                                AND COALESCE(q.syllabus_suggestion,'')!='' AND p.subject_code=?""", (sc,)).fetchall()
+            for r in rows:
+                c.execute("UPDATE questions SET syllabus_unit=?, syllabus_unit_source='AUTO_MAPPED', "
+                          "syllabus_status='AUTO_MAPPED' WHERE id=?", (r["syllabus_suggestion"], r["id"]))
+                wb.audit(c, "AUTO", "map_syllabus_unit", "question", r["id"],
+                         {"unit": r["syllabus_suggestion"], "unit_id": r["syllabus_suggestion_unit_id"],
+                          "confidence": r["syllabus_confidence"]})
+                mapped += 1
         left = c.execute("""SELECT COUNT(*) FROM questions q JOIN papers p ON p.id=q.paper_id
                             WHERE COALESCE(q.syllabus_unit,'')='' AND p.merged_into IS NULL
                             AND COALESCE(p.archived,0)=0""" + (" AND p.subject_code=?" if code else ""),
                          (code,) if code else ()).fetchone()[0]
     return {"syllabus_units_added_by_retry": units_added, "auto_mapped": mapped,
+            "auto_mapping_withdrawn": withdrawn, "syllabus_not_trusted": untrusted,
             "not_mappable_from_official_syllabus": left, "blockers": []}
 
 
@@ -1172,6 +1228,7 @@ def summary(wb, code, steps) -> dict:
                "verified_from_ocr": cnt(" AND q.verification_status='VERIFIED' AND q.extraction_method LIKE 'OCR%'"),
                "syllabus_auto_mapped": cnt(" AND q.syllabus_unit_source='AUTO_MAPPED'"),
                "syllabus_unmapped": cnt(" AND COALESCE(q.syllabus_unit,'')=''"),
+               "syllabus_not_trusted": g("auto_map_syllabus").get("syllabus_not_trusted") or {},
                "archived_duplicates": c.execute("SELECT COUNT(*) FROM question_archive").fetchone()[0],
                "audit_entries": c.execute("SELECT COUNT(*) FROM audit_log").fetchone()[0]}
     ex = exceptions(wb, code)
@@ -1210,6 +1267,8 @@ def write_markdown_report(wb, code, res) -> str:
              "## Why the remaining questions were not verified", ""]
     for r, n in (a.get("exceptions", {}).get("question_reasons") or {}).items():
         lines.append(f"* {n} - {r}")
+    for sc, why in (a.get("syllabus_not_trusted") or {}).items():
+        lines.append(f"* Syllabus of subject {sc} NOT used for automatic mapping: {why} - questions stay unmapped")
     lines += ["", "## Pipeline steps", ""]
     for s, v in res["steps"].items():
         lines.append(f"* {s}: {v.get('status')} ({v.get('seconds')} s)")

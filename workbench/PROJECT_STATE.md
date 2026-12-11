@@ -170,3 +170,18 @@ Branch `workbench-automation` = `main` + `workbench/` + `CLAUDE.md`. It is NOT m
    (Tesseract with eng, guj, hin, san needed for OCR tests; apt: tesseract-ocr tesseract-ocr-{eng,guj,hin,san}).
 4. Continue with section 5. After each change: bump `APP_VERSION` in `workbench_core.py`, add a release note,
    run tests, zip `workbench/backend` for the user, update this file, commit + push the branch.
+
+### v1.14.10 (2026-12-11): syllabus trust gate
+* Run 560658a5 (v1.14.9): 1020 verified. Every answer was checked: 834 Paper-II + 186 Paper-III, 0 wrong
+  (Dec 2024: 88 verified).
+* The Life Sciences mapping was wrong. Only 3 of the 13 units were read and the rest merged into them
+  (CRISPR was mapped under Ecology).
+* New gate for every subject (`syllabus_units_trustworthy`): the syllabus needs >=5 units, numbered 1..n,
+  and no unit text larger than 4x the median.
+* Otherwise there is no automatic mapping, and earlier AUTO_MAPPED mappings are withdrawn.
+* PENDING:
+  * Get the official Life Sciences syllabus PDF from the user and fix the unit-heading parser generically.
+  * The user must test APK run 48723898154 (branch claude/life-sciences-app-fix) and give an OK before
+    the merge to main.
+  * sept1804 must be marked as Paper-II in the UI.
+  * OCR text quality gate (truncated or garbled text).
