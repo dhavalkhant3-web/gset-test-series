@@ -2470,12 +2470,12 @@ class Workbench:
     @staticmethod
     def columns_lang(lang) -> str:
         """Cache language key of a column-wise reading (V1.14.20: best models, markers and labels as printed)."""
-        return f"{lang}#cols3"
+        return f"{lang}#cols3" + ("e" if SECOND_LANGUAGE_FROM_REVIEW else "")
 
     @staticmethod
     def stacked_lang(lang) -> str:
         """Cache language key of a stacked two-language page read line by line in its own language."""
-        return f"{lang}#stack1"
+        return f"{lang}#stack1" + ("e" if SECOND_LANGUAGE_FROM_REVIEW else "")
 
     def column_read_pages(self, sha, pages, lang) -> set:
         """V1.14.20: pages of this PDF that were read column by column (two-language pages); V1.14.21: or

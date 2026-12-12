@@ -33,3 +33,12 @@ def test_app_gets_the_question_only_with_the_page_reading():
            "has_figure": False}
     ex._apply_page_text(rec, e)
     assert rec["question_gu"] == "કોણ ?" and rec["options_gu"] == ["ક", "ખ", "ગ", "ઘ"] and rec["source_verified"]
+
+
+def test_gu_only_keeps_the_automatic_english(tmp_path):
+    e = {"status": "gu_only", "question_gu": "કોણ ?", "options_gu": ["ક", "ખ", "ગ", "ઘ"]}
+    assert ex._has_second_language(e)
+    rec = {"question_en": "Who ?", "question_gu": "junk", "options_en": list("abcd"), "options_gu": ["x"] * 4,
+           "has_figure": False, "source_verified": False}
+    ex._apply_page_text(rec, e)
+    assert rec["question_en"] == "Who ?" and rec["question_gu"] == "કોણ ?" and rec["source_verified"] is False

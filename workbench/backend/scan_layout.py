@@ -106,6 +106,8 @@ def column_text(cmd, path, page_no, lang, psm) -> str:
             # with English alone; the Indic column keeps the combined model.
             if "+" in lang and "eng" in lang.split("+") and latin_column(text):
                 text = ocr_engine._run_tesseract(cmd, png, "eng", psm)["text"]
+            elif "+" in lang and _english_only():
+                text = ""       # V1.14.22: the Indic column is read by the reviewer from the page, not by OCR
             elif "+" in lang:
                 if ocr_engine.best_available(lang):          # V1.14.20: Indic column with the best models
                     best = ocr_engine.run_best(cmd, png, lang, psm)["text"]
@@ -114,7 +116,7 @@ def column_text(cmd, path, page_no, lang, psm) -> str:
             parts.append(text)
         finally:
             os.unlink(png)
-    if len(parts) == 2 and "+" in lang:
+    if len(parts) == 2 and "+" in lang and not _english_only():
         lat = [i for i in (0, 1) if latin_column(parts[i])]
         if len(lat) == 1:
             i = lat[0]
@@ -412,7 +414,8 @@ def stacked_text(cmd, path, page_no, lang, psm="6") -> str:
     png, _size = _render(path, page_no)
     try:
         eng_lines = _tsv_lines(_tess(cmd, png, "eng", psm))
-        best = ocr_engine.BEST_DIR if ocr_engine.best_available(ind) else None
+        # V1.14.22: in English-only mode the Indic reading only marks which lines are Indic (fast model)
+        best = ocr_engine.BEST_DIR if ocr_engine.best_available(ind) and not _english_only() else None
         ind_lines = _tsv_lines(_tess(cmd, png, ind, psm, best))
     finally:
         os.unlink(png)
@@ -428,7 +431,7 @@ def stacked_text(cmd, path, page_no, lang, psm="6") -> str:
             keep.append(e)
     for g in ind_lines:
         rivals = [e for e in eng_lines if overlap(e, g) > 0.5]
-        if rivals and g["conf"] > max(e["conf"] for e in rivals):
+        if rivals and g["conf"] > max(e["conf"] for e in rivals) and not _english_only():
             keep.append(g)
     return "\n".join(ln["text"] for ln in sorted(keep, key=lambda ln: (ln["y0"], ln["x0"])))
 
@@ -451,3 +454,13 @@ def split_texts(cmd, path, pages, lang, psm, stacked=frozenset()) -> dict:
     fn = lambda pg: stacked_text(cmd, path, pg, lang, psm) if pg in stacked else column_text(cmd, path, pg, lang, psm)
     with ThreadPoolExecutor(max_workers=_workers()) as ex:
         return dict(zip(pages, ex.map(fn, pages)))
+
+
+def _english_only() -> bool:
+    """V1.14.22: two-language pages - only the English text is read by OCR (the second language is read from
+    the page by the reviewer)."""
+    try:
+        import workbench_core
+        return bool(workbench_core.SECOND_LANGUAGE_FROM_REVIEW)
+    except Exception:
+        return False

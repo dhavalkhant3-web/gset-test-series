@@ -431,13 +431,18 @@ def two_language_by_review(medium: str) -> bool:
 
 
 def _has_second_language(e) -> bool:
-    return bool(e and e.get("status") in ("match", "corrected") and str(e.get("question_gu") or "").strip()
+    return bool(e and e.get("status") in ("match", "corrected", "gu_only") and str(e.get("question_gu") or "").strip()
                 and len(e.get("options_gu") or []) == 4 and all(str(o).strip() for o in e["options_gu"]))
 
 
 def _apply_page_text(rec: dict, e, written=None) -> None:
     """V1.14.18: reviewed_text/<code>.json (gset_text_review.py): the question's text was compared with the
     official page by eye. match / corrected -> that text, source_verified true; exception or nothing -> unchanged."""
+    if e and e.get("status") == "gu_only" and _has_second_language(e) and not rec.get("has_figure"):
+        # V1.14.22: only the second language was read from the page; the English text stays as the automation
+        # checked it (two agreeing readings + official key)
+        rec["question_gu"], rec["options_gu"] = e["question_gu"], list(e["options_gu"])
+        return
     if not e or e.get("status") not in ("match", "corrected") or rec.get("has_figure"):
         return
     changed = e["question_en"] != rec.get("question_en") or list(e["options_en"]) != list(rec.get("options_en") or [])

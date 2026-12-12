@@ -140,10 +140,9 @@ def build(verdicts: dict, subject_dir: Path, code: str, out_dir: Path = OUT_DIR)
         old = doc["texts"].get(rid) or {}
         gu = v.get("gu") or ({"question_gu": old["question_gu"], "options_gu": old["options_gu"]}
                              if old.get("question_gu") else None)
-        if "status" not in v:                       # only a GU line: keep the English verdict given before
-            if not old:
-                raise ValueError(f"{rid}: GU line without an English verdict (OK / FIX / EXC)")
-            v = dict(old)
+        if "status" not in v:                       # only a GU line: keep the English verdict given before;
+            # without one, the English text stays as the automation checked it (V1.14.22 "gu_only")
+            v = dict(old) if old else {"status": "gu_only"}
         e = dict({k: val for k, val in v.items() if k != "gu"}, page=x.get("source_pdf_page"), file=x.get("source_pdf") or "")
         if v["status"] == "match":
             e.update(question_en=x.get("question_en") or "", options_en=list(x.get("options_en") or []))
@@ -169,6 +168,23 @@ def reviewed_text(code: str, base: Path = OUT_DIR) -> dict:
         elif e.get("status") in ("match", "corrected") and str(e.get("question_en") or "").strip() \
                 and len(e.get("options_en") or []) == 4 and all(str(o).strip() for o in e["options_en"]):
             out[rid] = e
+        elif e.get("status") == "gu_only" and str(e.get("question_gu") or "").strip():
+            out[rid] = e
+    return out
+
+
+def gu_lines(readings: str, id_prefix: str) -> list:
+    """V1.14.22: page readings of the second language, one per line 'SESSION|qno|question|A|B|C|D'
+    (SESSION like NOV2025 or SEP2013-P3), into verdict lines '<id> GU|question|A|B|C|D'."""
+    out = []
+    for raw in readings.splitlines():
+        line = raw.strip()
+        if not line or line.startswith("#"):
+            continue
+        p = line.split("|")
+        if len(p) != 7 or not p[1].strip().isdigit() or not all(x.strip() for x in p[2:]):
+            raise ValueError(f"reading needs SESSION|qno|question|A|B|C|D: {line[:80]}")
+        out.append(f"{id_prefix}-{p[0].strip()}-Q{int(p[1]):03d} GU|" + "|".join(x.strip() for x in p[2:]))
     return out
 
 

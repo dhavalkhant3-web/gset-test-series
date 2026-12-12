@@ -39,7 +39,7 @@ import scan_layout
 import workbench_core as core
 
 AUTO_VERSION = "1.10.0"
-RECOVERY_VERSION = "r11"   # V1.14.21: stacked two-language pages read line by line in their own language
+RECOVERY_VERSION = "r12"   # V1.14.22: two-language pages: English only by OCR (second language from the review)
 NATIVE_METHODS = ("text_rows", "text_sorted", "text_columns")
 # independent OCR readings besides the first pass (psm 6 @ 300 dpi): (dpi, page-segmentation mode).
 # Measured on real GSET scans: no single setting reads every page completely; two agreeing readings are needed.
