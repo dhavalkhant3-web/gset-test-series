@@ -277,3 +277,10 @@ Branch `workbench-automation` = `main` + `workbench/` + `CLAUDE.md`. It is NOT m
   User OK'd starting the eye check of the 1103 OCR texts. The PDFs (badhi_pdf.zip) are NOT in a new session's
   container -> asked user once for badhi_pdf.zip. Plan: generic reviewed_text/<code>.json (id -> same /
   corrected text from the official page) applied by gset_export_app -> source_verified true; mismatch = exception.
+* 2026-12-12 DONE (v1.14.18): all 1103 OCR texts eye-checked against the official PDF pages
+  (gset_text_review.py; reviewed_text/04.json + 04_verdicts.txt): 822 same, 281 corrected (printed
+  misspellings kept, scan cut-offs / OCR junk fixed; e.g. SEP2016-P3 Q7 "G2" not "G0", SEP2018 Q68).
+  Exported --refresh: 1532/1532 source_verified (1103 verified_page_match + 429 verified_second_reading),
+  answers and units unchanged, 0 pictures, subjects.json source_verified true.
+  App branch claude/life-sciences-app-fix 2eaa34c, APK run 48938673912. Merge to main only after the user's OK.
+  Other subjects: same flow (gset_text_review.py sheet -> eye check -> verdicts -> build -> export).
