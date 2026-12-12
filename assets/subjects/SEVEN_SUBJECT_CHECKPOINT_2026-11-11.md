@@ -1749,3 +1749,16 @@ Expected question records across these seven subjects: 3,200. Canonical JSON now
 - Existing aggregate-ledger versus embedded per-question marker discrepancy remains 85; no historical bulk backfill performed.
 - PR #22 remains open/unmerged; no CI or Combined Debug APK PASS claimed.
 - Next batch: Environmental Sciences Code 26 November 2025 Q61–Q65 after checking the live second-pass ID ledger first.
+
+
+## 2026-12-12 — Environmental Sciences Code 26 November 2025 Q61–Q65 independent second-pass verification
+- Before: canonical bank 300 questions; 295 active, 5 review-flagged; 300/300 source-verified and 300/300 official-final-key verified; 297 syllabus mappings verified, 3 pending. Independent second-pass ledger 261/300, 39 pending; embedded per-question independent_second_pass markers 161.
+- Official question-paper printed page 14 (PDF page index 13) visually checked. Q61–Q65 stems and all four options match the original scan. Q62's matching columns and answer-code rows were inspected; no figure/table appears elsewhere in this range.
+- Official final-key answers: Q61 C, Q62 A, Q63 C, Q64 A, Q65 A. Exact parity: 5/5; no answer changes.
+- Official Code 26 syllabus checked: Q61 Unit VII (plastic waste); Q62 Unit VIII (environmental laws); Q63–Q65 Unit VII (hazardous waste characteristics, biomethanation, hazardous-waste rules). All five mappings already present and directly supported; retained.
+- After: independent second-pass ledger 266/300, 34 pending; embedded markers 166. Active/review counts unchanged at 295/5; 300 source verified, 300 answer-key verified; syllabus mapping 297 verified / 3 pending. No question text, option, answer, mapping or review flag changed.
+- Question IDs: GSET-ENV26-NOV2025-Q061 through Q065.
+- Official sources: question paper https://gujaratset.ac.in/assets/papers/paperII/nov25/nov2526.pdf ; final answer key https://gujaratset.ac.in/assets/anskey/paperII/nov25/nov2526.pdf ; official syllabus https://gujaratset.ac.in/assets/syllabus/26.pdf.
+- Evidence is recorded in questions.json, source_audit.json and papers.json. The pre-existing discrepancy between aggregate second-pass ledger (266) and embedded per-question markers (166) is 100? The historical ledger discrepancy recorded before this batch was 85; this batch adds five to each side, so the discrepancy remains 85. No historical bulk backfill was performed.
+- No other subject, Code 01, Code 02, Code 28, Paper-I or app UI changed. PR #22 remains open/unmerged. No CI or Combined Debug APK PASS is claimed.
+- Next batch: Environmental Sciences Code 26 November 2025 Q66–Q70, after confirming none of those IDs already exists in the independent second-pass ledger.
