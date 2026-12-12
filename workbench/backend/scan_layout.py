@@ -362,3 +362,92 @@ def repair_option_markers(text: str) -> str:
             return m.group(0)
         out.append(_MARK.sub(fix, line))
     return "\n".join(out)
+
+
+# V1.14.21: stacked two-language page (English question, then the same question in Gujarati below it, in one
+# column). Suggested by the user: read English first, then Gujarati. The page is read twice - once with the
+# English model, once with the Indic model (best models when installed) - and each line is taken from the
+# reading of its own language, placed by its position on the page. Nothing is merged or invented: every line
+# is one model's reading of that printed line.
+def _tsv_lines(stdout: str) -> list:
+    lines = {}
+    for row in stdout.splitlines()[1:]:
+        c = row.split("\t")
+        if len(c) < 12 or not c[11].strip():
+            continue
+        try:
+            x, y, w, h = int(c[6]), int(c[7]), int(c[8]), int(c[9])
+        except ValueError:
+            continue
+        try:
+            conf = float(c[10])
+        except ValueError:
+            conf = -1
+        k = (c[2], c[3], c[4])
+        e = lines.setdefault(k, {"x0": x, "y0": y, "y1": y + h, "words": [], "confs": []})
+        e["x0"], e["y0"], e["y1"] = min(e["x0"], x), min(e["y0"], y), max(e["y1"], y + h)
+        e["words"].append((x, c[11]))
+        if conf >= 0:
+            e["confs"].append(conf)
+    out = []
+    for e in lines.values():
+        e["text"] = " ".join(t for _x, t in sorted(e["words"]))
+        e["conf"] = sum(e["confs"]) / len(e["confs"]) if e["confs"] else 0.0
+        out.append(e)
+    return out
+
+
+def _tess(cmd, png, lang, psm, tessdata=None) -> str:
+    env = dict(os.environ, OMP_THREAD_LIMIT="1")
+    extra = ["--tessdata-dir", tessdata] if tessdata else []
+    p = subprocess.run([cmd, png, "stdout", *extra, "-l", lang, "--psm", psm, "tsv"], capture_output=True,
+                       text=True, timeout=300, encoding="utf-8", errors="replace", env=env)
+    return p.stdout
+
+
+def stacked_text(cmd, path, page_no, lang, psm="6") -> str:
+    """Text of a stacked two-language page: English lines from the English reading, Indic lines from the Indic
+    reading, in page order."""
+    ind = "+".join(x for x in lang.split("+") if x != "eng") or lang
+    png, _size = _render(path, page_no)
+    try:
+        eng_lines = _tsv_lines(_tess(cmd, png, "eng", psm))
+        best = ocr_engine.BEST_DIR if ocr_engine.best_available(ind) else None
+        ind_lines = _tsv_lines(_tess(cmd, png, ind, psm, best))
+    finally:
+        os.unlink(png)
+    # each printed line is read by both models; the line is taken from the model that is more sure of it
+    # (an English model on Gujarati letters, or a Gujarati model on English letters, gives low confidence)
+    def overlap(x, y):
+        inter = max(0, min(x["y1"], y["y1"]) - max(x["y0"], y["y0"]))
+        return inter / max(1, min(x["y1"] - x["y0"], y["y1"] - y["y0"]))
+    keep = []
+    for e in eng_lines:
+        rivals = [g for g in ind_lines if overlap(e, g) > 0.5]
+        if not rivals or e["conf"] >= max(g["conf"] for g in rivals):
+            keep.append(e)
+    for g in ind_lines:
+        rivals = [e for e in eng_lines if overlap(e, g) > 0.5]
+        if rivals and g["conf"] > max(e["conf"] for e in rivals):
+            keep.append(g)
+    return "\n".join(ln["text"] for ln in sorted(keep, key=lambda ln: (ln["y0"], ln["x0"])))
+
+
+def is_stacked_bilingual(text: str) -> bool:
+    """A page with several English lines and several Indic lines, not side by side."""
+    lines = [ln for ln in (text or "").splitlines() if len(ln.strip()) >= 8]
+    ind = sum(1 for ln in lines if len(re.findall(r"[ऀ-ॿ઀-૿]", ln)) >= 6
+              and len(re.findall(r"[A-Za-z]", ln)) < 6)
+    lat = sum(1 for ln in lines if len(re.findall(r"[A-Za-z]", ln)) >= 6
+              and len(re.findall(r"[ऀ-ॿ઀-૿]", ln)) < 6)
+    return ind >= 3 and lat >= 3
+
+
+def split_texts(cmd, path, pages, lang, psm, stacked=frozenset()) -> dict:
+    """V1.14.21: {page: text} - stacked two-language pages read line by line in their own language
+    (stacked_text), side-by-side pages column by column (column_text). In parallel."""
+    from concurrent.futures import ThreadPoolExecutor
+    pages = list(pages)
+    fn = lambda pg: stacked_text(cmd, path, pg, lang, psm) if pg in stacked else column_text(cmd, path, pg, lang, psm)
+    with ThreadPoolExecutor(max_workers=_workers()) as ex:
+        return dict(zip(pages, ex.map(fn, pages)))

@@ -312,3 +312,6 @@ Branch `workbench-automation` = `main` + `workbench/` + `CLAUDE.md`. It is NOT m
   noise checks, AUTO_GSET writes only the folder's subjects (--subjects).
 * Nov 2025 Political Science: 22 clean (was 19), incomplete 36 -> 12. Not yet re-run on all 19 papers.
 * Container: tessdata_best/ (git-ignored) holds eng+guj best models for runs here.
+* v1.14.21: user idea "read English first, then Gujarati": stacked pages read with both models line by line
+  (scan_layout.stacked_text). Better Gujarati, still small slips -> eye check remains the last step.
+  Full suite here: same 146 PyMuPDF-only failures as before, 248 pass.

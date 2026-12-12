@@ -29,3 +29,15 @@ Measured here, Political Science Nov 2025 (100 questions): v1.14.19 19 clean -> 
 stricter checks (28 before them); incomplete records 36 -> 12. All answers from the official key.
 Remaining limit: two OCR readings of the Gujarati column still disagree for most questions, so most records
 stay exceptions; the eye check of the page stays the way to 100 %.
+
+## V1.14.21 - "read English first, then Gujarati" (the user's idea) for stacked papers
+* A stacked two-language page (English question, the Gujarati version below it, one column; 2002-2017
+  papers) is read twice: with the English model and with the Gujarati model (best). Each printed line is
+  taken from the model that is more sure of it (Tesseract confidence), placed by its position on the page
+  (`scan_layout.stacked_text`, cache `<lang>#stack1`). Recovery reads such pages the same way (psm 6 and 4)
+  so two independent readings can confirm a record.
+* Option letters: the Gujarati block starts its own (A)-(D) (also in `_fix_ocr_markers`); every marker on a
+  Gujarati line is restored only as the next expected letter; English "@) Bodin" -> "(D) Bodin" the same way.
+* Dec 2002 page 3: English lines now clean, Gujarati "વી.ડી. સાવરકર" instead of "dl.sl. સાવરકર".
+  Still: small Gujarati OCR slips that two readings share ("ડેવીડ ઈસ્ટ" for "ઈસ્ટન"), lone OCR specks;
+  the paper-level key gate (87 %) keeps Dec 2002 out. The eye check stays the last step for clean Gujarati.

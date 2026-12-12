@@ -48,7 +48,7 @@ _PIPELINE_LOCK = threading.Lock()
 _EXTRACT_LOCKS: dict = {}                 # workspace id -> lock; one extraction per workspace at a time
 _EXTRACT_LOCKS_GUARD = threading.Lock()
 CLASSIFIER_VERSION = ac.AUTO_CLASSIFIER_VERSION   # bump => every non-manual file is re-classified
-APP_VERSION = "1.14.20"
+APP_VERSION = "1.14.21"
 
 PAPER_TYPES = ("Paper-I", "Paper-II", "Paper-III")
 KIND_BY_TYPE = {gc.QUESTION_PAPER: "question", gc.ANSWER_KEY: "key",
@@ -596,10 +596,21 @@ _FUZZY_MARK = re.compile(r"[\(\{\[]\s*[A-Za-z0-9©@&$]{1,2}\s*[\)\]\}]")
 def _fix_ocr_markers(lines: list) -> list:
     """Option letters misread by OCR - "(8)" for (B), "(0)"/"©)" for (D), "(4)" for (A) - are restored from
     their position: the next letter after the previous option of the same question. Only for OCR text."""
-    out, last = [], None
+    out, last, prev_script = [], None, None
     for ln in lines:
         if re.match(r"^(?:Q\.?\s*)?\d{1,3}\s*[.)]\s+\S", ln):
             last = None
+            out.append(ln)
+            continue
+        script = _script_of(ln)
+        if script == "guj" and prev_script == "lat":
+            last = None         # V1.14.21: the Gujarati version of the question starts its own (A)-(D)
+        if script in ("lat", "guj"):
+            prev_script = script
+        if script == "guj":
+            # V1.14.21: Indic line - every marker on the line (also the second one, "(8) રૂસો (૭) એરિસ્ટોટલ")
+            # restored only as the next expected letter
+            ln, last = _repair_second_language_markers(ln, last)
             out.append(ln)
             continue
         g = _GOOD_MARK.match(ln)
@@ -707,8 +718,25 @@ def _sub_item(cur: dict, n: int, page_no: int, out: list) -> bool:
 # V1.14.19: option letters of the Gujarati block of a stacked bilingual paper, as an English+Gujarati model
 # misreads them. A token is restored only when it is the NEXT letter expected (A -> B -> C -> D).
 _SECOND_MARK = re.compile(r"(^|\s)(?:\(\s*([^\s()]{1,3})\s*\)?|([^\s()]{1,3})\))(?=\s|$)")
-_SECOND_LOOKS = {"A": {"&", "4", "ઢ", "હહ", "હ6&", "6&"}, "B": {"8", "3", "૩", "ઝ", "68", "ઉ68", "૩3"},
-                 "C": {"0", "૦", "O", "o", "©", "૦9", "9", "0", "ઠ"}, "D": {"»", "ઝે", "@", "2", "ડ", "D", "9)", "છે"}}
+_SECOND_LOOKS = {"A": {"&", "4", "ઢ", "હહ", "હ6&", "6&", "8", "6", "5"}, "B": {"8", "3", "૩", "ઝ", "68", "ઉ68", "૩3", "૭", "છ"},
+                 "C": {"0", "૦", "O", "o", "©", "૦9", "9", "ઠ", "CC"}, "D": {"»", "ઝે", "@", "2", "ડ", "D", "9)", "છે", "ઝ", "ઝિ", "0"}}
+
+
+def _repair_markers_in_sequence(lines: list) -> list:
+    """V1.14.21: an option letter misread on a scanned page ("@) Bodin" for "(D) Bodin", "(CC) Laski") is
+    restored only where it is the next letter expected after the previous option of the same question;
+    the expected sequence restarts at every question number and at every Indic line block."""
+    out, last = [], None
+    for ln in lines:
+        if _Q_START.match(ln):
+            last = None
+        if _script_of(ln) == "guj":
+            out.append(ln)              # the Indic block has its own sequence (second-language parser)
+            last = None
+            continue
+        fixed, last = _repair_second_language_markers(ln, last)
+        out.append(fixed)
+    return out
 
 
 def _repair_second_language_markers(line: str, last):
@@ -809,6 +837,7 @@ def parse_candidates_from_pages(pages: list[tuple[int, str, int]]) -> list[dict]
     for page_no, text, _imgs in pages:
         text = normalize_indic_markers(text or "")
         lines = [re.sub(r"[ \t\u00a0]+", " ", x).strip() for x in (text or "").splitlines() if x.strip()]
+        lines = _repair_markers_in_sequence(lines)
         lines = [part for ln in lines for part in split_inline_options(ln)]
         # OCR lost the letter of option A ("ch) महाकाव्य") but the next line is a clean option B
         for i in range(len(lines) - 1):
@@ -845,6 +874,7 @@ def parse_candidates_from_pages(pages: list[tuple[int, str, int]]) -> list[dict]
             if cur is None or _FOOTER.match(ln):
                 continue
             if cur.get("second"):
+                ln = re.sub(r"^\s*[^\s(]{1,2}\s+(?=\([A-D]\))", "", ln)    # "છ (C) ..." -> "(C) ..." (OCR speck)
                 ln, cur["last_mark"] = _repair_second_language_markers(ln, cur.get("last_mark"))
                 parts = split_inline_options(ln)
                 if len(parts) > 1:
@@ -2438,10 +2468,20 @@ class Workbench:
         """Cache language key of a column-wise reading (V1.14.20: best models, markers and labels as printed)."""
         return f"{lang}#cols3"
 
+    @staticmethod
+    def stacked_lang(lang) -> str:
+        """Cache language key of a stacked two-language page read line by line in its own language."""
+        return f"{lang}#stack1"
+
     def column_read_pages(self, sha, pages, lang) -> set:
-        """V1.14.20: pages of this PDF that were read column by column (two-language pages)."""
+        """V1.14.20: pages of this PDF that were read column by column (two-language pages); V1.14.21: or
+        line by line in their own language (stacked two-language pages)."""
         svc = self.ocr_service()
-        return {pg for pg in pages if svc.get(sha, pg, self.columns_lang(lang))}
+        return {pg for pg in pages if svc.get(sha, pg, self.columns_lang(lang))} | self.stacked_read_pages(sha, pages, lang)
+
+    def stacked_read_pages(self, sha, pages, lang) -> set:
+        svc = self.ocr_service()
+        return {pg for pg in pages if svc.get(sha, pg, self.stacked_lang(lang))}
 
     def _bilingual_columns(self, path, sha, pages, ocr_pages: set, lang, subject_code) -> list:
         """V1.14.19 (any subject printed in two languages side by side): an OCR page whose full-page reading
@@ -2453,18 +2493,23 @@ class Workbench:
         svc = self.ocr_service()
         clang = self.columns_lang(lang)
         out = []
+        import scan_layout
         for pno, text, imgs in pages:
+            mode = None
             if pno in ocr_pages and self.interleaved_bilingual(text):
-                e = svc.get(sha, pno, clang)
+                mode, key_lang = "cols", clang
+            elif pno in ocr_pages and scan_layout.is_stacked_bilingual(text):
+                mode, key_lang = "stack", self.stacked_lang(lang)     # V1.14.21: English first, then Gujarati
+            if mode:
+                e = svc.get(sha, pno, key_lang)
                 if e is None:
                     try:
-                        import scan_layout
-                        e = {"text": scan_layout.column_text(svc.cmd, path, pno, lang, "6"), "conf": None,
-                             "words": 0, "error": None}
+                        reader = scan_layout.column_text if mode == "cols" else scan_layout.stacked_text
+                        e = {"text": reader(svc.cmd, path, pno, lang, "6"), "conf": None, "words": 0, "error": None}
                     except Exception as ex:      # pragma: no cover - render failure: keep the full-page text
                         e = {"text": "", "conf": None, "words": 0, "error": f"{type(ex).__name__}"}
                     if e["text"].strip():
-                        k = svc.key(sha, pno, clang)
+                        k = svc.key(sha, pno, key_lang)
                         svc.cache[k] = e
                         svc.new[k] = e
                 if e and e["text"].strip():

@@ -39,7 +39,7 @@ import scan_layout
 import workbench_core as core
 
 AUTO_VERSION = "1.10.0"
-RECOVERY_VERSION = "r10"   # V1.14.20: Indic column with best models, labels aligned with the English column
+RECOVERY_VERSION = "r11"   # V1.14.21: stacked two-language pages read line by line in their own language
 NATIVE_METHODS = ("text_rows", "text_sorted", "text_columns")
 # independent OCR readings besides the first pass (psm 6 @ 300 dpi): (dpi, page-segmentation mode).
 # Measured on real GSET scans: no single setting reads every page completely; two agreeing readings are needed.
@@ -701,13 +701,15 @@ def recover_workspace(wb, pid) -> dict:
                 # V1.14.20: two-language pages that the extraction already read column by column are two-column
                 # pages too (their full-page readings interleave the languages and can never agree)
                 two_col |= wb.column_read_pages(sha, ocr_pages, lang)
+                stacked = wb.stacked_read_pages(sha, ocr_pages, lang)     # V1.14.21
                 if two_col:
                     for name, psm in (("ocr_cols6", "6"), ("ocr_cols4", "4")):
                         key = f"{sha}:{name}:{RECOVERY_VERSION}:{','.join(map(str, sorted(two_col)))}"
                         cmd = wb.ocr_service().cmd
                         reads[name] = scan_layout.cached(c, key, lambda: [_slim(q) for q in core.parse_candidates_from_pages(
                             [(pg, core.clean_ocr_text(t), 0) for pg, t in
-                             sorted(scan_layout.column_texts(cmd, path, sorted(two_col), lang, psm).items())])])
+                             sorted(scan_layout.split_texts(cmd, path, sorted(two_col), lang, psm,
+                                                            stacked).items())])])
                     out["two_column_scan_pages"] += len(two_col)
             by = {m: defaultdict(list) for m in reads}
             for m, cands in reads.items():
