@@ -620,7 +620,7 @@ class _SubjectDetailPageState extends State<SubjectDetailPage> {
             child: Row(children: [
               Icon(verified ? Icons.verified_rounded : Icons.info_outline_rounded, color: verified ? const Color(0xFF059669) : const Color(0xFF64748B)),
               const SizedBox(width: 9),
-              Expanded(child: Text(verified ? 'Official GSET source-based subject section' : 'Official source verification in progress', style: const TextStyle(fontSize: 12, fontWeight: FontWeight.w800))),
+              Expanded(child: Text(verified ? 'Official GSET source-based subject section' : _verificationLine([...questions, ...paperIIIQuestions], widget.gu), style: const TextStyle(fontSize: 12, fontWeight: FontWeight.w800))),
             ]),
           )),
           const SizedBox(height: 12),
@@ -2307,4 +2307,18 @@ String _qText(Map<String, dynamic> q, bool gu, String field) {
   String v(String k) { final x = q[k]; return x == null ? '' : x.toString().trim(); }
   final first = v(gu ? '${field}_gu' : '${field}_en');
   return first.isNotEmpty ? first : v(gu ? '${field}_en' : '${field}_gu');
+}
+
+/// Honest status line for a subject that is not fully source-verified (any subject):
+/// how many answers come from the official final key and how many question texts were matched with the
+/// official paper's own text. Falls back to the old line when the data carries no such fields.
+String _verificationLine(List<Map<String, dynamic>> qs, bool gu) {
+  final withSource = qs.where((q) => q.containsKey('answer_source') || q.containsKey('source_verified')).toList();
+  if (withSource.isEmpty) return 'Official source verification in progress';
+  final keyed = withSource.where((q) => (q['answer_source'] ?? '').toString().startsWith('Official final answer key')).length;
+  final text = withSource.where((q) => q['source_verified'] == true).length;
+  final n = qs.length;
+  return gu
+      ? 'જવાબ: Official final key $keyed/$n • લખાણ મૂળ PDF સાથે મેળવેલું: $text/$n (બાકીની ચકાસણી ચાલુ)'
+      : 'Answers: official final key $keyed/$n • Text matched with the official PDF: $text/$n (checking continues)';
 }
