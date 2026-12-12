@@ -271,3 +271,9 @@ Branch `workbench-automation` = `main` + `workbench/` + `CLAUDE.md`. It is NOT m
   claude/life-sciences-app-fix 162c224: tip in review page, empty explanation/tip hidden, other-language
   fallback (all subjects). APK run 48930185250 green. tip_gu is still English text (open).
 * User is running v1.14.17 on Political Science (`G:\GSET\New folder (3)\11 rajniti science baki`, 41 PDFs).
+* 2026-12-12: subject banner "Official source verification in progress" = subjects.json source_verified false.
+  Life Sciences: answers 1532/1532 from official keys, text source_verified 429/1532 (1103 OCR texts not yet
+  matched with the official page). App a4f564b: banner shows these counts for any subject (APK 48935496649).
+  User OK'd starting the eye check of the 1103 OCR texts. The PDFs (badhi_pdf.zip) are NOT in a new session's
+  container -> asked user once for badhi_pdf.zip. Plan: generic reviewed_text/<code>.json (id -> same /
+  corrected text from the official page) applied by gset_export_app -> source_verified true; mismatch = exception.
