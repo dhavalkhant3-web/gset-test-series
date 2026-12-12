@@ -1985,9 +1985,9 @@ class _TestPageState extends State<TestPage> {
             FilledButton.icon(onPressed: selected == null ? null : submit, icon: const Icon(Icons.check), label: Text(gu ? 'જવાબ Submit કરો' : 'Submit Answer')),
           if (submitted && !widget.mock) Card(child: Padding(padding: const EdgeInsets.all(14), child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
             Text(notEval ? (gu ? '⚠️ સત્તાવાર key મુજબ evaluationમાં ગણાતો નથી.' : '⚠️ Not evaluated according to the official key.') : (isCorrect ? (gu ? '✅ સાચો જવાબ' : '✅ Correct') : (gu ? '❌ ખોટો જવાબ' : '❌ Wrong')), style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 16)),
-            if (!notEval) ...[const SizedBox(height: 8), Text('${gu ? 'સાચો જવાબ' : 'Correct Answer'}: $correct'), const Divider(), MathAwareText(text: (gu ? q['explanation_gu'] : q['explanation_en']).toString())],
+            if (!notEval) ...[const SizedBox(height: 8), Text('${gu ? 'સાચો જવાબ' : 'Correct Answer'}: $correct'), if (_qText(q, gu, 'explanation').isNotEmpty) ...[const Divider(), MathAwareText(text: _qText(q, gu, 'explanation'))]],
             if (q['review_flag'] == true) ...[const SizedBox(height: 10), Container(width: double.infinity, padding: const EdgeInsets.all(10), decoration: BoxDecoration(color: Colors.amber.withValues(alpha: .16), borderRadius: BorderRadius.circular(8)), child: Text('⚠️ ${gu ? 'સમીક્ષા નોંધ / Review Note' : 'Review Note'}: ${q['review_note']}'))],
-            const SizedBox(height: 10), Text(gu ? '💡 Exam Tip: ${q['tip_gu']}' : '💡 Exam Tip: ${q['tip_en']}'),
+            if (_qText(q, gu, 'tip').isNotEmpty) ...[const SizedBox(height: 10), Text('💡 Exam Tip: ${_qText(q, gu, 'tip')}')],
           ]))),
           if (submitted && !widget.mock) FilledButton(onPressed: next, child: Text(i == widget.data.length - 1 ? (gu ? 'પરિણામ જુઓ' : 'View Result') : (gu ? 'આગળ' : 'Next'))),
         ])),
@@ -2031,7 +2031,7 @@ class MistakeBookPage extends StatelessWidget {
                   childrenPadding: const EdgeInsets.fromLTRB(16, 0, 16, 16),
                   children: [                    MathAwareText(text: (gu ? q['explanation_gu'] : q['explanation_en']).toString(), style: const TextStyle(height: 1.35)),
                     const SizedBox(height: 8),
-                    Text(gu ? '💡 ${q['tip_gu']}' : '💡 ${q['tip_en']}', style: const TextStyle(fontWeight: FontWeight.w700)),
+                    if (_qText(q, gu, 'tip').isNotEmpty) Text('💡 ${_qText(q, gu, 'tip')}', style: const TextStyle(fontWeight: FontWeight.w700)),
                   ],
                 ),
               )),
@@ -2298,6 +2298,13 @@ class ReviewPage extends StatelessWidget {
   const ReviewPage({super.key, required this.title, required this.questions, required this.answers, required this.gu});
   @override Widget build(BuildContext context) => Scaffold(appBar: AppBar(title: Text(gu ? 'જવાબોની સમીક્ષા' : 'Answer Review')), body: ListView.builder(padding: const EdgeInsets.all(14), itemCount: questions.length, itemBuilder: (_, i) {
     final q = questions[i]; final correct = q['answer'] as String; final selected = answers[i]; final notEval = {'Z', 'X'}.contains(correct); final ok = !notEval && selected == correct;
-    return Card(margin: const EdgeInsets.only(bottom: 10), child: ExpansionTile(leading: CircleAvatar(child: Text('${i + 1}')), title: MathAwareText(text: (gu ? q['question_gu'] : q['question_en']).toString()), subtitle: Text(selected == null ? (gu ? 'અનઉત્તરિત' : 'Unanswered') : '${gu ? 'તમારો જવાબ' : 'Your answer'}: $selected • ${notEval ? 'Not evaluated' : (ok ? 'Correct' : 'Wrong')}'), childrenPadding: const EdgeInsets.fromLTRB(16, 0, 16, 16), children: [Text('Correct Answer: ${notEval ? '—' : correct}'), const SizedBox(height: 8), if (!notEval) MathAwareText(text: (gu ? q['explanation_gu'] : q['explanation_en']).toString())]));
+    return Card(margin: const EdgeInsets.only(bottom: 10), child: ExpansionTile(leading: CircleAvatar(child: Text('${i + 1}')), title: MathAwareText(text: (gu ? q['question_gu'] : q['question_en']).toString()), subtitle: Text(selected == null ? (gu ? 'અનઉત્તરિત' : 'Unanswered') : '${gu ? 'તમારો જવાબ' : 'Your answer'}: $selected • ${notEval ? 'Not evaluated' : (ok ? 'Correct' : 'Wrong')}'), childrenPadding: const EdgeInsets.fromLTRB(16, 0, 16, 16), children: [Text('Correct Answer: ${notEval ? '—' : correct}'), if (!notEval && _qText(q, gu, 'explanation').isNotEmpty) ...[const SizedBox(height: 8), MathAwareText(text: _qText(q, gu, 'explanation'))], if (_qText(q, gu, 'tip').isNotEmpty) ...[const SizedBox(height: 8), Text('💡 Exam Tip: ${_qText(q, gu, 'tip')}', style: const TextStyle(fontWeight: FontWeight.w700))]]));
   }));
+}
+
+/// Text of a question field in the chosen language, falling back to the other language; '' when empty.
+String _qText(Map<String, dynamic> q, bool gu, String field) {
+  String v(String k) { final x = q[k]; return x == null ? '' : x.toString().trim(); }
+  final first = v(gu ? '${field}_gu' : '${field}_en');
+  return first.isNotEmpty ? first : v(gu ? '${field}_en' : '${field}_gu');
 }
