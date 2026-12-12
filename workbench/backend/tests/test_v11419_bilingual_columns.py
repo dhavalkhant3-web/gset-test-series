@@ -49,7 +49,8 @@ def test_latin_column_detection():
     assert not scan_layout.latin_column(GUJ)
 
 
-def test_one_language_record_is_reread_for_bilingual_subject():
+def test_one_language_record_is_reread_for_bilingual_subject(monkeypatch):
+    monkeypatch.setattr(core, "SECOND_LANGUAGE_FROM_REVIEW", False)     # V1.14.22 default: Gujarati from review
     base = {"approved": 0, "human_edited": 0, "incomplete": 0, "ocr_flag": 0, "question": "Who said this ?",
             "option_a": "Plato", "option_b": "Hobbes", "option_c": "Mill", "option_d": "Pope"}
     assert auto._failing(dict(base, subject_code="11"))                     # English & Gujarati: Gujarati missing

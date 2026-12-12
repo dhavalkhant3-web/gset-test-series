@@ -315,3 +315,12 @@ Branch `workbench-automation` = `main` + `workbench/` + `CLAUDE.md`. It is NOT m
 * v1.14.21: user idea "read English first, then Gujarati": stacked pages read with both models line by line
   (scan_layout.stacked_text). Better Gujarati, still small slips -> eye check remains the last step.
   Full suite here: same 146 PyMuPDF-only failures as before, 248 pass.
+
+### v1.14.22 (2026-12-12): USER DECISION - English by the automation, Gujarati read by Claude from the page
+* User: "English automation thi, Gujarati Claude mathi" + "write only what the paper prints".
+* workbench_core.SECOND_LANGUAGE_FROM_REVIEW = True: for "English & X" subjects checks/consensus use the
+  English part only (autonomous.english_view); the Gujarati OCR is never exported. gset_text_review verdicts
+  get GU|question|A|B|C|D lines (Gujarati exactly as printed, read from the page image); the export writes a
+  two-language question only with OK/FIX + GU (else held: meta waiting_for_second_language_review).
+* Workflow per paper: export --include-review to a temp folder -> gset_text_review sheet (page images + English
+  + GU OCR draft) -> read page -> verdicts reviewed_text/11_verdicts.txt -> build -> export -> app branch.

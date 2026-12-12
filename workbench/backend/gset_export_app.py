@@ -160,7 +160,7 @@ def build(data: Path, include_review: bool, ocr_as_verified: bool, repo: Path = 
                         x.update({"unit_id": "", "unit": ""})
                     _finish_tip(x, reviewed_tip.get(x["id"]))
         new_q = {"Paper-II": [], "Paper-III": []}
-        new_papers, figures, skipped, refreshed = [], [], [], []
+        new_papers, figures, skipped, refreshed, held = [], [], [], [], []
         for pt in ("Paper-II", "Paper-III"):
             doc = wb.export_paper(code, pt, include_review=True)
             by_session = defaultdict(list)
@@ -246,6 +246,13 @@ def build(data: Path, include_review: bool, ocr_as_verified: bool, repo: Path = 
                 exported = merge_reviewed_questions(exported, reviewed_q.get(paper_id) or {}, reviewed, units)
                 for x in exported:
                     _apply_page_text(x, page_text.get(x["id"]), reviewed_tip.get(x["id"]))
+                if two_language_by_review(medium):
+                    # V1.14.22: two-language subject - a question goes into the app only with the second language
+                    # read from the official page (GU line of the review); the rest waits for the review
+                    waiting = [x for x in exported if not _has_second_language(page_text.get(x["id"]))]
+                    held.extend(x["id"] for x in waiting)
+                    if not include_review:
+                        exported = [x for x in exported if _has_second_language(page_text.get(x["id"]))]
                 if not exported:
                     continue
                 if replace:
@@ -306,6 +313,7 @@ def build(data: Path, include_review: bool, ocr_as_verified: bool, repo: Path = 
                 "added_by_workbench": {"Paper-II": len(new_q["Paper-II"]), "Paper-III": len(new_q["Paper-III"])},
                 "sessions_already_in_repository_not_exported": skipped,
                 "workbench_sessions_refreshed": refreshed,
+                "waiting_for_second_language_review": len(held),
                 "generated_by": f"GSET Workbench {core.APP_VERSION}",
                 "generated_at": _dt.datetime.now().isoformat(timespec="seconds")}
         result[code] = {"sid": sid, "questions": questions, "p3": p3, "papers": papers_doc, "meta": meta,
@@ -417,6 +425,16 @@ def _reviewed_record(r: dict) -> dict:
     }
 
 
+def two_language_by_review(medium: str) -> bool:
+    import workbench_core as core
+    return bool(core.SECOND_LANGUAGE_FROM_REVIEW and medium and "&" in medium)
+
+
+def _has_second_language(e) -> bool:
+    return bool(e and e.get("status") in ("match", "corrected") and str(e.get("question_gu") or "").strip()
+                and len(e.get("options_gu") or []) == 4 and all(str(o).strip() for o in e["options_gu"]))
+
+
 def _apply_page_text(rec: dict, e, written=None) -> None:
     """V1.14.18: reviewed_text/<code>.json (gset_text_review.py): the question's text was compared with the
     official page by eye. match / corrected -> that text, source_verified true; exception or nothing -> unchanged."""
@@ -427,6 +445,9 @@ def _apply_page_text(rec: dict, e, written=None) -> None:
         rec["question_gu"] = e["question_en"]
     if list(rec.get("options_gu") or []) in ([], list(rec.get("options_en") or [])):
         rec["options_gu"] = list(e["options_en"])
+    if _has_second_language(e):
+        # V1.14.22: the second language as printed on the official page, read in the review
+        rec["question_gu"], rec["options_gu"] = e["question_gu"], list(e["options_gu"])
     rec.update({"question_en": e["question_en"], "options_en": list(e["options_en"]), "source_verified": True,
                 "verification_status": "verified_page_match", "review_note": ""})
     if changed:   # the tip was written from the old OCR text
@@ -655,6 +676,8 @@ def main(argv=None) -> int:
                    + (f"; kept from repository {m.get('kept_from_repository')}" if m else "")
                    + (f"; written again (workbench sessions): {', '.join(m['workbench_sessions_refreshed'])}"
                       if m.get("workbench_sessions_refreshed") else "")
+                   + (f"; waiting for the Gujarati/Hindi reading of the page: {m['waiting_for_second_language_review']}"
+                      if m.get("waiting_for_second_language_review") else "")
                    + (f"; sessions already in the repository (not exported again): {', '.join(r['skipped_sessions'])}"
                       if r["skipped_sessions"] else ""))
     (out / "EXPORT_REPORT.md").write_text("\n".join(rep) + "\n", encoding="utf-8")

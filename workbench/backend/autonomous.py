@@ -115,9 +115,29 @@ def missing_list_items(stem, opts) -> list:
     return miss if len(miss) > 0.25 * len(refs) else []
 
 
+def english_view(q) -> dict:
+    """V1.14.22 (user decision 2026-12-12): in a two-language record the English part is checked by the
+    automation; the Gujarati / Hindi part is not used from OCR at all - it is read from the official page in
+    the review (reviewed_text/<code>.json, GU lines). So checks and agreement look at the English part."""
+    stem = q.get("question") or ""
+    lines = [ln for ln in stem.split("\n") if ln.strip()]
+    if not (core.SECOND_LANGUAGE_FROM_REVIEW and len(lines) >= 2 and _IND_ANY.search(lines[-1])
+            and re.search(r"[A-Za-z]{3}", lines[0])):
+        return q
+    en_lines = [ln for ln in lines if not (_IND_ANY.search(ln) and len(_IND_ANY.findall(ln)) >= len(re.findall(r"[A-Za-z]", ln)))]
+    v = dict(q)
+    v["question"] = "\n".join(en_lines).strip()
+    for k in "abcd":
+        o = q.get("option_" + k) or ""
+        en, sep, ind = o.partition(" / ")
+        v["option_" + k] = en.strip() if sep else ("" if _IND_ANY.search(o) and not re.search(r"[A-Za-z]{2}", o) else o)
+    return v
+
+
 def sanity_problems(q) -> list:
     """Signs that a reading glued two questions / columns together. Used for every recovered candidate
     and for every record before automatic approval."""
+    q = english_view(q)
     out = []
     stem = q.get("question") or ""
     head = " " + stem.split("\n")[0][8:] if len(stem) > 8 else ""
@@ -210,6 +230,7 @@ def _sane(q) -> bool:
 
 
 def _agree(x, y, t_stem=0.90, t_opt=0.85) -> bool:
+    x, y = english_view(x), english_view(y)
     return _sim(x["question"], y["question"]) >= t_stem and all(
         _sim(x["option_" + k], y["option_" + k]) >= t_opt for k in "abcd")
 
@@ -574,8 +595,8 @@ def _one_language_only(r) -> bool:
     except (IndexError, KeyError):
         return False
     medium = (core.GSET_SUBJECTS.get(str(code), {}) or {}).get("medium") or ""
-    if "&" not in medium:
-        return False
+    if "&" not in medium or core.SECOND_LANGUAGE_FROM_REVIEW:
+        return False            # V1.14.22: the second language comes from the page review, not from OCR
     text = _row_text(r)
     ind = r"[\u0A80-\u0AFF]" if "Gujarati" in medium else r"[\u0900-\u097F]"
     return not (re.search(ind, text) and re.search(r"[A-Za-z]{3}", text))

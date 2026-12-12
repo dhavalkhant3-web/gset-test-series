@@ -6,6 +6,8 @@ reviewer reading the page) records one verdict per question in a plain verdict f
     <app question id> OK                                   the text matches the page word for word in meaning
     <app question id> FIX|question|option A|B|C|D          the page says this (corrected text)
     <app question id> EXC <note>                           doubtful: figure, unreadable, different question ...
+    <app question id> GU|question|A|B|C|D                  V1.14.22: two-language subject - the Gujarati / Hindi
+                                                           text exactly as printed on the same page (with OK/FIX)
 
 `build` turns the verdict file into reviewed_text/<subject code>.json:
     {"subject_code": "04", "texts": {"<id>": {"status": "match"|"corrected", "question_en": ..,
@@ -82,6 +84,10 @@ def sheet(subject_dir: Path, pdf_dir: Path, paper_id: str, out: Path, dpi: int =
             lines.append(f"{x['id']}  Q{x['question_no']}: {txt}")
             for k, v in zip("ABCD", o):
                 lines.append(f"    ({k}) {v}")
+            qg, og = x.get("question_gu") or "", x.get("options_gu") or []
+            if qg and qg != txt:     # V1.14.22: two-language subject - OCR draft of the second language, to be
+                lines.append(f"    GU draft (OCR, read the page): {qg}")    # read from the page, not copied
+                lines.append("    GU draft options: " + " | ".join(map(str, og)))
             if odd:
                 lines.append(f"    ?? {' '.join(odd)}")
     (out / "SHEET.txt").write_text("\n".join(lines) + "\n", encoding="utf-8")
@@ -97,6 +103,14 @@ def parse_verdicts(text: str) -> dict:
             continue
         rid, _, rest = line.partition(" ")
         rest = rest.strip()
+        if rest.startswith("GU|"):
+            # V1.14.22: the second language (Gujarati / Hindi) exactly as printed on the official page
+            p = rest.split("|")
+            if len(p) != 6 or not all(x.strip() for x in p[1:]):
+                raise ValueError(f"GU needs question and four options: {line}")
+            v.setdefault(rid, {})["gu"] = {"question_gu": p[1].strip(), "options_gu": [x.strip() for x in p[2:]]}
+            continue
+        prev = v.get(rid, {})
         if rest == "OK":
             v[rid] = {"status": "match"}
         elif rest.startswith("FIX|"):
@@ -108,6 +122,8 @@ def parse_verdicts(text: str) -> dict:
             v[rid] = {"status": "exception", "note": rest[3:].strip()}
         else:
             raise ValueError(f"unknown verdict: {line}")
+        if "gu" in prev:
+            v[rid]["gu"] = prev["gu"]
     return v
 
 
@@ -121,9 +137,18 @@ def build(verdicts: dict, subject_dir: Path, code: str, out_dir: Path = OUT_DIR)
         if x is None:
             unknown.append(rid)
             continue
-        e = dict(v, page=x.get("source_pdf_page"), file=x.get("source_pdf") or "")
+        old = doc["texts"].get(rid) or {}
+        gu = v.get("gu") or ({"question_gu": old["question_gu"], "options_gu": old["options_gu"]}
+                             if old.get("question_gu") else None)
+        if "status" not in v:                       # only a GU line: keep the English verdict given before
+            if not old:
+                raise ValueError(f"{rid}: GU line without an English verdict (OK / FIX / EXC)")
+            v = dict(old)
+        e = dict({k: val for k, val in v.items() if k != "gu"}, page=x.get("source_pdf_page"), file=x.get("source_pdf") or "")
         if v["status"] == "match":
             e.update(question_en=x.get("question_en") or "", options_en=list(x.get("options_en") or []))
+        if gu and e["status"] != "exception":
+            e.update(gu)
         doc["texts"][rid] = e
     if unknown:
         raise ValueError(f"ids not in the app data: {unknown[:5]}")

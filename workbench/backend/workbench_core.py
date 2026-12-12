@@ -48,7 +48,11 @@ _PIPELINE_LOCK = threading.Lock()
 _EXTRACT_LOCKS: dict = {}                 # workspace id -> lock; one extraction per workspace at a time
 _EXTRACT_LOCKS_GUARD = threading.Lock()
 CLASSIFIER_VERSION = ac.AUTO_CLASSIFIER_VERSION   # bump => every non-manual file is re-classified
-APP_VERSION = "1.14.21"
+APP_VERSION = "1.14.22"
+# V1.14.22 (user decision 2026-12-12): subjects printed in two languages - the automation reads and checks the
+# English text; the Gujarati / Hindi text is read from the official page by the reviewer (reviewed_text GU lines),
+# never taken from OCR. A question reaches the app only with both.
+SECOND_LANGUAGE_FROM_REVIEW = True
 
 PAPER_TYPES = ("Paper-I", "Paper-II", "Paper-III")
 KIND_BY_TYPE = {gc.QUESTION_PAPER: "question", gc.ANSWER_KEY: "key",
@@ -4124,8 +4128,13 @@ class Workbench:
             reasons.append("subject/session/paper not confirmed")
         if g("ws_pairing") != gc.OK:
             reasons.append("workspace has no matched official question paper + final answer key")
-        # 6 bilingual fields
-        if medium and "Gujarati" in medium and "English" in medium:
+        # 6 bilingual fields (V1.14.22: with SECOND_LANGUAGE_FROM_REVIEW the English text is checked here and
+        # the Gujarati text is read from the official page in the review; the app gets the question only then)
+        if medium and "Gujarati" in medium and "English" in medium and SECOND_LANGUAGE_FROM_REVIEW:
+            text = " ".join(g(k) or "" for k in ("question", "option_a", "option_b", "option_c", "option_d"))
+            if not re.search(r"[A-Za-z]{3}", text):
+                reasons.append("English text not present")
+        elif medium and "Gujarati" in medium and "English" in medium:
             text = " ".join(g(k) or "" for k in ("question", "option_a", "option_b", "option_c", "option_d"))
             if not (re.search(r"[\u0A80-\u0AFF]", text) and re.search(r"[A-Za-z]{3}", text)):
                 reasons.append("bilingual (Gujarati + English) text not present")
