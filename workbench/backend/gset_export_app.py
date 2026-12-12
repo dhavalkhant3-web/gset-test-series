@@ -632,6 +632,8 @@ def main(argv=None) -> int:
     ap.add_argument("--with-images", action="store_true",
                     help="also export the picture of the whole printed question (off by default: it repeats the text; "
                          "real figures are always exported)")
+    ap.add_argument("--subjects", help="V1.14.20: only these subject codes (comma separated), e.g. 11; the app files "
+                                       "of every other subject are left exactly as they are")
     a = ap.parse_args(argv)
     data, out = Path(a.data).resolve(), Path(a.out).resolve()
     repo = Path(a.repo).resolve() if a.repo else None
@@ -642,6 +644,9 @@ def main(argv=None) -> int:
         shutil.rmtree(out)
     out.mkdir(parents=True)
     result = build(data, a.include_review, a.ocr_as_verified, repo, a.with_images, a.refresh)
+    if a.subjects:
+        keep = {x.strip().zfill(2) for x in a.subjects.split(",") if x.strip()}
+        result = {code: r for code, r in result.items() if str(code).zfill(2) in keep}
     pub = write(result, data, out)
     rep = ["# Workbench -> app export", ""]
     for code, r in sorted(result.items()):

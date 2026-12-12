@@ -30,7 +30,7 @@ def test_columns_read_one_after_the_other_are_merged_by_number():
     assert q5["bilingual_merged"]
     assert q5["question"].startswith("Which statement") and "માર્શલનાં" in q5["question"]
     assert q5["option_a"] == "Citizenship is a social status. / નાગરીકતા આખરે એક સામાજિક હોદ્દો છે."
-    assert qs[1]["option_d"] == "a, b and d / a, b અને d"
+    assert qs[1]["option_d"] == "a, b and d"          # V1.14.20: a code option is the same in both languages
 
 
 def test_same_number_far_away_is_not_merged():

@@ -87,6 +87,30 @@ def summary_numbers() -> dict:
     return out
 
 
+def folder_subjects(pdf_folder) -> list:
+    """Subject codes of the PDFs in the given folder, as the workbench classified them."""
+    import sqlite3
+    names = {p.name for p in Path(pdf_folder).rglob("*.pdf")} | {p.name for p in Path(pdf_folder).rglob("*.PDF")}
+    if not names:
+        return []
+    try:
+        con = sqlite3.connect(str(DATA / "workbench.sqlite3"))
+        rows = con.execute("SELECT original_name, subject_code FROM pdf_files WHERE subject_code IS NOT NULL").fetchall()
+        con.close()
+    except Exception:
+        return []
+    return sorted({str(code).zfill(2) for name, code in rows if name in names and code})
+
+
+def ensure_ocr_models() -> None:
+    """V1.14.20: the better (free) Tesseract models, downloaded once; offline -> standard models."""
+    try:
+        import gset_get_ocr_models
+        gset_get_ocr_models.ensure(quiet=False)
+    except Exception as e:
+        print(f"  better OCR models not installed ({type(e).__name__}); standard models in use")
+
+
 def main(argv=None) -> int:
     argv = sys.argv[1:] if argv is None else argv
     s = settings(argv)
@@ -97,6 +121,7 @@ def main(argv=None) -> int:
         print("Open GitHub Desktop, press 'Pull origin', then run AUTO_GSET.bat again.")
         return 3
     py = sys.executable
+    ensure_ocr_models()
     print("\n[1/3] Processing the official PDFs ...")
     r = subprocess.run([py, str(HERE / "gset_run.py"), "--data", str(DATA), "--pdfs", s["pdfs"], "--subject", "ALL",
                         "--allow-production-data"])
@@ -105,7 +130,15 @@ def main(argv=None) -> int:
         return r.returncode or 1
     print("\n[2/3] App files + app data check + writing into the app ...")
     import gset_export_app as ex
-    rc = ex.main(["--data", str(DATA), "--out", str(OUT), "--repo", str(repo), "--apply", "--refresh"])
+    # V1.14.20: only the subjects of the PDF folder given now are written into the app (a run on Political
+    # Science must not rewrite Life Sciences)
+    codes = folder_subjects(s["pdfs"])
+    print("  subjects of this folder: " + (", ".join(codes) if codes else "none found"))
+    if not codes:
+        print("No subject identified in this folder; nothing was written into the app.")
+        return 1
+    rc = ex.main(["--data", str(DATA), "--out", str(OUT), "--repo", str(repo), "--apply", "--refresh",
+                  "--subjects", ",".join(codes)])
     n = summary_numbers()
     print("\n[3/3] Result")
     print(f"  Verified questions (official key checked): {n.get('verified', '?')}")

@@ -48,7 +48,7 @@ _PIPELINE_LOCK = threading.Lock()
 _EXTRACT_LOCKS: dict = {}                 # workspace id -> lock; one extraction per workspace at a time
 _EXTRACT_LOCKS_GUARD = threading.Lock()
 CLASSIFIER_VERSION = ac.AUTO_CLASSIFIER_VERSION   # bump => every non-manual file is re-classified
-APP_VERSION = "1.14.19"
+APP_VERSION = "1.14.20"
 
 PAPER_TYPES = ("Paper-I", "Paper-II", "Paper-III")
 KIND_BY_TYPE = {gc.QUESTION_PAPER: "question", gc.ANSWER_KEY: "key",
@@ -728,6 +728,34 @@ def _repair_second_language_markers(line: str, last):
     return _SECOND_MARK.sub(fix, line), last
 
 
+_LABEL_EN = re.compile(r"(?:^|\s)((?:[a-h]|i{1,3}|iv|vi{0,3}|ix|x))\.\s", re.I)
+_LABEL_LINE = re.compile(r"^(\s*)([^\s.]{1,3})\.(\s+\S)")
+_CODE_L = r"(?:[a-h]|i{1,3}|iv|vi{0,3}|ix|x|\d{1,3})"
+# a code token; OCR glues "c and d" into "candd"
+_CODE_WORD = re.compile(r"(?i)^(?:" + _CODE_L + r"(?:and" + _CODE_L + r")*(?:and)?|and|only|both|all|none)$")
+
+
+def _code_only(text: str) -> bool:
+    """V1.14.20: an option made only of list codes ('a, c and d', 'i ii iv iii', '1 2 3 4')."""
+    toks = re.findall(r"[A-Za-z0-9]+", text or "")
+    glued = len(toks) == 1 and "and" in toks[0].lower() and toks[0].lower() != "and"
+    return (len(toks) >= 2 or glued) and all(_CODE_WORD.match(t) for t in toks) and \
+        not re.search(r"[\u0900-\u0AFF]", text)
+
+
+def _align_list_labels(eng_text: str, ind_lines: list) -> Optional[str]:
+    """V1.14.20: list labels of the Indic version (OCR reads 'a.' as 'થ.', 'b.' as '9.') replaced by the
+    labels of the English version, in order - only when both have the same number of labelled lines."""
+    labels = [m.group(1) for m in _LABEL_EN.finditer(eng_text or "")]
+    idx = [i for i, ln in enumerate(ind_lines) if i > 0 and _LABEL_LINE.match(ln)]
+    if len(labels) < 2 or len(labels) != len(idx):
+        return None
+    lines = list(ind_lines)
+    for lab, i in zip(labels, idx):
+        lines[i] = _LABEL_LINE.sub(lambda m: f"{m.group(1)}{lab}.{m.group(3)}", lines[i], count=1)
+    return " ".join(lines).strip()
+
+
 def parse_candidates_from_pages(pages: list[tuple[int, str, int]]) -> list[dict]:
     """Question candidates across all pages. A question that continues on the next page keeps its
     options: lines before the first question on a page are attached to the previous question only
@@ -755,10 +783,16 @@ def parse_candidates_from_pages(pages: list[tuple[int, str, int]]) -> list[dict]
             # (or vice versa) under the same number: one record with both languages
             eng, guj = (prev, None) if _script_of(prev["question"]) == "lat" else (None, prev)
             new_q = {"question": question, **{"option_" + k.lower(): v for k, v in opts.items()}}
+            if eng is not None:
+                # V1.14.20: the Indic text is the second one: its list labels (a. b. c. / i. ii.) are printed
+                # exactly as in the English text, so they are taken from there when the counts agree
+                new_q["question"] = _align_list_labels(eng["question"], q["body"]) or question
             eng, guj = (eng or new_q), (guj or new_q)
             prev["question"] = f"{eng['question']}\n{guj['question']}".strip()
             for k in "abcd":
                 e, g = (eng["option_" + k] or "").strip(), (guj["option_" + k] or "").strip()
+                if _code_only(e):
+                    g = ""          # V1.14.20: "a, c and d" / "i ii iv iii" is the same in both languages
                 prev["option_" + k] = e if (not g or re.sub(r"\W+", "", e.lower()) == re.sub(r"\W+", "", g.lower())) \
                     else (f"{e} / {g}" if e else g)
             prev["missing_options"] = [k.upper() for k in "abcd" if not prev["option_" + k]]
@@ -788,6 +822,9 @@ def parse_candidates_from_pages(pages: list[tuple[int, str, int]]) -> list[dict]
             m = _Q_START.match(ln)
             om = _OPT.match(ln)
             on = None if om else _OPT_NUM.match(ln)
+            if m and not om and cur is not None and cur.get("second") and \
+                    int(m.group(1)) not in (int(cur["qno"]) + 1, int(cur["qno"]) + 2):
+                m = None        # V1.14.20: a misread list label ("9." for "b.") inside the Gujarati block
             if m and not om and cur is not None and _sub_item(cur, int(m.group(1)), page_no, out):
                 # V1.14.1: "1. ... 2. ... 3. ..." statements / List-II items INSIDE a question are stem text,
                 # not new questions (they used to split the real question and create fake duplicates)
@@ -835,6 +872,17 @@ def parse_candidates_from_pages(pages: list[tuple[int, str, int]]) -> list[dict]
                 val = om.group(2) if om else on.group(2) if on else gm.group(1)
                 if carry and cur["opts"][key]:
                     continue                       # option letter already filled: not a continuation
+                # V1.14.20: statement labels "a. ... b. ... c. ... d. ..." read as options; the printed options
+                # "(A) ... (B) ..." follow: the labelled lines go back to the question text
+                style = "upper" if om and ln.lstrip().startswith("(") and om.group(1).isupper() else \
+                    "lowdot" if om and om.group(1).islower() and not ln.lstrip().startswith("(") else "other"
+                styles = cur.setdefault("styles", {})
+                if style == "upper" and key == "A" and any(cur["opts"].values()) and \
+                        all(styles.get(x) == "lowdot" for x in "ABCD" if cur["opts"][x]):
+                    cur["body"].extend(f"{x.lower()}. {cur['opts'][x]}" for x in "ABCD" if cur["opts"][x])
+                    cur["opts"] = dict.fromkeys("ABCD", "")
+                    styles.clear()
+                styles[key] = style
                 later = "ABCD"["ABCD".index(key) + 1:]
                 old = cur["opts"][key]
                 stem_like = len(old) > 45 or old.rstrip().endswith(("?", ":")) or re.search(r"[.?]\s+[A-Z(]", old)
@@ -2385,6 +2433,16 @@ class Workbench:
         both = sum(1 for ln in lines if len(re.findall(r"[A-Za-z]", ln)) >= 6 and len(cls._IND.findall(ln)) >= 6)
         return len(lines) >= 10 and both >= 8 and both >= 0.4 * len(lines)
 
+    @staticmethod
+    def columns_lang(lang) -> str:
+        """Cache language key of a column-wise reading (V1.14.20: best models, markers and labels as printed)."""
+        return f"{lang}#cols3"
+
+    def column_read_pages(self, sha, pages, lang) -> set:
+        """V1.14.20: pages of this PDF that were read column by column (two-language pages)."""
+        svc = self.ocr_service()
+        return {pg for pg in pages if svc.get(sha, pg, self.columns_lang(lang))}
+
     def _bilingual_columns(self, path, sha, pages, ocr_pages: set, lang, subject_code) -> list:
         """V1.14.19 (any subject printed in two languages side by side): an OCR page whose full-page reading
         interleaves the two columns is read column by column instead (left column, then right column; the
@@ -2393,7 +2451,7 @@ class Workbench:
         if "&" not in medium or not lang or "+" not in lang:
             return pages
         svc = self.ocr_service()
-        clang = f"{lang}#cols2"   # V1.14.19 column reading with repaired option markers
+        clang = self.columns_lang(lang)
         out = []
         for pno, text, imgs in pages:
             if pno in ocr_pages and self.interleaved_bilingual(text):

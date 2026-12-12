@@ -39,7 +39,7 @@ import scan_layout
 import workbench_core as core
 
 AUTO_VERSION = "1.10.0"
-RECOVERY_VERSION = "r9"   # V1.14.19: bilingual two-column pages (English column with eng, markers repaired, merged by qno)
+RECOVERY_VERSION = "r10"   # V1.14.20: Indic column with best models, labels aligned with the English column
 NATIVE_METHODS = ("text_rows", "text_sorted", "text_columns")
 # independent OCR readings besides the first pass (psm 6 @ 300 dpi): (dpi, page-segmentation mode).
 # Measured on real GSET scans: no single setting reads every page completely; two agreeing readings are needed.
@@ -148,6 +148,8 @@ _FOOTER_WORDS = re.compile(r"(?i)\bpol\.?\s*sc|political\s+science\s*[-–—]\s
 _IND_DIGITS = str.maketrans("०१२३४५६७८९૦૧૨૩૪૫૬૭૮૯", "01234567890123456789")
 # option texts that need no translation: list codes ("a, b and d", "i ii iv iii"), numbers
 _NEUTRAL_WORDS = {"and", "only", "both", "none", "all"}
+# a virama followed by a vowel sign ("ર્ી") does not occur in printed Gujarati / Hindi: OCR artefact
+_BAD_SIGN = re.compile(r"[\u094D\u0ACD][\u093E-\u094C\u0ABE-\u0ACC\u0901-\u0903\u0A81-\u0A83]")
 _LONE_IND_END = re.compile(r"\s[\u0905-\u0939\u0A85-\u0AB9](?![\u0900-\u0903\u093A-\u094F\u0A81-\u0A83\u0ABC-\u0ACD])"
                            r"[\s.,;:?!|'\"“”’-]*$")
 
@@ -194,9 +196,10 @@ def bilingual_problems(q) -> list:
             out.append("bilingual record: the numbers differ between the two languages")
             break
         known = {w.lower() for w in re.findall(r"[A-Za-z]+", en)}
-        latin = [w for w in re.findall(r"[A-Za-z]{2,}", ind) if w.lower() not in known
-                 and not re.fullmatch(r"[A-Z]{2,6}", w)]             # acronyms (IAEA, CFC) stay as printed
-        if latin or _LONE_IND_END.search(ind):
+        # an acronym is kept only when the English text has it too (USA, MBO); "રોબર્ટ MARL" is OCR noise
+        latin = [w for w in re.findall(r"[A-Za-z]{2,}", ind) if w.lower() not in known]
+        symbols = set(re.findall(r"[%$#@*^~<>{}\[\]\\]", ind)) - set(en)
+        if latin or symbols or _LONE_IND_END.search(ind) or _BAD_SIGN.search(ind) or re.search(r'\d["”]', en):
             out.append("bilingual record: OCR noise in the second-language text")
             break
     return out
@@ -695,6 +698,9 @@ def recover_workspace(wb, pid) -> dict:
                     two, _lines = scan_layout.page_structure(wb, c, path, sha, pg, lang)
                     if two:
                         two_col.add(pg)
+                # V1.14.20: two-language pages that the extraction already read column by column are two-column
+                # pages too (their full-page readings interleave the languages and can never agree)
+                two_col |= wb.column_read_pages(sha, ocr_pages, lang)
                 if two_col:
                     for name, psm in (("ocr_cols6", "6"), ("ocr_cols4", "4")):
                         key = f"{sha}:{name}:{RECOVERY_VERSION}:{','.join(map(str, sorted(two_col)))}"

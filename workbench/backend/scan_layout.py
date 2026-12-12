@@ -107,11 +107,70 @@ def column_text(cmd, path, page_no, lang, psm) -> str:
             if "+" in lang and "eng" in lang.split("+") and latin_column(text):
                 text = ocr_engine._run_tesseract(cmd, png, "eng", psm)["text"]
             elif "+" in lang:
+                if ocr_engine.best_available(lang):          # V1.14.20: Indic column with the best models
+                    best = ocr_engine.run_best(cmd, png, lang, psm)["text"]
+                    text = best if best.strip() else text
                 text = repair_option_markers(text)
             parts.append(text)
         finally:
             os.unlink(png)
+    if len(parts) == 2 and "+" in lang:
+        lat = [i for i in (0, 1) if latin_column(parts[i])]
+        if len(lat) == 1:
+            i = lat[0]
+            parts[1 - i] = align_indic_column(parts[i], parts[1 - i])
     return "\n".join(parts)
+
+
+_QLINE = re.compile(r"^\s*([0-9૦-૯]{1,3})\s*[.)]\s+\S")
+_LABEL_START = re.compile(r"^\s*\(?((?:[a-h]|i{1,3}|iv|vi{0,3}|ix|x))[.)]\s+\S", re.I)
+_IND_LABEL = re.compile(r"^(\s*\(?)([^\s.()]{1,3})([.)])(\s+\S)")
+
+
+def _blocks(text: str) -> dict:
+    """{question number: [lines]} of one column, numbers taken in sequence (a list line '9.' inside question
+    6 is not question 9)."""
+    out, cur, nxt = {}, None, None
+    for ln in (text or "").splitlines():
+        m = _QLINE.match(ln)
+        if m:
+            n = int(m.group(1).translate(_DIG))
+            if cur is None or n == nxt or (n > (nxt or 0) and n <= (nxt or 0) + 2):
+                cur, nxt = n, n + 1
+                out[cur] = [ln]
+                continue
+        if cur is not None:
+            out[cur].append(ln)
+    return out
+
+
+def align_indic_column(eng_text: str, ind_text: str) -> str:
+    """V1.14.20: the list labels (a. b. c. d. / i. ii. iii.) of the Indic column are printed exactly as in the
+    English column; OCR misreads them there ('a.' -> 'થ.', 'b.' -> '9.', 'c.' -> '૦.'). Within the same
+    question number, when both columns have the same count of labelled lines, the Indic labels are replaced
+    by the English ones, in order. Otherwise nothing is changed."""
+    eng = _blocks(eng_text)
+    out, cur, nxt = [], None, None
+    lines = (ind_text or "").splitlines()
+    groups, order = {}, []
+    for ln in lines:
+        m = _QLINE.match(ln)
+        n = int(m.group(1).translate(_DIG)) if m else None
+        if m and (cur is None or n == nxt):
+            cur, nxt = n, n + 1
+            order.append(("q", cur, ln))
+            groups[cur] = []
+            continue
+        if cur is not None and _IND_LABEL.match(ln):
+            groups[cur].append(len(order))
+        order.append(("l", cur, ln))
+    for qn, idx in groups.items():
+        labels = [_LABEL_START.match(x).group(1) for x in eng.get(qn, [])[1:] if _LABEL_START.match(x)]
+        if len(labels) >= 2 and len(labels) == len(idx):
+            for lab, i in zip(labels, idx):
+                kind, q, ln = order[i]
+                order[i] = (kind, q, _IND_LABEL.sub(lambda m: f"{m.group(1)}{lab}{m.group(3)}{m.group(4)}", ln, count=1))
+    return "\n".join(x[2] for x in order)
 
 
 def latin_column(text: str) -> bool:
@@ -276,8 +335,8 @@ def column_texts(cmd, path, pages, lang, psm) -> dict:
 # Indic characters: "(C)" as "(૦)", "(B)" as "(૩)" / "(8)". Such a token is restored ONLY where it is the
 # next letter expected after the option before it on the same question (A -> B -> C -> D); anything else
 # stays as read (and the record then fails the checks instead of being guessed).
-_MARK = re.compile(r"(^|\s)\(\s*([^\s()]{1,2})\s*\)(?=\s)", re.M)
-_LOOKS = {"B": set("૩38ઝ"), "C": set("૦0Oo©ઠ"), "D": set("ડ)»")}
+_MARK = re.compile(r"(^|\s)\(\s*([^\s()]{1,2})\s*\)?(?=\s)", re.M)
+_LOOKS = {"A": set("65&4"), "B": set("૩38ઝછ"), "C": set("૦0Oo©ઠ"), "D": set("ડ)»ઝ2")}
 _QSTART = re.compile(r"^\s*[0-9૦-૯]{1,3}\s*[.)]\s", re.M)
 
 
@@ -290,10 +349,13 @@ def repair_option_markers(text: str) -> str:
         def fix(m):
             nonlocal last
             tok = m.group(2)
+            closed = m.group(0).rstrip().endswith(")")
             if tok in ("A", "B", "C", "D"):
+                if not closed:
+                    return m.group(0)
                 last = tok
                 return m.group(0)
-            want = {"A": "B", "B": "C", "C": "D"}.get(last)
+            want = {None: "A", "A": "B", "B": "C", "C": "D"}.get(last)
             if want and len(tok) == 1 and tok in _LOOKS[want]:
                 last = want
                 return f"{m.group(1)}({want})"

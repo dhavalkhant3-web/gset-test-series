@@ -304,3 +304,11 @@ Branch `workbench-automation` = `main` + `workbench/` + `CLAUDE.md`. It is NOT m
   45 pass all checks (answers = official key), details in backend/BILINGUAL_V1_14_19.md. Political Science is
   NOT exported yet: the user requires both languages clean, so every question (English + Gujarati) is to be
   eye-checked against the official page first (reviewed_text flow, Gujarati fields to be added).
+
+### v1.14.20 (2026-12-12): automation does the eye-check corrections (backend/OCR_BEST_V1_14_20.md)
+* User: "make the automation do it"; "write only what the paper prints, nothing new".
+* Best Tesseract models (tessdata_best, downloaded once by gset_get_ocr_models.py / AUTO_GSET), labels and
+  option letters from the English column of the same page, code options, column pages in recovery, more
+  noise checks, AUTO_GSET writes only the folder's subjects (--subjects).
+* Nov 2025 Political Science: 22 clean (was 19), incomplete 36 -> 12. Not yet re-run on all 19 papers.
+* Container: tessdata_best/ (git-ignored) holds eng+guj best models for runs here.

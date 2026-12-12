@@ -74,10 +74,31 @@ def parse_tsv(tsv: str) -> dict:
             "conf": round(sum(confs) / len(confs), 1) if confs else None, "words": len(confs)}
 
 
-def _run_tesseract(cmd: str, png: str, lang: str, psm: str = "3") -> dict:
+# V1.14.20: the more accurate "best" Tesseract models (tessdata_best, free, from the Tesseract project) in the
+# folder `tessdata_best` next to this file (filled once by gset_get_ocr_models.py). Used for the Indic column of
+# two-language pages, where the standard model makes most mistakes.
+BEST_DIR = os.environ.get("GSET_TESSDATA_BEST") or os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                                                                "tessdata_best")
+
+
+def best_available(lang: str) -> bool:
+    """All languages of `lang` ("guj+eng") and the tsv config are in the best-model folder."""
+    if not os.path.isdir(BEST_DIR):
+        return False
+    have = all(os.path.isfile(os.path.join(BEST_DIR, f"{x}.traineddata")) for x in lang.split("+") if x)
+    return have and os.path.isfile(os.path.join(BEST_DIR, "configs", "tsv"))
+
+
+def run_best(cmd: str, png: str, lang: str, psm: str = "6") -> dict:
+    """OCR with the best models when they are installed, else with the standard ones."""
+    return _run_tesseract(cmd, png, lang, psm, tessdata=BEST_DIR if best_available(lang) else None)
+
+
+def _run_tesseract(cmd: str, png: str, lang: str, psm: str = "3", tessdata: Optional[str] = None) -> dict:
     env = dict(os.environ, OMP_THREAD_LIMIT="1")
+    extra = ["--tessdata-dir", tessdata] if tessdata else []
     try:
-        p = subprocess.run([cmd, png, "stdout", "-l", lang, "--psm", str(psm), "tsv"], capture_output=True, text=True,
+        p = subprocess.run([cmd, png, "stdout", *extra, "-l", lang, "--psm", str(psm), "tsv"], capture_output=True, text=True,
                            timeout=300, encoding="utf-8", errors="replace", env=env)
         return {**parse_tsv(p.stdout), "error": None if p.returncode == 0 else (p.stderr or "")[:200]}
     except Exception as e:  # pragma: no cover - environment failure
