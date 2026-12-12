@@ -264,3 +264,10 @@ Branch `workbench-automation` = `main` + `workbench/` + `CLAUDE.md`. It is NOT m
   * syllabus_units.json has the 13 Life Sciences units.
   APK run 48765249939.
 * NEXT: the user installs that APK and gives an OK; then merge into main (never without the OK).
+
+### 2026-12-12: tips in the app
+* User: tips not visible in Life Sciences. Data had tips (3 empty: OCT2011 Q7, Q29, AUG2017 Q7); the app's
+  answer review (after a mock/test) showed only the explanation (empty) and no tip. App branch
+  claude/life-sciences-app-fix 162c224: tip in review page, empty explanation/tip hidden, other-language
+  fallback (all subjects). APK run 48930185250 green. tip_gu is still English text (open).
+* User is running v1.14.17 on Political Science (`G:\GSET\New folder (3)\11 rajniti science baki`, 41 PDFs).
