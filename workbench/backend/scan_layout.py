@@ -100,10 +100,25 @@ def column_text(cmd, path, page_no, lang, psm) -> str:
     for clip in (fitz.Rect(0, 0, r.width / 2, r.height), fitz.Rect(r.width / 2, 0, r.width, r.height)):
         png, _ = _render(path, page_no, clip)
         try:
-            parts.append(ocr_engine._run_tesseract(cmd, png, lang, psm)["text"])
+            text = ocr_engine._run_tesseract(cmd, png, lang, psm)["text"]
+            # V1.14.19: bilingual scans (English column + Gujarati/Hindi column): an Indic+English model reads
+            # English letters as Indic digits ("(B)" -> "(૩)"). A column that is plainly Latin is read once more
+            # with English alone; the Indic column keeps the combined model.
+            if "+" in lang and "eng" in lang.split("+") and latin_column(text):
+                text = ocr_engine._run_tesseract(cmd, png, "eng", psm)["text"]
+            elif "+" in lang:
+                text = repair_option_markers(text)
+            parts.append(text)
         finally:
             os.unlink(png)
     return "\n".join(parts)
+
+
+def latin_column(text: str) -> bool:
+    """A column whose letters are mostly Latin (an English column of a bilingual page)."""
+    lat = len(re.findall(r"[A-Za-z]", text or ""))
+    ind = len(re.findall(r"[\u0900-\u097F\u0A80-\u0AFF]", text or ""))
+    return lat >= 40 and lat > 4 * ind
 
 
 def question_starts(lay, two: bool) -> list:
@@ -255,3 +270,33 @@ def column_texts(cmd, path, pages, lang, psm) -> dict:
     pages = list(pages)
     with ThreadPoolExecutor(max_workers=_workers()) as ex:
         return dict(zip(pages, ex.map(lambda pg: column_text(cmd, path, pg, lang, psm), pages)))
+
+
+# V1.14.19: in the Indic column of a bilingual page the Latin option letters are often read as look-alike
+# Indic characters: "(C)" as "(૦)", "(B)" as "(૩)" / "(8)". Such a token is restored ONLY where it is the
+# next letter expected after the option before it on the same question (A -> B -> C -> D); anything else
+# stays as read (and the record then fails the checks instead of being guessed).
+_MARK = re.compile(r"(^|\s)\(\s*([^\s()]{1,2})\s*\)(?=\s)", re.M)
+_LOOKS = {"B": set("૩38ઝ"), "C": set("૦0Oo©ઠ"), "D": set("ડ)»")}
+_QSTART = re.compile(r"^\s*[0-9૦-૯]{1,3}\s*[.)]\s", re.M)
+
+
+def repair_option_markers(text: str) -> str:
+    out, last = [], None
+    for line in (text or "").splitlines():
+        if _QSTART.match(line):
+            last = None
+
+        def fix(m):
+            nonlocal last
+            tok = m.group(2)
+            if tok in ("A", "B", "C", "D"):
+                last = tok
+                return m.group(0)
+            want = {"A": "B", "B": "C", "C": "D"}.get(last)
+            if want and len(tok) == 1 and tok in _LOOKS[want]:
+                last = want
+                return f"{m.group(1)}({want})"
+            return m.group(0)
+        out.append(_MARK.sub(fix, line))
+    return "\n".join(out)

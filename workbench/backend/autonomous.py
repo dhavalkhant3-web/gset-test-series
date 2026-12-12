@@ -39,7 +39,7 @@ import scan_layout
 import workbench_core as core
 
 AUTO_VERSION = "1.10.0"
-RECOVERY_VERSION = "r7"   # V1.14.1: parser keeps statement lists inside their question
+RECOVERY_VERSION = "r9"   # V1.14.19: bilingual two-column pages (English column with eng, markers repaired, merged by qno)
 NATIVE_METHODS = ("text_rows", "text_sorted", "text_columns")
 # independent OCR readings besides the first pass (psm 6 @ 300 dpi): (dpi, page-segmentation mode).
 # Measured on real GSET scans: no single setting reads every page completely; two agreeing readings are needed.
@@ -131,8 +131,65 @@ def sanity_problems(q) -> list:
         out.append("corrupted / unmapped characters in the text")
     if any((q.get("option_" + k) or "").rstrip().endswith("?") and len(q.get("option_" + k) or "") > 25 for k in "abcd"):
         out.append("an option ends with '?' (probably part of the question text)")
-    if any(_EMBEDDED_OPT.search(q.get("option_" + k) or "") for k in "abcd"):
+    if any(_EMBEDDED_OPT.search(q.get("option_" + k) or "") or _EMBEDDED_IND_OPT.search(q.get("option_" + k) or "")
+           for k in "abcd"):
         out.append("an option contains another option marker (options or columns merged)")
+    out += bilingual_problems(q)
+    return out
+
+
+# V1.14.19: an option marker misread inside Indic text ("(૦)" for "(C)", "(૩)" for "(B)", "(ક)")
+_EMBEDDED_IND_OPT = re.compile(r"(?:^|\s)\(\s*[\u0966-\u096F\u0AE6-\u0AEF\u0900-\u097F\u0A80-\u0AFF]{1,2}\s*\)\s")
+_IND_ANY = re.compile(r"[\u0900-\u097F\u0A80-\u0AFF]")
+
+
+# option texts that need no translation: list codes ("a, b and d", "i ii iv iii"), numbers
+_NEUTRAL_WORDS = {"and", "only", "both", "none", "all"}
+_LONE_IND_END = re.compile(r"\s[\u0905-\u0939\u0A85-\u0AB9](?![\u0900-\u0903\u093A-\u094F\u0A81-\u0A83\u0ABC-\u0ACD])"
+                           r"[\s.,;:?!|'\"“”’-]*$")
+
+
+def bilingual_complete(q) -> bool:
+    """Question and all four options carry English and an Indic script (or a text that needs no
+    translation, e.g. 'a, b and d'), and nothing in it looks like two columns matched wrongly."""
+    stem = q.get("question") or ""
+    lines = [ln for ln in stem.split("\n") if ln.strip()]
+    return (len(lines) >= 2 and bool(re.search(r"[A-Za-z]{3}", lines[0])) and bool(_IND_ANY.search(lines[-1]))
+            and not bilingual_problems(q))
+
+
+def bilingual_problems(q) -> list:
+    """V1.14.19: a record that carries two languages (English + Gujarati/Hindi) must carry both in the
+    question AND in every option, and the Indic question must not hold option markers of its own: otherwise
+    the two columns were matched wrongly (an option of one language under the wrong letter)."""
+    stem = q.get("question") or ""
+    lines = [ln for ln in stem.split("\n") if ln.strip()]
+    if not (len(lines) >= 2 and re.search(r"[A-Za-z]{3}", lines[0]) and _IND_ANY.search(lines[-1])):
+        return []
+    out = []
+    for k in "abcd":
+        o = q.get("option_" + k) or ""
+        en, _sep, ind = o.partition(" / ")
+        if not ind and _IND_ANY.search(o) and re.search(r"[A-Za-z]{3}", o):
+            continue                       # one text that is the same in both languages ("a, b and d")
+        if not ind or not _IND_ANY.search(ind) and not re.search(r"\d", ind):
+            words = re.findall(r"[A-Za-z]+", o)
+            if not all(len(w) <= 3 or w.lower() in _NEUTRAL_WORDS for w in words):
+                out.append("bilingual record: an option has only one language (columns matched wrongly?)")
+                break
+    if re.search(r"(?:^|\s)\([A-D]\)\s", lines[-1]) or re.search(r"(?:^|\s)\d{1,3}\s*\.\s+\S", lines[-1][4:]):
+        out.append("bilingual record: the second-language question holds options or another question")
+    # OCR noise in the Indic text: Latin letters that are not in the English text ("હેના Wloe ના" for
+    # Hannah Arendt), or a lone Indic letter standing at the end of a field ("... પ્રોસેસ ર")
+    pairs = [("\n".join(lines[:-1]), lines[-1])] + [((q.get("option_" + k) or "").partition(" / ")[0],
+                                                    (q.get("option_" + k) or "").partition(" / ")[2]) for k in "abcd"]
+    for en, ind in pairs:
+        known = {w.lower() for w in re.findall(r"[A-Za-z]+", en)}
+        latin = [w for w in re.findall(r"[A-Za-z]{2,}", ind) if w.lower() not in known
+                 and not re.fullmatch(r"[A-Z]{2,6}", w)]             # acronyms (IAEA, CFC) stay as printed
+        if latin or _LONE_IND_END.search(ind):
+            out.append("bilingual record: OCR noise in the second-language text")
+            break
     return out
 
 
@@ -484,7 +541,32 @@ def _method_candidates(wb, c, pid, sha, path, method, pages_hint=None, subject=N
 def _failing(r) -> bool:
     return (not r["approved"] and not r["human_edited"] and
             (r["incomplete"] or r["ocr_flag"] or not (r["question"] or "").strip()
-             or any(not (r["option_" + k] or "").strip() for k in "abcd")))
+             or any(not (r["option_" + k] or "").strip() for k in "abcd") or _one_language_only(r)
+             or _stale_ocr_reading(r)))
+
+
+def _stale_ocr_reading(r) -> bool:
+    """V1.14.19: an OCR record (also one recovered by an earlier version) that fails today's sanity checks is
+    read again, so a better reading of a newer version can replace it."""
+    try:
+        return (r["extraction_method"] or "").upper().startswith("OCR") and bool(sanity_problems(dict(r)))
+    except (IndexError, KeyError):
+        return False
+
+
+def _one_language_only(r) -> bool:
+    """V1.14.19: a subject printed in two languages (e.g. 'English & Gujarati') needs both in the record; a
+    record with only one of them is re-read like an incomplete one (never filled in by us)."""
+    try:
+        code = r["subject_code"]
+    except (IndexError, KeyError):
+        return False
+    medium = (core.GSET_SUBJECTS.get(str(code), {}) or {}).get("medium") or ""
+    if "&" not in medium:
+        return False
+    text = _row_text(r)
+    ind = r"[\u0A80-\u0AFF]" if "Gujarati" in medium else r"[\u0900-\u097F]"
+    return not (re.search(ind, text) and re.search(r"[A-Za-z]{3}", text))
 
 
 def _tail_is_footer(tail: str) -> bool:
@@ -732,6 +814,12 @@ def resolve_duplicates(wb, pid) -> dict:
     out = Counter()
     with wb.connect() as c:
         rows = c.execute("SELECT * FROM questions WHERE paper_id=?", (pid,)).fetchall()
+        # V1.14.19: GSET questions are numbered from 1; a record numbered 0 is a misread list line ("c." -> "0.")
+        for r in [r for r in rows if str(r["qno"]).strip() in ("0", "00") and not r["approved"]
+                  and not r["human_edited"]]:
+            _archive(wb, c, r, "numbered 0: a misread list line, not a GSET question number", None)
+            out["archived_number_zero"] += 1
+        rows = c.execute("SELECT * FROM questions WHERE paper_id=?", (pid,)).fetchall()
         groups = defaultdict(list)
         pending = []
         for r in rows:
@@ -801,6 +889,11 @@ def _in_sequence(qno, rest, unique):
     if not str(qno).isdigit() or any(r["approved"] or r["human_edited"] for r in rest):
         return None, None
     if len({_script(_row_text(r)) for r in rest}) > 1:       # bilingual halves are not out-of-sequence copies
+        # V1.14.19: ... unless exactly one record already holds BOTH languages completely and passes every
+        # check (a column-wise reading); the others are fragments of an interleaved full-page reading
+        whole = [r for r in rest if _sane(dict(r)) and bilingual_complete(dict(r))]
+        if len(whole) == 1:
+            return whole[0], "fragment of an interleaved two-language reading; the complete two-language record is kept"
         return None, None
     n = int(qno)
     lower = [k for k in unique if k < n]

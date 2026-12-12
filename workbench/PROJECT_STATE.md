@@ -284,3 +284,16 @@ Branch `workbench-automation` = `main` + `workbench/` + `CLAUDE.md`. It is NOT m
   answers and units unchanged, 0 pictures, subjects.json source_verified true.
   App branch claude/life-sciences-app-fix 2eaa34c, APK run 48938673912. Merge to main only after the user's OK.
   Other subjects: same flow (gset_text_review.py sheet -> eye check -> verdicts -> build -> export).
+
+### v1.14.19 (2026-12-12): two-language subjects (Political Science 11)
+* User's PC run (v1.14.17, `11 rajniti science baki`, 41 PDFs, files in RAJNITI_SASTR.zip): Political
+  Science 8 verified of 1200. The same AUTO_GSET run also rewrote Life Sciences in the user's local app copy
+  with older data -> told the user to Discard those changes (good data only on claude/life-sciences-app-fix).
+* Cause + fixes: backend/BILINGUAL_V1_14_19.md. Nov 2025 here: 0 -> 20 verified (aligned, official key).
+  Stacked papers (2002-2017): structure fixed, Gujarati OCR noise still blocks all.
+* This container (new session) has NO network for pip: PyMuPDF missing -> container-only shim
+  /home/claude/shim/fitz (pypdfium2 + pdfplumber), guj.traineddata fetched via git sparse clone of
+  tesseract-ocr/tessdata_fast. 146 tests need real PyMuPDF -> user must run run_tests.bat.
+* OPEN DECISION (asked user): require both languages for every exported question (few questions), or export
+  English text verified + Gujarati only where it passes the checks (app falls back to English).
+* TODO: AUTO_GSET should write only the subjects of the given PDF folder (it rewrote Life Sciences).

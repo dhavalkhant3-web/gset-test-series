@@ -48,7 +48,7 @@ _PIPELINE_LOCK = threading.Lock()
 _EXTRACT_LOCKS: dict = {}                 # workspace id -> lock; one extraction per workspace at a time
 _EXTRACT_LOCKS_GUARD = threading.Lock()
 CLASSIFIER_VERSION = ac.AUTO_CLASSIFIER_VERSION   # bump => every non-manual file is re-classified
-APP_VERSION = "1.14.18"
+APP_VERSION = "1.14.19"
 
 PAPER_TYPES = ("Paper-I", "Paper-II", "Paper-III")
 KIND_BY_TYPE = {gc.QUESTION_PAPER: "question", gc.ANSWER_KEY: "key",
@@ -704,6 +704,30 @@ def _sub_item(cur: dict, n: int, page_no: int, out: list) -> bool:
     return bool(_LIST_CUE.search(body))
 
 
+# V1.14.19: option letters of the Gujarati block of a stacked bilingual paper, as an English+Gujarati model
+# misreads them. A token is restored only when it is the NEXT letter expected (A -> B -> C -> D).
+_SECOND_MARK = re.compile(r"(^|\s)(?:\(\s*([^\s()]{1,3})\s*\)?|([^\s()]{1,3})\))(?=\s|$)")
+_SECOND_LOOKS = {"A": {"&", "4", "ઢ", "હહ", "હ6&", "6&"}, "B": {"8", "3", "૩", "ઝ", "68", "ઉ68", "૩3"},
+                 "C": {"0", "૦", "O", "o", "©", "૦9", "9", "0", "ઠ"}, "D": {"»", "ઝે", "@", "2", "ડ", "D", "9)", "છે"}}
+
+
+def _repair_second_language_markers(line: str, last):
+    def fix(m):
+        nonlocal last
+        tok = m.group(2) or m.group(3)
+        if m.group(2) and not m.group(0).rstrip().endswith(")") and tok in ("A", "B", "C", "D"):
+            return m.group(0)                 # "(A" without its bracket: leave as read
+        if tok in ("A", "B", "C", "D"):
+            last = tok
+            return f"{m.group(1)}({tok})"
+        want = {None: "A", "A": "B", "B": "C", "C": "D"}.get(last)
+        if want and tok in _SECOND_LOOKS[want]:
+            last = want
+            return f"{m.group(1)}({want})"
+        return m.group(0)
+    return _SECOND_MARK.sub(fix, line), last
+
+
 def parse_candidates_from_pages(pages: list[tuple[int, str, int]]) -> list[dict]:
     """Question candidates across all pages. A question that continues on the next page keeps its
     options: lines before the first question on a page are attached to the previous question only
@@ -719,6 +743,12 @@ def parse_candidates_from_pages(pages: list[tuple[int, str, int]]) -> list[dict]
         question = " ".join(q["body"]).strip()
         missing = [k for k, v in opts.items() if not v]
         prev = out[-1] if out else None
+        if not (prev and prev["qno"] == q["qno"]):
+            # V1.14.19: two-column bilingual page read column by column (English 5, 6 ... then Gujarati 5, 6 ...):
+            # the other language of the same question is an earlier, not yet merged record on this or the
+            # previous page
+            prev = next((x for x in reversed(out[-12:]) if x["qno"] == q["qno"] and not x.get("bilingual_merged")
+                         and x["source_page"] in (q["page"], q["page"] - 1)), prev)
         if prev and prev["qno"] == q["qno"] and prev["source_page"] in (q["page"], q["page"] - 1) and \
                 {_script_of(prev["question"]), _script_of(question)} == {"lat", "guj"}:
             # V1.10: bilingual paper - the Gujarati version of the same question follows the English one
@@ -752,7 +782,9 @@ def parse_candidates_from_pages(pages: list[tuple[int, str, int]]) -> list[dict]
                     re.match(r"^\(?\s*B\s*\)", lines[i + 1]):
                 lines[i] = "(A) " + _OPT_GARBLED.match(lines[i]).group(1)
         seen_start = False
-        for ln in lines:
+        queue = list(lines)
+        while queue:
+            ln = queue.pop(0)
             m = _Q_START.match(ln)
             om = _OPT.match(ln)
             on = None if om else _OPT_NUM.match(ln)
@@ -774,6 +806,22 @@ def parse_candidates_from_pages(pages: list[tuple[int, str, int]]) -> list[dict]
                 seen_start = True
                 continue
             if cur is None or _FOOTER.match(ln):
+                continue
+            if cur.get("second"):
+                ln, cur["last_mark"] = _repair_second_language_markers(ln, cur.get("last_mark"))
+                parts = split_inline_options(ln)
+                if len(parts) > 1:
+                    ln, queue[0:0] = parts[0], parts[1:]
+                om = _OPT.match(ln)
+                on = None if om else _OPT_NUM.match(ln)
+            elif not om and all(cur["opts"].values()) and _script_of(ln) == "guj" and \
+                    _script_of(" ".join(cur["body"])) == "lat":
+                # V1.14.19: stacked bilingual paper - the English question with its four options is followed
+                # by the Gujarati version WITHOUT its own number: that version is read as a second block of
+                # the same number and merged with the English one in close()
+                close(cur)
+                cur = {"qno": cur["qno"], "body": [ln], "opts": dict.fromkeys("ABCD", ""), "page": page_no,
+                       "end": page_no, "last": None, "second": True, "last_mark": None}
                 continue
             carry = not seen_start and cur["page"] != page_no
             gm = None
@@ -2319,8 +2367,49 @@ class Workbench:
                     else:
                         fixed.append((pno, text, imgs))
                 pages = fixed
+                pages = self._bilingual_columns(path, sha, pages, set(ocr_conf), lang, subject_code)
         still = [pno for pno, text, _i in pages if len(text.strip()) < 20]
         return pages, ocr_conf, still
+
+    _IND = re.compile(r"[\u0900-\u097F\u0A80-\u0AFF]")
+
+    @classmethod
+    def interleaved_bilingual(cls, text: str) -> bool:
+        """V1.14.19: a full-page reading of a two-column bilingual page (English column beside the Gujarati or
+        Hindi column) gives lines that carry both scripts ("5. Which of ... 5. ટી.એચ. માર્શલનાં ...")."""
+        lines = [ln for ln in (text or "").splitlines() if len(ln.strip()) >= 12]
+        both = sum(1 for ln in lines if len(re.findall(r"[A-Za-z]", ln)) >= 6 and len(cls._IND.findall(ln)) >= 6)
+        return len(lines) >= 10 and both >= 8 and both >= 0.4 * len(lines)
+
+    def _bilingual_columns(self, path, sha, pages, ocr_pages: set, lang, subject_code) -> list:
+        """V1.14.19 (any subject printed in two languages side by side): an OCR page whose full-page reading
+        interleaves the two columns is read column by column instead (left column, then right column; the
+        English column with the English model). The column reading is cached like any OCR page."""
+        medium = (GSET_SUBJECTS.get(str(subject_code), {}) or {}).get("medium") or ""
+        if "&" not in medium or not lang or "+" not in lang:
+            return pages
+        svc = self.ocr_service()
+        clang = f"{lang}#cols2"   # V1.14.19 column reading with repaired option markers
+        out = []
+        for pno, text, imgs in pages:
+            if pno in ocr_pages and self.interleaved_bilingual(text):
+                e = svc.get(sha, pno, clang)
+                if e is None:
+                    try:
+                        import scan_layout
+                        e = {"text": scan_layout.column_text(svc.cmd, path, pno, lang, "6"), "conf": None,
+                             "words": 0, "error": None}
+                    except Exception as ex:      # pragma: no cover - render failure: keep the full-page text
+                        e = {"text": "", "conf": None, "words": 0, "error": f"{type(ex).__name__}"}
+                    if e["text"].strip():
+                        k = svc.key(sha, pno, clang)
+                        svc.cache[k] = e
+                        svc.new[k] = e
+                if e and e["text"].strip():
+                    out.append((pno, clean_ocr_text(e["text"]), imgs))
+                    continue
+            out.append((pno, text, imgs))
+        return out
 
     def _flag(self, c, pid, sha, page, kind, detail) -> int:
         """Record one extraction flag; returns 1 if a new flag row was created, else 0.

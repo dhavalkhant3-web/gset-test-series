@@ -26,7 +26,7 @@ from typing import Optional
 
 import workbench_core as core
 
-MEDIA_VERSION = "m6"
+MEDIA_VERSION = "m7"
 FIG_DPI = 200
 SUP = dict(zip("0123456789+-=()n", "⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻⁼⁽⁾ⁿ"))
 SUB = dict(zip("0123456789+-=()", "₀₁₂₃₄₅₆₇₈₉₊₋₌₍₎"))
@@ -394,15 +394,13 @@ def _scanned_snapshot(wb, pid, path, sha, r, figdir) -> Optional[str]:
         lay = lines
         starts = scan_layout.question_starts(lines, two)
         mine = [s for s in starts if s[0] == str(r["qno"])]
-        if len(mine) != 1:
-            return None                       # number not found (or found twice): no guessing
-        _q, col, top = mine[0]
-        nxt = [s[2] for s in starts if s[1] == col and s[2] > top + 5]
         W, H = lay["W"], lay["H"]
-        if nxt:
-            bottom = min(nxt) - 6          # stop above the next question's number line
-        else:                              # last question on the page: stop above the page footer
-            body = []
+
+        def bottom_of(col, top):
+            nxt = [s[2] for s in starts if s[1] == col and s[2] > top + 5]
+            if nxt:
+                return min(nxt) - 6        # stop above the next question's number line
+            body = []                      # last question on the page: stop above the page footer
             for ln in scan_layout._lines(lines):
                 text = " ".join(w[4] for w in ln)
                 if ln[0][1] <= top or (two and (ln[0][0] >= W * 0.45) != bool(col)):
@@ -410,8 +408,20 @@ def _scanned_snapshot(wb, pid, path, sha, r, figdir) -> Optional[str]:
                 if core._PTO.search(text) or core._RUNNING.match(text) or re.fullmatch(r"\W*\d{1,3}\W*", text):
                     continue
                 body.append(max(w[3] for w in ln))
-            bottom = max(body + [top + 20]) + 4
-        x0, x1 = ((0.0, W * 0.5) if col == 0 else (W * 0.45, W)) if two else (0.0, W)
+            return max(body + [top + 20]) + 4
+
+        if two and len(mine) == 2 and {m[1] for m in mine} == {0, 1} and abs(mine[0][2] - mine[1][2]) < 0.25 * H:
+            # V1.14.19: bilingual page - the same number once in each column (English beside Gujarati/Hindi):
+            # the snapshot shows both columns of this question
+            top = min(m[2] for m in mine)
+            bottom = max(bottom_of(m[1], m[2]) for m in mine)
+            x0, x1 = 0.0, W
+        elif len(mine) != 1:
+            return None                       # number not found (or found twice otherwise): no guessing
+        else:
+            _q, col, top = mine[0]
+            bottom = bottom_of(col, top)
+            x0, x1 = ((0.0, W * 0.5) if col == 0 else (W * 0.45, W)) if two else (0.0, W)
         name = f"{r['id']}_question.png"
         _crop(path, r["source_page"], (x0 + 2, top - 4, x1 - 2, bottom), figdir / name)
         return name
