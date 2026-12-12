@@ -141,6 +141,8 @@ def build(data: Path, include_review: bool, ocr_as_verified: bool, repo: Path = 
         reviewed = reviewed_mappings(code, units)
         reviewed_tip = reviewed_tips(code)
         reviewed_q = reviewed_questions(code)
+        import gset_text_review
+        page_text = gset_text_review.reviewed_text(code, REVIEWED_DIR.parent / "reviewed_text")
         # V1.14.8 --refresh: sessions this workbench wrote earlier are written again (better text, syllabus units,
         # withdrawn answers reach the app). Sessions from anywhere else are never touched, and a workbench session
         # is replaced only when this export has it again - never deleted.
@@ -152,6 +154,7 @@ def build(data: Path, include_review: bool, ocr_as_verified: bool, repo: Path = 
                     x["tip_en"] = clean_tip(x.get("tip_en") or "", not x.get("review_flag"))
                     x["tip_gu"] = clean_tip(x.get("tip_gu") or "", not x.get("review_flag"))
                     _apply_reviewed(x, reviewed, units)
+                    _apply_page_text(x, page_text.get(x["id"]))
                     if x.get("unit_mapping_status") != "reviewed" and x.get("unit_id") and \
                             x.get("unit") not in unit_no:
                         x.update({"unit_id": "", "unit": ""})
@@ -241,6 +244,8 @@ def build(data: Path, include_review: bool, ocr_as_verified: bool, repo: Path = 
                     _finish_tip(rec, reviewed_tip.get(rec["id"]))
                     exported.append(rec)
                 exported = merge_reviewed_questions(exported, reviewed_q.get(paper_id) or {}, reviewed, units)
+                for x in exported:
+                    _apply_page_text(x, page_text.get(x["id"]), reviewed_tip.get(x["id"]))
                 if not exported:
                     continue
                 if replace:
@@ -296,6 +301,7 @@ def build(data: Path, include_review: bool, ocr_as_verified: bool, repo: Path = 
                 "questions_loaded": len(questions),
                 "paper_iii_archive_questions": len(p3),
                 "review_flagged": sum(1 for x in questions + p3 if x.get("review_flag")),
+                "text_source_verified": sum(1 for x in questions + p3 if x.get("source_verified")),
                 "kept_from_repository": {"questions": len(repo_q), "paper_iii": len(repo_p3) if isinstance(repo_p3, list) else 0},
                 "added_by_workbench": {"Paper-II": len(new_q["Paper-II"]), "Paper-III": len(new_q["Paper-III"])},
                 "sessions_already_in_repository_not_exported": skipped,
@@ -409,6 +415,29 @@ def _reviewed_record(r: dict) -> dict:
         "verification_status": "verified_second_reading", "syllabus_unit": "", "unit_mapping_status": "unmapped",
         "unit_id": "", "unit": "", "language": "en",
     }
+
+
+def _apply_page_text(rec: dict, e, written=None) -> None:
+    """V1.14.18: reviewed_text/<code>.json (gset_text_review.py): the question's text was compared with the
+    official page by eye. match / corrected -> that text, source_verified true; exception or nothing -> unchanged."""
+    if not e or e.get("status") not in ("match", "corrected") or rec.get("has_figure"):
+        return
+    changed = e["question_en"] != rec.get("question_en") or list(e["options_en"]) != list(rec.get("options_en") or [])
+    if (rec.get("question_gu") or "") in ("", rec.get("question_en")):
+        rec["question_gu"] = e["question_en"]
+    if list(rec.get("options_gu") or []) in ([], list(rec.get("options_en") or [])):
+        rec["options_gu"] = list(e["options_en"])
+    rec.update({"question_en": e["question_en"], "options_en": list(e["options_en"]), "source_verified": True,
+                "verification_status": "verified_page_match", "review_note": ""})
+    if changed:   # the tip was written from the old OCR text
+        import tip_generator as tips
+        t = tips.generate_tip({"question": e["question_en"], **{f"option_{k}": o for k, o in
+                                                                  zip("abcd", e["options_en"])}})
+        tip = clean_tip(t.get("tip") or "", True)
+        if tip:
+            rec["tip_en"] = tip
+            rec["tip_gu"] = ""
+            _finish_tip(rec, written)
 
 
 def merge_reviewed_questions(exported: list, rv: dict, reviewed_units: dict, units: list) -> list:
@@ -531,6 +560,9 @@ def apply_to_repo(result: dict, out: Path, repo: Path, pub_lines: list) -> Path:
             if r and r.get("new"):
                 s["papers_loaded"] = r["meta"]["papers_loaded"]
                 s["questions_loaded"] = r["meta"]["questions_loaded"]
+                # V1.14.18: the subject counts as source-verified only when every question's text was matched
+                s["source_verified"] = r["meta"]["text_source_verified"] == (
+                    r["meta"]["questions_loaded"] + r["meta"]["paper_iii_archive_questions"])
                 s["data_status"] = (f"{r['meta']['questions_loaded']} Paper-II questions; "
                                     f"{r['meta']['added_by_workbench']['Paper-II']} added automatically by the GSET "
                                     f"Workbench (official question paper + official final key).")
