@@ -1035,9 +1035,9 @@
     "independent_second_pass_ledger_before": 261,
     "independent_second_pass_ledger_after": 266,
     "independent_second_pass_pending_after": 34,
-    "canonical_embedded_independent_second_pass_before": 161,
-    "canonical_embedded_independent_second_pass_after": 166,
-    "ledger_vs_embedded_marker_discrepancy": 85,
+    "canonical_embedded_independent_second_pass_before": 166,
+    "canonical_embedded_independent_second_pass_after": 171,
+    "ledger_vs_embedded_marker_discrepancy": 95,
     "new_question_ids": [
       "GSET-ENV26-NOV2025-Q061",
       "GSET-ENV26-NOV2025-Q062",
@@ -1067,6 +1067,6 @@
     ],
     "mapping_verified": 5,
     "mapping_pending": 0,
-    "note": "November 2025 Q61-Q65 independently second-pass visually verified. Q62's matching structure was checked. Existing source/key/mapping/review flags and active counts remain unchanged. The pre-existing 85-record discrepancy between the aggregate second-pass ledger and embedded per-question markers remains unresolved; no historical bulk backfill."
+    "note": "November 2025 Q61-Q65 independently second-pass visually verified. Q62 matching structure checked. Source/key/mapping/review flags and active counts unchanged. A pre-existing 95-record discrepancy remains between the 266-ID aggregate second-pass ledger and 171 embedded per-question markers; historical markers were not bulk backfilled."
   }
 }
