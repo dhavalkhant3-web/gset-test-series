@@ -294,6 +294,9 @@ Branch `workbench-automation` = `main` + `workbench/` + `CLAUDE.md`. It is NOT m
 * This container (new session) has NO network for pip: PyMuPDF missing -> container-only shim
   /home/claude/shim/fitz (pypdfium2 + pdfplumber), guj.traineddata fetched via git sparse clone of
   tesseract-ocr/tessdata_fast. 146 tests need real PyMuPDF -> user must run run_tests.bat.
-* OPEN DECISION (asked user): require both languages for every exported question (few questions), or export
-  English text verified + Gujarati only where it passes the checks (app falls back to English).
+* USER DECISION (2026-12-12): a two-language subject goes into the app ONLY with both languages clean
+  (current gates stay). To raise the count: full run of all 17 papers here, then the page eye-check flow
+  (gset_text_review.py / reviewed_text/11.json) for English AND Gujarati of each question.
+* Two chats worked on the same branches on 2026-12-12 (other chat: v1.14.18 text review, Life Sciences
+  1532/1532 source_verified, app 2eaa34c). This chat rebased its bilingual work to v1.14.19 (6a3546b).
 * TODO: AUTO_GSET should write only the subjects of the given PDF folder (it rewrote Life Sciences).
