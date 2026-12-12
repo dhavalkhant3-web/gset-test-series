@@ -86,7 +86,7 @@
       "source_verified": true,
       "review_flags_remaining_count": 2,
       "status": "source_verified_final_key_reconciled_syllabus_mapping_partially_verified_with_question_level_review",
-      "review_note": "Reconciled manifest against canonical questions.json on 16 November 2026: Q1–Q100 are present for this paper; every record has source_verified=true, answer_key_verified=true, review_flag=false, and syllabus_mapping_status=verified. Official final-key parity is recorded as complete. No review-only records remain for this paper. Independent second-pass visual comparison completed for Q1-Q5 on official printed pages 3-4 (PDF indexes 2-3); all five stems and all four options match, Q1 matching table/code rows and Q4 statement set checked, final-key parity 5/5. Cumulative independent second-pass count 210/300; 90 remain. Independent second-pass visual review completed Q11-Q14 on printed pages 5-6 (PDF indexes 4-5); all stems/options matched, Q13 matching/code rows checked, final-key parity 4/4 (C,A,A,B), mappings retained. Aggregate ledger 217/300; 83 remain. Q15 was already in the ledger and was not repeated. Independent second-pass visual comparison completed for Q21-Q25 on printed pages 7-8 (PDF indexes 6-7); all five stems and four options match, final-key parity 5/5 (D,B,C,C,D). Q24 remains review-only because fermentation is not explicitly named in the official syllabus; other four retain Unit III. Aggregate second-pass ledger 226/300; 74 remain. Independent second-pass visual review completed for Q26-Q30 on printed pages 8-9 (PDF indexes 7-8); all five stems and four options match, Q26 matching table and answer-code rows checked, final-key parity 5/5 (A,B,B,C,C). Q26 official answer A preserved but kept review-only for apparent semantic/code inconsistency requiring subject-expert adjudication; its ecology-interactions mapping corrected Unit VI→Unit III. Q27-Q30 mappings retained. Aggregate second-pass ledger 231/300; 69 remain. Independent second-pass visual review completed for Q36-Q40 on official printed page 10 (PDF index 9); all five stems and all four options match, official final-key parity 5/5 (A,A,D,B,D), no figures/tables, and all five official Unit IV mappings retained. Cumulative unique second-pass count 241/300; 59 remain. Independent second-pass Q41-Q45: printed page 11 (PDF index 10), all stems/options matched, final-key parity 5/5 (D,D,D,D,B), no figures/tables; Q45 mapped to Unit III. Cumulative second-pass 246/300; 54 remain.",
+      "review_note": "Reconciled manifest against canonical questions.json on 16 November 2026: Q1–Q100 are present for this paper; every record has source_verified=true, answer_key_verified=true, review_flag=false, and syllabus_mapping_status=verified. Official final-key parity is recorded as complete. No review-only records remain for this paper. Independent second-pass visual comparison completed for Q1-Q5 on official printed pages 3-4 (PDF indexes 2-3); all five stems and all four options match, Q1 matching table/code rows and Q4 statement set checked, final-key parity 5/5. Cumulative independent second-pass count 210/300; 90 remain. Independent second-pass visual review completed Q11-Q14 on printed pages 5-6 (PDF indexes 4-5); all stems/options matched, Q13 matching/code rows checked, final-key parity 4/4 (C,A,A,B), mappings retained. Aggregate ledger 217/300; 83 remain. Q15 was already in the ledger and was not repeated. Independent second-pass visual comparison completed for Q21-Q25 on printed pages 7-8 (PDF indexes 6-7); all five stems and four options match, final-key parity 5/5 (D,B,C,C,D). Q24 remains review-only because fermentation is not explicitly named in the official syllabus; other four retain Unit III. Aggregate second-pass ledger 226/300; 74 remain. Independent second-pass visual review completed for Q26-Q30 on printed pages 8-9 (PDF indexes 7-8); all five stems and four options match, Q26 matching table and answer-code rows checked, final-key parity 5/5 (A,B,B,C,C). Q26 official answer A preserved but kept review-only for apparent semantic/code inconsistency requiring subject-expert adjudication; its ecology-interactions mapping corrected Unit VI→Unit III. Q27-Q30 mappings retained. Aggregate second-pass ledger 231/300; 69 remain. Independent second-pass visual review completed for Q36-Q40 on official printed page 10 (PDF index 9); all five stems and all four options match, official final-key parity 5/5 (A,A,D,B,D), no figures/tables, and all five official Unit IV mappings retained. Cumulative unique second-pass count 241/300; 59 remain. Independent second-pass Q41-Q45: printed page 11 (PDF index 10), all stems/options matched, final-key parity 5/5 (D,D,D,D,B), no figures/tables; Q45 mapped to Unit III. Cumulative second-pass 246/300; 54 remain. Independent second-pass visual review completed for Q61-Q65 on official printed page 14 (PDF index 13); all five stems and four options match, Q62 matching table and answer-code rows checked, official final-key parity 5/5 (C,A,C,A,A). Q61/Q63-Q65 map to Unit VII; Q62 maps to Unit VIII. Cumulative unique independent second-pass count 266/300; 34 remain. No answer, wording, mapping or review-flag changes.",
       "official_question_paper_url": "https://gujaratset.ac.in/assets/papers/paperII/nov25/nov2526.pdf",
       "official_final_key_url": "https://gujaratset.ac.in/assets/anskey/paperII/nov25/nov2526.pdf",
       "source_reference_status": "official_GSET_URL_resolved",
@@ -96,36 +96,38 @@
       "unit_mapping_status": "official_syllabus_mapping_partially_verified",
       "unit_mapping_note": "Question-level mappings reviewed against official Code 26 syllabus; source-page review flags remain independent.",
       "last_independent_second_pass": {
-        "date": "2026-12-08",
-        "question_range": "Q41-Q45",
+        "date": "2026-12-12",
+        "question_range": "Q61-Q65",
         "printed_pages": [
-          11
+          14
         ],
         "pdf_page_indexes_zero_based": [
-          10
+          13
         ],
         "visual_verified": 5,
         "all_four_options_verified": 5,
         "official_final_key_matches": 5,
         "final_key_letters": [
-          "D",
-          "D",
-          "D",
-          "D",
-          "B"
+          "C",
+          "A",
+          "C",
+          "A",
+          "A"
         ],
         "figures": 0,
-        "tables": [],
+        "tables": [
+          "Q62 matching table and answer-code rows"
+        ],
         "question_ids": [
-          "GSET-ENV26-NOV2025-Q041",
-          "GSET-ENV26-NOV2025-Q042",
-          "GSET-ENV26-NOV2025-Q043",
-          "GSET-ENV26-NOV2025-Q044",
-          "GSET-ENV26-NOV2025-Q045"
+          "GSET-ENV26-NOV2025-Q061",
+          "GSET-ENV26-NOV2025-Q062",
+          "GSET-ENV26-NOV2025-Q063",
+          "GSET-ENV26-NOV2025-Q064",
+          "GSET-ENV26-NOV2025-Q065"
         ],
         "mapping_verified": 5,
         "mapping_pending": 0,
-        "note": "Printed page 11 visually inspected. Q41-Q44 Unit V; Q45 Unit III Environmental Biotechnology/biofuels."
+        "note": "Q61/Q63-Q65 Unit VII; Q62 Unit VIII. All stems/options matched printed page 14; Q62 matching structure checked; official final-key parity 5/5."
       }
     }
   ]
