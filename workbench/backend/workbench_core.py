@@ -2350,8 +2350,12 @@ class Workbench:
         suspect = []
         if rx:
             legacy = self.legacy_font_pages(path)
+            # V1.14.19: a subject printed in two languages ("English & Gujarati") has real pages in English only
+            # (answer keys, English pages): a text layer without the Indic script is not suspect there
+            two_lang = "&" in ((GSET_SUBJECTS.get(str(subject_code), {}) or {}).get("medium") or "")
             suspect = [pno for pno, text, _i in pages if pno not in empty and len(text.strip()) >= 20
-                       and (pno in legacy or not rx.search(text) or len(self.BROKEN_INDIC.findall(text)) >= 3)]
+                       and (pno in legacy or (not rx.search(text) and not two_lang)
+                            or len(self.BROKEN_INDIC.findall(text)) >= 3)]
         ocr_conf = {}
         if (empty or suspect) and self.use_ocr:
             svc = self.ocr_service()

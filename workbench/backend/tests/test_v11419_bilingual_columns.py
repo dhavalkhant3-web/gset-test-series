@@ -56,3 +56,24 @@ def test_one_language_record_is_reread_for_bilingual_subject():
     assert not auto._failing(dict(base, subject_code="04"))                 # English only
     both = dict(base, subject_code="11", question="Who said this ?\nઆ કોણે કહ્યું ?")
     assert not auto._failing(both)
+
+
+def test_english_text_layer_is_not_suspect_for_two_language_subject(tmp_path, monkeypatch):
+    # V1.14.19: Political Science answer key (English text layer) was OCRed because it had no Gujarati letters;
+    # the OCR reading lost 43 of 100 answers
+    wb = core.Workbench(tmp_path)
+    pages = [(1, "GSET FINAL ANSWER KEY PAPER-II 1 B 2 C 3 A " * 3, 0)]
+    monkeypatch.setattr(core, "pdf_pages", lambda path: pages)
+    monkeypatch.setattr(core.Workbench, "legacy_font_pages", staticmethod(lambda path: set()))
+    called = []
+
+    class Svc:
+        available = True
+        def prefetch(self, *a, **k): called.append(a)
+        def get(self, *a, **k): return None
+        def lang_for(self, wanted): return "+".join(wanted)
+    monkeypatch.setattr(core.Workbench, "ocr_service", lambda self: Svc())
+    wb.use_ocr = True
+    out, conf, _still = wb._pages_with_ocr(tmp_path / "k.pdf", "sha", "11")
+    assert out == pages and not conf
+    assert not called or not called[0][0][0][2]          # no page sent to OCR

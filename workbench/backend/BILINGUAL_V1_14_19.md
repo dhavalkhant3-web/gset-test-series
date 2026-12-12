@@ -33,3 +33,17 @@ more held back by the OCR-noise check. Stacked paper Dec 2002: the structure is 
 
 Tests: `tests/test_v11418_bilingual_columns.py`. Full suite must be run on the user's PC (run_tests.bat):
 this container has no PyMuPDF, so the tests that build PDFs could not run here (same 146 as before).
+
+## Full run here (all 41 Political Science PDFs, 2026-12-12)
+* Second bug found: an English-only text layer (the answer keys) of a two-language subject was treated as
+  "suspect" (no Gujarati letters) and replaced by an OCR reading, which lost up to 43 of 100 answers. Fixed:
+  for "English & ..." subjects a Latin text layer is not suspect. Nov 2022 key: 57 -> 100 answers.
+* Dec 2024 and Jul 2004 question papers / Jul 2004 key were REVIEW_REQUIRED (cover OCR "Paper-I", untitled
+  key). Checked by eye (cover "PAPER - II, CODE-11"; page 3 "PAPER-II"; key title "KEY FOR PAPER-II") and set
+  with correct_file (note in the database, audit kept).
+* reviewed_keys/11.json: the 10 scanned keys read by eye (DEC2002 ... SEP2013).
+* Result: 1400 records, 1074 key-matched, 60 passed all checks; every one of the 60 answers equals the
+  official key (eye keys / text keys). New checks then held back 15 of the 60: page footer in an option
+  ("Political Science-II", "Pol. Sci.-II"), Indic letters in the English part, numbers that differ between
+  the two languages (1935 vs "19385"). 45 remain. The Gujarati OCR still has small errors the checks
+  cannot see, so Political Science text must be eye-checked against the pages before it goes into the app.

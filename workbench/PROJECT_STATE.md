@@ -300,3 +300,7 @@ Branch `workbench-automation` = `main` + `workbench/` + `CLAUDE.md`. It is NOT m
 * Two chats worked on the same branches on 2026-12-12 (other chat: v1.14.18 text review, Life Sciences
   1532/1532 source_verified, app 2eaa34c). This chat rebased its bilingual work to v1.14.19 (6a3546b).
 * TODO: AUTO_GSET should write only the subjects of the given PDF folder (it rewrote Life Sciences).
+* 2026-12-12 full Political Science run here (data /home/claude/pdata_all, container only): 1400 records,
+  45 pass all checks (answers = official key), details in backend/BILINGUAL_V1_14_19.md. Political Science is
+  NOT exported yet: the user requires both languages clean, so every question (English + Gujarati) is to be
+  eye-checked against the official page first (reviewed_text flow, Gujarati fields to be added).

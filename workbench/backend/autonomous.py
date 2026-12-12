@@ -143,6 +143,9 @@ _EMBEDDED_IND_OPT = re.compile(r"(?:^|\s)\(\s*[\u0966-\u096F\u0AE6-\u0AEF\u0900-
 _IND_ANY = re.compile(r"[\u0900-\u097F\u0A80-\u0AFF]")
 
 
+_FOOTER_WORDS = re.compile(r"(?i)\bpol\.?\s*sc|political\s+science\s*[-–—]\s*(?:i|॥)|\bscience\s*[-–—]\s*(?:i|॥)|"
+                           r"\bp\.\s*t\.\s*o\b|\bpaper\s*[-–—]\s*i")
+_IND_DIGITS = str.maketrans("०१२३४५६७८९૦૧૨૩૪૫૬૭૮૯", "01234567890123456789")
 # option texts that need no translation: list codes ("a, b and d", "i ii iv iii"), numbers
 _NEUTRAL_WORDS = {"and", "only", "both", "none", "all"}
 _LONE_IND_END = re.compile(r"\s[\u0905-\u0939\u0A85-\u0AB9](?![\u0900-\u0903\u093A-\u094F\u0A81-\u0A83\u0ABC-\u0ACD])"
@@ -184,6 +187,12 @@ def bilingual_problems(q) -> list:
     pairs = [("\n".join(lines[:-1]), lines[-1])] + [((q.get("option_" + k) or "").partition(" / ")[0],
                                                     (q.get("option_" + k) or "").partition(" / ")[2]) for k in "abcd"]
     for en, ind in pairs:
+        if _IND_ANY.search(en) or _FOOTER_WORDS.search(en) or _FOOTER_WORDS.search(ind):
+            out.append("bilingual record: OCR noise in the second-language text")      # page footer / mixed script
+            break
+        if ind and sorted(re.findall(r"\d+", en)) != sorted(re.findall(r"\d+", ind.translate(_IND_DIGITS))):
+            out.append("bilingual record: the numbers differ between the two languages")
+            break
         known = {w.lower() for w in re.findall(r"[A-Za-z]+", en)}
         latin = [w for w in re.findall(r"[A-Za-z]{2,}", ind) if w.lower() not in known
                  and not re.fullmatch(r"[A-Z]{2,6}", w)]             # acronyms (IAEA, CFC) stay as printed
