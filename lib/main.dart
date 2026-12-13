@@ -356,51 +356,8 @@ class PaperIIDataService {
       } else if (decoded is Map && decoded['questions'] is List) {
         loaded.addAll((decoded['questions'] as List).map((e) => Map<String, dynamic>.from(e as Map)));
       }
-      // Paper-specific verified archives can be stored separately so a large
-      // subject question bank does not need to be rewritten for every paper.
-      if (subjectId == 'physical_sciences') {
-        for (final archive in [
-          'assets/subjects/physical_sciences/questions_sep16_p2.json',
-          'assets/subjects/physical_sciences/questions_sep16_p3.json',
-        ]) {
-          try {
-            final extra = jsonDecode(await rootBundle.loadString(archive));
-            if (extra is List) {
-              loaded.addAll(extra.map((e) => Map<String, dynamic>.from(e as Map)));
-            }
-          } catch (_) {}
-        }
-        // Source-verified Dec 2024 additions are kept separately until
-        // the full paper audit is complete; this avoids risky edits to the
-        // large historical question bank.
-        try {
-          final extra = jsonDecode(await rootBundle.loadString(
-            'assets/subjects/physical_sciences/questions_dec24_verified_additions.json',
-          ));
-          if (extra is List) {
-            loaded.addAll(extra.map((e) => Map<String, dynamic>.from(e as Map)));
-          }
-        } catch (_) {}
-        // Keep official-key corrections as a small overlay so the large
-        // historical question bank does not need a risky full-file rewrite.
-        try {
-          final corrections = jsonDecode(await rootBundle.loadString(
-            'assets/subjects/physical_sciences/dec24_answer_corrections.json',
-          ));
-          if (corrections is List) {
-            for (final correction in corrections) {
-              final c = Map<String, dynamic>.from(correction as Map);
-              final id = c['id'];
-              final index = loaded.indexWhere((q) => q['id'] == id);
-              if (index >= 0) {
-                loaded[index]['answer'] = c['answer'];
-                loaded[index]['explanation_en'] = c['explanation_en'];
-                loaded[index]['explanation_gu'] = c['explanation_gu'];
-              }
-            }
-          }
-        } catch (_) {}
-      }
+      // Physical Sciences: all Paper-II records (Sep 2016 and Dec 2024 included) live in questions.json;
+      // Paper-III (Sep 2016) is in questions_paper_iii_archive.json and shown in its own section.
       // Chemical Sciences Paper-II archive: September 2016 is stored as a separate
       // source-preserving overlay because the main historical JSON predates this session.
       // Do not append questions_sep16_p3.json here; it belongs to Paper-III.
@@ -433,9 +390,6 @@ class PaperIIDataService {
         // archive, but exclude it from the Paper-II paper count/list.
         if (subjectId == 'chemical_sciences') {
           papers.removeWhere((paper) => paper['paper_id'] == 'chemical_sep16_p3');
-        }
-        if (subjectId == 'physical_sciences') {
-          papers.removeWhere((paper) => paper['paper_id'] == 'physical_sep16_p3');
         }
         // Workbench-exported Paper-III papers have their own section (see loadPaperIIIPapers).
         papers.removeWhere((paper) => paper['paper_type'] == 'Paper-III');
