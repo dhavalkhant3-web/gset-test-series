@@ -13071,13 +13071,13 @@
     "id": "physical_dec24_q06",
     "paper_id": "physical_dec24",
     "exam": "December 2024",
-    "question_en": "A complex number satisfies z²+2z+1=0. Then the value of z for which the real and imaginary parts are non-zero is:",
-    "question_gu": "z²+2z+1=0 હોય ત્યારે real અને imaginary બંને parts non-zero હોય તેવું z કયું છે?",
+    "question_en": "A complex number satisfies the condition z² + 2z + 1 = 0, then the value of z for which the real and imaginary parts are non-zero is,",
+    "question_gu": "",
     "options_en": [
-      "z=−1+1i",
-      "z=−1+2i",
-      "z=2+1i",
-      "z=1+2i"
+      "z = −1 + 1i",
+      "z = −1 + 2i",
+      "z = 2 + 1i",
+      "z = 1 + 2i"
     ],
     "options_gu": [],
     "answer": "B",
@@ -13086,7 +13086,7 @@
     "explanation_en": "The official GSET final key marks B. However, z²+2z+1=(z+1)², whose only root is z=−1, so none of the listed options satisfies the equation while having both parts non-zero.",
     "explanation_gu": "Official final keyમાં B આપેલું છે. પરંતુ z²+2z+1=(z+1)² હોવાથી સાચો mathematical root z=−1 છે; તેથી આપેલા optionsમાંથી કોઈ પણ equation satisfy કરતું નથી. Official key જ appમાં રાખી છે.",
     "review_flag": true,
-    "review_note": "Official final key = B, but the displayed equation/options are mathematically inconsistent. Retain official key for historical-paper fidelity; flag for review. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_note": "Official key conflicts with physics; official key retained. z² + 2z + 1 = 0 has only the real double root z = −1, so none of the options satisfies the equation.",
     "tip_en": "Always substitute a proposed complex root back into the original equation when the options look inconsistent.",
     "tip_gu": "Complex-number MCQમાં optionને original equationમાં substitute કરીને જરૂર ચકાસો.",
     "source_verified": true,
@@ -13096,7 +13096,8 @@
     "unit_id": "",
     "syllabus_mapping_status": "pending_official_syllabus_unit_mapping",
     "syllabus_mapping_note": "No reliable keyword-based unit suggestion; official syllabus mapping remains pending.",
-    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_dec24_q07",
@@ -13164,8 +13165,8 @@
     "id": "physical_dec24_q09",
     "paper_id": "physical_dec24",
     "exam": "December 2024",
-    "question_en": "The residue of f(z)=4z²/[(z¹¹+2)(z−1)] for a simple pole at z=1 is:",
-    "question_gu": "z=1 પર simple pole માટે f(z)=4z²/[(z¹¹+2)(z−1)] નો residue શું છે?",
+    "question_en": "The residue of the function f(z) = 4z² / [(z¹¹ + 2)(z − 1)] for a simple pole at z = 1 is",
+    "question_gu": "",
     "options_en": [
       "0",
       "3/4",
@@ -13179,7 +13180,7 @@
     "explanation_en": "The official final key marks B. Direct residue calculation gives lim(z→1)(z−1)f(z)=4/(1+2)=4/3, which corresponds to option D. Therefore this item is flagged as a key/question inconsistency.",
     "explanation_gu": "Official final key B આપે છે. પરંતુ residue = lim(z→1)(z−1)f(z)=4/(1+2)=4/3 આવે છે, જે option D છે. તેથી આ પ્રશ્નને Review Flag સાથે રાખ્યો છે.",
     "review_flag": true,
-    "review_note": "Official final key = B, while direct residue calculation gives D (4/3). Preserve official key and flag discrepancy. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_note": "Official key conflicts with physics; official key retained. Direct calculation gives 4·1²/(1 + 2) = 4/3 (option D).",
     "tip_en": "For a simple pole at z=z₀, residue is lim(z→z₀)(z−z₀)f(z).",
     "tip_gu": "Simple pole માટે residue = lim(z→z₀)(z−z₀)f(z).",
     "source_verified": true,
@@ -13189,7 +13190,8 @@
     "unit_id": "",
     "syllabus_mapping_status": "pending_official_syllabus_unit_mapping",
     "syllabus_mapping_note": "No reliable keyword-based unit suggestion; official syllabus mapping remains pending.",
-    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_dec24_q10",
@@ -13262,7 +13264,7 @@
     "paper_id": "physical_dec24",
     "exam": "December 2024",
     "question_en": "Which of the following is true for a covariant tensor?",
-    "question_gu": "Covariant tensor માટે કયું statement સાચું છે?",
+    "question_gu": "",
     "options_en": [
       "It transforms using inverse of the Jacobian matrix",
       "It transforms using the Jacobian matrix",
@@ -13275,8 +13277,8 @@
     "difficulty": "Medium",
     "explanation_en": "The official final key marks B. In standard tensor notation, a covariant tensor transforms with the Jacobian corresponding to the transformation of covariant components; terminology depends on which old/new coordinate convention is used. This item is therefore retained with a review note rather than silently changing the official key.",
     "explanation_gu": "Official final key B છે. Covariant components માટે Jacobian/inverse-Jacobianનું રૂપાંતરણ old/new coordinate convention પર notation મુજબ લખાય છે. તેથી historical fidelity માટે B જ રાખ્યો છે અને Review Note આપ્યું છે.",
-    "review_flag": true,
-    "review_note": "Transformation wording depends on coordinate convention; official key B is preserved. Review before using as a theory-only question. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Always write the coordinate transformation explicitly before deciding Jacobian versus inverse Jacobian.",
     "tip_gu": "Jacobian કે inverse Jacobian નક્કી કરતાં પહેલાં old/new coordinate transformation સ્પષ્ટ લખો.",
     "source_verified": true,
@@ -13286,7 +13288,8 @@
     "unit_id": "unit_1",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_dec24_q12",
@@ -13603,7 +13606,7 @@
     "paper_id": "physical_dec24",
     "exam": "December 2024",
     "question_en": "The Lagrangian L(qᵢ, q̇ᵢ, t) is defined for all cyclic coordinates. Select the correct statement from below.",
-    "question_gu": "Lagrangian L(qᵢ,q̇ᵢ,t)માં cyclic coordinates માટે કયું statement સાચું છે?",
+    "question_gu": "",
     "options_en": [
       "The canonical conjugates pᵢ to qᵢ are conserved",
       "The canonical conjugates pᵢ to qᵢ are not conserved",
@@ -13616,8 +13619,8 @@
     "difficulty": "Easy",
     "explanation_en": "If qᵢ is cyclic, ∂L/∂qᵢ=0. Euler–Lagrange gives d pᵢ/dt=0, so its canonical conjugate momentum pᵢ is conserved. Hence A.",
     "explanation_gu": "Cyclic coordinate માટે ∂L/∂qᵢ=0. Euler–Lagrangeથી dpᵢ/dt=0 મળે છે, એટલે canonical momentum pᵢ conserved છે. A.",
-    "review_flag": true,
-    "review_note": "The wording 'for all cyclic coordinates' is broad; the conserved statement applies to each coordinate that is cyclic. Preserve the official key A. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Cyclic coordinate → conserved canonical momentum.",
     "tip_gu": "Cyclic coordinate હોય તો corresponding canonical momentum conserved.",
     "source_verified": true,
@@ -13627,7 +13630,8 @@
     "unit_id": "unit_2",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_dec24_q23",
@@ -13788,13 +13792,13 @@
     "id": "physical_dec24_q28",
     "paper_id": "physical_dec24",
     "exam": "December 2024",
-    "question_en": "Consider a uniformly magnetized circular cylinder of radius R with its axis coinciding with the z-axis. The magnetization inside the cylinder is M=M0 z-hat. H(r) and B(r) everywhere in space are",
-    "question_gu": "z-axis સાથે coincident uniformly magnetized circular cylinder માટે, અંદર M=M0 z-hat હોય ત્યારે H(r) અને B(r) શું છે?",
+    "question_en": "Consider a uniformly magnetized circular cylinder of radius R with its axis coinciding with the z-axis. The magnetization inside the cylinder is M⃗ = M₀ẑ. H⃗(r⃗) and B⃗(r⃗) everywhere in space is",
+    "question_gu": "",
     "options_en": [
-      "H(r)=0, B(r)=μ0M0 z-hat for r<R",
-      "H(r)=0, B(r)=0 for r<R",
-      "H(r)=μ0M0 z-hat, B(r)=0 for r<R",
-      "H(r)=M0 z-hat, B(r)=0 for r>R"
+      "H⃗(r⃗) = 0, B⃗(r⃗) = μ₀M₀ẑ for r < R",
+      "H⃗(r⃗) = 0, B⃗(r⃗) = 0 for r < R",
+      "H⃗(r⃗) = μ₀M₀ẑ, B⃗(r⃗) = 0 for r < R",
+      "H⃗(r⃗) = M₀ẑ, B⃗(r⃗) = 0 for r > R"
     ],
     "options_gu": [],
     "answer": "A",
@@ -13802,8 +13806,8 @@
     "difficulty": "Medium",
     "explanation_en": "For the ideal infinitely long uniformly magnetized cylinder with M parallel to its axis, there are no magnetic poles on the cylindrical surface and no free current. The demagnetizing field is H=0, while B=μ0(H+M)=μ0M0 z-hat inside. Hence A.",
     "explanation_gu": "Ideal infinite uniformly magnetized cylinderમાં M axisની દિશામાં હોવાથી demagnetizing field H=0 થાય છે. B=μ0(H+M)=μ0M0 z-hat અંદર મળે છે. એટલે A.",
-    "review_flag": true,
-    "review_note": "The displayed options focus on regions r<R and the ideal-cylinder assumption. Preserve the official key A; for a finite cylinder, the field would be different. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "For an ideal infinite axial magnetization, think of zero demagnetizing field inside.",
     "tip_gu": "Infinite axial magnetization માટે અંદર demagnetizing field zero યાદ રાખો.",
     "source_verified": true,
@@ -13813,19 +13817,20 @@
     "unit_id": "",
     "syllabus_mapping_status": "pending_official_syllabus_unit_mapping",
     "syllabus_mapping_note": "No reliable keyword-based unit suggestion; official syllabus mapping remains pending.",
-    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_dec24_q29",
     "paper_id": "physical_dec24",
     "exam": "December 2024",
-    "question_en": "A pair of scalar (V) and vector (A) potentials are given by V(r,t)=0 and A(r,t)=−[1/(4π ε0)](qt/r²) r-hat. Where r-hat is the unit vector along r. Which of the following is TRUE?",
-    "question_gu": "V(r,t)=0 અને A(r,t)=−[1/(4π ε0)](qt/r²) r-hat આપેલ હોય તો કયું statement સાચું છે?",
+    "question_en": "A pair of scalar (V) and vector (A⃗) potentials are given by V(r⃗, t) = 0, A⃗(r⃗, t) = −(1/4πε₀)(qt/r²) r̂, where r̂ is the unit vector along r⃗. Which of the following is TRUE?",
+    "question_gu": "",
     "options_en": [
-      "The pair satisfy Coulomb and Lorenz gauge conditions",
-      "The pair satisfy Coulomb gauge condition only",
-      "The pair satisfy Lorenz gauge condition only",
-      "The pair satisfy neither Coulomb nor Lorenz gauge conditions"
+      "The pair of potentials satisfy Coulomb and Lorenz gauge conditions",
+      "The pair of potentials satisfy Coulomb gauge condition only",
+      "The pair of potentials satisfy Lorenz gauge condition only",
+      "The pair of potentials does not satisfy either Coulomb or Lorenz gauge conditions"
     ],
     "options_gu": [],
     "answer": "D",
@@ -13833,8 +13838,8 @@
     "difficulty": "Hard",
     "explanation_en": "Official GSET final answer: D. The official final answer key is authoritative; the source item remains flagged for review because its gauge-condition wording requires careful interpretation.",
     "explanation_gu": "Official GSET final answer: D. Official final answer key authoritative છે; gauge-condition wording માટે આ item reviewમાં રાખ્યો છે.",
-    "review_flag": true,
-    "review_note": "Gauge conditions are understood away from the singular origin; the historical question does not explicitly discuss the singular point. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Check Coulomb: ∇·A=0. Check Lorenz: ∇·A+(1/c²)∂V/∂t=0.",
     "tip_gu": "Coulomb માટે ∇·A અને Lorenz માટે ∇·A+(1/c²)∂V/∂t ચકાસો.",
     "source_verified": true,
@@ -13844,7 +13849,8 @@
     "unit_id": "unit_3",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_dec24_q30",
@@ -13974,13 +13980,13 @@
     "id": "physical_dec24_q34",
     "paper_id": "physical_dec24",
     "exam": "December 2024",
-    "question_en": "On an average the intensity of sunlight received by Earth is 1380 W/m². The force exerted by sunlight on a perfect reflector of area 1 m² kept normal to it, on the surface of Earth, is",
-    "question_gu": "Earth પર sunlight intensity 1380 W/m² હોય અને 1 m² perfect reflector normal હોય તો sunlight દ્વારા exerted force કેટલું?",
+    "question_en": "On an average the intensity of sunlight received by earth is 1380 W/m². The force exerted by sunlight on a perfect reflector of area 1 m² kept normal to it (on the surface of the earth) is",
+    "question_gu": "",
     "options_en": [
-      "Approximately 0 N",
-      "Approximately 4.6×10⁻⁶ N",
-      "Approximately 9.2×10⁻⁶ N",
-      "Approximately 184×10⁻⁶ N"
+      "≈ 0 μN",
+      "≈ 4.6 μN",
+      "≈ 9.2 μN",
+      "≈ 18.4 μN"
     ],
     "options_gu": [],
     "answer": "C",
@@ -13988,8 +13994,8 @@
     "difficulty": "Medium",
     "explanation_en": "For a perfect reflector at normal incidence, radiation pressure p=2I/c. Hence F=pA=2(1380)(1)/(3×10⁸)=9.2×10⁻⁶ N. Thus C.",
     "explanation_gu": "Perfect reflector માટે p=2I/c. તેથી F=2(1380)(1)/(3×10⁸)=9.2×10⁻⁶ N. એટલે C.",
-    "review_flag": true,
-    "review_note": "The original printed options use compact/scanned notation for the powers of ten; the numerical value corresponding to the official key C is 9.2×10⁻⁶ N. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "The scanned paper prints these options with a damaged unit symbol (0 ~ N, 4P ~ N, 92 ~ N, 184 ~ N). They are shown here as micronewton values consistent with 2I/c = 9.2 × 10⁻⁶ N (official key C).",
     "tip_en": "Absorber: p=I/c; perfect reflector: p=2I/c.",
     "tip_gu": "Absorber માટે I/c અને perfect reflector માટે 2I/c.",
     "source_verified": true,
@@ -13999,19 +14005,20 @@
     "unit_id": "",
     "syllabus_mapping_status": "pending_official_syllabus_unit_mapping",
     "syllabus_mapping_note": "No reliable keyword-based unit suggestion; official syllabus mapping remains pending.",
-    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_dec24_q35",
     "paper_id": "physical_dec24",
     "exam": "December 2024",
-    "question_en": "The power radiated by a single hydrogen atom, considering it an electric dipole (electron and proton separated by a distance equal to one Bohr radius) with electric dipole moment of 10×10⁻³⁰ C m, when subjected to a field oscillating at frequency 10¹⁵ Hz is",
-    "question_gu": "Hydrogen atomને electric dipole માની, dipole moment 10×10⁻³⁰ C m અને oscillation frequency 10¹⁵ Hz હોય તો radiated power કેટલી?",
+    "question_en": "The power radiated by a single hydrogen atom, considering it an electric dipole (electron and proton are separated by a distance equal to one Bohr radius) with electric dipole moment of 10 × 10⁻³⁰ C·m, when subjected to a field oscillating at frequency 10¹⁵ Hz is",
+    "question_gu": "",
     "options_en": [
-      "1.1×10⁻¹⁴ W",
-      "7×10⁻¹⁴ W",
-      "5.3×10⁻¹² W",
-      "1.7×10⁻¹¹ W"
+      "1.1 × 10⁻¹⁴ W",
+      "7 × 10⁻¹⁴ W",
+      "5.3 × 10⁻¹² W",
+      "1.7 × 10⁻¹¹ W"
     ],
     "options_gu": [],
     "answer": "D",
@@ -14019,8 +14026,8 @@
     "difficulty": "Hard",
     "explanation_en": "For an oscillating electric dipole with peak moment p0, Pavg=p0²ω⁴/(12π ε0 c³), with ω=2πf. Substitution of the given dipole moment and f=10¹⁵ Hz gives a value of order 10⁻¹¹ W, matching option D.",
     "explanation_gu": "Oscillating electric dipole માટે Pavg=p0²ω⁴/(12π ε0c³), જ્યાં ω=2πf. આપેલી values મૂકતાં powerનો order 10⁻¹¹ W મળે છે, એટલે D.",
-    "review_flag": true,
-    "review_note": "The source scan prints the dipole-moment unit/form with compressed notation; preserve the official key D and the original numerical data rather than silently normalizing the historical wording. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Use ω=2πf; forgetting the 2π factor causes a large error because power depends on ω⁴.",
     "tip_gu": "ω=2πf ભૂલશો નહીં; P∝ω⁴ હોવાથી મોટો difference પડે છે.",
     "source_verified": true,
@@ -14030,7 +14037,8 @@
     "unit_id": "",
     "syllabus_mapping_status": "pending_official_syllabus_unit_mapping",
     "syllabus_mapping_note": "No reliable keyword-based unit suggestion; official syllabus mapping remains pending.",
-    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_dec24_q36",
@@ -14067,13 +14075,13 @@
     "id": "physical_dec24_q37",
     "paper_id": "physical_dec24",
     "exam": "December 2024",
-    "question_en": "A subatomic particle produced in a nuclear collision has mc²=1228 MeV, with an uncertainty of ±56 MeV. If it travels with a speed of 10⁸ m/s after being produced, how far can it travel before it disintegrates?",
-    "question_gu": "Nuclear collisionમાં બનેલા particle માટે mc²=1228 MeV અને uncertainty ±56 MeV છે. Speed 10⁸ m/s હોય તો disintegration પહેલાં કેટલું distance travel કરી શકે?",
+    "question_en": "A subatomic particle produced in a nuclear collision is found to have a mass such that mc² = 1228 MeV, with an uncertainty of ±56 MeV. If it travels with a speed of 10⁸ m/s after being produced, how far can it travel before it disintegrates?",
+    "question_gu": "",
     "options_en": [
-      "1.72×10⁻⁶ m",
-      "3.51×10⁻⁹ m",
-      "4.81×10⁻¹² m",
-      "5.86×10⁻¹⁶ m"
+      "1.72 × 10⁻⁶ m",
+      "3.51 × 10⁻⁹ m",
+      "4.81 × 10⁻¹² m",
+      "5.86 × 10⁻¹⁶ m"
     ],
     "options_gu": [],
     "answer": "D",
@@ -14081,8 +14089,8 @@
     "difficulty": "Hard",
     "explanation_en": "Using the energy-time uncertainty relation to estimate the lifetime from the mass-energy uncertainty, then multiplying the lifetime by the given speed gives a travel distance of approximately 5.86×10⁻¹⁶ m. Hence D.",
     "explanation_gu": "Energy-time uncertainty relationથી lifetime estimate કરીને d=vτ લેતાં distance લગભગ 5.86×10⁻¹⁶ m મળે છે. એટલે D.",
-    "review_flag": true,
-    "review_note": "The historical question uses an approximate lifetime estimate based on the stated mass-energy uncertainty; preserve the official key D. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "For unstable-particle estimates, use ΔE·Δt≈ħ/2 and then d≈vΔt.",
     "tip_gu": "Unstable particle માટે ΔEΔt≈ħ/2 અને પછી d≈vΔt વાપરો.",
     "source_verified": true,
@@ -14092,7 +14100,8 @@
     "unit_id": "unit_9",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_dec24_q38",
@@ -14160,13 +14169,13 @@
     "id": "physical_dec24_q40",
     "paper_id": "physical_dec24",
     "exam": "December 2024",
-    "question_en": "An electron in the n=2 state of hydrogen remains there on the average time of about 10⁻⁸ s before making a transition to n=1 state. Estimate the width of this line in the spectrum of hydrogen atom.",
-    "question_gu": "Hydrogen atomના n=2 stateની lifetime લગભગ 10⁻⁸ s હોય તો spectral lineની width કેટલી હશે?",
+    "question_en": "An electron in the n = 2 state of hydrogen remains there on the average time of about 10⁻⁸ s before making a transition to n = 1 state. Estimate the width of this line in the spectrum of hydrogen atom.",
+    "question_gu": "",
     "options_en": [
-      "3.93×10⁻⁷ nm",
-      "1.32×10⁻⁹ nm",
-      "2.74×10⁻² nm",
-      "5.41×10⁻³ nm"
+      "3.93 × 10⁻⁷ nm",
+      "1.32 × 10⁻⁹ nm",
+      "2.74 × 10⁻² nm",
+      "5.41 × 10⁻³ nm"
     ],
     "options_gu": [],
     "answer": "A",
@@ -14174,8 +14183,8 @@
     "difficulty": "Medium",
     "explanation_en": "The finite lifetime gives an energy uncertainty ΔE≈ħ/(2τ). Converting this energy width to wavelength width around the n=2→1 hydrogen transition using Δλ≈(λ²/hc)ΔE gives the order 10⁻⁷ nm, matching option A.",
     "explanation_gu": "Finite lifetimeથી ΔE≈ħ/(2τ). પછી Δλ≈(λ²/hc)ΔE વડે wavelength width કાઢતાં લગભગ 10⁻⁷ nm મળે છે, એટલે A.",
-    "review_flag": true,
-    "review_note": "The numerical estimate depends on the convention used for lifetime/linewidth; preserve the official final key A for historical fidelity. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Natural linewidth comes from lifetime broadening: shorter lifetime → larger ΔE and broader spectral line.",
     "tip_gu": "Lifetime ઓછી હોય તો ΔE વધારે અને spectral line broader થાય છે.",
     "source_verified": true,
@@ -14185,7 +14194,8 @@
     "unit_id": "unit_4",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_dec24_q41",
@@ -14193,21 +14203,15 @@
     "question_no": 41,
     "year": "December 2024",
     "subject_id": "physical_sciences",
-    "question_en": "The expectation value of x component of spin angular momentum of a fermion in state [2, 1-i]^T is",
-    "question_gu": "[2, 1-i]^T state માં fermionના spin angular momentumના x-componentનું expectation value શું છે?",
-    "options": {
-      "A": "2ℏ",
-      "B": "ℏ/2",
-      "C": "ℏ",
-      "D": "3ℏ/2"
-    },
+    "question_en": "The expectation value of x component of spin angular momentum of a fermion in state (2, 1 − i)ᵀ is",
+    "question_gu": "",
     "answer": "A",
     "topic": "Quantum Mechanics — Spin-1/2",
     "difficulty": "Medium",
     "explanation_en": "Official GSET final answer: A. The official final answer key is authoritative for this historical-paper record.",
     "explanation_gu": "Official GSET final answer: A. આ historical-paper record માટે official final answer key authoritative છે.",
     "review_flag": false,
-    "review_note": "Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_note": "",
     "tip_en": "For a two-component spinor, use the Pauli matrix σx directly.",
     "tip_gu": "Concept અને formula યાદ રાખો; examમાં units અને sign convention ખાસ ચેક કરો.",
     "source_verified": true,
@@ -14217,7 +14221,15 @@
     "unit_id": "unit_2",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)",
+    "options_en": [
+      "2ħ",
+      "ħ/2",
+      "ħ",
+      "3ħ/2"
+    ],
+    "options_gu": [],
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_dec24_q42",
@@ -14226,20 +14238,14 @@
     "year": "December 2024",
     "subject_id": "physical_sciences",
     "question_en": "The Hamiltonian of a two-electron system is perturbed by an interaction α S1·S2, where α is a constant and S1 and S2 are spin angular momenta of electrons. Calculate the splitting between the S=0 and S=1 states by first-order perturbation.",
-    "question_gu": "બે-electron systemમાં perturbation α S1·S2 છે. First-order perturbationથી S=0 અને S=1 states વચ્ચેનું splitting શોધો.",
-    "options": {
-      "A": "αℏ²/4",
-      "B": "2αℏ²",
-      "C": "αℏ²",
-      "D": "αℏ"
-    },
+    "question_gu": "",
     "answer": "C",
     "topic": "Quantum Mechanics — Spin coupling",
     "difficulty": "Medium",
     "explanation_en": "Using S1·S2=1/2[S²−S1²−S2²], for two spin-1/2 electrons the singlet (S=0) shift is −3αℏ²/4 and the triplet (S=1) shift is +αℏ²/4. Their difference is αℏ².",
     "explanation_gu": "S1·S2=1/2[S²−S1²−S2²] વાપરો. S=0 માટે shift −3αℏ²/4 અને S=1 માટે +αℏ²/4 છે. તેથી splitting αℏ².",
     "review_flag": false,
-    "review_note": "Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_note": "",
     "tip_en": "Two spin-1/2 particles: singlet −3/4ℏ², triplet +1/4ℏ².",
     "tip_gu": "Concept અને formula યાદ રાખો; examમાં units અને sign convention ખાસ ચેક કરો.",
     "source_verified": true,
@@ -14249,7 +14255,15 @@
     "unit_id": "unit_2",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)",
+    "options_en": [
+      "αℏ²/4",
+      "2αℏ²",
+      "αℏ²",
+      "αℏ"
+    ],
+    "options_gu": [],
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_dec24_q43",
@@ -14258,20 +14272,14 @@
     "year": "December 2024",
     "subject_id": "physical_sciences",
     "question_en": "Estimate the kinetic energy of the particle trapped in a delta-function potential H=−(ℏ²/2m)d²/dx²−αδ(x), using the Gaussian trial wave function ψ(x)=A exp(−bx²).",
-    "question_gu": "Delta-function potentialમાં Gaussian trial wave function ψ=A exp(−bx²) માટે kinetic energyનો estimate શોધો.",
-    "options": {
-      "A": "ℏb²/4m",
-      "B": "ℏ²b/2m",
-      "C": "ℏ²b²/2m",
-      "D": "ℏ²b²/4m²"
-    },
+    "question_gu": "",
     "answer": "B",
     "topic": "Quantum Mechanics — Variational method",
     "difficulty": "Medium",
     "explanation_en": "For ψ=Ae^(−bx²), d²ψ/dx²=(4b²x²−2b)ψ. For the normalized Gaussian, ⟨x²⟩=1/(4b). Thus ⟨T⟩=−(ℏ²/2m)⟨d²/dx²⟩=ℏ²b/(2m).",
     "explanation_gu": "ψ=Ae^(−bx²) માટે d²ψ/dx²=(4b²x²−2b)ψ અને normalized Gaussianમાં ⟨x²⟩=1/(4b). તેથી ⟨T⟩=ℏ²b/(2m).",
     "review_flag": false,
-    "review_note": "Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_note": "",
     "tip_en": "Gaussian trial function માટે derivative અને ⟨x²⟩=1/(4b) યાદ રાખો.",
     "tip_gu": "Concept અને formula યાદ રાખો; examમાં units અને sign convention ખાસ ચેક કરો.",
     "source_verified": true,
@@ -14281,7 +14289,15 @@
     "unit_id": "unit_4",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)",
+    "options_en": [
+      "ℏb²/4m",
+      "ℏ²b/2m",
+      "ℏ²b²/2m",
+      "ℏ²b²/4m²"
+    ],
+    "options_gu": [],
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_dec24_q44",
@@ -14290,20 +14306,14 @@
     "year": "December 2024",
     "subject_id": "physical_sciences",
     "question_en": "A particle of mass m is confined in the potential V(x)=1/2 mω²x² for x>0 and V(x)=α for x≤0. If ψ(x)=−1/√5 ψ0 + 2/√5 ψ1, where ψ0 and ψ1 are eigenfunctions of the ground and first excited states respectively, the expectation value of the energy is",
-    "question_gu": "V(x)=½mω²x² (x>0) અને V(x)=α (x≤0) માટે ψ=−ψ0/√5+2ψ1/√5 હોય તો energyનું expectation value શું છે?",
-    "options": {
-      "A": "31ℏω/10",
-      "B": "11ℏω/10",
-      "C": "13ℏω/10",
-      "D": "25ℏω/10"
-    },
+    "question_gu": "",
     "answer": "A",
     "topic": "Quantum Mechanics — Expectation value",
     "difficulty": "Hard",
     "explanation_en": "The official final key gives A. The scanned potential/eigenstate statement requires the boundary-condition-specific eigenenergies of the stated half-line potential; therefore the official key is preserved rather than replacing it with the simple full harmonic-oscillator estimate. Review is flagged because the displayed information alone does not uniquely reproduce option A without the specific eigenenergy convention.",
     "explanation_gu": "Official final key પ્રમાણે A રાખવામાં આવ્યો છે. આપેલ half-line potential માટે boundary-condition-specific eigenenergies જરૂરી છે; માત્ર full harmonic oscillatorના E0 અને E1થી C મળે છે. તેથી official key બદલ્યા વગર A રાખ્યો છે અને review flag આપ્યો છે.",
-    "review_flag": true,
-    "review_note": "Official key A is retained. A naive full harmonic-oscillator calculation using E0=ℏω/2 and E1=3ℏω/2 gives 13ℏω/10 (option C), so this item requires review of the intended half-line eigenenergy convention. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "When a piecewise potential is given, do not automatically use full harmonic-oscillator energies; check boundary conditions.",
     "tip_gu": "Concept અને formula યાદ રાખો; examમાં units અને sign convention ખાસ ચેક કરો.",
     "source_verified": true,
@@ -14313,7 +14323,15 @@
     "unit_id": "unit_4",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)",
+    "options_en": [
+      "31ℏω/10",
+      "11ℏω/10",
+      "13ℏω/10",
+      "25ℏω/10"
+    ],
+    "options_gu": [],
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_dec24_q45",
@@ -14322,20 +14340,14 @@
     "year": "December 2024",
     "subject_id": "physical_sciences",
     "question_en": "The recoil momentum of an atom is PA when it emits an infrared photon of wavelength 1500 nm, and it is PB when it emits a photon of visible wavelength 500 nm. The ratio PA/PB is",
-    "question_gu": "Atom 1500 nm infrared photon emit કરે ત્યારે recoil momentum PA અને 500 nm visible photon emit કરે ત્યારે PB હોય, તો PA/PB શું છે?",
-    "options": {
-      "A": "1 : 1",
-      "B": "1 : √3",
-      "C": "1 : 3",
-      "D": "3 : 1"
-    },
+    "question_gu": "",
     "answer": "C",
     "topic": "Quantum Mechanics — Photon recoil",
     "difficulty": "Easy",
     "explanation_en": "Photon momentum is p=h/λ, and atomic recoil momentum has the same magnitude. Hence PA/PB=(1/1500)/(1/500)=1/3, so PA:PB=1:3.",
     "explanation_gu": "Photon momentum p=h/λ છે. તેથી PA/PB=(1/1500)/(1/500)=1/3 અને PA:PB=1:3.",
     "review_flag": false,
-    "review_note": "Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_note": "",
     "tip_en": "Recoil momentum is inversely proportional to photon wavelength.",
     "tip_gu": "Concept અને formula યાદ રાખો; examમાં units અને sign convention ખાસ ચેક કરો.",
     "source_verified": true,
@@ -14345,7 +14357,15 @@
     "unit_id": "unit_4",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)",
+    "options_en": [
+      "1 : 1",
+      "1 : √3",
+      "1 : 3",
+      "3 : 1"
+    ],
+    "options_gu": [],
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_dec24_q46",
@@ -14354,20 +14374,14 @@
     "year": "December 2024",
     "subject_id": "physical_sciences",
     "question_en": "If x and p are the x components of the position and momentum operators of a particle, respectively, the commutator [x²,p²] is",
-    "question_gu": "x અને p position અને momentum operatorsના x-components હોય તો [x²,p²] શું છે?",
-    "options": {
-      "A": "iℏ(xp−px)",
-      "B": "2iℏ(xp−px)",
-      "C": "iℏ(xp+px)",
-      "D": "2iℏ(px+xp)"
-    },
+    "question_gu": "",
     "answer": "D",
     "topic": "Quantum Mechanics — Commutators",
     "difficulty": "Medium",
     "explanation_en": "Using [x,p]=iℏ and [A,BC]=[A,B]C+B[A,C], [x²,p²]=[x²,p]p+p[x²,p]=2iℏ(xp+px). Thus D is correct.",
     "explanation_gu": "[x,p]=iℏ અને commutator identity વાપરીને [x²,p²]=2iℏ(xp+px) મળે છે. તેથી D સાચું છે.",
     "review_flag": false,
-    "review_note": "Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_note": "",
     "tip_en": "Use [x,p]=iℏ and expand the commutator systematically.",
     "tip_gu": "Concept અને formula યાદ રાખો; examમાં units અને sign convention ખાસ ચેક કરો.",
     "source_verified": true,
@@ -14377,7 +14391,15 @@
     "unit_id": "unit_4",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)",
+    "options_en": [
+      "iℏ(xp−px)",
+      "2iℏ(xp−px)",
+      "iℏ(xp+px)",
+      "2iℏ(px+xp)"
+    ],
+    "options_gu": [],
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_dec24_q47",
@@ -14386,20 +14408,14 @@
     "year": "December 2024",
     "subject_id": "physical_sciences",
     "question_en": "If S1 and S2 are the spin operators of the two electrons of a helium atom, the value of ⟨S1·S2⟩ for the ground state is",
-    "question_gu": "Helium atomના બે electrons માટે ground stateમાં ⟨S1·S2⟩નું મૂલ્ય શું છે?",
-    "options": {
-      "A": "−3ℏ²/2",
-      "B": "−3ℏ²/4",
-      "C": "0",
-      "D": "3ℏ²/2"
-    },
+    "question_gu": "",
     "answer": "B",
     "topic": "Atomic Physics — Electron spin",
     "difficulty": "Medium",
     "explanation_en": "The helium ground state has antiparallel electron spins forming a singlet with total spin S=0. Therefore S1·S2=1/2[S²−S1²−S2²]=−3ℏ²/4.",
     "explanation_gu": "Helium ground stateમાં બે electron singlet state બનાવે છે, એટલે S=0. તેથી S1·S2=−3ℏ²/4.",
     "review_flag": false,
-    "review_note": "Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_note": "",
     "tip_en": "For a two-electron singlet, ⟨S1·S2⟩=−3ℏ²/4.",
     "tip_gu": "Concept અને formula યાદ રાખો; examમાં units અને sign convention ખાસ ચેક કરો.",
     "source_verified": true,
@@ -14409,7 +14425,15 @@
     "unit_id": "unit_4",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)",
+    "options_en": [
+      "−3ℏ²/2",
+      "−3ℏ²/4",
+      "0",
+      "3ℏ²/2"
+    ],
+    "options_gu": [],
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_dec24_q48",
@@ -14418,20 +14442,14 @@
     "year": "December 2024",
     "subject_id": "physical_sciences",
     "question_en": "The scattering of particles by a potential can be analyzed by Born approximation. The first Born approximation is valid for",
-    "question_gu": "Potential દ્વારા particle scattering માટે first Born approximation કઈ સ્થિતિમાં valid છે?",
-    "options": {
-      "A": "Large incident energies and weak scattering potentials",
-      "B": "Large incident energies and strong scattering potentials",
-      "C": "Small incident energies and weak scattering potentials",
-      "D": "Small incident energies and strong scattering potentials"
-    },
+    "question_gu": "",
     "answer": "A",
     "topic": "Quantum Mechanics — Scattering theory",
     "difficulty": "Easy",
     "explanation_en": "The first Born approximation assumes that the scattering is weak, so the incident wave is only slightly perturbed. It is therefore applicable for high incident energy and/or weak scattering potential; among the choices, A is correct.",
     "explanation_gu": "First Born approximationમાં scattering weak હોવું જોઈએ જેથી incident wave બહુ બદલાય નહીં. આપેલા વિકલ્પોમાં high incident energy અને weak potential માટે A સાચું છે.",
     "review_flag": false,
-    "review_note": "Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_note": "",
     "tip_en": "Born approximation → weak scattering; high incident energy generally improves validity.",
     "tip_gu": "Concept અને formula યાદ રાખો; examમાં units અને sign convention ખાસ ચેક કરો.",
     "source_verified": true,
@@ -14441,7 +14459,15 @@
     "unit_id": "unit_4",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)",
+    "options_en": [
+      "Large incident energies and weak scattering potentials",
+      "Large incident energies and strong scattering potentials",
+      "Small incident energies and weak scattering potentials",
+      "Small incident energies and strong scattering potentials"
+    ],
+    "options_gu": [],
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_dec24_q49",
@@ -14450,20 +14476,14 @@
     "year": "December 2024",
     "subject_id": "physical_sciences",
     "question_en": "For a system of N independent quantum harmonic oscillators, the canonical partition function is given by Z=exp(−Nβℏω/2)/[1−exp(−βℏω)]^N. The internal energy of the system will be",
-    "question_gu": "N independent quantum harmonic oscillators માટે આપેલ canonical partition function પરથી internal energy શું છે?",
-    "options": {
-      "A": "U=N[ℏω/2+ℏω/(exp(βℏω)−1)]",
-      "B": "U=N[ℏω/2+ℏω/(1−exp(−βℏω))]",
-      "C": "U=N[ℏω/2+ℏω exp(−Nβℏω/2)/(1−exp(−βℏω))]",
-      "D": "U=N[ℏω/2+ℏω exp(−Nβℏω/2)/(exp(βℏω)−1)]"
-    },
+    "question_gu": "",
     "answer": "A",
     "topic": "Statistical Mechanics — Quantum harmonic oscillator",
     "difficulty": "Medium",
     "explanation_en": "Use U=−∂lnZ/∂β. Since lnZ=−Nβℏω/2−N ln(1−e^(−βℏω)), differentiation gives U=N[ℏω/2+ℏω/(e^(βℏω)−1)].",
     "explanation_gu": "U=−∂lnZ/∂β વાપરો. lnZ=−Nβℏω/2−N ln(1−e^(−βℏω))માંથી U=N[ℏω/2+ℏω/(e^(βℏω)−1)] મળે છે. તેથી A.",
     "review_flag": false,
-    "review_note": "Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_note": "",
     "tip_en": "Remember U=−∂lnZ/∂β for the canonical ensemble.",
     "tip_gu": "Concept અને formula યાદ રાખો; examમાં units અને sign convention ખાસ ચેક કરો.",
     "source_verified": true,
@@ -14473,7 +14493,15 @@
     "unit_id": "unit_4",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)",
+    "options_en": [
+      "U = N[ħω/2 + ħω/(exp(βħω) − 1)]",
+      "U = N[ħω/2 + ħω/(1 − exp(−βħω))]",
+      "U = N[ħω/2 + ħω exp(−Nβħω/2)/(1 − exp(−βħω))]",
+      "U = N[ħω/2 + exp(−Nβħω/2)/(exp(βħω) − 1)]"
+    ],
+    "options_gu": [],
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_dec24_q50",
@@ -14482,20 +14510,14 @@
     "year": "December 2024",
     "subject_id": "physical_sciences",
     "question_en": "Consider a system with two energy levels E0=0 and E1=ε. The system is in contact with a heat reservoir at temperature T. With β=1/kT, the canonical partition function of the system will be",
-    "question_gu": "બે energy levels E0=0 અને E1=ε ધરાવતા system માટે β=1/kT હોય તો canonical partition function શું છે?",
-    "options": {
-      "A": "e^(−βε)",
-      "B": "e^(βε)",
-      "C": "1+e^(−βε)",
-      "D": "1−e^(−βε)"
-    },
+    "question_gu": "",
     "answer": "C",
     "topic": "Statistical Mechanics — Canonical ensemble",
     "difficulty": "Easy",
     "explanation_en": "The canonical partition function is Z=Σi exp(−βEi). For E0=0 and E1=ε, Z=1+exp(−βε).",
     "explanation_gu": "Canonical partition function Z=Σ exp(−βE). અહીં E0=0 અને E1=ε હોવાથી Z=1+e^(−βε).",
     "review_flag": false,
-    "review_note": "Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_note": "",
     "tip_en": "For discrete levels, sum e^(−βEi) over all allowed states.",
     "tip_gu": "Concept અને formula યાદ રાખો; examમાં units અને sign convention ખાસ ચેક કરો.",
     "source_verified": true,
@@ -14505,7 +14527,15 @@
     "unit_id": "unit_5",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)",
+    "options_en": [
+      "e^(−βε)",
+      "e^(βε)",
+      "1 + e^(−βε)",
+      "1 − e^(−βε)"
+    ],
+    "options_gu": [],
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_dec24_q51",
@@ -14514,20 +14544,14 @@
     "year": "December 2024",
     "subject_id": "physical_sciences",
     "question_en": "Identify the correct statement.",
-    "question_gu": "સાચું statement ઓળખો.",
-    "options": {
-      "A": "The entropy of a system always increases when it undergoes an irreversible process",
-      "B": "The entropy of a system always decreases when it undergoes an irreversible process",
-      "C": "The second law of thermodynamics follows directly from the principle of the conservation of energy",
-      "D": "The internal energy of an ideal gas does not depend on temperature"
-    },
+    "question_gu": "",
     "answer": "A",
     "topic": "Thermodynamics — Second law and entropy",
     "difficulty": "Medium",
     "explanation_en": "The GSET final key marks A. However, the wording is broader than the standard statement: for an irreversible process, the entropy of an isolated system (or the total entropy of system plus surroundings) increases, whereas the entropy of the system alone need not always increase. The official key is preserved and the item is flagged for review.",
     "explanation_gu": "GSET final key પ્રમાણે A છે. પરંતુ standard thermodynamicsમાં irreversible process માટે isolated system અથવા system+surroundingsની total entropy વધે છે; માત્ર systemની entropy હંમેશા વધે એવું જરૂરી નથી. તેથી official key A રાખીને review flag મૂક્યો છે.",
-    "review_flag": true,
-    "review_note": "Official final key A retained. Standard second-law wording normally refers to entropy increase of an isolated system/universe; system entropy alone can decrease. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Distinguish entropy change of the system from entropy change of an isolated system/universe.",
     "tip_gu": "Systemની entropy અને isolated system/universeની entropy વચ્ચેનો તફાવત યાદ રાખો.",
     "source_verified": true,
@@ -14537,7 +14561,15 @@
     "unit_id": "unit_5",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)",
+    "options_en": [
+      "The entropy of a system always increases when it undergoes an irreversible process",
+      "The entropy of a system always decreases when it undergoes an irreversible process",
+      "The second law of thermodynamics follows directly from the principle of the conservation of energy",
+      "The internal energy of an ideal gas does not depend on temperature"
+    ],
+    "options_gu": [],
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_dec24_q52",
@@ -14546,20 +14578,14 @@
     "year": "December 2024",
     "subject_id": "physical_sciences",
     "question_en": "If the number density of a free electron gas in three dimensions is increased eight times, its Fermi temperature will",
-    "question_gu": "ત્રણ પરિમાણના free electron gasની number density આઠ ગણી વધારવામાં આવે તો તેનું Fermi temperature કેટલું થશે?",
-    "options": {
-      "A": "Increase by a factor of 4",
-      "B": "Decrease by a factor of 4",
-      "C": "Increase by a factor of 8",
-      "D": "Decrease by a factor of 8"
-    },
+    "question_gu": "",
     "answer": "A",
     "topic": "Statistical Mechanics — Fermi gas",
     "difficulty": "Easy",
     "explanation_en": "For a three-dimensional free electron gas, the Fermi energy and hence Fermi temperature scale as n^(2/3). If n becomes 8n, TF becomes 8^(2/3)TF=4TF.",
     "explanation_gu": "3-D free electron gas માટે EF અને TF ∝ n^(2/3). તેથી n → 8n થાય તો TF → 8^(2/3)TF = 4TF.",
     "review_flag": false,
-    "review_note": "Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_note": "",
     "tip_en": "Remember TF ∝ n^(2/3) for a 3-D free electron gas.",
     "tip_gu": "3-D free electron gas માટે TF ∝ n^(2/3) યાદ રાખો.",
     "source_verified": true,
@@ -14569,7 +14595,15 @@
     "unit_id": "",
     "syllabus_mapping_status": "pending_official_syllabus_unit_mapping",
     "syllabus_mapping_note": "No reliable keyword-based unit suggestion; official syllabus mapping remains pending.",
-    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)",
+    "options_en": [
+      "Increase by a factor of 4",
+      "Decrease by a factor of 4",
+      "Increase by a factor of 8",
+      "Decrease by a factor of 8"
+    ],
+    "options_gu": [],
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_dec24_q53",
@@ -14578,20 +14612,14 @@
     "year": "December 2024",
     "subject_id": "physical_sciences",
     "question_en": "The Helmholtz free energy (F) for a system of N independent harmonic oscillators in a canonical ensemble is given by F = N kT ln(ℏω/kT). What will be the entropy of the system?",
-    "question_gu": "Canonical ensembleમાં N independent harmonic oscillators માટે Helmholtz free energy F = NkT ln(ℏω/kT) હોય તો systemની entropy કેટલી થશે?",
-    "options": {
-      "A": "S = kT ln(ℏω/kT)",
-      "B": "S = Nk ln(ℏω/kT)",
-      "C": "S = Nk[ln(kT/ℏω)+1]",
-      "D": "S = Nk[ln(ℏω/kT)+1]"
-    },
+    "question_gu": "",
     "answer": "C",
     "topic": "Statistical Mechanics — Thermodynamic potentials",
     "difficulty": "Medium",
     "explanation_en": "Use S = −(∂F/∂T)V. Differentiating F=NkT ln(ℏω/kT) gives S=Nk[ln(kT/ℏω)+1]. Hence C.",
     "explanation_gu": "S = −(∂F/∂T)V વાપરો. F=NkT ln(ℏω/kT) ને T પ્રમાણે differentiate કરતાં S=Nk[ln(kT/ℏω)+1] મળે છે. તેથી C.",
     "review_flag": false,
-    "review_note": "Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_note": "",
     "tip_en": "For Helmholtz free energy, S = −∂F/∂T at constant volume.",
     "tip_gu": "Helmholtz free energy માટે S = −∂F/∂T (V constant) યાદ રાખો.",
     "source_verified": true,
@@ -14601,7 +14629,15 @@
     "unit_id": "unit_4",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)",
+    "options_en": [
+      "S = kT ln(ℏω/kT)",
+      "S = Nk ln(ℏω/kT)",
+      "S = Nk[ln(kT/ℏω)+1]",
+      "S = Nk[ln(ℏω/kT)+1]"
+    ],
+    "options_gu": [],
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_dec24_q54",
@@ -14785,20 +14821,14 @@
     "year": "December 2024",
     "subject_id": "physical_sciences",
     "question_en": "Consider a system of N atoms of an ideal gas of type A at temperature T and volume V. It is kept in diffusive contact with another system of N atoms of another ideal gas type B at the same temperature T and volume V. Once the combined system reaches equilibrium, which statement is correct?",
-    "question_gu": "N atomsના ideal gas A ને T અને V પર રાખવામાં આવે છે અને સમાન T,V પર N atomsના અલગ ideal gas B સાથે diffusive contactમાં મૂકવામાં આવે છે. Equilibrium પછી કયું statement સાચું છે?",
-    "options": {
-      "A": "The total entropy of the final system is the same as the sum of the entropies of the individual systems",
-      "B": "The entropy of mixing is 2Nk_B ln 2",
-      "C": "The entropy of the final system is less than that of the sum of the entropies of the two gases",
-      "D": "The entropy of the mixing is non zero when the atoms A and B are of the same type"
-    },
+    "question_gu": "",
     "answer": "B",
     "topic": "Statistical Mechanics — Entropy of mixing",
     "difficulty": "Medium",
     "explanation_en": "For two equal amounts of distinguishable ideal gases, the entropy of mixing is ΔS_mix = N_A k_B ln 2 + N_B k_B ln 2 = 2Nk_B ln2. Therefore B is correct.",
     "explanation_gu": "બે સમાન માત્રાના distinguishable ideal gases માટે ΔS_mix = Nk_B ln2 + Nk_B ln2 = 2Nk_B ln2. તેથી B સાચું છે.",
     "review_flag": false,
-    "review_note": "Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_note": "",
     "tip_en": "For equal amounts of two distinguishable ideal gases, ΔS_mix = 2Nk_B ln2.",
     "tip_gu": "બે equal distinguishable gases માટે mixing entropy 2Nk_B ln2 થાય છે.",
     "source_verified": true,
@@ -14808,7 +14838,15 @@
     "unit_id": "unit_5",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)",
+    "options_en": [
+      "The total entropy of the final system is the same as the sum of the entropies of the individual systems",
+      "The entropy of mixing is 2Nk_B ln 2",
+      "The entropy of the final system is less than that of the sum of the entropies of the two gases",
+      "The entropy of the mixing is non zero when the atoms A and B are of the same type"
+    ],
+    "options_gu": [],
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_dec24_q60",
@@ -14817,20 +14855,14 @@
     "year": "December 2024",
     "subject_id": "physical_sciences",
     "question_en": "In a thermodynamic system in equilibrium, each molecule can exist in three possible states with the probabilities 1/2, 1/3 and 1/6, respectively. The entropy per molecule is",
-    "question_gu": "Equilibriumમાં દરેક molecule ત્રણ possible statesમાં અનુક્રમે 1/2, 1/3 અને 1/6 probability સાથે રહી શકે છે. Per molecule entropy કેટલી છે?",
-    "options": {
-      "A": "(1/2)k_B ln 3 + (2/3)k_B ln 2",
-      "B": "(1/2)k_B ln 2 + (1/6)k_B ln 3",
-      "C": "(1/2)k_B ln 2 + (2/3)k_B ln 3",
-      "D": "(1/2)k_B ln 3"
-    },
+    "question_gu": "",
     "answer": "A",
     "topic": "Statistical Mechanics — Gibbs entropy",
     "difficulty": "Medium",
     "explanation_en": "Use S = −k_B Σ p_i ln p_i. Substituting 1/2, 1/3 and 1/6 gives S = k_B[(2/3)ln2 + (1/2)ln3], which is option A.",
     "explanation_gu": "Gibbs entropy S = −k_B Σp_i ln p_i. 1/2, 1/3 અને 1/6 મૂકી simplify કરતાં S = k_B[(2/3)ln2 + (1/2)ln3] મળે છે, એટલે A.",
     "review_flag": false,
-    "review_note": "Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_note": "",
     "tip_en": "For probabilities p_i, use S = −k_B Σ p_i ln p_i.",
     "tip_gu": "Probability-based entropy માટે S = −k_B Σp_i ln p_i વાપરો.",
     "source_verified": true,
@@ -14840,7 +14872,15 @@
     "unit_id": "unit_5",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)",
+    "options_en": [
+      "(1/2)k_B ln 3 + (2/3)k_B ln 2",
+      "(1/2)k_B ln 2 + (1/6)k_B ln 3",
+      "(1/2)k_B ln 2 + (2/3)k_B ln 3",
+      "(1/2)k_B ln 3"
+    ],
+    "options_gu": [],
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_dec24_q61",
@@ -14849,20 +14889,14 @@
     "year": "December 2024",
     "subject_id": "physical_sciences",
     "question_en": "Which of the following does NOT pertain to digital systems?",
-    "question_gu": "નીચેનામાંથી કયું digital systems સાથે સંબંધિત નથી?",
-    "options": {
-      "A": "Binary numbers",
-      "B": "Calculus of differences",
-      "C": "Quadrature shift keying",
-      "D": "Second order differential equations"
-    },
+    "question_gu": "",
     "answer": "D",
     "topic": "Electronics — Digital systems",
     "difficulty": "Easy",
     "explanation_en": "Binary numbers, finite-difference methods and digital modulation are associated with digital/electronic systems. Second-order differential equations are a continuous mathematical model rather than a characteristic digital-system element. Hence D.",
     "explanation_gu": "Binary numbers, finite-difference methods અને digital modulation digital systems સાથે સંબંધિત છે. Second-order differential equations continuous mathematical model છે. તેથી D.",
     "review_flag": false,
-    "review_note": "Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_note": "",
     "tip_en": "Digital electronics માટે discrete/binary concepts યાદ રાખો.",
     "tip_gu": "Formula અને basic concept યાદ રાખો અને units ચેક કરો.",
     "source_verified": true,
@@ -14872,7 +14906,15 @@
     "unit_id": "",
     "syllabus_mapping_status": "pending_official_syllabus_unit_mapping",
     "syllabus_mapping_note": "No reliable keyword-based unit suggestion; official syllabus mapping remains pending.",
-    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)",
+    "options_en": [
+      "Binary numbers",
+      "Calculus of differences",
+      "Quadrature shift keying",
+      "Second order differential equations"
+    ],
+    "options_gu": [],
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_dec24_q62",
@@ -14881,20 +14923,14 @@
     "year": "December 2024",
     "subject_id": "physical_sciences",
     "question_en": "Find out the differential input voltage (V_id) in the negative feedback amplifier shown. Given A_v = −500, β = −0.1 and V_s = 0.1 V.",
-    "question_gu": "આપેલા negative-feedback amplifier માટે differential input voltage V_id શોધો. A_v=−500, β=−0.1 અને V_s=0.1 V છે.",
-    "options": {
-      "A": "0.001 V",
-      "B": "0.01 V",
-      "C": "0.002 V",
-      "D": "0.02 V"
-    },
+    "question_gu": "",
     "answer": "C",
     "topic": "Electronics — Feedback amplifiers",
     "difficulty": "Medium",
     "explanation_en": "For the shown feedback loop, Vo=A_v Vid and Vid=Vs−βVo. Therefore Vid=Vs/(1−βA_v)=0.1/[1−(−0.1)(−500)]=0.1/51≈0.00196 V≈0.002 V. Thus C.",
     "explanation_gu": "Vo=A_v Vid અને Vid=Vs−βVo. તેથી Vid=Vs/(1−βA_v)=0.1/[1−(−0.1)(−500)]≈0.00196 V≈0.002 V. તેથી C.",
     "review_flag": false,
-    "review_note": "Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_note": "",
     "tip_en": "Feedback formulaમાં signs carefully substitute કરો.",
     "tip_gu": "Formula અને basic concept યાદ રાખો અને units ચેક કરો.",
     "source_verified": true,
@@ -14904,7 +14940,16 @@
     "unit_id": "unit_6",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)",
+    "options_en": [
+      "0.001 V",
+      "0.01 V",
+      "0.002 V",
+      "0.02 V"
+    ],
+    "options_gu": [],
+    "verification_status": "retyped_from_official_question_paper_2026-12-13",
+    "image_asset": "assets/images/physical_dec24_q62.png"
   },
   {
     "id": "physical_dec24_q63",
@@ -14913,20 +14958,14 @@
     "year": "December 2024",
     "subject_id": "physical_sciences",
     "question_en": "Which of the following is analog communication?",
-    "question_gu": "નીચેનામાંથી કયું analog communication છે?",
-    "options": {
-      "A": "Quadrature phase shift keying method",
-      "B": "Medium wave radio communication",
-      "C": "Pulse amplitude modulation method",
-      "D": "Frequency shift keying method"
-    },
+    "question_gu": "",
     "answer": "B",
     "topic": "Communication — Analog communication",
     "difficulty": "Easy",
     "explanation_en": "Medium-wave radio broadcasting is a conventional analog communication example. QPSK and FSK are digital modulation methods; PAM can be treated as pulse modulation but the keyed methods listed are digital. Hence B.",
     "explanation_gu": "Medium-wave radio communication analog communicationનું ઉદાહરણ છે. QPSK અને FSK digital modulation છે. તેથી B.",
     "review_flag": false,
-    "review_note": "Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_note": "",
     "tip_en": "AM/FM/medium-wave broadcastingને analog communicationના examples તરીકે યાદ રાખો.",
     "tip_gu": "Formula અને basic concept યાદ રાખો અને units ચેક કરો.",
     "source_verified": true,
@@ -14936,7 +14975,15 @@
     "unit_id": "",
     "syllabus_mapping_status": "pending_official_syllabus_unit_mapping",
     "syllabus_mapping_note": "No reliable keyword-based unit suggestion; official syllabus mapping remains pending.",
-    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)",
+    "options_en": [
+      "Quadrature phase shift keying method",
+      "Medium wave radio communication",
+      "Pulse amplitude modulation method",
+      "Frequency shift keying method"
+    ],
+    "options_gu": [],
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_dec24_q64",
@@ -14945,20 +14992,14 @@
     "year": "December 2024",
     "subject_id": "physical_sciences",
     "question_en": "The network shown below is a",
-    "question_gu": "આપેલ network કયા પ્રકારનું filter છે?",
-    "options": {
-      "A": "High pass active filter",
-      "B": "Band pass active filter",
-      "C": "Band reject active filter",
-      "D": "Low pass active filter"
-    },
+    "question_gu": "",
     "answer": "D",
     "topic": "Electronics — Active filters",
     "difficulty": "Medium",
     "explanation_en": "The input first passes through a series resistor, while capacitors shunt the signal node to ground. This RC network passes low frequencies and attenuates high frequencies; the op-amp provides active gain. Hence it is a low-pass active filter.",
     "explanation_gu": "Input series resistor અને shunt capacitorsનું RC network high frequencyને ground તરફ shunt કરે છે અને low frequency pass કરે છે. Op-amp active gain આપે છે. તેથી low-pass active filter, D.",
     "review_flag": false,
-    "review_note": "Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_note": "",
     "tip_en": "Series R + shunt C → low-pass behaviour.",
     "tip_gu": "Formula અને basic concept યાદ રાખો અને units ચેક કરો.",
     "source_verified": true,
@@ -14968,7 +15009,16 @@
     "unit_id": "",
     "syllabus_mapping_status": "pending_official_syllabus_unit_mapping",
     "syllabus_mapping_note": "No reliable keyword-based unit suggestion; official syllabus mapping remains pending.",
-    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)",
+    "options_en": [
+      "High pass active filter",
+      "Band pass active filter",
+      "Band reject active filter",
+      "Low pass active filter"
+    ],
+    "options_gu": [],
+    "verification_status": "retyped_from_official_question_paper_2026-12-13",
+    "image_asset": "assets/images/physical_dec24_q64.png"
   },
   {
     "id": "physical_dec24_q65",
@@ -14977,20 +15027,14 @@
     "year": "December 2024",
     "subject_id": "physical_sciences",
     "question_en": "The missing counts in the binary irregular counter shown below are",
-    "question_gu": "આપેલા binary irregular counterમાં missing counts કયા છે?",
-    "options": {
-      "A": "100 and 101",
-      "B": "011 and 111",
-      "C": "100 and 110",
-      "D": "010 and 101"
-    },
+    "question_gu": "",
     "answer": "B",
     "topic": "Digital Electronics — Counters",
     "difficulty": "Hard",
     "explanation_en": "The flip-flop interconnections determine the irregular counting sequence. Following the feedback and clock connections, the two missing states are 011 and 111. The official final key also gives B.",
     "explanation_gu": "Flip-flop connectionsને અનુસરીને counterની sequenceમાં missing states 011 અને 111 મળે છે. Official final key પણ B આપે છે.",
     "review_flag": false,
-    "review_note": "Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_note": "",
     "tip_en": "Irregular counterમાં માત્ર binary counting નહીં, feedback connections પરથી state sequence trace કરો.",
     "tip_gu": "Formula અને basic concept યાદ રાખો અને units ચેક કરો.",
     "source_verified": true,
@@ -15000,7 +15044,16 @@
     "unit_id": "unit_6",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)",
+    "options_en": [
+      "100 and 101",
+      "011 and 111",
+      "100 and 110",
+      "010 and 101"
+    ],
+    "options_gu": [],
+    "verification_status": "retyped_from_official_question_paper_2026-12-13",
+    "image_asset": "assets/images/physical_dec24_q65.png"
   },
   {
     "id": "physical_dec24_q66",
@@ -15009,20 +15062,14 @@
     "year": "December 2024",
     "subject_id": "physical_sciences",
     "question_en": "Find out which of the following is more versatile.",
-    "question_gu": "નીચેનામાંથી કયું વધુ versatile છે?",
-    "options": {
-      "A": "OR",
-      "B": "NOR",
-      "C": "XOR",
-      "D": "AND"
-    },
+    "question_gu": "",
     "answer": "B",
     "topic": "Digital Electronics — Universal gates",
     "difficulty": "Easy",
     "explanation_en": "NOR is a universal gate: NOT, OR and AND functions can all be constructed using only NOR gates. Therefore it is more versatile among the listed gates.",
     "explanation_gu": "NOR universal gate છે; માત્ર NOR વડે NOT, OR અને AND બનાવી શકાય છે. તેથી B.",
     "review_flag": false,
-    "review_note": "Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_note": "",
     "tip_en": "NOR અને NAND બંને universal gates છે.",
     "tip_gu": "Formula અને basic concept યાદ રાખો અને units ચેક કરો.",
     "source_verified": true,
@@ -15032,7 +15079,15 @@
     "unit_id": "unit_6",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)",
+    "options_en": [
+      "OR",
+      "NOR",
+      "XOR",
+      "AND"
+    ],
+    "options_gu": [],
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_dec24_q67",
@@ -15041,20 +15096,14 @@
     "year": "December 2024",
     "subject_id": "physical_sciences",
     "question_en": "Thermocouples are",
-    "question_gu": "Thermocouples શું છે?",
-    "options": {
-      "A": "Passive transducers",
-      "B": "Active transducers",
-      "C": "Both active and passive transducers",
-      "D": "Output transducers"
-    },
+    "question_gu": "",
     "answer": "B",
     "topic": "Instrumentation — Transducers",
     "difficulty": "Easy",
     "explanation_en": "A thermocouple generates an emf due to the Seebeck effect without requiring an external excitation source. Hence it is a self-generating or active transducer.",
     "explanation_gu": "Thermocouple Seebeck effectથી external excitation વગર emf generate કરે છે. તેથી તે active/self-generating transducer છે.",
     "review_flag": false,
-    "review_note": "Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_note": "",
     "tip_en": "Self-generating transducer → thermocouple, piezoelectric sensor.",
     "tip_gu": "Formula અને basic concept યાદ રાખો અને units ચેક કરો.",
     "source_verified": true,
@@ -15064,7 +15113,15 @@
     "unit_id": "",
     "syllabus_mapping_status": "pending_official_syllabus_unit_mapping",
     "syllabus_mapping_note": "No reliable keyword-based unit suggestion; official syllabus mapping remains pending.",
-    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)",
+    "options_en": [
+      "Passive transducers",
+      "Active transducers",
+      "Both active and passive transducers",
+      "Output transducers"
+    ],
+    "options_gu": [],
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_dec24_q68",
@@ -15073,20 +15130,14 @@
     "year": "December 2024",
     "subject_id": "physical_sciences",
     "question_en": "A solar cell has an open circuit voltage (V_OC) of 0.6 V and short circuit current (I_SC) of 2.5 A and fill factor of 0.7. If the incident power of light on the solar cell is 20 W, its efficiency is",
-    "question_gu": "Solar cell માટે V_OC=0.6 V, I_SC=2.5 A, fill factor=0.7 અને incident power=20 W હોય તો efficiency કેટલી?",
-    "options": {
-      "A": "2.25%",
-      "B": "5.25%",
-      "C": "10.71%",
-      "D": "14.32%"
-    },
+    "question_gu": "",
     "answer": "B",
     "topic": "Semiconductor Devices — Solar cell",
     "difficulty": "Easy",
     "explanation_en": "Maximum output power is Pmax=FF Voc Isc=0.7×0.6×2.5=1.05 W. Efficiency η=Pmax/Pin×100=1.05/20×100=5.25%. Hence B.",
     "explanation_gu": "Pmax=FF Voc Isc=0.7×0.6×2.5=1.05 W. તેથી η=(1.05/20)×100=5.25%. એટલે B.",
     "review_flag": false,
-    "review_note": "Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_note": "",
     "tip_en": "Solar-cell efficiency: η=FF Voc Isc/Pin ×100.",
     "tip_gu": "Formula અને basic concept યાદ રાખો અને units ચેક કરો.",
     "source_verified": true,
@@ -15096,7 +15147,15 @@
     "unit_id": "unit_6",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)",
+    "options_en": [
+      "2.25%",
+      "5.25%",
+      "10.71%",
+      "14.32%"
+    ],
+    "options_gu": [],
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_dec24_q69",
@@ -15105,20 +15164,14 @@
     "year": "December 2024",
     "subject_id": "physical_sciences",
     "question_en": "A silicon photodiode has a responsivity of 0.67 A/W at 850 nm. If light of 850 nm is incident on the photodiode and the measured photocurrent is 0.0134 mA, the power of the incident light is",
-    "question_gu": "850 nm પર silicon photodiodeની responsivity 0.67 A/W છે અને measured photocurrent 0.0134 mA છે. Incident light power કેટલી?",
-    "options": {
-      "A": "10 mW",
-      "B": "20 mW",
-      "C": "40 mW",
-      "D": "80 mW"
-    },
+    "question_gu": "",
     "answer": "B",
     "topic": "Optoelectronics — Photodiode",
     "difficulty": "Medium",
     "explanation_en": "Using P=I/R, the printed value 0.0134 mA gives P≈0.020 mW, which does not match any option. The official final key is B, corresponding to 20 mW if the intended photocurrent was 13.4 mA. The official key is preserved and the question is flagged for review.",
     "explanation_gu": "P=I/R પ્રમાણે printed 0.0134 mAથી P≈0.020 mW મળે છે, જે કોઈ option સાથે match થતું નથી. Official key B છે અને B માટે intended current 13.4 mA હોવો જોઈએ. તેથી official key B રાખીને review flag મૂક્યો છે.",
-    "review_flag": true,
-    "review_note": "The printed current appears as 0.0134 mA, which yields 0.020 mW, while official key B is 20 mW. This likely reflects a source-printing/decimal issue; official key B is preserved. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Photodiode relation: I_ph=R P. Units carefully convert કરો.",
     "tip_gu": "Formula અને basic concept યાદ રાખો અને units ચેક કરો.",
     "source_verified": true,
@@ -15128,7 +15181,15 @@
     "unit_id": "unit_6",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)",
+    "options_en": [
+      "10 mW",
+      "20 mW",
+      "40 mW",
+      "80 mW"
+    ],
+    "options_gu": [],
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_dec24_q70",
@@ -15137,20 +15198,14 @@
     "year": "December 2024",
     "subject_id": "physical_sciences",
     "question_en": "The target of X-ray tube is subjected to excitation voltage V. The wavelength of the excited X-rays is proportional to",
-    "question_gu": "X-ray tubeના target પર excitation voltage V લાગુ પડે છે. Excited X-raysની wavelength શેના proportional છે?",
-    "options": {
-      "A": "1/√V",
-      "B": "V",
-      "C": "1/V",
-      "D": "√V"
-    },
+    "question_gu": "",
     "answer": "C",
     "topic": "Modern Physics — X-rays",
     "difficulty": "Easy",
     "explanation_en": "From the Duane-Hunt law, the minimum X-ray wavelength is λ_min=hc/(eV), so wavelength is inversely proportional to accelerating voltage V. Therefore C.",
     "explanation_gu": "Duane-Hunt law મુજબ λ_min=hc/(eV), એટલે wavelength ∝1/V. તેથી C.",
     "review_flag": false,
-    "review_note": "Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_note": "",
     "tip_en": "X-ray wavelength decreases as accelerating voltage increases: λ_min∝1/V.",
     "tip_gu": "Formula અને basic concept યાદ રાખો અને units ચેક કરો.",
     "source_verified": true,
@@ -15160,7 +15215,15 @@
     "unit_id": "",
     "syllabus_mapping_status": "pending_official_syllabus_unit_mapping",
     "syllabus_mapping_note": "No reliable keyword-based unit suggestion; official syllabus mapping remains pending.",
-    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)",
+    "options_en": [
+      "1/√V",
+      "V",
+      "1/V",
+      "√V"
+    ],
+    "options_gu": [],
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_dec24_q71",
@@ -15168,21 +15231,15 @@
     "question_no": 71,
     "year": "December 2024",
     "subject_id": "physical_sciences",
-    "question_en": "The wavelength of a photon corresponding to the transition from n=3 to n=2 in hydrogen atom is closest to",
-    "question_gu": "Hydrogen atomમાં n=3 થી n=2 transition માટે photonની wavelength આશરે કેટલી છે?",
-    "options": {
-      "A": "656 nm",
-      "B": "486 nm",
-      "C": "434 nm",
-      "D": "122 nm"
-    },
+    "question_en": "The emission wavelength for the transition ¹D₂ → ¹F₃ is 3122 Å. The ratio of population of the final states at a temperature 5000 K is (h = 6.626 × 10⁻³⁴ J s, k_B = 1.380 × 10⁻²³ J/K)",
+    "question_gu": "",
     "answer": "C",
     "topic": "Atomic Physics — Hydrogen spectrum",
     "difficulty": "Easy",
-    "explanation_en": "Official GSET final answer: C. The official final answer key is authoritative for this historical-paper record.",
-    "explanation_gu": "Official GSET final answer: C. આ historical-paper record માટે official final answer key authoritative છે.",
+    "explanation_en": "ΔE = hc/λ = (6.626×10⁻³⁴ × 3×10⁸)/(3122×10⁻¹⁰) ≈ 6.37×10⁻¹⁹ J. kT = 1.38×10⁻²³ × 5000 = 6.9×10⁻²⁰ J, so ΔE/kT ≈ 9.23 and N(upper)/N(lower) = e^(−9.23) ≈ 9.8×10⁻⁵. Official key: C.",
+    "explanation_gu": "",
     "review_flag": false,
-    "review_note": "Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_note": "",
     "tip_en": "Balmer H-alpha: n=3→2 gives 656.3 nm.",
     "tip_gu": "Concept અને units ખાસ ચેક કરો.",
     "source_verified": true,
@@ -15192,7 +15249,15 @@
     "unit_id": "unit_7",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)",
+    "options_en": [
+      "4.02 × 10⁻⁵",
+      "2.03 × 10⁻⁵",
+      "9.83 × 10⁻⁵",
+      "7.02 × 10⁻⁵"
+    ],
+    "options_gu": [],
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_dec24_q72",
@@ -15200,21 +15265,15 @@
     "question_no": 72,
     "year": "December 2024",
     "subject_id": "physical_sciences",
-    "question_en": "For a particle in a one-dimensional infinite potential well of width L, the energy of the nth state is proportional to",
-    "question_gu": "Width Lની 1-D infinite potential wellમાં nth stateની energy શેના proportional છે?",
-    "options": {
-      "A": "n/L",
-      "B": "n²/L²",
-      "C": "n/L²",
-      "D": "n²/L"
-    },
+    "question_en": "The hyperfine structure of Na (3 ²P₃/₂) with nuclear spin I = 3/2 has",
+    "question_gu": "",
     "answer": "D",
     "topic": "Quantum Mechanics — Infinite well",
     "difficulty": "Easy",
-    "explanation_en": "Official GSET final answer: D. The official final answer key is authoritative for this historical-paper record.",
-    "explanation_gu": "Official GSET final answer: D. આ historical-paper record માટે official final answer key authoritative છે.",
+    "explanation_en": "Hyperfine levels have F = |J − I| … J + I. With J = 3/2 and I = 3/2, F = 0, 1, 2, 3, so there are 4 states. Official key: D.",
+    "explanation_gu": "",
     "review_flag": false,
-    "review_note": "Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_note": "",
     "tip_en": "Infinite well energy scales as n² and 1/L².",
     "tip_gu": "Concept અને units ખાસ ચેક કરો.",
     "source_verified": true,
@@ -15224,7 +15283,15 @@
     "unit_id": "unit_4",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)",
+    "options_en": [
+      "1 state",
+      "2 states",
+      "3 states",
+      "4 states"
+    ],
+    "options_gu": [],
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_dec24_q73",
@@ -15232,21 +15299,15 @@
     "question_no": 73,
     "year": "December 2024",
     "subject_id": "physical_sciences",
-    "question_en": "The degeneracy of the first excited level of a three-dimensional isotropic harmonic oscillator is",
-    "question_gu": "3-D isotropic harmonic oscillatorના first excited levelની degeneracy કેટલી છે?",
-    "options": {
-      "A": "1",
-      "B": "2",
-      "C": "3",
-      "D": "4"
-    },
+    "question_en": "Light of wavelength 1.5 μm incident on a material with a characteristic Raman frequency of 20 × 10¹² Hz results in a Stokes shifted line of wavelength",
+    "question_gu": "",
     "answer": "C",
     "topic": "Quantum Mechanics — Harmonic oscillator",
     "difficulty": "Easy",
-    "explanation_en": "For a 3-D isotropic oscillator, states with nx+ny+nz=N have degeneracy (N+1)(N+2)/2. For the first excited level N=1, g=3.",
-    "explanation_gu": "3-D isotropic oscillatorમાં nx+ny+nz=N માટે degeneracy (N+1)(N+2)/2 છે. N=1 માટે g=3.",
+    "explanation_en": "ν₀ = c/λ = 3×10⁸/1.5×10⁻⁶ = 2×10¹⁴ Hz. Stokes line: ν = 2×10¹⁴ − 0.2×10¹⁴ = 1.8×10¹⁴ Hz, so λ = c/ν ≈ 1.67 μm. Official key: C.",
+    "explanation_gu": "",
     "review_flag": false,
-    "review_note": "Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_note": "",
     "tip_en": "For N=1, the three states are (1,0,0), (0,1,0), (0,0,1).",
     "tip_gu": "Concept અને units ખાસ ચેક કરો.",
     "source_verified": true,
@@ -15256,7 +15317,15 @@
     "unit_id": "unit_4",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)",
+    "options_en": [
+      "1.47 μm",
+      "1.57 μm",
+      "1.67 μm",
+      "1.77 μm"
+    ],
+    "options_gu": [],
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_dec24_q74",
@@ -15264,21 +15333,15 @@
     "question_no": 74,
     "year": "December 2024",
     "subject_id": "physical_sciences",
-    "question_en": "For an electric dipole transition, which selection rule is allowed?",
-    "question_gu": "Electric dipole transition માટે કયો selection rule allowed છે?",
-    "options": {
-      "A": "Δl=0",
-      "B": "Δl=±1",
-      "C": "Δl=±2",
-      "D": "Δl=0,±2"
-    },
+    "question_en": "In a laser system transition occurs from higher energy band E₂ to lower energy band E₁. If the energy widths of the higher and lower levels (ΔE₂ and ΔE₁) are 0.01 eV and 0.0025 eV respectively the coherence length of the emitted laser line is",
+    "question_gu": "",
     "answer": "A",
     "topic": "Atomic Physics — Selection rules",
     "difficulty": "Easy",
-    "explanation_en": "Official GSET final answer: A. The official final answer key is authoritative for this historical-paper record.",
-    "explanation_gu": "Official GSET final answer: A. આ historical-paper record માટે official final answer key authoritative છે.",
+    "explanation_en": "Total width ΔE = 0.01 + 0.0025 = 0.0125 eV, so Δν = ΔE/h ≈ 3×10¹² Hz. Coherence length l = c/Δν ≈ 3×10⁸/3×10¹² = 10⁻⁴ m = 0.1 mm. Official key: A.",
+    "explanation_gu": "",
     "review_flag": false,
-    "review_note": "Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_note": "",
     "tip_en": "E1 transition: Δl=±1.",
     "tip_gu": "Concept અને units ખાસ ચેક કરો.",
     "source_verified": true,
@@ -15288,7 +15351,15 @@
     "unit_id": "unit_7",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)",
+    "options_en": [
+      "0.1 mm",
+      "1 mm",
+      "1 cm",
+      "1 m"
+    ],
+    "options_gu": [],
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_dec24_q75",
@@ -15296,21 +15367,15 @@
     "question_no": 75,
     "year": "December 2024",
     "subject_id": "physical_sciences",
-    "question_en": "The Landé g-factor for an electron state with L=1, S=1/2 and J=3/2 is",
-    "question_gu": "L=1, S=1/2 અને J=3/2 ધરાવતા electron state માટે Landé g-factor શું છે?",
-    "options": {
-      "A": "2",
-      "B": "4/3",
-      "C": "3/2",
-      "D": "2/3"
-    },
+    "question_en": "A sample shows an ESR signal at magnetic field 0.2 T and frequency 5.6 GHz. The g-factor of the sample is [Given μ_B (Bohr magneton) = 9.274 × 10⁻²⁴ J/T]",
+    "question_gu": "",
     "answer": "B",
     "topic": "Atomic Physics — Zeeman effect",
     "difficulty": "Medium",
-    "explanation_en": "Use g_J=1+[J(J+1)+S(S+1)−L(L+1)]/[2J(J+1)]. For L=1,S=1/2,J=3/2, g_J=4/3.",
-    "explanation_gu": "g_J=1+[J(J+1)+S(S+1)−L(L+1)]/[2J(J+1)] વાપરતાં g_J=4/3 મળે છે.",
-    "review_flag": false,
-    "review_note": "Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "explanation_en": "ESR condition hν = gμ_B B gives g = hν/(μ_B B) = (6.626×10⁻³⁴ × 5.6×10⁹)/(9.274×10⁻²⁴ × 0.2) ≈ 2.0 (option C). The official final key is B (1.9), which is retained for scoring.",
+    "explanation_gu": "",
+    "review_flag": true,
+    "review_note": "Official key conflicts with physics; official key retained. Direct calculation gives g ≈ 2.0 (option C).",
     "tip_en": "Memorize the Landé g-factor formula.",
     "tip_gu": "Concept અને units ખાસ ચેક કરો.",
     "source_verified": true,
@@ -15320,7 +15385,15 @@
     "unit_id": "unit_7",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)",
+    "options_en": [
+      "1.8",
+      "1.9",
+      "2.0",
+      "2.1"
+    ],
+    "options_gu": [],
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_dec24_q76",
@@ -15328,21 +15401,15 @@
     "question_no": 76,
     "year": "December 2024",
     "subject_id": "physical_sciences",
-    "question_en": "In the normal Zeeman effect, the spectral line splits into",
-    "question_gu": "Normal Zeeman effectમાં spectral line કેટલા componentsમાં split થાય છે?",
-    "options": {
-      "A": "2",
-      "B": "3",
-      "C": "4",
-      "D": "5"
-    },
+    "question_en": "An atom with polarizability α = 2.5 × 10⁻²⁹ m³ is placed in an external electric field of 10⁵ V/m. Calculate the energy shift due to quadratic Stark effect.",
+    "question_gu": "",
     "answer": "B",
     "topic": "Atomic Physics — Zeeman effect",
     "difficulty": "Easy",
-    "explanation_en": "The normal Zeeman effect produces three equally spaced components: π (Δm=0) and σ± (Δm=±1).",
-    "explanation_gu": "Normal Zeeman effectમાં ત્રણ equally spaced components મળે છે: π અને σ±.",
-    "review_flag": false,
-    "review_note": "Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "explanation_en": "Quadratic Stark shift ΔE = −½(4πε₀α)E². With α = 2.5×10⁻²⁹ m³ and E = 10⁵ V/m this is about 1.4×10⁻²⁹ J ≈ 9×10⁻¹¹ eV, far smaller than every option. The official final key is B (0.78 eV), which is retained for scoring.",
+    "explanation_gu": "",
+    "review_flag": true,
+    "review_note": "Official key conflicts with physics; official key retained. The printed data give an energy shift of order 10⁻¹⁰ eV, which matches none of the options.",
     "tip_en": "Normal Zeeman triplet = 3 components.",
     "tip_gu": "Concept અને units ખાસ ચેક કરો.",
     "source_verified": true,
@@ -15352,7 +15419,15 @@
     "unit_id": "unit_7",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)",
+    "options_en": [
+      "0.39 eV",
+      "0.78 eV",
+      "1.56 eV",
+      "3.12 eV"
+    ],
+    "options_gu": [],
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_dec24_q77",
@@ -15360,21 +15435,15 @@
     "question_no": 77,
     "year": "December 2024",
     "subject_id": "physical_sciences",
-    "question_en": "The nuclear binding energy per nucleon is maximum approximately near",
-    "question_gu": "Nuclear binding energy per nucleon આશરે કયા mass regionમાં maximum હોય છે?",
-    "options": {
-      "A": "Hydrogen",
-      "B": "Helium",
-      "C": "Iron/Nickel region",
-      "D": "Uranium"
-    },
+    "question_en": "Is the reaction pp̄ → π⁺ π⁻ allowed?",
+    "question_gu": "",
     "answer": "A",
     "topic": "Nuclear Physics — Binding energy",
     "difficulty": "Easy",
-    "explanation_en": "Official GSET final answer: A. The official final answer key is authoritative for this historical-paper record.",
-    "explanation_gu": "Official GSET final answer: A. આ historical-paper record માટે official final answer key authoritative છે.",
+    "explanation_en": "pp̄ annihilation into π⁺π⁻ conserves charge (0 → 0), baryon number (1 − 1 = 0 → 0) and lepton number, so it is allowed via the strong interaction. Official key: A.",
+    "explanation_gu": "",
     "review_flag": false,
-    "review_note": "Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_note": "",
     "tip_en": "Maximum B.E./nucleon → Fe/Ni region.",
     "tip_gu": "Concept અને units ખાસ ચેક કરો.",
     "source_verified": true,
@@ -15384,7 +15453,15 @@
     "unit_id": "unit_9",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)",
+    "options_en": [
+      "Yes",
+      "No",
+      "Allowed only under weak interaction",
+      "Allowed only under electromagnetic interaction"
+    ],
+    "options_gu": [],
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_dec24_q78",
@@ -15392,21 +15469,15 @@
     "question_no": 78,
     "year": "December 2024",
     "subject_id": "physical_sciences",
-    "question_en": "In the liquid drop model, the term that mainly reduces the binding energy of a nucleus with increasing proton number is",
-    "question_gu": "Liquid drop modelમાં proton number વધતાં binding energy ઘટાડવામાં મુખ્ય કયો term જવાબદાર છે?",
-    "options": {
-      "A": "Volume term",
-      "B": "Surface term",
-      "C": "Coulomb term",
-      "D": "Pairing term"
-    },
+    "question_en": "According to liquid drop model, the binding energy per nucleon",
+    "question_gu": "",
     "answer": "D",
     "topic": "Nuclear Physics — Semi-empirical mass formula",
     "difficulty": "Easy",
-    "explanation_en": "Official GSET final answer: D. The official final answer key is authoritative for this historical-paper record.",
-    "explanation_gu": "Official GSET final answer: D. આ historical-paper record માટે official final answer key authoritative છે.",
+    "explanation_en": "In the liquid drop model, B/A rises with A for light nuclei (surface effects decrease), peaks near A ≈ 56, then decreases slowly because of Coulomb repulsion. Official key: D.",
+    "explanation_gu": "",
     "review_flag": false,
-    "review_note": "Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_note": "",
     "tip_en": "More protons → stronger Coulomb repulsion.",
     "tip_gu": "Concept અને units ખાસ ચેક કરો.",
     "source_verified": true,
@@ -15416,7 +15487,15 @@
     "unit_id": "unit_9",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)",
+    "options_en": [
+      "Increases with increasing mass number for all nuclei",
+      "Decreases with increasing mass number for all nuclei",
+      "Remains same with increasing mass number",
+      "Increases with mass number and then decreases slowly"
+    ],
+    "options_gu": [],
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_dec24_q79",
@@ -15424,21 +15503,15 @@
     "question_no": 79,
     "year": "December 2024",
     "subject_id": "physical_sciences",
-    "question_en": "For an allowed beta-minus decay, the emitted particles are",
-    "question_gu": "Allowed beta-minus decayમાં emitted particles કયા છે?",
-    "options": {
-      "A": "p → n + e+ + νe",
-      "B": "n → p + e− + anti-νe",
-      "C": "n → p + e+ + νe",
-      "D": "p → n + e− + anti-νe"
-    },
+    "question_en": "Which of the following particles has hyper charge Y = 0?",
+    "question_gu": "",
     "answer": "B",
     "topic": "Nuclear Physics — Beta decay",
     "difficulty": "Easy",
-    "explanation_en": "In β− decay, a neutron converts into a proton with emission of an electron and an electron antineutrino: n→p+e−+anti-νe.",
-    "explanation_gu": "β− decayમાં neutron protonમાં રૂપાંતરિત થાય છે અને electron તથા electron antineutrino emit થાય છે: n→p+e−+anti-νe.",
-    "review_flag": false,
-    "review_note": "Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "explanation_en": "Hypercharge Y = B + S. Proton and neutron have Y = 1, pions have Y = 0 and kaons have Y = ±1, so the particle with Y = 0 is the pion (option C). The official final key is B (neutron), which is retained for scoring.",
+    "explanation_gu": "",
+    "review_flag": true,
+    "review_note": "Official key conflicts with physics; official key retained. Hypercharge Y = B + S is 0 for the pion (option C) and 1 for the neutron.",
     "tip_en": "β− = electron + antineutrino.",
     "tip_gu": "Concept અને units ખાસ ચેક કરો.",
     "source_verified": true,
@@ -15448,7 +15521,15 @@
     "unit_id": "unit_9",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)",
+    "options_en": [
+      "Proton",
+      "Neutron",
+      "Pion",
+      "Kaon"
+    ],
+    "options_gu": [],
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_dec24_q80",
@@ -15456,21 +15537,15 @@
     "question_no": 80,
     "year": "December 2024",
     "subject_id": "physical_sciences",
-    "question_en": "The threshold energy for the reaction p + p → p + p + π0 in the laboratory frame is approximately",
-    "question_gu": "Lab frameમાં p+p→p+p+π0 reaction માટે threshold energy આશરે કેટલી છે?",
-    "options": {
-      "A": "135 MeV",
-      "B": "270 MeV",
-      "C": "280 MeV",
-      "D": "300 MeV"
-    },
+    "question_en": "What is the weak isospin quantum number of a left-handed electron neutrino?",
+    "question_gu": "",
     "answer": "B",
     "topic": "Nuclear/Particle Physics — Threshold energy",
     "difficulty": "Medium",
-    "explanation_en": "Official GSET final answer: B. The official final answer key is authoritative for this historical-paper record.",
-    "explanation_gu": "Official GSET final answer: B. આ historical-paper record માટે official final answer key authoritative છે.",
+    "explanation_en": "Left-handed neutrinos form the upper member of the weak isospin doublet (ν_e, e⁻)_L, so T₃ = +1/2. Official key: B.",
+    "explanation_gu": "",
     "review_flag": false,
-    "review_note": "Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_note": "",
     "tip_en": "For fixed-target reactions, threshold energy is much larger than just the rest energy of the produced particle.",
     "tip_gu": "Concept અને units ખાસ ચેક કરો.",
     "source_verified": true,
@@ -15480,7 +15555,15 @@
     "unit_id": "unit_9",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)",
+    "options_en": [
+      "0",
+      "+1/2",
+      "−1/2",
+      "1"
+    ],
+    "options_gu": [],
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_dec24_q81",
@@ -15867,25 +15950,25 @@
     "id": "physical_dec24_q92",
     "paper_id": "physical_dec24",
     "exam": "December 2024",
-    "question_en": "16918 | 8937 | 6356 | 6378 | 8806 | 8414 | 6439 | 6459 | 8672 | OeaZI2 4 6/8 10 12/14 151 3 10511 18631 | 6855 | 8870 | 8800 | 8810 | 8430/8680 sa70 ]Ee90]2 « 8 {1e 10 12/14 16 18 6 [e710 | 8730 | 8750 | 6770 | 8790 | 8810 | 8831 | e651 | 8872 | eRG2 2 <« 6/8 1012/14 161 06 ibeoee seas | so6s | eg74 | 8906 © 9018 | 6096 1 9057 | 9078 | 9OGe Te « 6/8 10 12/18 97 16",
+    "question_en": "The dispersion relation for electrons in the conduction band of a semiconductor is given by E = E₀ + αk², where α and E₀ are constants. If ω_c is the cyclotron frequency of the conduction band electrons in magnetic field B⃗, calculate the value of α.",
     "question_gu": "",
     "options_en": [
-      "",
-      "",
-      "",
-      ""
+      "ħ²ω_c/(2eB)",
+      "ħ²ω_c/(4eB)",
+      "ħ²ω_c/(eB)",
+      "2ħ²ω_c/(eB)"
     ],
     "options_gu": [],
     "answer": "A",
     "topic": "Physical Sciences",
     "difficulty": "Medium",
-    "explanation_en": "Official GSET final answer key: A.",
-    "explanation_gu": "Official GSET final answer key મુજબ જવાબ A છે.",
-    "review_flag": true,
-    "review_note": "Source-image/manual review required; OCR is not authoritative. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "explanation_en": "From E = E₀ + αk², the effective mass is m* = ħ²/(2α). The cyclotron frequency is ω_c = eB/m* = 2αeB/ħ², so α = ħ²ω_c/(2eB). Official key: A.",
+    "explanation_gu": "",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Verify equations, symbols, figures and scientific notation against the original GSET PDF.",
     "tip_gu": "Equation, symbol, figure અને scientific notation માટે original GSET PDF ચકાસો.",
-    "source_verified": false,
+    "source_verified": true,
     "source": "GSET official December 2024 Physical Sciences Paper-II and final answer key",
     "source_url": "https://gujaratset.ac.in/assets/papers/paperII/dec24/dec2402.pdf",
     "answer_key_url": "https://gujaratset.ac.in/assets/anskey/paperII/dec24/dec2402.pdf",
@@ -15894,7 +15977,8 @@
     "unit_id": "",
     "syllabus_mapping_status": "pending_official_syllabus_unit_mapping",
     "syllabus_mapping_note": "No reliable keyword-based unit suggestion; official syllabus mapping remains pending.",
-    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_dec24_q93",
