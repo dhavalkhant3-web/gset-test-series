@@ -786,6 +786,35 @@ class _UnitWiseTestPageState extends State<UnitWiseTestPage> {
     return widget.questions.where((q)=>!assigned.contains(q['id']?.toString())).toList();
   }
 
+  // Official syllabus topics inside a unit (from each question's syllabus_topic).
+  Map<String,List<Map<String,dynamic>>> _topicsOf(List<Map<String,dynamic>> qs) {
+    final out=<String,List<Map<String,dynamic>>>{};
+    for(final q in qs) {
+      final t=(q['syllabus_topic'] ?? '').toString().trim();
+      if(t.isNotEmpty) out.putIfAbsent(t,()=>[]).add(q);
+    }
+    return out;
+  }
+
+  Future<void> _chooseTopic(BuildContext context,String title,List<Map<String,dynamic>> qs) async {
+    final topics=_topicsOf(qs);
+    if(topics.length<2) return _openUnit(context,title,qs);
+    final names=topics.keys.toList()..sort((a,b)=>topics[b]!.length.compareTo(topics[a]!.length));
+    await showModalBottomSheet(context:context,isScrollControlled:true,showDragHandle:true,builder:(sheet)=>SafeArea(child:ConstrainedBox(
+      constraints:BoxConstraints(maxHeight:MediaQuery.of(sheet).size.height*0.8),
+      child:ListView(shrinkWrap:true,children:[
+        Padding(padding:const EdgeInsets.fromLTRB(16,0,16,8),child:Text(title,style:const TextStyle(fontWeight:FontWeight.w900,fontSize:16))),
+        ListTile(leading:const Icon(Icons.all_inclusive_rounded),
+          title:Text(widget.gu?'આખા Unit નો ટેસ્ટ':'Whole unit test',style:const TextStyle(fontWeight:FontWeight.w800)),
+          subtitle:Text('${qs.length} questions'),
+          onTap:(){Navigator.pop(sheet);_openUnit(context,title,qs);}),
+        const Divider(height:1),
+        for(final t in names) ListTile(leading:const Icon(Icons.menu_book_rounded),title:Text(t),
+          subtitle:Text('${topics[t]!.length} questions'),
+          onTap:(){Navigator.pop(sheet);_openUnit(context,t,topics[t]!);}),
+      ]))));
+  }
+
   Future<void> _openUnit(BuildContext context,String title,List<Map<String,dynamic>> qs) async {
     if(qs.isEmpty) return;
     final selected=[...qs]..shuffle(Random());
@@ -822,7 +851,7 @@ class _UnitWiseTestPageState extends State<UnitWiseTestPage> {
               title:Text(title,style:const TextStyle(fontWeight:FontWeight.w900)),
               subtitle:Text(qs.isEmpty?(widget.gu?'Questions mapping pending':'Question mapping pending'):'${qs.length} questions • ${widget.gu?'ટેસ્ટ શરૂ કરો':'Start test'}'),
               trailing:qs.isEmpty?const Icon(Icons.lock_outline_rounded):const Icon(Icons.chevron_right_rounded),
-              onTap:qs.isEmpty?null:()=>_openUnit(context,title,qs)));
+              onTap:qs.isEmpty?null:()=>_chooseTopic(context,title,qs)));
           }));
   }
 }
@@ -1919,7 +1948,7 @@ class _TestPageState extends State<TestPage> {
                 child: Image.asset(_visualAsset!, fit: BoxFit.contain),
               ),
             ),
-          Wrap(spacing: 8, runSpacing: 6, children: [Chip(label: Text(q['topic']?.toString() ?? 'General')), Chip(label: Text(q['difficulty']?.toString() ?? ''))]),
+          Wrap(spacing: 8, runSpacing: 6, children: [Chip(label: Text(q['topic']?.toString() ?? 'General')), if ((q['syllabus_topic'] ?? '').toString().trim().isNotEmpty && q['syllabus_topic'].toString() != q['topic']?.toString()) Chip(avatar: const Icon(Icons.menu_book_rounded, size: 16), label: Text(q['syllabus_topic'].toString())), if ((q['difficulty'] ?? '').toString().trim().isNotEmpty) Chip(label: Text(q['difficulty'].toString()))]),
           const SizedBox(height: 10), Card(child: Padding(padding: const EdgeInsets.all(16), child: MathAwareText(text: (gu ? q['question_gu'] : q['question_en']).toString(), style: Theme.of(context).textTheme.titleLarge?.copyWith(fontWeight: FontWeight.w600, height: 1.35)))),
           const SizedBox(height: 12),
           if (opts.isEmpty || opts.every((option) => option.trim().isEmpty)) Card(color: Theme.of(context).colorScheme.errorContainer, child: Padding(padding: const EdgeInsets.all(12), child: Text(gu ? 'આ પ્રશ્નના વિકલ્પોનો ડેટા ઉપલબ્ધ નથી. આ પ્રશ્ન રિવ્યૂ માટે રિપોર્ટ કરો.' : 'Options are missing in this question data. Please report this question for review.'))),
