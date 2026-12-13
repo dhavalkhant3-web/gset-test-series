@@ -24267,13 +24267,13 @@
     "id": "physical_nov23_q03",
     "paper_id": "physical_nov23",
     "exam": "November 2023",
-    "question_en": "A fair, six-sided dice is thrown twice. What is the probability that the sum of the two sides turning up is 7 ? 1 1 (A) 3 (B) = 1 1 Os 0) =",
+    "question_en": "A fair, six-sided dice is thrown twice. What is the probability that the sum of the two sides turning up is 7?",
     "question_gu": "",
     "options_en": [
-      "",
-      "",
-      "",
-      ""
+      "1/3",
+      "1/6",
+      "1/12",
+      "1/24"
     ],
     "options_gu": [],
     "answer": "B",
@@ -24281,11 +24281,11 @@
     "difficulty": "Medium",
     "explanation_en": "Official GSET final answer key: B.",
     "explanation_gu": "Official GSET final answer key મુજબ જવાબ B છે.",
-    "review_flag": true,
-    "review_note": "Source-image/manual review required; OCR is not authoritative. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Verify equations, symbols, figures and scientific notation against the original GSET PDF.",
     "tip_gu": "Equation, symbol, figure અને scientific notation માટે original GSET PDF ચકાસો.",
-    "source_verified": false,
+    "source_verified": true,
     "source": "GSET official November 2023 Physical Sciences Paper-II and final answer key",
     "source_url": "https://gujaratset.ac.in/assets/papers/paperII/nov23/nov2302.pdf",
     "answer_key_url": "https://gujaratset.ac.in/assets/anskey/paperII/nov23/nov2302.pdf",
@@ -24294,7 +24294,8 @@
     "unit_id": "unit_1",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET November 2023, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET November 2023, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_nov23_q04",
@@ -24333,13 +24334,13 @@
     "id": "physical_nov23_q05",
     "paper_id": "physical_nov23",
     "exam": "November 2023",
-    "question_en": "2. This paper consists of one hundred (100) multiple choice type of questions. All questions are compulsory. S @ 3. At the commencement of examination, the question booklet will be given to you. In the first 5 minutes, you are requested to open the % Z booklet and compulsorily examine it as below : y) ‘ (i) To have access to the Question Booklet, tear off the paper seal on the edge of this cover page. Do not accept a booklet without s C sticker seal and do not accept an open booklet. “ y (ii) Tally the number of pages and number of questions in the booklet with the information printed on the cover page. Faulty booklets ‘ due to pages/questions missing or duplicate or not in serial order or any other discrepancy should be got replaced immediately & ~ by a correct booklet from the invigilator within the period of 5 minutes. Afterwards, neither the Question Booklet will be replaced é y nor any extra time will be given. : . (iii) After this verification is over, the Test Booklet Number should be entered on the OMR Answer Sheet and the OMR Answer Sheet & ee Number should be entered on this Test Booklet. 4 y} 4. Each item has four alternative responses marked (A), (B), (C) and (D). You have to darken the oval as indicated below on the correct . response against each item. : : Example: CAD qj C& CD where (B) is the correct response. : ~ 5. Your responses to the items are to be indicated on the OMR Answer Sheet under Paper — li only. If you mark your response at any % : place other than in the oval in the OMR Answer Sheet, it will not be evaluated. ¥ “€ 6. Rough Work is to be done in the end of this booklet. . «7. If you write your Name, Roll Number, Phone Number or put any mark on any part of the OMR Answer Sheet, except for the space & 2 allotted for the relevant entries, which may disclose your identity, or use abusive language or employ any other unfair means, suchas ¥ . change of response by scratching or using white fluid, you will render yourself liable to disqualification. ; _ = *« 8. You have to return the original OMR Answer Sheet to the invigilator at the end of the examination compulsorily and must not carry it @ s with you outside the Examination Hall. You are however, allowed to carry original question booklet and duplicate copy of OMR Answer 99 . Sheet on conclusion of examination. 3 *% 9. Use only Blue/Black Ball point pen. iC",
+    "question_en": "Value of the integral ∫ from 1 to ∞ of δ(x) e^(ikx) dx, where δ(x) represents the Dirac delta function, is",
     "question_gu": "",
     "options_en": [
-      "",
-      "",
-      "",
-      ""
+      "0",
+      "1",
+      "e",
+      "∞"
     ],
     "options_gu": [],
     "answer": "A",
@@ -24347,11 +24348,11 @@
     "difficulty": "Medium",
     "explanation_en": "Official GSET final answer key: A.",
     "explanation_gu": "Official GSET final answer key મુજબ જવાબ A છે.",
-    "review_flag": true,
-    "review_note": "Source-image/manual review required; OCR is not authoritative. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Verify equations, symbols, figures and scientific notation against the original GSET PDF.",
     "tip_gu": "Equation, symbol, figure અને scientific notation માટે original GSET PDF ચકાસો.",
-    "source_verified": false,
+    "source_verified": true,
     "source": "GSET official November 2023 Physical Sciences Paper-II and final answer key",
     "source_url": "https://gujaratset.ac.in/assets/papers/paperII/nov23/nov2302.pdf",
     "answer_key_url": "https://gujaratset.ac.in/assets/anskey/paperII/nov23/nov2302.pdf",
@@ -24360,19 +24361,20 @@
     "unit_id": "",
     "syllabus_mapping_status": "pending_official_syllabus_unit_mapping",
     "syllabus_mapping_note": "No reliable keyword-based unit suggestion; official syllabus mapping remains pending.",
-    "answer_source": "Official final answer key (GSET November 2023, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET November 2023, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_nov23_q06",
     "paper_id": "physical_nov23",
     "exam": "November 2023",
-    "question_en": "Hie }1128 | 1927 | $190 11192] 1135 | 11387 T1460 1143 1184870 + 81% © 242 2 2 06 §t148 41181 83 | 8 1169 | 1161 | eseettser;ateoper72go + e143 272 2 2 OF f1s76 f117a] 9180 | 1809 [1166 | t1A9 [ 1107 [1106 | 1107 9100 0 1 TTt 1 2ie 22 06 | 1202 | 1206} 1208 | 1240 1213] 1216 | 1210] 1222 | 1228 | 12z7]/0 t P14 4 2/2 2 3 00 f\\v290 | 1239) 1290 | 1290 [ 1242) 1245 | 1247 | 1290] 1289 ; 1280/0 4 111 12/2293 : 10 {1260 | 1282 | 1288 | 1268 sz7v | sz7e [i276] 1270| 12azfraasfo 1 sft 1 2/2 2 3 19 12806 § 4201 | 1206 | 1297 1300! 1909 qs0e Figoe | s912 $1318 ]O + #51 2 2}2 2 3 a2 lisse fxg21 | taz0e | 1327] 1990, 1390 | 1397 f 1340] 1943 [1HHBFO 1 1/1 2 252 2 3",
+    "question_en": "Value of a function at four measurement points are: x = 0, 2, 4, 6; f(x) = 1.0, 0.5, 0.3, 0.2. Value of the integral ∫₀⁶ f(x) dx in the interval (0, 6) evaluated using Trapezoidal rule is",
     "question_gu": "",
     "options_en": [
-      "",
-      "",
-      "",
-      ""
+      "2",
+      "2.8",
+      "3.2",
+      "4"
     ],
     "options_gu": [],
     "answer": "B",
@@ -24380,11 +24382,11 @@
     "difficulty": "Medium",
     "explanation_en": "Official GSET final answer key: B.",
     "explanation_gu": "Official GSET final answer key મુજબ જવાબ B છે.",
-    "review_flag": true,
-    "review_note": "Source-image/manual review required; OCR is not authoritative. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Verify equations, symbols, figures and scientific notation against the original GSET PDF.",
     "tip_gu": "Equation, symbol, figure અને scientific notation માટે original GSET PDF ચકાસો.",
-    "source_verified": false,
+    "source_verified": true,
     "source": "GSET official November 2023 Physical Sciences Paper-II and final answer key",
     "source_url": "https://gujaratset.ac.in/assets/papers/paperII/nov23/nov2302.pdf",
     "answer_key_url": "https://gujaratset.ac.in/assets/anskey/paperII/nov23/nov2302.pdf",
@@ -24393,7 +24395,8 @@
     "unit_id": "",
     "syllabus_mapping_status": "pending_official_syllabus_unit_mapping",
     "syllabus_mapping_note": "No reliable keyword-based unit suggestion; official syllabus mapping remains pending.",
-    "answer_source": "Official final answer key (GSET November 2023, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET November 2023, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_nov23_q07",
@@ -24465,13 +24468,13 @@
     "id": "physical_nov23_q09",
     "paper_id": "physical_nov23",
     "exam": "November 2023",
-    "question_en": "A dynamic system is represented by the differential equation qe 4n=0 If (0) = O and f(1) = 1, then f(2) =? (A) e? _ e-2 . B 1 2 -2 ( ) sale -€ ) (C) (e*-e%) D 1 4 —-4 (0) sae\" -0*) 1 -1",
+    "question_en": "A dynamic system is represented by the differential equation d²n/dt² − 4n = 0. If f(0) = 0 and f(1) = 1, then f(2) = ?",
     "question_gu": "",
     "options_en": [
-      "",
-      "",
-      "",
-      ""
+      "e² − e⁻²",
+      "(1/(e¹ − e⁻¹)) (e² − e⁻²)",
+      "(e⁴ − e⁻⁴)",
+      "(1/(e² − e⁻²)) (e⁴ − e⁻⁴)"
     ],
     "options_gu": [],
     "answer": "D",
@@ -24479,11 +24482,11 @@
     "difficulty": "Medium",
     "explanation_en": "Official GSET final answer key: D.",
     "explanation_gu": "Official GSET final answer key મુજબ જવાબ D છે.",
-    "review_flag": true,
-    "review_note": "Source-image/manual review required; OCR is not authoritative. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Verify equations, symbols, figures and scientific notation against the original GSET PDF.",
     "tip_gu": "Equation, symbol, figure અને scientific notation માટે original GSET PDF ચકાસો.",
-    "source_verified": false,
+    "source_verified": true,
     "source": "GSET official November 2023 Physical Sciences Paper-II and final answer key",
     "source_url": "https://gujaratset.ac.in/assets/papers/paperII/nov23/nov2302.pdf",
     "answer_key_url": "https://gujaratset.ac.in/assets/anskey/paperII/nov23/nov2302.pdf",
@@ -24492,19 +24495,20 @@
     "unit_id": "unit_1",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET November 2023, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET November 2023, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_nov23_q10",
     "paper_id": "physical_nov23",
     "exam": "November 2023",
-    "question_en": "Use of any calculator or any electronic devices or log table etc., are prohibited. 3 ~) 11. There shall be no negative marking. 2 \" ) \" udlauelled 102 queued : 1. At Mlottell Alu ue ealach worl coud Ae eioie avid. ) 5 2. wl YRUAN! OgAsIs GH Uaack @ (100) Yad ued B. ce y UA selBaid dB. ‘ S 3, udlatell egeuctl wu YMYRAS woul waa, Yer ULL (u) Ae caret OUR YRYRAS Vel WA seBaudud fl yror udlag ¥ C 82q: : ‘ (i) YRYRArsted quai sea UZ VW say Yell az Us wie ale adlsz Gi WD. Sug aModud ale wise aoieell & yee: e y yRyRast zeflsredd oil. : : (i) S42 YS UR BUIAG MEuque yayersion ys, YR va arena otaae usiell AL wodlyscr wRYyRAst 3 Hi yy yrs avi Aa, ZF : Aue suet AU, wesHni well wou AT $28 AU weld ASUS AMI vuolyser yRyasr ellsted tél. WA A wllysd ‘ ¥ ynyRast Hol Aa A Cdlas wae qeay oly wl yRyRast And] Adl. wu Hd GRecuzr uia (uy HAVA unaoud wud 9 : wad. ueflell, yayRrst ceaeud wad dl 3 AS atuzied yan wud wad «tg, Y : (iii) wt astaah arated ai UA, YRYRAsted olde OMR wellol urs U2 AVA WA OMR wale uriged core YRYRASL UZ aia, . 4. Wels UH HLS Ue ens seu (A), (B), (C) wa (D) aurccui aude B, AHLe MAL vatoLe, Weed (oval) A AA we Gersza ywo y) y Detell AMA ayel sie seeuie] 2a. : : Geeea: CAD QD OH CD 3 wet (B) wad vais d, s $5. UL URYRASLeL Yet wend vierarell sual WAG OMR wate uaisul Que-aa Aeusuid y ve seu. A wu OMR vai uss & : wie wae (oval) Mary wert rea welor Bet seth VA valote youlset seni wad «i. : Ge 6. staf st (Rough work) yayGrsteu wlan yrs uz seq. : 7. WRI OMR ale UAs fleet yor Ree weet ASU ele, VUYe] oH, Ac oie, Ae oie Ua Ag AS Mad Peuel aud wan | 4 ad UB, Uibed seal vierel ois Cure Yatlay Ba, Wet Wer AT weet AltietleD Guede sa, TAS vibe sl AR was eel uid zF 3 Badge ude Guar sf aeaal Qh wu udlai wd velour wae sea waa. 3 ¥ 8. udlau aie Ya at ou ous Wdlwect OMA weno urs PA MMasAa seu Al 2g va AS ug aModai a udlan visell owmzas — x p) ww tél. udlan yok aan cue Gdeae wWdlyeict yRyRrst WA OMR vate ursell sHABZ Al Uctell WA ad vO a3 d. 5 S 9. wa stall 7 al Net Wee Qo cued, : S$ 10. BesyAer, cat Zac Wal wet SASS eae Guat sealefl Hes d. :",
+    "question_en": "Matrix A = [[1, −1], [2, 4]], then A⁴ − 5A³ + 6A²I + 2A + 3I (where I is the identity matrix) is",
     "question_gu": "",
     "options_en": [
-      "",
-      "",
-      "",
-      ""
+      "3I",
+      "2A + 3I",
+      "A⁴ − 5A³ + 6A²I",
+      "6A²I"
     ],
     "options_gu": [],
     "answer": "B",
@@ -24512,11 +24516,11 @@
     "difficulty": "Medium",
     "explanation_en": "Official GSET final answer key: B.",
     "explanation_gu": "Official GSET final answer key મુજબ જવાબ B છે.",
-    "review_flag": true,
-    "review_note": "Source-image/manual review required; OCR is not authoritative. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Verify equations, symbols, figures and scientific notation against the original GSET PDF.",
     "tip_gu": "Equation, symbol, figure અને scientific notation માટે original GSET PDF ચકાસો.",
-    "source_verified": false,
+    "source_verified": true,
     "source": "GSET official November 2023 Physical Sciences Paper-II and final answer key",
     "source_url": "https://gujaratset.ac.in/assets/papers/paperII/nov23/nov2302.pdf",
     "answer_key_url": "https://gujaratset.ac.in/assets/anskey/paperII/nov23/nov2302.pdf",
@@ -24525,7 +24529,8 @@
     "unit_id": "",
     "syllabus_mapping_status": "pending_official_syllabus_unit_mapping",
     "syllabus_mapping_note": "No reliable keyword-based unit suggestion; official syllabus mapping remains pending.",
-    "answer_source": "Official final answer key (GSET November 2023, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET November 2023, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_nov23_q100",
@@ -24630,13 +24635,13 @@
     "id": "physical_nov23_q13",
     "paper_id": "physical_nov23",
     "exam": "November 2023",
-    "question_en": "The (distance)? between two points in special theory of relativity may be expressed as",
+    "question_en": "The (distance)² between two points in special theory of relativity may be expressed as (η_μν = Minkowski metric, μ, ν = {0, 1, 2, 3}. Two points are A(x, y, z, t) and B(x′, y′, z′, t′).)",
     "question_gu": "",
     "options_en": [
-      "(x—x’? + (y-y’)? + (z—-z’)? + (t-t/)?",
-      "(x—x’P? -(y-y’)? + (z-z’)?- (t-t’?",
-      "5, dx dx”",
-      "T),ydx\" dx’ Ny = Minkowski metric, 1, v = {0, 1, 2, 3}. Two points are A(x, y, z, t) and B(x’, y’, 2’, t’)."
+      "(x − x′)² + (y − y′)² + (z − z′)² + (t − t′)²",
+      "(x − x′)² − (y − y′)² + (z − z′)² − (t − t′)²",
+      "δ_μν dx^μ dx^ν",
+      "η_μν dx^μ dx^ν"
     ],
     "options_gu": [],
     "answer": "D",
@@ -24644,11 +24649,11 @@
     "difficulty": "Medium",
     "explanation_en": "Official GSET final answer key: D.",
     "explanation_gu": "Official GSET final answer key મુજબ જવાબ D છે.",
-    "review_flag": true,
-    "review_note": "Source-image/manual review required; OCR is not authoritative. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Verify equations, symbols, figures and scientific notation against the original GSET PDF.",
     "tip_gu": "Equation, symbol, figure અને scientific notation માટે original GSET PDF ચકાસો.",
-    "source_verified": false,
+    "source_verified": true,
     "source": "GSET official November 2023 Physical Sciences Paper-II and final answer key",
     "source_url": "https://gujaratset.ac.in/assets/papers/paperII/nov23/nov2302.pdf",
     "answer_key_url": "https://gujaratset.ac.in/assets/anskey/paperII/nov23/nov2302.pdf",
@@ -24657,7 +24662,8 @@
     "unit_id": "",
     "syllabus_mapping_status": "pending_official_syllabus_unit_mapping",
     "syllabus_mapping_note": "No reliable keyword-based unit suggestion; official syllabus mapping remains pending.",
-    "answer_source": "Official final answer key (GSET November 2023, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET November 2023, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_nov23_q14",
@@ -24729,13 +24735,13 @@
     "id": "physical_nov23_q16",
     "paper_id": "physical_nov23",
     "exam": "November 2023",
-    "question_en": "11419 41416] sero | 1422 sae | azo $432 | 1498 | 1490 | 1442p 3 151 2 212 3 8 16 fiteas | 1440) 1482 | 1455 | 1459 | 1462 sage | 14e9 | re72 | 147670 9 13 2 2/2 3 3 .17 i1e79 | 1489 | 1000 | 1409 | 1409 | 1496 | 1500) 1509) 1607 | 1510)0 1 1 1221233 38 1814 1617; 1820 1894 (1sza] 1681 | 1538] 1838/1602 INBJO t Pt 2 2)2 3 2 YO [1640 1662 | 1856 | 1800 | 1570 | 176 | 1678) 198110 1 a 22/3 33",
+    "question_en": "A dynamical system is described with a Lagrangian L = (−mx² − cẋ² + (1/2)kẋ²), where (m, c, k) are positive constants. The mass M of the moving object is",
     "question_gu": "",
     "options_en": [
-      "",
-      "",
-      "",
-      ""
+      "M = (k − 2c) and k < c",
+      "M = (c − 2k) and 2k < c",
+      "M = (k − 2c) and k > 2c",
+      "M = k"
     ],
     "options_gu": [],
     "answer": "C",
@@ -24743,11 +24749,11 @@
     "difficulty": "Medium",
     "explanation_en": "Official GSET final answer key: C.",
     "explanation_gu": "Official GSET final answer key મુજબ જવાબ C છે.",
-    "review_flag": true,
-    "review_note": "Source-image/manual review required; OCR is not authoritative. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Verify equations, symbols, figures and scientific notation against the original GSET PDF.",
     "tip_gu": "Equation, symbol, figure અને scientific notation માટે original GSET PDF ચકાસો.",
-    "source_verified": false,
+    "source_verified": true,
     "source": "GSET official November 2023 Physical Sciences Paper-II and final answer key",
     "source_url": "https://gujaratset.ac.in/assets/papers/paperII/nov23/nov2302.pdf",
     "answer_key_url": "https://gujaratset.ac.in/assets/anskey/paperII/nov23/nov2302.pdf",
@@ -24756,19 +24762,20 @@
     "unit_id": "",
     "syllabus_mapping_status": "pending_official_syllabus_unit_mapping",
     "syllabus_mapping_note": "No reliable keyword-based unit suggestion; official syllabus mapping remains pending.",
-    "answer_source": "Official final answer key (GSET November 2023, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET November 2023, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_nov23_q17",
     "paper_id": "physical_nov23",
     "exam": "November 2023",
-    "question_en": "The Lagrangian of a dynamical system is given by L(z, Z, t). Then the Euler-Lagrange equation becomes 0 L (ay BS) &) <0 dy dt ey OL dfob (B) —=—| — dy dt\\ oy ol dfoal (C) —=—|— oy dt\\ oy el dfoal (D) —=—|— oy dt oy",
+    "question_en": "The Lagrangian of a dynamical system is given by L(z, ż, t). Then the Euler-Lagrange equation becomes",
     "question_gu": "",
     "options_en": [
-      "",
-      "",
-      "",
-      ""
+      "∂L/∂ẏ − (d/dt)(∂L/∂y) = 0",
+      "∂L/∂y = (d/dt)(∂L/∂ẏ)",
+      "∂L/∂ÿ = (d/dt)(∂L/∂ẏ)",
+      "∂L/∂ẏ = (d/dt)(∂L/∂ÿ)"
     ],
     "options_gu": [],
     "answer": "B",
@@ -24776,11 +24783,11 @@
     "difficulty": "Medium",
     "explanation_en": "Official GSET final answer key: B.",
     "explanation_gu": "Official GSET final answer key મુજબ જવાબ B છે.",
-    "review_flag": true,
-    "review_note": "Source-image/manual review required; OCR is not authoritative. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Verify equations, symbols, figures and scientific notation against the original GSET PDF.",
     "tip_gu": "Equation, symbol, figure અને scientific notation માટે original GSET PDF ચકાસો.",
-    "source_verified": false,
+    "source_verified": true,
     "source": "GSET official November 2023 Physical Sciences Paper-II and final answer key",
     "source_url": "https://gujaratset.ac.in/assets/papers/paperII/nov23/nov2302.pdf",
     "answer_key_url": "https://gujaratset.ac.in/assets/anskey/paperII/nov23/nov2302.pdf",
@@ -24789,7 +24796,8 @@
     "unit_id": "unit_2",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET November 2023, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET November 2023, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_nov23_q18",
@@ -24828,13 +24836,13 @@
     "id": "physical_nov23_q19",
     "paper_id": "physical_nov23",
     "exam": "November 2023",
-    "question_en": "joe 0043 | onas | 0126 | 0170 | 0212 | 0253 |ozes | 0334 | 0974 !4 8 12/17 21 25|20 333 tt 110474 | 0463 | 0492 | 0531 | 0560 | 0607 | C645 | O8BZ | O719 ,0785]4 3 11/15 19 29/26 30 12 110762 | 0826 | 0864 | D899 | 0934 |] opag | 1004 | 1038 | 1072 1110843 7 10}14 17 21/24 238 31 13 {11139 19173 | 1206 | 1239 14271 | 1303 | 1998 | 1967 | 7309 | 1490 ]3 6 10113 18 19/23 26 20 14 91463 11492 | 1623 | 1553 ] 1584 {| 1614 | 1644] 1679/1 1703 1173213 6 9.215 18/24 242 18 ||1761 1790 | 1818 | 1847 1 1875 } 1903 | 1939 1959 | 1967 | 201449 6 6 {11 14 17120 22 18 |2041 2068 | 2008 | 2122 | 2148 | 2175 | 2201 | 2227 | 2259 [227913 5 8/1113 16)18 21 24 17 $2304 } 2390 | 235% | 2380 | 2405 | 2490 | 2488 | 2480 |] 2504 | 2520 ]2 5 7 ]10 12 18117 20 22 38 fi2sss 2877 | 2601 | 2625 ] 2648 } 2672 | 2605 | 2718} 2742 ja27ee fe & 7/19 12 14/76 19 21 19 112786 | 2810 | 2883 | 2866 } 2878 | 2900 | 2023 | 2048 | 2087 | 2089 12 4 7/19 11 13116 18.20",
+    "question_en": "An object in motion is governed by x = 2 sin t, y = 3 cos t and z = √5 sin t. The speed of the object becomes",
     "question_gu": "",
     "options_en": [
-      "",
-      "",
-      "",
-      ""
+      "3√2 sin t",
+      "3√(cos 2t)",
+      "3√(sin 2t)",
+      "independent of time t"
     ],
     "options_gu": [],
     "answer": "D",
@@ -24842,11 +24850,11 @@
     "difficulty": "Medium",
     "explanation_en": "Official GSET final answer key: D.",
     "explanation_gu": "Official GSET final answer key મુજબ જવાબ D છે.",
-    "review_flag": true,
-    "review_note": "Source-image/manual review required; OCR is not authoritative. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Verify equations, symbols, figures and scientific notation against the original GSET PDF.",
     "tip_gu": "Equation, symbol, figure અને scientific notation માટે original GSET PDF ચકાસો.",
-    "source_verified": false,
+    "source_verified": true,
     "source": "GSET official November 2023 Physical Sciences Paper-II and final answer key",
     "source_url": "https://gujaratset.ac.in/assets/papers/paperII/nov23/nov2302.pdf",
     "answer_key_url": "https://gujaratset.ac.in/assets/anskey/paperII/nov23/nov2302.pdf",
@@ -24855,7 +24863,8 @@
     "unit_id": "",
     "syllabus_mapping_status": "pending_official_syllabus_unit_mapping",
     "syllabus_mapping_note": "No reliable keyword-based unit suggestion; official syllabus mapping remains pending.",
-    "answer_source": "Official final answer key (GSET November 2023, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET November 2023, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_nov23_q20",
@@ -24927,13 +24936,13 @@
     "id": "physical_nov23_q22",
     "paper_id": "physical_nov23",
     "exam": "November 2023",
-    "question_en": "Imagine an ant moving on a foot ball. The dynamics of the ant is described by N independent coordinates. Then, (A) N=4 (B)N=3 (C) N=2 (D) N=1",
+    "question_en": "Imagine an ant moving on a foot ball. The dynamics of the ant is described by N independent coordinates. Then,",
     "question_gu": "",
     "options_en": [
-      "",
-      "",
-      "",
-      ""
+      "N = 4",
+      "N = 3",
+      "N = 2",
+      "N = 1"
     ],
     "options_gu": [],
     "answer": "C",
@@ -24941,11 +24950,11 @@
     "difficulty": "Medium",
     "explanation_en": "Official GSET final answer key: C.",
     "explanation_gu": "Official GSET final answer key મુજબ જવાબ C છે.",
-    "review_flag": true,
-    "review_note": "Source-image/manual review required; OCR is not authoritative. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Verify equations, symbols, figures and scientific notation against the original GSET PDF.",
     "tip_gu": "Equation, symbol, figure અને scientific notation માટે original GSET PDF ચકાસો.",
-    "source_verified": false,
+    "source_verified": true,
     "source": "GSET official November 2023 Physical Sciences Paper-II and final answer key",
     "source_url": "https://gujaratset.ac.in/assets/papers/paperII/nov23/nov2302.pdf",
     "answer_key_url": "https://gujaratset.ac.in/assets/anskey/paperII/nov23/nov2302.pdf",
@@ -24954,7 +24963,8 @@
     "unit_id": "",
     "syllabus_mapping_status": "pending_official_syllabus_unit_mapping",
     "syllabus_mapping_note": "No reliable keyword-based unit suggestion; official syllabus mapping remains pending.",
-    "answer_source": "Official final answer key (GSET November 2023, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET November 2023, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_nov23_q23",
@@ -25125,13 +25135,13 @@
     "id": "physical_nov23_q28",
     "paper_id": "physical_nov23",
     "exam": "November 2023",
-    "question_en": "19979 | 3007 | 4014 | 4031 | 4048] 2068 | 4082 | 4009 | 4118 [4139312 3 317 8 10/12 14 98 28 |larso 4168 § 4183 | 4200 14216 | 4232 | 4249 | azes | 4281 fa20812 3 517 & 10/11 191 27 94314 | 4330 | 4346 | 4962 [4978 | 4399 | 4409 | 4425 | 4440 [assole 3 Sia 8 oj11 1314) 28 14472 { 4467 {| 4502 | 4518 | 4635 | 4596 | 4864] 4579 | 4554 , ee09/2 3 Sie6 8 ¥v {111214 20 14624 | 4639 | 4654 | 4669 | 4683 | 4600 | 4713 | 4720 | 4742 [475711 3 4[6 7 9 ]10121",
+    "question_en": "Which of the following is the most general expression for current density in the case of electromagnetic fields passing through a medium (J represents current density and f, b, p stands for true, bond and polarization respectively)?",
     "question_gu": "",
     "options_en": [
-      "",
-      "",
-      "",
-      ""
+      "J = J_f",
+      "J = J_f + J_b",
+      "J = J_f + J_b + J_p",
+      "J = J_f + J_b + J_p + μ₀ε₀ ∂E/∂t"
     ],
     "options_gu": [],
     "answer": "D",
@@ -25139,11 +25149,11 @@
     "difficulty": "Medium",
     "explanation_en": "Official GSET final answer key: D.",
     "explanation_gu": "Official GSET final answer key મુજબ જવાબ D છે.",
-    "review_flag": true,
-    "review_note": "Source-image/manual review required; OCR is not authoritative. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Verify equations, symbols, figures and scientific notation against the original GSET PDF.",
     "tip_gu": "Equation, symbol, figure અને scientific notation માટે original GSET PDF ચકાસો.",
-    "source_verified": false,
+    "source_verified": true,
     "source": "GSET official November 2023 Physical Sciences Paper-II and final answer key",
     "source_url": "https://gujaratset.ac.in/assets/papers/paperII/nov23/nov2302.pdf",
     "answer_key_url": "https://gujaratset.ac.in/assets/anskey/paperII/nov23/nov2302.pdf",
@@ -25152,7 +25162,8 @@
     "unit_id": "",
     "syllabus_mapping_status": "pending_official_syllabus_unit_mapping",
     "syllabus_mapping_note": "No reliable keyword-based unit suggestion; official syllabus mapping remains pending.",
-    "answer_source": "Official final answer key (GSET November 2023, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET November 2023, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_nov23_q29",
@@ -25290,13 +25301,13 @@
     "id": "physical_nov23_q33",
     "paper_id": "physical_nov23",
     "exam": "November 2023",
-    "question_en": "12198 | 2149 | 2148 21g | 2188 2103 | 2108. 2170] 2178 | ateafo + 1°52 2 313 4 4 ‘34 £2168 12103 | 2196 , 2203 | 2208 | 2212 | 2200 | 2223 | 2228 | 2294 ft 1 212 8 3/4 4 6 ‘30 12230 | 2206 | 2249 | 2250 | 2280 | 2208 | 2270] 2776 | 2290 | 2200s 1 2/2 3 9/4 4 6",
+    "question_en": "D'Alembert operator (D'Alembertian) is given by",
     "question_gu": "",
     "options_en": [
-      "",
-      "",
-      "",
-      ""
+      "□² = ∇ − μ₀ε₀ ∂/∂t",
+      "□² = ∇² − μ₀ε₀ ∂²/∂t²",
+      "□² = ∇ − (1/μ₀ε₀) ∂/∂t",
+      "□² = ∇² − (1/μ₀ε₀) ∂²/∂t²"
     ],
     "options_gu": [],
     "answer": "B",
@@ -25304,11 +25315,11 @@
     "difficulty": "Medium",
     "explanation_en": "Official GSET final answer key: B.",
     "explanation_gu": "Official GSET final answer key મુજબ જવાબ B છે.",
-    "review_flag": true,
-    "review_note": "Source-image/manual review required; OCR is not authoritative. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Verify equations, symbols, figures and scientific notation against the original GSET PDF.",
     "tip_gu": "Equation, symbol, figure અને scientific notation માટે original GSET PDF ચકાસો.",
-    "source_verified": false,
+    "source_verified": true,
     "source": "GSET official November 2023 Physical Sciences Paper-II and final answer key",
     "source_url": "https://gujaratset.ac.in/assets/papers/paperII/nov23/nov2302.pdf",
     "answer_key_url": "https://gujaratset.ac.in/assets/anskey/paperII/nov23/nov2302.pdf",
@@ -25317,7 +25328,8 @@
     "unit_id": "",
     "syllabus_mapping_status": "pending_official_syllabus_unit_mapping",
     "syllabus_mapping_note": "No reliable keyword-based unit suggestion; official syllabus mapping remains pending.",
-    "answer_source": "Official final answer key (GSET November 2023, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET November 2023, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_nov23_q34",
@@ -25389,13 +25401,13 @@
     "id": "physical_nov23_q36",
     "paper_id": "physical_nov23",
     "exam": "November 2023",
-    "question_en": "|[s44s } eass | sees | 5470 | sao0 | 5502 | 5814 | 807 | 899 |5561]1 2 4/5 6 7/0 1011 36 [/6603 | 5875 | 5587 | ssoD } 8611 5623 | 5696 | $647 | 565B | 567011 2 415 6 7/8 1015",
+    "question_en": "An eigen-function (e^(−ik⃗·x⃗)) describes the wave propagation in negative x⃗-direction. It ensures a positive eigen-value p. Then",
     "question_gu": "",
     "options_en": [
-      "",
-      "",
-      "",
-      ""
+      "p = +ħk",
+      "p = −ħk",
+      "p = +hk",
+      "p = −hk"
     ],
     "options_gu": [],
     "answer": "A",
@@ -25403,11 +25415,11 @@
     "difficulty": "Medium",
     "explanation_en": "Official GSET final answer key: A.",
     "explanation_gu": "Official GSET final answer key મુજબ જવાબ A છે.",
-    "review_flag": true,
-    "review_note": "Source-image/manual review required; OCR is not authoritative. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Verify equations, symbols, figures and scientific notation against the original GSET PDF.",
     "tip_gu": "Equation, symbol, figure અને scientific notation માટે original GSET PDF ચકાસો.",
-    "source_verified": false,
+    "source_verified": true,
     "source": "GSET official November 2023 Physical Sciences Paper-II and final answer key",
     "source_url": "https://gujaratset.ac.in/assets/papers/paperII/nov23/nov2302.pdf",
     "answer_key_url": "https://gujaratset.ac.in/assets/anskey/paperII/nov23/nov2302.pdf",
@@ -25416,19 +25428,20 @@
     "unit_id": "",
     "syllabus_mapping_status": "pending_official_syllabus_unit_mapping",
     "syllabus_mapping_note": "No reliable keyword-based unit suggestion; official syllabus mapping remains pending.",
-    "answer_source": "Official final answer key (GSET November 2023, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET November 2023, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_nov23_q37",
     "paper_id": "physical_nov23",
     "exam": "November 2023",
-    "question_en": "}s6e2 | See4 | 5708 | 5717 | 5729 | 5740 | 5762 15763 | 5775 | S786 14 2 315 e' 718 ¢ 10 30 |}s708 | 5800 | Sez1 } sea | se43 | sess | sane /s877| seee S80 }1 2 3/5 6 7/8 9 10 29 S011 | 6022 | 5033 | S044 | 5085 | So66 | 5977 | 5998 | S998 | G010}1 2 3/4 & 716 9 10",
+    "question_en": "The eigen-value of the operator commutator [x, ∂ₓ] is",
     "question_gu": "",
     "options_en": [
-      "",
-      "",
-      "",
-      ""
+      "+iħ",
+      "−iħ",
+      "+1",
+      "−1"
     ],
     "options_gu": [],
     "answer": "D",
@@ -25436,11 +25449,11 @@
     "difficulty": "Medium",
     "explanation_en": "Official GSET final answer key: D.",
     "explanation_gu": "Official GSET final answer key મુજબ જવાબ D છે.",
-    "review_flag": true,
-    "review_note": "Source-image/manual review required; OCR is not authoritative. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Verify equations, symbols, figures and scientific notation against the original GSET PDF.",
     "tip_gu": "Equation, symbol, figure અને scientific notation માટે original GSET PDF ચકાસો.",
-    "source_verified": false,
+    "source_verified": true,
     "source": "GSET official November 2023 Physical Sciences Paper-II and final answer key",
     "source_url": "https://gujaratset.ac.in/assets/papers/paperII/nov23/nov2302.pdf",
     "answer_key_url": "https://gujaratset.ac.in/assets/anskey/paperII/nov23/nov2302.pdf",
@@ -25449,19 +25462,20 @@
     "unit_id": "",
     "syllabus_mapping_status": "pending_official_syllabus_unit_mapping",
     "syllabus_mapping_note": "No reliable keyword-based unit suggestion; official syllabus mapping remains pending.",
-    "answer_source": "Official final answer key (GSET November 2023, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET November 2023, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_nov23_q38",
     "paper_id": "physical_nov23",
     "exam": "November 2023",
-    "question_en": "$2z01 | 2208 | 2901 | 2907 | 2912 | 2347 | 2823 | ze2e | 2893 | 239011 1 2/2 3 31/4 4 8 ‘37 | zsae | 2360 | 2366 | 2500 | 2908 | 2071 | 2377 | 2002 | 2980 | 290a)1 1 2/2 3 Sia 4 & \"3 |l2s00 | c40e | 2410 ' 241g | 2eat | 2027 | sas2 | 24s) aces |2eee{s 1 2]2 9 39/4 < 5 \"se )2486 | ae00 | 2000 | 2472 | 2477 | 2009 | 2480 | 2008 | 2500 2606/1 1 2/2 3 3/4 6 6 “ao {12812 | 816 | 2523 | 200 | 2n36 | 2501 | 2547 | 2589 | esse | asee|1 1 2/2 9 «]4 5 8 Al 2670 | 2878 | 2882 | 2808 | 2504 | 2600 | 2008 | 2oT2 | 2618 | 2690] 1 + 212 3 418 & & ‘A2 12630 | 2636 | 2642 | 2640 | 2085! 2661 | 2067] 2873 se70 '2e8s | 1 ¢ 2/2 3 454 5 6 ‘a3 [2008 | 2696 | 2704 | e710 [e700 | 2729 | 2720] 2736 | 270g |2700}1 1 2/9 8 4/4 6 6 .44 ||z784,] 2761 | 2767 | 2773 | 2780 | 2700 , 2763 | 2700 | 2005 -2Be2}t 1 2/3 3 414 6 © \"48 |'2018 | ca2s | 2099 4 2e08 | ones | 2061 | 2088 | 200s | 2671 | 2e77]1 1 2/3 3 448 6 6 as ||2084 | 2801 | 2007 | 2004 | 2011 | 2017 | 2004] 2031 | 2908 | 20041 3 2/93 3 415 & O .47 12061 | 2088 | 2008 | 20782 | 2970 zeus | eee seco| Same (Socal: + 3/23 [ses 48 18020 | 9027 | 3034 | 3061 | soee | 3085 | 3062 | 9089, 3076 ! 308373 1 2/3 6 4165 6 6 4a 3090 | 3007 | 2108 | 911219110 | S128 | 3133} S541 | 3148 316871 1 2/3 4 4/6 6 6",
+    "question_en": "The statistical interpretation of the quantum mechanical wave function ψ requires the",
     "question_gu": "",
     "options_en": [
-      "",
-      "",
-      "",
-      ""
+      "normalizable ψ and square integrable ψ",
+      "non-normalizable ψ and square integrable ψ",
+      "non-normalizable ψ and continuous ψ",
+      "normalizable ψ and not a square integrable ψ"
     ],
     "options_gu": [],
     "answer": "A",
@@ -25469,11 +25483,11 @@
     "difficulty": "Medium",
     "explanation_en": "Official GSET final answer key: A.",
     "explanation_gu": "Official GSET final answer key મુજબ જવાબ A છે.",
-    "review_flag": true,
-    "review_note": "Source-image/manual review required; OCR is not authoritative. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Verify equations, symbols, figures and scientific notation against the original GSET PDF.",
     "tip_gu": "Equation, symbol, figure અને scientific notation માટે original GSET PDF ચકાસો.",
-    "source_verified": false,
+    "source_verified": true,
     "source": "GSET official November 2023 Physical Sciences Paper-II and final answer key",
     "source_url": "https://gujaratset.ac.in/assets/papers/paperII/nov23/nov2302.pdf",
     "answer_key_url": "https://gujaratset.ac.in/assets/anskey/paperII/nov23/nov2302.pdf",
@@ -25482,7 +25496,8 @@
     "unit_id": "",
     "syllabus_mapping_status": "pending_official_syllabus_unit_mapping",
     "syllabus_mapping_note": "No reliable keyword-based unit suggestion; official syllabus mapping remains pending.",
-    "answer_source": "Official final answer key (GSET November 2023, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET November 2023, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_nov23_q39",
@@ -25587,13 +25602,13 @@
     "id": "physical_nov23_q42",
     "paper_id": "physical_nov23",
     "exam": "November 2023",
-    "question_en": "||6232 | 6243 | 6263 | e283 ] 6274 | e284 | 6204 | 6306 | 6314 jes2511 2 314 5 617 8 9",
+    "question_en": "The fine structure constant α ≅ 1/137 is known to be due to two distinct mechanisms. They are",
     "question_gu": "",
     "options_en": [
-      "",
-      "",
-      "",
-      ""
+      "Lamb shift and Non-relativistic Limit",
+      "Lamb shift and Relativistic correction",
+      "Spin-orbit coupling and Relativistic correction",
+      "Spin-orbit coupling and Non-relativistic Limit"
     ],
     "options_gu": [],
     "answer": "C",
@@ -25601,11 +25616,11 @@
     "difficulty": "Medium",
     "explanation_en": "Official GSET final answer key: C.",
     "explanation_gu": "Official GSET final answer key મુજબ જવાબ C છે.",
-    "review_flag": true,
-    "review_note": "Source-image/manual review required; OCR is not authoritative. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Verify equations, symbols, figures and scientific notation against the original GSET PDF.",
     "tip_gu": "Equation, symbol, figure અને scientific notation માટે original GSET PDF ચકાસો.",
-    "source_verified": false,
+    "source_verified": true,
     "source": "GSET official November 2023 Physical Sciences Paper-II and final answer key",
     "source_url": "https://gujaratset.ac.in/assets/papers/paperII/nov23/nov2302.pdf",
     "answer_key_url": "https://gujaratset.ac.in/assets/anskey/paperII/nov23/nov2302.pdf",
@@ -25614,19 +25629,20 @@
     "unit_id": "",
     "syllabus_mapping_status": "pending_official_syllabus_unit_mapping",
     "syllabus_mapping_note": "No reliable keyword-based unit suggestion; official syllabus mapping remains pending.",
-    "answer_source": "Official final answer key (GSET November 2023, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET November 2023, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_nov23_q43",
     "paper_id": "physical_nov23",
     "exam": "November 2023",
-    "question_en": "116395 | 6345 | 6356 | 6365 | 6376 | 6305 | 63905 1 6a05 | 6415 , 642511 2 3/4 5 61/7 8 9",
+    "question_en": "Consider the scattering of an incident plane wave, moving in the Z-direction from a spherically symmetric potential. Select the correct statement from the choices below.",
     "question_gu": "",
     "options_en": [
-      "",
-      "",
-      "",
-      ""
+      "Each partial wave, labelled by the total angular momentum, scatters independently",
+      "Each scattered partial wave depend on each others angular momentum",
+      "Each scattered partial wave ensures a change in scattering amplitude",
+      "Each incident plane wave carries angular momentum in the Z-direction"
     ],
     "options_gu": [],
     "answer": "A",
@@ -25634,11 +25650,11 @@
     "difficulty": "Medium",
     "explanation_en": "Official GSET final answer key: A.",
     "explanation_gu": "Official GSET final answer key મુજબ જવાબ A છે.",
-    "review_flag": true,
-    "review_note": "Source-image/manual review required; OCR is not authoritative. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Verify equations, symbols, figures and scientific notation against the original GSET PDF.",
     "tip_gu": "Equation, symbol, figure અને scientific notation માટે original GSET PDF ચકાસો.",
-    "source_verified": false,
+    "source_verified": true,
     "source": "GSET official November 2023 Physical Sciences Paper-II and final answer key",
     "source_url": "https://gujaratset.ac.in/assets/papers/paperII/nov23/nov2302.pdf",
     "answer_key_url": "https://gujaratset.ac.in/assets/anskey/paperII/nov23/nov2302.pdf",
@@ -25647,19 +25663,20 @@
     "unit_id": "",
     "syllabus_mapping_status": "pending_official_syllabus_unit_mapping",
     "syllabus_mapping_note": "No reliable keyword-based unit suggestion; official syllabus mapping remains pending.",
-    "answer_source": "Official final answer key (GSET November 2023, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET November 2023, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_nov23_q44",
     "paper_id": "physical_nov23",
     "exam": "November 2023",
-    "question_en": "6495 | 6444 | 6454 | 6464 16474 ; 6464 | 6493 | 6503 | 65139 [652211 2 3/4 5 617 8 e",
+    "question_en": "Let ψ_a and ψ_b denote the wave functions of two particles satisfying the Pauli's exclusion principle. If (r⃗₁, r⃗₂) are the position vectors in arbitrary order of the particles, then the resultant wave function ψ̄ is proportional to",
     "question_gu": "",
     "options_en": [
-      "",
-      "",
-      "",
-      ""
+      "(ψ_a(r₂) ψ_b(r₁) + ψ_b(r₂) ψ_a(r₁))",
+      "(ψ_a(r₂) ψ_b(r₁) − ψ_b(r₂) ψ_a(r₁))",
+      "(ψ_a(r₁) ψ_b(r₂))",
+      "(ψ_a(r₂) ψ_b(r₁))"
     ],
     "options_gu": [],
     "answer": "B",
@@ -25667,11 +25684,11 @@
     "difficulty": "Medium",
     "explanation_en": "Official GSET final answer key: B.",
     "explanation_gu": "Official GSET final answer key મુજબ જવાબ B છે.",
-    "review_flag": true,
-    "review_note": "Source-image/manual review required; OCR is not authoritative. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Verify equations, symbols, figures and scientific notation against the original GSET PDF.",
     "tip_gu": "Equation, symbol, figure અને scientific notation માટે original GSET PDF ચકાસો.",
-    "source_verified": false,
+    "source_verified": true,
     "source": "GSET official November 2023 Physical Sciences Paper-II and final answer key",
     "source_url": "https://gujaratset.ac.in/assets/papers/paperII/nov23/nov2302.pdf",
     "answer_key_url": "https://gujaratset.ac.in/assets/anskey/paperII/nov23/nov2302.pdf",
@@ -25680,7 +25697,8 @@
     "unit_id": "",
     "syllabus_mapping_status": "pending_official_syllabus_unit_mapping",
     "syllabus_mapping_note": "No reliable keyword-based unit suggestion; official syllabus mapping remains pending.",
-    "answer_source": "Official final answer key (GSET November 2023, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET November 2023, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_nov23_q45",
@@ -25785,13 +25803,13 @@
     "id": "physical_nov23_q48",
     "paper_id": "physical_nov23",
     "exam": "November 2023",
-    "question_en": "||6532 | e542 | 6581 | 6561 | 6571 | 6580 | 6500 | Gs09 | Geog faetal1 2 3/4 5 617 8 ¢@ 46 ||6628 | 6637 | ease | sess | e865 | 66756 | E684 | sa93 | 6702 | 671211 2 3/4 5 6/7 7 8 47 116721 | 6730 | 6739 | 4740 | 67858 | 6767 | 6776 [6785 | 6794 | 680311 2 3/4 5 518 7 8 48 [/6612 | 6821 | 6890 | 6839 | 6848 | 6857 | Gees | 6875 | 6884 | G693]1 2 9/4 4 516 7 6",
+    "question_en": "The relation between Boyle's temperature and critical temperature is",
     "question_gu": "",
     "options_en": [
-      "",
-      "",
-      "",
-      ""
+      "2T_B = (8/27)T_C",
+      "3T_B = (5/13)T_C",
+      "T_B = (3/2)T_C",
+      "T_B = (27/8)T_C"
     ],
     "options_gu": [],
     "answer": "D",
@@ -25799,11 +25817,11 @@
     "difficulty": "Medium",
     "explanation_en": "Official GSET final answer key: D.",
     "explanation_gu": "Official GSET final answer key મુજબ જવાબ D છે.",
-    "review_flag": true,
-    "review_note": "Source-image/manual review required; OCR is not authoritative. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Verify equations, symbols, figures and scientific notation against the original GSET PDF.",
     "tip_gu": "Equation, symbol, figure અને scientific notation માટે original GSET PDF ચકાસો.",
-    "source_verified": false,
+    "source_verified": true,
     "source": "GSET official November 2023 Physical Sciences Paper-II and final answer key",
     "source_url": "https://gujaratset.ac.in/assets/papers/paperII/nov23/nov2302.pdf",
     "answer_key_url": "https://gujaratset.ac.in/assets/anskey/paperII/nov23/nov2302.pdf",
@@ -25812,19 +25830,20 @@
     "unit_id": "",
     "syllabus_mapping_status": "pending_official_syllabus_unit_mapping",
     "syllabus_mapping_note": "No reliable keyword-based unit suggestion; official syllabus mapping remains pending.",
-    "answer_source": "Official final answer key (GSET November 2023, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET November 2023, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_nov23_q49",
     "paper_id": "physical_nov23",
     "exam": "November 2023",
-    "question_en": "6902 [ 6911 | 6020 | ee28 | 6047 | Boas | 6055 | GoBs | GO72 fedetT {1 2 S14 4 S16 7 8 60 ||e090 | sees | 7007 | 7016 | 7024 | 7093 | 7042 | 7050] 7059 { 7oe741 2 $13 4 Sle 7 8",
+    "question_en": "A carnot engine operating between 27°C and 127°C has efficiency equal to",
     "question_gu": "",
     "options_en": [
-      "",
-      "",
-      "",
-      ""
+      "21%",
+      "22%",
+      "24%",
+      "25%"
     ],
     "options_gu": [],
     "answer": "D",
@@ -25832,11 +25851,11 @@
     "difficulty": "Medium",
     "explanation_en": "Official GSET final answer key: D.",
     "explanation_gu": "Official GSET final answer key મુજબ જવાબ D છે.",
-    "review_flag": true,
-    "review_note": "Source-image/manual review required; OCR is not authoritative. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Verify equations, symbols, figures and scientific notation against the original GSET PDF.",
     "tip_gu": "Equation, symbol, figure અને scientific notation માટે original GSET PDF ચકાસો.",
-    "source_verified": false,
+    "source_verified": true,
     "source": "GSET official November 2023 Physical Sciences Paper-II and final answer key",
     "source_url": "https://gujaratset.ac.in/assets/papers/paperII/nov23/nov2302.pdf",
     "answer_key_url": "https://gujaratset.ac.in/assets/anskey/paperII/nov23/nov2302.pdf",
@@ -25845,7 +25864,8 @@
     "unit_id": "",
     "syllabus_mapping_status": "pending_official_syllabus_unit_mapping",
     "syllabus_mapping_note": "No reliable keyword-based unit suggestion; official syllabus mapping remains pending.",
-    "answer_source": "Official final answer key (GSET November 2023, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET November 2023, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_nov23_q50",
@@ -25884,13 +25904,13 @@
     "id": "physical_nov23_q51",
     "paper_id": "physical_nov23",
     "exam": "November 2023",
-    "question_en": "7078 | 7084 | 7009 | 7101 | 7110 | 7118 | 7126 1 71985 | 714s {7182/4 2 3919 4 616 7 8 82 [7160 | 7168 | 7177 | 7105 | 7193} 7202 | 7210 | 7216} 7226 | 7285311 2 2])3-4 sis 7 7 63 l\\7243 | 7261 | 7259 | 7267 | 7275 | 7284 |! 7292 | 73900] 73908 | 791611 2 213 4 516 6 7 84 1}7324 | 7332 | 7340 | 7348 | 7356 | 7364 ; 7272 | 7980 | 7388 | 7306 ]1 2 2/3 4 5/6 6 7 No. log No. log nm 8.14159 0.49715 hxwlog r= (i/Molog.gx — (1/M) = 2.30250 0.36222 @ = 2.71828 043429 logx= log, x= Astog x Ma 0.43429 1ea778",
+    "question_en": "In a reversible cycle, the value of the integral ∮ dQ/T is",
     "question_gu": "",
     "options_en": [
-      "",
-      "",
-      "",
-      ""
+      "∮ dQ/T > 0",
+      "∮ dQ/T < 0",
+      "∮ dQ/T = 0",
+      "∮ dQ/T = constant"
     ],
     "options_gu": [],
     "answer": "C",
@@ -25898,11 +25918,11 @@
     "difficulty": "Medium",
     "explanation_en": "Official GSET final answer key: C.",
     "explanation_gu": "Official GSET final answer key મુજબ જવાબ C છે.",
-    "review_flag": true,
-    "review_note": "Source-image/manual review required; OCR is not authoritative. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Verify equations, symbols, figures and scientific notation against the original GSET PDF.",
     "tip_gu": "Equation, symbol, figure અને scientific notation માટે original GSET PDF ચકાસો.",
-    "source_verified": false,
+    "source_verified": true,
     "source": "GSET official November 2023 Physical Sciences Paper-II and final answer key",
     "source_url": "https://gujaratset.ac.in/assets/papers/paperII/nov23/nov2302.pdf",
     "answer_key_url": "https://gujaratset.ac.in/assets/anskey/paperII/nov23/nov2302.pdf",
@@ -25911,7 +25931,8 @@
     "unit_id": "",
     "syllabus_mapping_status": "pending_official_syllabus_unit_mapping",
     "syllabus_mapping_note": "No reliable keyword-based unit suggestion; official syllabus mapping remains pending.",
-    "answer_source": "Official final answer key (GSET November 2023, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET November 2023, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_nov23_q52",
@@ -25950,13 +25971,13 @@
     "id": "physical_nov23_q53",
     "paper_id": "physical_nov23",
     "exam": "November 2023",
-    "question_en": "Determine the Joule-Thomson coefficient of oxygen gas at 400 K. (Cp = 29.26 J/mol, a= 0.132 N=M\" p= 3.12x10-§m%mol and R = 8.3 J/mol-K for oxygen). mol",
+    "question_en": "Determine the Joule-Thomson coefficient of oxygen gas at 400 K. (Cp = 29.26 J/mol, a = 0.132 N·m⁴/mol², b = 3.12×10⁻⁵ m³/mol and R = 8.3 J/mol-K for oxygen).",
     "question_gu": "",
     "options_en": [
-      "1.65 x10 K-m?/N",
-      "7.59 x10-5 K-m?/N",
-      "6.65 x10-* K-m?/N",
-      "0.665 x10-* K-m?/N"
+      "1.65 × 10⁻⁶ K·m²/N",
+      "7.59 × 10⁻⁵ K·m²/N",
+      "6.65 × 10⁻⁶ K·m²/N",
+      "0.665 × 10⁻⁶ K·m²/N"
     ],
     "options_gu": [],
     "answer": "A",
@@ -25964,11 +25985,11 @@
     "difficulty": "Medium",
     "explanation_en": "Official GSET final answer key: A.",
     "explanation_gu": "Official GSET final answer key મુજબ જવાબ A છે.",
-    "review_flag": true,
-    "review_note": "Source-image/manual review required; OCR is not authoritative. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Verify equations, symbols, figures and scientific notation against the original GSET PDF.",
     "tip_gu": "Equation, symbol, figure અને scientific notation માટે original GSET PDF ચકાસો.",
-    "source_verified": false,
+    "source_verified": true,
     "source": "GSET official November 2023 Physical Sciences Paper-II and final answer key",
     "source_url": "https://gujaratset.ac.in/assets/papers/paperII/nov23/nov2302.pdf",
     "answer_key_url": "https://gujaratset.ac.in/assets/anskey/paperII/nov23/nov2302.pdf",
@@ -25977,7 +25998,8 @@
     "unit_id": "",
     "syllabus_mapping_status": "pending_official_syllabus_unit_mapping",
     "syllabus_mapping_note": "No reliable keyword-based unit suggestion; official syllabus mapping remains pending.",
-    "answer_source": "Official final answer key (GSET November 2023, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET November 2023, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_nov23_q54",
@@ -26082,13 +26104,13 @@
     "id": "physical_nov23_q57",
     "paper_id": "physical_nov23",
     "exam": "November 2023",
-    "question_en": "If |, = 5 mA then determine R, and R, for the transistor inverter shown below. Voc = 10V Ro Vo Ve [tov 10V R = V, B B = 100 OV ' Vee =0.7V V; 10V OV ov, 7",
+    "question_en": "If I_C(sat) = 5 mA then determine R_B and R_C for the transistor inverter shown below (V_CC = 10 V, β = 100, V_BE = 0.7 V; input Vᵢ is a 0 V / 10 V pulse and output V_C switches between 10 V and 0 V).",
     "question_gu": "",
     "options_en": [
-      "R, = 186 KQ and R, = 2 KQ",
-      "R, = 2 KQ and R, = 186 K2",
-      "R, = 100 KQ and R, = 4.7 KQ",
-      "Ry = 4.7 KQ and R, = 100 KQ"
+      "R_B = 186 kΩ and R_C = 2 kΩ",
+      "R_B = 2 kΩ and R_C = 186 kΩ",
+      "R_B = 100 kΩ and R_C = 4.7 kΩ",
+      "R_B = 4.7 kΩ and R_C = 100 kΩ"
     ],
     "options_gu": [],
     "answer": "A",
@@ -26097,7 +26119,7 @@
     "explanation_en": "Official GSET final answer key: A.",
     "explanation_gu": "Official GSET final answer key મુજબ જવાબ A છે.",
     "review_flag": false,
-    "review_note": "Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_note": "",
     "tip_en": "Verify equations, symbols, figures and scientific notation against the original GSET PDF.",
     "tip_gu": "Equation, symbol, figure અને scientific notation માટે original GSET PDF ચકાસો.",
     "source_verified": true,
@@ -26109,7 +26131,9 @@
     "unit_id": "unit_6",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET November 2023, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET November 2023, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13",
+    "image_asset": "assets/images/physical_nov23_q57.png"
   },
   {
     "id": "physical_nov23_q58",
@@ -26478,13 +26502,13 @@
     "id": "physical_nov23_q69",
     "paper_id": "physical_nov23",
     "exam": "November 2023",
-    "question_en": "Identify the spectral series of hydrogen atom in ultraviolet region. 1 1 #1 —=R| —-— ae c 3] 1 1 1 B) -=R| =>-a> Oy c 3] 1 1 1 Cc) —=R|>- Ss © 5-Aa-a| 1 1 1 D) -~=R| 5>-—s reutar)",
+    "question_en": "Identify the spectral series of hydrogen atom in ultraviolet region.",
     "question_gu": "",
     "options_en": [
-      "",
-      "",
-      "",
-      ""
+      "1/λ = R(1/5² − 1/nᵢ²)",
+      "1/λ = R(1/3² − 1/nᵢ²)",
+      "1/λ = R(1/2² − 1/nᵢ²)",
+      "1/λ = R(1/1² − 1/nᵢ²)"
     ],
     "options_gu": [],
     "answer": "D",
@@ -26492,11 +26516,11 @@
     "difficulty": "Medium",
     "explanation_en": "Official GSET final answer key: D.",
     "explanation_gu": "Official GSET final answer key મુજબ જવાબ D છે.",
-    "review_flag": true,
-    "review_note": "Source-image/manual review required; OCR is not authoritative. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Verify equations, symbols, figures and scientific notation against the original GSET PDF.",
     "tip_gu": "Equation, symbol, figure અને scientific notation માટે original GSET PDF ચકાસો.",
-    "source_verified": false,
+    "source_verified": true,
     "source": "GSET official November 2023 Physical Sciences Paper-II and final answer key",
     "source_url": "https://gujaratset.ac.in/assets/papers/paperII/nov23/nov2302.pdf",
     "answer_key_url": "https://gujaratset.ac.in/assets/anskey/paperII/nov23/nov2302.pdf",
@@ -26505,7 +26529,8 @@
     "unit_id": "unit_7",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET November 2023, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET November 2023, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_nov23_q70",
@@ -26742,7 +26767,7 @@
     "id": "physical_nov23_q77",
     "paper_id": "physical_nov23",
     "exam": "November 2023",
-    "question_en": "The degeneracy of an excited state of nitrogen atom having electronic configuration 1s? 2s? 2p? 3d! is",
+    "question_en": "The degeneracy of an excited state of nitrogen atom having electronic configuration 1s² 2s² 2p² 3d¹ is",
     "question_gu": "",
     "options_en": [
       "5",
@@ -26756,11 +26781,11 @@
     "difficulty": "Medium",
     "explanation_en": "Official GSET final answer key: B.",
     "explanation_gu": "Official GSET final answer key મુજબ જવાબ B છે.",
-    "review_flag": true,
-    "review_note": "Source-image/manual review required; OCR is not authoritative. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Verify equations, symbols, figures and scientific notation against the original GSET PDF.",
     "tip_gu": "Equation, symbol, figure અને scientific notation માટે original GSET PDF ચકાસો.",
-    "source_verified": false,
+    "source_verified": true,
     "source": "GSET official November 2023 Physical Sciences Paper-II and final answer key",
     "source_url": "https://gujaratset.ac.in/assets/papers/paperII/nov23/nov2302.pdf",
     "answer_key_url": "https://gujaratset.ac.in/assets/anskey/paperII/nov23/nov2302.pdf",
@@ -26769,19 +26794,20 @@
     "unit_id": "",
     "syllabus_mapping_status": "pending_official_syllabus_unit_mapping",
     "syllabus_mapping_note": "No reliable keyword-based unit suggestion; official syllabus mapping remains pending.",
-    "answer_source": "Official final answer key (GSET November 2023, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET November 2023, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_nov23_q78",
     "paper_id": "physical_nov23",
     "exam": "November 2023",
-    "question_en": "The interplanar spacing (d,,,) of tetragonal crystal system is AZ (he +hk +k?) @ 12",
+    "question_en": "The interplanar spacing (d_hkl) of tetragonal crystal system is",
     "question_gu": "",
     "options_en": [
-      "a we a Cc h? k? 7 ~%y",
-      "E + => + a ao be c h? +k? [7 -%",
-      "aed a Cc",
-      "a(h? +k? +P \\”"
+      "[(4/3)(h² + hk + k²)/a² + l²/c²]^(−1/2)",
+      "[h²/a² + k²/b² + l²/c²]^(−1/2)",
+      "[(h² + k²)/a² + l²/c²]^(−1/2)",
+      "a(h² + k² + l²)^(−1/2)"
     ],
     "options_gu": [],
     "answer": "C",
@@ -26789,11 +26815,11 @@
     "difficulty": "Medium",
     "explanation_en": "Official GSET final answer key: C.",
     "explanation_gu": "Official GSET final answer key મુજબ જવાબ C છે.",
-    "review_flag": true,
-    "review_note": "Source-image/manual review required; OCR is not authoritative. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Verify equations, symbols, figures and scientific notation against the original GSET PDF.",
     "tip_gu": "Equation, symbol, figure અને scientific notation માટે original GSET PDF ચકાસો.",
-    "source_verified": false,
+    "source_verified": true,
     "source": "GSET official November 2023 Physical Sciences Paper-II and final answer key",
     "source_url": "https://gujaratset.ac.in/assets/papers/paperII/nov23/nov2302.pdf",
     "answer_key_url": "https://gujaratset.ac.in/assets/anskey/paperII/nov23/nov2302.pdf",
@@ -26802,7 +26828,8 @@
     "unit_id": "unit_8",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET November 2023, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET November 2023, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_nov23_q79",
@@ -26841,13 +26868,13 @@
     "id": "physical_nov23_q80",
     "paper_id": "physical_nov23",
     "exam": "November 2023",
-    "question_en": "[3162 [3170 ; 3977 | 9184] 3102 | 3199 | 2206/3214 9221 | 3202871 1 2/3 4 415 8 7 1 [3298 | seas | sess | 2260 | az6e | 9273 | 2201 | azep | s296 | ago] 1 2 2/3 ¢ 5/8 6 7 ‘33 does | seve | sabe | Sere | aces | seco | cay | Sc08| S279 [sags] 2 23 4 sos 6 7",
+    "question_en": "The potential energy of a system of two atoms is given by U = −A/R⁶ + B/R¹². If the atoms form a stable bond with bond length 3 Å and the bond energy 1.8 eV, what is the critical separation R_c?",
     "question_gu": "",
     "options_en": [
-      "",
-      "",
-      "",
-      ""
+      "2.33 Å",
+      "1.33 Å",
+      "3.33 Å",
+      "4.33 Å"
     ],
     "options_gu": [],
     "answer": "C",
@@ -26855,11 +26882,11 @@
     "difficulty": "Medium",
     "explanation_en": "Official GSET final answer key: C.",
     "explanation_gu": "Official GSET final answer key મુજબ જવાબ C છે.",
-    "review_flag": true,
-    "review_note": "Source-image/manual review required; OCR is not authoritative. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Verify equations, symbols, figures and scientific notation against the original GSET PDF.",
     "tip_gu": "Equation, symbol, figure અને scientific notation માટે original GSET PDF ચકાસો.",
-    "source_verified": false,
+    "source_verified": true,
     "source": "GSET official November 2023 Physical Sciences Paper-II and final answer key",
     "source_url": "https://gujaratset.ac.in/assets/papers/paperII/nov23/nov2302.pdf",
     "answer_key_url": "https://gujaratset.ac.in/assets/anskey/paperII/nov23/nov2302.pdf",
@@ -26868,7 +26895,8 @@
     "unit_id": "",
     "syllabus_mapping_status": "pending_official_syllabus_unit_mapping",
     "syllabus_mapping_note": "No reliable keyword-based unit suggestion; official syllabus mapping remains pending.",
-    "answer_source": "Official final answer key (GSET November 2023, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET November 2023, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_nov23_q81",
@@ -27006,13 +27034,13 @@
     "id": "physical_nov23_q85",
     "paper_id": "physical_nov23",
     "exam": "November 2023",
-    "question_en": "The energy wave-vector dispersion relation for a one-dimensional crystal of lattice parameter a is given by E(k) =E,-a —2Bcoska What is the value of effective mass of electron m* in terms of k ? 2 hi? * h",
+    "question_en": "The energy wave-vector dispersion relation for a one-dimensional crystal of lattice parameter a is given by E(k) = E₀ − α − 2β cos ka. What is the value of effective mass of electron m* in terms of k?",
     "question_gu": "",
     "options_en": [
-      "m* = ——_",
-      "m |x| 2a7Bcoska 2a*Bcoska an |. i",
-      "m =|-—3",
-      "m =— 5 __ 2a“Bcoska 2a*Bcoska"
+      "m* = ħ²/(2a²β cos ka)",
+      "m* = [ħ/(2a²β cos ka)]²",
+      "m* = [ħ/(2a²β cos ka)]^(1/2)",
+      "m* = ħ/(2a²β cos ka)"
     ],
     "options_gu": [],
     "answer": "A",
@@ -27020,11 +27048,11 @@
     "difficulty": "Medium",
     "explanation_en": "Official GSET final answer key: A.",
     "explanation_gu": "Official GSET final answer key મુજબ જવાબ A છે.",
-    "review_flag": true,
-    "review_note": "Source-image/manual review required; OCR is not authoritative. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Verify equations, symbols, figures and scientific notation against the original GSET PDF.",
     "tip_gu": "Equation, symbol, figure અને scientific notation માટે original GSET PDF ચકાસો.",
-    "source_verified": false,
+    "source_verified": true,
     "source": "GSET official November 2023 Physical Sciences Paper-II and final answer key",
     "source_url": "https://gujaratset.ac.in/assets/papers/paperII/nov23/nov2302.pdf",
     "answer_key_url": "https://gujaratset.ac.in/assets/anskey/paperII/nov23/nov2302.pdf",
@@ -27033,19 +27061,20 @@
     "unit_id": "unit_8",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET November 2023, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET November 2023, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_nov23_q86",
     "paper_id": "physical_nov23",
     "exam": "November 2023",
-    "question_en": "Which of the following “can not” be explained by considering a harmonic approximation of lattice vibrations in solids ?",
+    "question_en": "Which of the following \"can not\" be explained by considering a harmonic approximation of lattice vibrations in solids?",
     "question_gu": "",
     "options_en": [
-      "Debye’s T? law",
+      "Debye's T³ law",
       "Optical branches in lattices",
       "Thermal expansion",
-      "Dulong Petit jaw"
+      "Dulong Petit law"
     ],
     "options_gu": [],
     "answer": "C",
@@ -27053,11 +27082,11 @@
     "difficulty": "Medium",
     "explanation_en": "Official GSET final answer key: C.",
     "explanation_gu": "Official GSET final answer key મુજબ જવાબ C છે.",
-    "review_flag": true,
-    "review_note": "Source-image/manual review required; OCR is not authoritative. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Verify equations, symbols, figures and scientific notation against the original GSET PDF.",
     "tip_gu": "Equation, symbol, figure અને scientific notation માટે original GSET PDF ચકાસો.",
-    "source_verified": false,
+    "source_verified": true,
     "source": "GSET official November 2023 Physical Sciences Paper-II and final answer key",
     "source_url": "https://gujaratset.ac.in/assets/papers/paperII/nov23/nov2302.pdf",
     "answer_key_url": "https://gujaratset.ac.in/assets/anskey/paperII/nov23/nov2302.pdf",
@@ -27066,19 +27095,20 @@
     "unit_id": "unit_8",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET November 2023, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET November 2023, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_nov23_q87",
     "paper_id": "physical_nov23",
     "exam": "November 2023",
-    "question_en": "|'|7559 7586: 7574 7562 | 7589 | 7507 | 7664 [7612] 7410 | 762711 22°53 48618 6 7? 68 {|7634 | 7642 | 7640 | 7657 | 7804 | 7672 | TA79) vase | Yeos | y70171 1 213 4 415 6 7 69 7700 | 7716 | 7723 | 7731 1 7738 | 748 | 7782 7700 | 7767 Tr7441 3 213 4 418 6 7 bar 7762 | 7780 | 7706 | 780347810 | 7a16 | 7e25/ 7aa2 | 7a39 | 7ase 41 1 233 4 4158 6 8 61 |7889 | 7e00 | 786.8 | 7075 | 7a82 | 7e80 | 7a96 | 7903} 7e10 | 7917 J) 1 2/9 4 415 6 6 | e 7924 7031 | 7938 7048 | 7982 | 7v59 | 79e6 |! 7573 | 7680 | 7987}1 1 2/3 3 416 @€ 6 63 7909 | e000 | e007 | bor4 | aozs | eoze | eons {aoa | aoe |eoss|s + 213 9 ale 8 @ 64 {8082 | 8069 | 80715 | 8082 | BORD | BOOS | A102 [8109 | 8116 | a122]/1 1 218 3 4/8 6 6 65 1/8128 181396 | 8142 | 8140 16166 | 6:42 | 8160 | 8176) 8162 |} 8189 4}1 1 2183 3 418 & 6 66 {18105 | azo2 | 8200 | 6218 | 8222 | 8229 | 8235 | aza1 | a2ag | e2ge ts 1 2/38 3 4/8 6 6 67 |a261 | 8267 | 8274 | 8280 | 8287 | 8299 | e290 | ag0e | 6312 | 831941 1 21/3 93 4/5 8 6 es jies2s [ a391 ese | eee | 6363 8357 | 8363 {6370} 8376 {Bsaz2i1 1 233 3 4/4 5 8 | 9@ ljesee | 6396 | 6401 | 8407 | o414 | 8420 | 8426 | 8492 | 8430 04451 1 212 3 4/4 5 6 | 70 |ea51 | 3487 | asss | 470 | 8476] esaz | geen | esoe | e500 |es0e|1 1 212 3 ale 5 6 71 |as13 | 8819) 6826 | 8631 | 8537 sag |asao asss | 9561 }ase71/1 1 2/2 3 4)4 8 6 Te feese | coos | oces | B58\" | Bsa? | 8009 | B00 | ers | 9e2 |aea7 {1 1 2/2 3 44 8 8 , 73 #6633 | 8639 | 8648 | 8651 | 8657 | B66s | seas | 8675} 8681 |eeae 1 1 21/2 9 414 8 6 j 74 [eee2 | S608 | 6704 | 8710 [6716 | A722 | 4727 | 8733 | e730 | 6745]1 1 2/2 3 4/4 8 6 | 78 118751 | 6768 | 8762 | 8768 | 6774 e77e | eves 8791 | a7e7 | ssoz2i1 1 21/2 3 3/4 8 & ] ' i 7e |lasce | 9814 | sezo | 8a26 | east | 883% 6842] ea45| ose | saso]s 1 2/2 3 8/4 8 8B | 7? lleass | 8a71 | 6876 | Bea2 | eae? | 6aN3 | Bags | ap04 | 6910 | 8018/1 1 212 3 3914 4 8 | 78 lage: | 8927 | e932 | 6938 | 6943 | Bose | B954 | geo | BVOS {897111 1 2/2 3 ale 4 B 79 8070 | a9e82 | 8087 | 6093 | 8998 | 8004 | G009 | 9016 | 9020 , 9025} 1 1 2/2 3 3/4 4 6 80 0031 | 9096 | 9042 | 9047 | 9083 | 9058 S083 | poRa | 9074 /G07H]1 1 2/2 9 3/4 4 & 81 {9085 | 9090 | 9008 | 9101 [o108 | 9112 | 0117 foraz | o128 1019971 1 212 3 3ia 4 6 62 0138 | 0143 | 0149 | 0154 | 0100 | 0166 | 917019178 | 9180 |a188]1 1 2/2 3 3]4 4868 63 10101 } 0106 | O201 | e206 [e212 | O217 | Ozz2z | 9227 | 9232 |GasBt1 1 2/2 3 9)4 4 8 64 | 8243 | G2a8 | 925s | 925s | 9263 | e200 | e774 | a279) G28e |o289]1 1 2/2 3 9/4 4 5 85 [e204 | 9200 | 9304 | 6309 10918 | 89320 , 9325 19430 | 9335 | ean 1 1 2/2 3 314 4 6 86 |\\9346 | 9350 | sass | 9380 | 9968 | 9370 | 0375 | 93980 | 9365 | 9990/1 1 21293 8/4 4 8 87 ||6305 | 9400 | 9405 | 0410 | 0016 | 9420 | 8425 1 0490 / 0495 [940010 1 1/2 2 3/83 4 4",
+    "question_en": "Hall voltage for a metal strip of copper is of the order of",
     "question_gu": "",
     "options_en": [
-      "",
-      "",
-      "",
-      ""
+      "microvolt",
+      "millivolt",
+      "kilovolt",
+      "volt"
     ],
     "options_gu": [],
     "answer": "D",
@@ -27086,11 +27116,11 @@
     "difficulty": "Medium",
     "explanation_en": "Official GSET final answer key: D.",
     "explanation_gu": "Official GSET final answer key મુજબ જવાબ D છે.",
-    "review_flag": true,
-    "review_note": "Source-image/manual review required; OCR is not authoritative. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Verify equations, symbols, figures and scientific notation against the original GSET PDF.",
     "tip_gu": "Equation, symbol, figure અને scientific notation માટે original GSET PDF ચકાસો.",
-    "source_verified": false,
+    "source_verified": true,
     "source": "GSET official November 2023 Physical Sciences Paper-II and final answer key",
     "source_url": "https://gujaratset.ac.in/assets/papers/paperII/nov23/nov2302.pdf",
     "answer_key_url": "https://gujaratset.ac.in/assets/anskey/paperII/nov23/nov2302.pdf",
@@ -27099,19 +27129,20 @@
     "unit_id": "",
     "syllabus_mapping_status": "pending_official_syllabus_unit_mapping",
     "syllabus_mapping_note": "No reliable keyword-based unit suggestion; official syllabus mapping remains pending.",
-    "answer_source": "Official final answer key (GSET November 2023, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET November 2023, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_nov23_q88",
     "paper_id": "physical_nov23",
     "exam": "November 2023",
-    "question_en": "$3648 {3856 | 3860 | 3573 [3581 | 3589 | say7 | 3608 | 3614 | as22f1 2 2/3 4 8167 7 86 [3631 | 3699 | 3640 | 3886 | 9664 | 3073 | 9661 | 3690 | s808 | 3707/1 2 31/3 « Sle 7 6 87 (3715 | 3724 | 3739 | 9741 13780 [ 3756 | 3787 | 3776 | 3784 | 379911 2 33/3 « B16 7 @ 20 | 002 3811 | 9810 | 3628 13897 | 3846 | 3685 | 3864, 3673 3eaz]{1 2 3/4 4 B/E 7 8 ‘00 Isoes | sv00 | seve | seve |eove | secs | coos | acca | cece |2072t! 2 3/4 5 sje 7 8 poe penta poeed peed beset baths Inenil boned boned Inbendl bined DEG DELRS bandits o1 |]a070 4083 | 4003 | 4102 | 41444 6121 | 4190 14140| 4180 /a16911 2 3/6 8 617 8 © | @2 (4169 4178) 4188 44906 | 4207 | 4217 | 4227 4236 | 4246 4286 i1 2 3;4 8 81/7 8 ® | £2 [3268 | 4276 | az0s | «29s /4s06 | 4315 | a2z8 fa3s0 | cons jase /1 2 3/4 s @|7 8 9 64 |/4368 [ 4375 | 4306 | 43906 [4406 | 4416 | 4420 | 4430} «a46 | 445711 2 3/4 5 617 8 9 j 68 heae7 | 4477 | «487 | 4498 | 4500 | «519 | «529 | 4530] 4880 | 4560/1 2 316 5 @l7 8 9 106 [14871 | ase | ane | 0003 | c013 | ae2a | 034 | sees | cose (400711 2 sla s slr o tc 67 14677 | <e8a | 4000 | 4710 | 4721 e732 | 4742 {4759 4764 (47751: 2 314 8 71e @ 10 08 14766 | 4797 | 4806 | 4810 | 4831 | 4842 | 4853 | 4864 | 4078 | 4687] 2 3/4 6 71a Oo 10 an [zoe | rer | aaom | eave fay | aoa | ass asee | aovs |ase7|1 2 914 6 7/8 8 ‘TO $5012 | 6023 | 8035 | 5047 | 6068 | 5070 | Sou2 ] 5093 5105 (s117]1 2 4/8 6 7la 9 14 71 S120 16140 S162 | 5164/6176 | 5188 | 6200/6212} S62pe 823641 2 4¢15 6 Fis 1041 72 16248 | 5260 | S272 | 5264 | 5207 | 5309 | $321 | $393 | 6346 | sase]1 2 415 6 710 1011 ‘73 |Iss70 | 6383 | 8308 | 5408 | 6420 | 643s | 624g | sane | 270 |sess}1 3 2/8 @ @lo 0% -7@ 18496 | 6508 | 6521 | 5534 | $546 | 5559 | 5872 | 5$a5 | $508 |se10}1 3 435 6 BIe 1012 78 [sexs 6636 | 5049 | S662 15675 | 8689 | 5702 [5715] 8728 | 874171 3 «18 7 6/9 1012 .76 15754 | 8700 | S781 5794 | 5008 | sez: | sass | seen | 8001 567611 39 415 7 6/0 11 12 .77 (S808 | 6902 | 5916 | Seze | $943 | 5967 | So70 | 8984 | sope | ao12 11 39 4.6 7 8110111 -78 16026 | 6030 | 6063 | e067 | 8061 2006 | ¢100 6124 | 6138 |}6162]/1 3 416 7 @f1014 33 | ‘70 16160 | 6180) 6194 | 6200 | e223 | 6237 | e252 fa2zee | 6281 | a208)1 3 4]6 7 gir0119 80 |]6910 | e324 | 6990 | cess | ogee | e383 | as97 | est2 | 6427 (aoa2]1 3 4]e 7 9 1101213 -@1 |8497 | 6471 | 6486 | e801 fests | 689: | e546 fese: | 6877 ese2 {2 9 816 @ of11121 82 ||6007 | 6622 | S637 | 6459 | SEGe | 6E83 | E60G | 6714 | 6730 | a7asT2 s sie e@ e@|11121 13 [e701 |e77e | ezes | e000 | eazs | cao | cass |0a71 | e0e7 | coca {2 3 ele 8 ots 19 ta 44 40018 [0034 8950 | e006 | B9e2 | e906 | 7015 f 7031 ' 7007 | OS Be 3 ole 8 tolst 123 18 08 7079 | 70068 | 7122 | 7120 vats | re 7478 7194 | 7211 7agzei2 3 s!7 8 10/1213 16 ‘90 |72ea | 7261 | ra7e | 7208 }7011 | 7a00 | va4s) rae | 7370 00012 2 617 © tolia ta 44 8 frais 7430 ! 7447 | 27480 1 7482 | 7400 | 7618 7406 | 7881 766812 3 817 @ 10)12 14 16 88 |/7666 | 7609 , 7621 | 7638 | 7606 | 7674 | 7601 | 7700! 7727 | yras fe 4 817 @ 13192 14 16 00 L782 7700 | 7208 7a18 | 7634 7es2 | 7870 7880 | 7907 | 7e28}2 4 B17 © 11/113 16 44 ‘$0 7049 | 70¢2 | 7080 | 7e08 | 8017 | Boss | eoss |e072 | s091 jer10}2 « @/7 © 14/13 165",
+    "question_en": "In antiferromagnetic materials, the susceptibility above the Neel temperature varies with temperature according to",
     "question_gu": "",
     "options_en": [
-      "",
-      "",
-      "",
-      ""
+      "χ = C/(T + θ)",
+      "χ = C/(T − θ)",
+      "χ = CT/(T − θ)",
+      "χ = CT/(T + θ)"
     ],
     "options_gu": [],
     "answer": "A",
@@ -27119,11 +27150,11 @@
     "difficulty": "Medium",
     "explanation_en": "Official GSET final answer key: A.",
     "explanation_gu": "Official GSET final answer key મુજબ જવાબ A છે.",
-    "review_flag": true,
-    "review_note": "Source-image/manual review required; OCR is not authoritative. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Verify equations, symbols, figures and scientific notation against the original GSET PDF.",
     "tip_gu": "Equation, symbol, figure અને scientific notation માટે original GSET PDF ચકાસો.",
-    "source_verified": false,
+    "source_verified": true,
     "source": "GSET official November 2023 Physical Sciences Paper-II and final answer key",
     "source_url": "https://gujaratset.ac.in/assets/papers/paperII/nov23/nov2302.pdf",
     "answer_key_url": "https://gujaratset.ac.in/assets/anskey/paperII/nov23/nov2302.pdf",
@@ -27132,7 +27163,8 @@
     "unit_id": "",
     "syllabus_mapping_status": "pending_official_syllabus_unit_mapping",
     "syllabus_mapping_note": "No reliable keyword-based unit suggestion; official syllabus mapping remains pending.",
-    "answer_source": "Official final answer key (GSET November 2023, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET November 2023, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_nov23_q89",
@@ -27204,13 +27236,13 @@
     "id": "physical_nov23_q91",
     "paper_id": "physical_nov23",
     "exam": "November 2023",
-    "question_en": "/|9600 | 9595 | 9600 | oe0s | se09 | 0614 | vetyl oazs | C@28 [993910 1 11/2 29/3 4 4 @2 |[9es8 | 9643 | 9647 | 9052 | oGa7 | B6e1 | sae | 9671 | 9678 |sasolo 1 1/2 2 8313 6 4",
+    "question_en": "Identify the form of the Yukawa potential.",
     "question_gu": "",
     "options_en": [
-      "",
-      "",
-      "",
-      ""
+      "V(r) = −αs²/r + Ar",
+      "V(r) = (1/4πε₀) q₁q₂/r²",
+      "V(r) = −(g²/4π) e^(−r/R)/r",
+      "V(r) = Ar + C"
     ],
     "options_gu": [],
     "answer": "C",
@@ -27218,11 +27250,11 @@
     "difficulty": "Medium",
     "explanation_en": "Official GSET final answer key: C.",
     "explanation_gu": "Official GSET final answer key મુજબ જવાબ C છે.",
-    "review_flag": true,
-    "review_note": "Source-image/manual review required; OCR is not authoritative. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Verify equations, symbols, figures and scientific notation against the original GSET PDF.",
     "tip_gu": "Equation, symbol, figure અને scientific notation માટે original GSET PDF ચકાસો.",
-    "source_verified": false,
+    "source_verified": true,
     "source": "GSET official November 2023 Physical Sciences Paper-II and final answer key",
     "source_url": "https://gujaratset.ac.in/assets/papers/paperII/nov23/nov2302.pdf",
     "answer_key_url": "https://gujaratset.ac.in/assets/anskey/paperII/nov23/nov2302.pdf",
@@ -27231,7 +27263,8 @@
     "unit_id": "",
     "syllabus_mapping_status": "pending_official_syllabus_unit_mapping",
     "syllabus_mapping_note": "No reliable keyword-based unit suggestion; official syllabus mapping remains pending.",
-    "answer_source": "Official final answer key (GSET November 2023, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET November 2023, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_nov23_q92",
@@ -27270,13 +27303,13 @@
     "id": "physical_nov23_q93",
     "paper_id": "physical_nov23",
     "exam": "November 2023",
-    "question_en": "[6511 | 8531 | 855\" | 8570 | 8500 | 8610 | Bas0 | se80 BB70 | ee00/2 « Ble 10 12/146 18 18 O46 fie710 | 8730 | 8780 | 8770 | 8790 oor8 | 900 | sos? | sore 8862 }2 4 61/8 10 12/14 16 14 #8 floors S099 | 8954 | 0074 |ese6 016 | 9096 | 9057 | 9078 | ose t2 « a/s 10 12(15 17 1",
+    "question_en": "Which particle is not elementary?",
     "question_gu": "",
     "options_en": [
-      "",
-      "",
-      "",
-      ""
+      "photon",
+      "muon",
+      "gluon",
+      "pion"
     ],
     "options_gu": [],
     "answer": "D",
@@ -27284,11 +27317,11 @@
     "difficulty": "Medium",
     "explanation_en": "Official GSET final answer key: D.",
     "explanation_gu": "Official GSET final answer key મુજબ જવાબ D છે.",
-    "review_flag": true,
-    "review_note": "Source-image/manual review required; OCR is not authoritative. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Verify equations, symbols, figures and scientific notation against the original GSET PDF.",
     "tip_gu": "Equation, symbol, figure અને scientific notation માટે original GSET PDF ચકાસો.",
-    "source_verified": false,
+    "source_verified": true,
     "source": "GSET official November 2023 Physical Sciences Paper-II and final answer key",
     "source_url": "https://gujaratset.ac.in/assets/papers/paperII/nov23/nov2302.pdf",
     "answer_key_url": "https://gujaratset.ac.in/assets/anskey/paperII/nov23/nov2302.pdf",
@@ -27297,7 +27330,8 @@
     "unit_id": "",
     "syllabus_mapping_status": "pending_official_syllabus_unit_mapping",
     "syllabus_mapping_note": "No reliable keyword-based unit suggestion; official syllabus mapping remains pending.",
-    "answer_source": "Official final answer key (GSET November 2023, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET November 2023, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_nov23_q94",
@@ -27402,13 +27436,13 @@
     "id": "physical_nov23_q97",
     "paper_id": "physical_nov23",
     "exam": "November 2023",
-    "question_en": "9335 | 9354 | O97 | 0307 (O410 | 9441 | G42 [0484 | OB0e | oseBf2 « 7/1 e 11 13/18 17 20 -08 [9550 | 6572 | 9604 | bute |-9e38 | 9861 | 9683 | 0708 | O727 | S7BO]2 «4 7) 9 11 19116 18 20 -08 [9772 | 9795 | 0897 | 9840 | C8E3 | 9688 | 9908 | 9a) | 9954} 0077/2 5 7! a 11 94/16 16 20",
+    "question_en": "How many neutrino(s) and anti-neutrino(s) are known altogether in elementary particle spectrum?",
     "question_gu": "",
     "options_en": [
-      "",
-      "",
-      "",
-      ""
+      "Six",
+      "Four",
+      "Three",
+      "One"
     ],
     "options_gu": [],
     "answer": "A",
@@ -27416,11 +27450,11 @@
     "difficulty": "Medium",
     "explanation_en": "Official GSET final answer key: A.",
     "explanation_gu": "Official GSET final answer key મુજબ જવાબ A છે.",
-    "review_flag": true,
-    "review_note": "Source-image/manual review required; OCR is not authoritative. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Verify equations, symbols, figures and scientific notation against the original GSET PDF.",
     "tip_gu": "Equation, symbol, figure અને scientific notation માટે original GSET PDF ચકાસો.",
-    "source_verified": false,
+    "source_verified": true,
     "source": "GSET official November 2023 Physical Sciences Paper-II and final answer key",
     "source_url": "https://gujaratset.ac.in/assets/papers/paperII/nov23/nov2302.pdf",
     "answer_key_url": "https://gujaratset.ac.in/assets/anskey/paperII/nov23/nov2302.pdf",
@@ -27429,19 +27463,20 @@
     "unit_id": "",
     "syllabus_mapping_status": "pending_official_syllabus_unit_mapping",
     "syllabus_mapping_note": "No reliable keyword-based unit suggestion; official syllabus mapping remains pending.",
-    "answer_source": "Official final answer key (GSET November 2023, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET November 2023, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_nov23_q98",
     "paper_id": "physical_nov23",
     "exam": "November 2023",
-    "question_en": "(0012 | 0917 oa21 | soze | BeSO | 9034 | 9a39 | 0009 | OOMG jQDEZ 10-1 112 2 313 6 « 08 9056 | 9061 | eGes | Soe | 9074 | ge78 | 9089 / 9007! 900: [egos fo 1 1/2 2318 8 4 ? 1 2 9 ‘ 8 r) ? r) 9 10 ope” 04343 09686 «615020 «6917872: «21715 «26058 «8.0401 «347404 «(3.0087 «4.3429 loge ° i ses7, 11316 3ee71 Zames ia2es 43002 40800 48288 40013 esr",
+    "question_en": "π-meson(s) are classified as",
     "question_gu": "",
     "options_en": [
-      "",
-      "",
-      "",
-      ""
+      "isospin doublet with SU(2) group symmetry",
+      "isospin singlet with U(1) group symmetry",
+      "isospin doublet with U(1) group symmetry",
+      "isospin triplet with SU(2) group symmetry"
     ],
     "options_gu": [],
     "answer": "D",
@@ -27449,11 +27484,11 @@
     "difficulty": "Medium",
     "explanation_en": "Official GSET final answer key: D.",
     "explanation_gu": "Official GSET final answer key મુજબ જવાબ D છે.",
-    "review_flag": true,
-    "review_note": "Source-image/manual review required; OCR is not authoritative. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Verify equations, symbols, figures and scientific notation against the original GSET PDF.",
     "tip_gu": "Equation, symbol, figure અને scientific notation માટે original GSET PDF ચકાસો.",
-    "source_verified": false,
+    "source_verified": true,
     "source": "GSET official November 2023 Physical Sciences Paper-II and final answer key",
     "source_url": "https://gujaratset.ac.in/assets/papers/paperII/nov23/nov2302.pdf",
     "answer_key_url": "https://gujaratset.ac.in/assets/anskey/paperII/nov23/nov2302.pdf",
@@ -27462,7 +27497,8 @@
     "unit_id": "",
     "syllabus_mapping_status": "pending_official_syllabus_unit_mapping",
     "syllabus_mapping_note": "No reliable keyword-based unit suggestion; official syllabus mapping remains pending.",
-    "answer_source": "Official final answer key (GSET November 2023, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET November 2023, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_nov23_q99",
