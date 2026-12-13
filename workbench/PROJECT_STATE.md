@@ -333,3 +333,7 @@ Branch `workbench-automation` = `main` + `workbench/` + `CLAUDE.md`. It is NOT m
   after each container reset (resumes). NEXT when it finishes: export --include-review to temp -> gu_lines
   (prefix GSET-POLI11) -> reviewed_text/11.json -> export to a NEW app branch (not main) -> app data check ->
   APK workflow. main merge only on user's explicit OK (also pending: Life Sciences 2eaa34c).
+* v1.14.23 (2026-12-13, ENGLISH_ONLY_V1_14_23.md): export applies reviewed_text/<code>_gu_readings.txt directly
+  by id (GSET-<tag>-<SESSION>-Q###) -> AUTO_GSET alone gives English (automation) + Gujarati (page readings).
+  Zip GSET_Workbench_v1.14.23.zip sent to the user to run on his PC (container run was killed again).
+  Full suite: same 146 PyMuPDF-only failures, 255 pass.
