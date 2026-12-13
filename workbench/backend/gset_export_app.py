@@ -143,6 +143,8 @@ def build(data: Path, include_review: bool, ocr_as_verified: bool, repo: Path = 
         reviewed_q = reviewed_questions(code)
         import gset_text_review
         page_text = gset_text_review.reviewed_text(code, REVIEWED_DIR.parent / "reviewed_text")
+        # V1.14.23: the second-language page readings (<code>_gu_readings.txt) are applied by id automatically
+        page_text = gset_text_review.with_readings(page_text, code, tag, REVIEWED_DIR.parent / "reviewed_text")
         # V1.14.8 --refresh: sessions this workbench wrote earlier are written again (better text, syllabus units,
         # withdrawn answers reach the app). Sessions from anywhere else are never touched, and a workbench session
         # is replaced only when this export has it again - never deleted.

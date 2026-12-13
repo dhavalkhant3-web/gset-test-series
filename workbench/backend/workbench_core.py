@@ -48,7 +48,7 @@ _PIPELINE_LOCK = threading.Lock()
 _EXTRACT_LOCKS: dict = {}                 # workspace id -> lock; one extraction per workspace at a time
 _EXTRACT_LOCKS_GUARD = threading.Lock()
 CLASSIFIER_VERSION = ac.AUTO_CLASSIFIER_VERSION   # bump => every non-manual file is re-classified
-APP_VERSION = "1.14.22"
+APP_VERSION = "1.14.23"
 # V1.14.22 (user decision 2026-12-12): subjects printed in two languages - the automation reads and checks the
 # English text; the Gujarati / Hindi text is read from the official page by the reviewer (reviewed_text GU lines),
 # never taken from OCR. A question reaches the app only with both.

@@ -188,6 +188,31 @@ def gu_lines(readings: str, id_prefix: str) -> list:
     return out
 
 
+def with_readings(page_text: dict, code: str, tag: str, base: Path = OUT_DIR) -> dict:
+    """V1.14.23: reviewed_text/<code>_gu_readings.txt (second language read from the official page, one line
+    'SESSION|qno|question|A|B|C|D') is used by the export directly - no extra build step. The record id is
+    GSET-<tag>-<SESSION>-Q###. A question with a reviewed English verdict keeps it and gets the second language;
+    an 'exception' verdict is never changed; any other question gets a 'gu_only' entry (English stays as the
+    automation checked it)."""
+    f = base / f"{code}_gu_readings.txt"
+    if not f.exists():
+        return page_text
+    out = dict(page_text)
+    for line in gu_lines(f.read_text(encoding="utf-8"), f"GSET-{tag}"):
+        rid, rest = line.split(" GU|", 1)
+        p = rest.split("|")
+        gu = {"question_gu": p[0], "options_gu": p[1:5]}
+        old = out.get(rid)
+        if old and old.get("status") == "exception":
+            continue
+        if old and old.get("status") in ("match", "corrected"):
+            if not str(old.get("question_gu") or "").strip():
+                out[rid] = dict(old, **gu)
+            continue
+        out[rid] = dict(old or {}, status="gu_only", **gu)
+    return out
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
