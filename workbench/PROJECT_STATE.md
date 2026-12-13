@@ -324,3 +324,12 @@ Branch `workbench-automation` = `main` + `workbench/` + `CLAUDE.md`. It is NOT m
   two-language question only with OK/FIX + GU (else held: meta waiting_for_second_language_review).
 * Workflow per paper: export --include-review to a temp folder -> gset_text_review sheet (page images + English
   + GU OCR draft) -> read page -> verdicts reviewed_text/11_verdicts.txt -> build -> export -> app branch.
+* 2026-12-13: Gujarati readings COMPLETE for all 19 Political Science papers in
+  backend/reviewed_text/11_gu_readings.txt (format SESSION|qno|q|A|B|C|D, '#' lines = exceptions):
+  1295 of 1300 questions read exactly as printed. Exceptions (Gujarati not clean in the print): NOV2023 Q27,
+  DEC2021 Q24, JUL2004 Q43 (A/R statements missing in Gujarati), OCT2014 Q6 (C and D both "ગ્રામસી"),
+  SEP2013 Q42 (option A smudged). Printed typos/language mismatches kept as printed.
+* Container run v1.14.22 on subject 11 (data /home/claude/pdata_v22, log /home/claude/run_v22c.log) restarts
+  after each container reset (resumes). NEXT when it finishes: export --include-review to temp -> gu_lines
+  (prefix GSET-POLI11) -> reviewed_text/11.json -> export to a NEW app branch (not main) -> app data check ->
+  APK workflow. main merge only on user's explicit OK (also pending: Life Sciences 2eaa34c).
