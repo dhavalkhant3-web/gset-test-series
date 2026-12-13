@@ -102,7 +102,7 @@
       "dF/dt = 0",
       "∇·F = 0",
       "∇×F = 0",
-      "∮F·dr ≠ 0"
+      "\\(\\oint\\)F·dr ≠ 0"
     ],
     "options_gu": [],
     "answer": "C",
@@ -119,7 +119,7 @@
     "paper_id": "physical_sep16_p3",
     "exam": "September 2016",
     "question_no": 6,
-    "question_en": "What is the value of the line integral ∮(3y dx + 4x dy) for the path shown in the figure?",
+    "question_en": "What is the value of the line integral \\(\\oint\\)(3y dx + 4x dy) for the path shown in the figure?",
     "question_gu": "",
     "options_en": [
       "0",
@@ -165,7 +165,7 @@
     "paper_id": "physical_sep16_p3",
     "exam": "September 2016",
     "question_no": 8,
-    "question_en": "y = y₀e^(−bt) with positive b will describe all of the processes given below except one. Which one?",
+    "question_en": "y = y₀e\\(^{-bt}\\) with positive b will describe all of the processes given below except one. Which one?",
     "question_gu": "",
     "options_en": [
       "Radioactive decay",
@@ -487,7 +487,7 @@
     "paper_id": "physical_sep16_p3",
     "exam": "September 2016",
     "question_no": 22,
-    "question_en": "The electrical potential in a region of space is given by φ = φ₀e^(−αx²) where φ₀ and α are constants. The charge density in this region is :",
+    "question_en": "The electrical potential in a region of space is given by φ = φ₀e\\(^{-\\alpha x^{2}}\\) where φ₀ and α are constants. The charge density in this region is :",
     "question_gu": "",
     "options_en": [
       "zero",
@@ -602,13 +602,13 @@
     "paper_id": "physical_sep16_p3",
     "exam": "September 2016",
     "question_no": 27,
-    "question_en": "The wave function of a particle moving in one-dimensional time-independent potential V(x) is represented by ψ(x) = e^(−iax+b), where a and b are real constants. This means that the potential V(x) is of the form :",
+    "question_en": "The wave function of a particle moving in one-dimensional time-independent potential V(x) is represented by ψ(x) = e\\(^{-iax+b}\\), where a and b are real constants. This means that the potential V(x) is of the form :",
     "question_gu": "",
     "options_en": [
       "V(x) ∝ x",
       "V(x) ∝ x²",
       "V(x) = constant",
-      "V(x) = e^(−ax+b)"
+      "V(x) = e\\(^{-ax+b}\\)"
     ],
     "options_gu": [],
     "answer": "C",
@@ -648,7 +648,7 @@
     "paper_id": "physical_sep16_p3",
     "exam": "September 2016",
     "question_no": 29,
-    "question_en": "If the θ dependent part of the eigen function of an electron in a Hydrogen atom is e^(i2θ), then the minimum principal quantum number n and minimum orbital angular momentum quantum number l respectively will be :",
+    "question_en": "If the θ dependent part of the eigen function of an electron in a Hydrogen atom is e\\(^{i2\\theta }\\), then the minimum principal quantum number n and minimum orbital angular momentum quantum number l respectively will be :",
     "question_gu": "",
     "options_en": [
       "n = 2, l = 1",
@@ -786,7 +786,7 @@
     "paper_id": "physical_sep16_p3",
     "exam": "September 2016",
     "question_no": 35,
-    "question_en": "Bose-Einstein condensation temperature T_B refers to the temperature below which :",
+    "question_en": "Bose-Einstein condensation temperature \\(T_{B}\\) refers to the temperature below which :",
     "question_gu": "",
     "options_en": [
       "The assembly of Bose gas condenses to liquid state",
@@ -835,10 +835,10 @@
     "question_en": "Consider a system whose three energy levels are given by 0, ε and 2ε. The energy level with energy ε is two-fold degenerate and the other two levels are non-degenerate. The partition function of the system with β = 1/(kBT) is given by :",
     "question_gu": "",
     "options_en": [
-      "1 + 2e^(−βε)",
-      "2e^(−βε) + e^(−2βε)",
-      "(1 + e^(−βε))²",
-      "1 + e^(−βε) + e^(−2βε)"
+      "1 + 2e\\(^{-\\beta \\varepsilon }\\)",
+      "2e\\(^{-\\beta \\varepsilon }\\) + e\\(^{-2\\beta \\varepsilon }\\)",
+      "(1 + e\\(^{-\\beta \\varepsilon }\\))²",
+      "1 + e\\(^{-\\beta \\varepsilon }\\) + e\\(^{-2\\beta \\varepsilon }\\)"
     ],
     "options_gu": [],
     "answer": "C",
@@ -1042,9 +1042,9 @@
     "question_en": "To saturate a BJT :",
     "question_gu": "",
     "options_en": [
-      "I_B = I_C(sat)",
-      "I_B > I_C(sat)/β_DC",
-      "V_CC must be at least 10 V",
+      "\\(I_{B}\\) = \\(I_{C}\\)(sat)",
+      "\\(I_{B}\\) > \\(I_{C}\\)(sat)/\\(\\beta_{D}\\)C",
+      "\\(V_{C}\\)C must be at least 10 V",
       "The emitter must be grounded"
     ],
     "options_gu": [],
@@ -1203,10 +1203,10 @@
     "question_en": "The band reject filter to reject frequencies in the range 5 kHz to 17 kHz can be realized by :",
     "question_gu": "",
     "options_en": [
-      "Connecting LPF with f_c = 5 kHz and HPF with f_c = 17 kHz in series",
-      "Applying input parallelly to HPF with f_c = 17 kHz and LPF with f_c = 5 kHz and summing their outputs",
-      "Applying input parallelly to HPF with f_c = 5 kHz and LPF with f_c = 17 kHz and summing their outputs",
-      "Connecting LPF with f_c = 17 kHz and HPF with f_c = 5 kHz in series"
+      "Connecting LPF with \\(f_{c}\\) = 5 kHz and HPF with \\(f_{c}\\) = 17 kHz in series",
+      "Applying input parallelly to HPF with \\(f_{c}\\) = 17 kHz and LPF with \\(f_{c}\\) = 5 kHz and summing their outputs",
+      "Applying input parallelly to HPF with \\(f_{c}\\) = 5 kHz and LPF with \\(f_{c}\\) = 17 kHz and summing their outputs",
+      "Connecting LPF with \\(f_{c}\\) = 17 kHz and HPF with \\(f_{c}\\) = 5 kHz in series"
     ],
     "options_gu": [],
     "answer": "B",
@@ -1522,7 +1522,7 @@
     "paper_id": "physical_sep16_p3",
     "exam": "September 2016",
     "question_no": 67,
-    "question_en": "Match the reactions on the left with the associated interactions on the right: (a) π⁺ → μ⁺ + ν_μ; (b) π⁰ → γ + γ; (c) π⁰ + n → π⁻ + p. (i) strong (ii) electromagnetic (iii) weak",
+    "question_en": "Match the reactions on the left with the associated interactions on the right: (a) π⁺ → μ⁺ + \\(\\nu_{\\mu}\\); (b) π⁰ → γ + γ; (c) π⁰ + n → π⁻ + p. (i) strong (ii) electromagnetic (iii) weak",
     "question_gu": "",
     "options_en": [
       " (a, iii), (b, ii), (c, i)",
@@ -1591,7 +1591,7 @@
     "paper_id": "physical_sep16_p3",
     "exam": "September 2016",
     "question_no": 70,
-    "question_en": "The decay of a free neutron n → p + e⁻ + ν̄_e",
+    "question_en": "The decay of a free neutron n → p + e⁻ + \\(\\bar{\\nu}\\)_e",
     "question_gu": "",
     "options_en": [
       "Does not occur because of strangeness conservation law",
@@ -1664,9 +1664,9 @@
     "question_gu": "",
     "options_en": [
       "A",
-      "A^(1/3)",
-      "A^(2/3)",
-      "A^(−1/3)"
+      "A\\(^{1/3}\\)",
+      "A\\(^{2/3}\\)",
+      "A\\(^{-1/3}\\)"
     ],
     "options_gu": [],
     "answer": "C",

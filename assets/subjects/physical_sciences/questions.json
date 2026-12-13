@@ -501,13 +501,13 @@
     "id": "physical_aug17_q16",
     "paper_id": "physical_aug17",
     "exam": "August 2017",
-    "question_en": "L⃗ is orbital momentum operator, then L⃗ × L⃗ is:",
+    "question_en": "\\(\\vec{L}\\) is orbital momentum operator, then \\(\\vec{L}\\) × \\(\\vec{L}\\) is:",
     "question_gu": "",
     "options_en": [
       "0",
       "L²",
       "l(l + 1)ħ²",
-      "iħL⃗"
+      "iħ\\(\\vec{L}\\)"
     ],
     "options_gu": [],
     "answer": "D",
@@ -1496,10 +1496,10 @@
     "question_en": "Which of the following reactions violates the lepton number conservation?",
     "question_gu": "",
     "options_en": [
-      "e⁺ + e⁻ → νₑ + ν̄ₑ",
+      "e⁺ + e⁻ → νₑ + \\(\\bar{\\nu}_{e}\\)",
       "e⁻ + p → νₑ + n",
       "e⁺ + n → p + νₑ",
-      "μ⁻ → e⁻ + ν̄μ + νₑ"
+      "μ⁻ → e⁻ + \\(\\bar{\\nu}\\)μ + νₑ"
     ],
     "options_gu": [],
     "answer": "C",
@@ -1724,12 +1724,12 @@
     "id": "physical_dec02_q03",
     "paper_id": "physical_dec02",
     "exam": "December 2002",
-    "question_en": "The result of scalar triple product V⃗ · (V⃗ × V⃗) is :",
+    "question_en": "The result of scalar triple product \\(\\vec{V}\\) · (\\(\\vec{V}\\) × \\(\\vec{V}\\)) is :",
     "question_gu": "",
     "options_en": [
-      "∇²V⃗",
-      "V⃗ · V⃗",
-      "V⃗ × V⃗",
+      "∇²\\(\\vec{V}\\)",
+      "\\(\\vec{V}\\) · \\(\\vec{V}\\)",
+      "\\(\\vec{V}\\) × \\(\\vec{V}\\)",
       "0"
     ],
     "options_gu": [],
@@ -1859,10 +1859,10 @@
     "question_en": "The kinetic energy of a particle in terms of coordinates r and q = sin θ, where r and θ are polar coordinates, is :",
     "question_gu": "",
     "options_en": [
-      "(1/2)m(ṙ² + r²q̇²)",
-      "(1/2)m(ṙ² + r²q̇²/(1−q²))",
-      "(1/2)m(ṙ²q² + r²q̇²)",
-      "(1/2)m(ṙ² + r²θ̇²q̇²)"
+      "(1/2)m(\\(\\dot{r}\\)² + r²\\(\\dot{q}\\)²)",
+      "(1/2)m(\\(\\dot{r}\\)² + r²\\(\\dot{q}\\)²/(1−q²))",
+      "(1/2)m(\\(\\dot{r}\\)²q² + r²\\(\\dot{q}\\)²)",
+      "(1/2)m(\\(\\dot{r}\\)² + r²\\(\\dot{\\theta}\\)²\\(\\dot{q}\\)²)"
     ],
     "options_gu": [],
     "answer": "B",
@@ -1889,7 +1889,7 @@
     "id": "physical_dec02_q08",
     "paper_id": "physical_dec02",
     "exam": "December 2002",
-    "question_en": "The Lagrangian L = (1/2)m ẋ² + a x ẋ t, where m is the mass of the particle and a is constant, describes the motion of the particle under potential energy V proportional to :",
+    "question_en": "The Lagrangian L = (1/2)m \\(\\dot{x}\\)² + a x \\(\\dot{x}\\) t, where m is the mass of the particle and a is constant, describes the motion of the particle under potential energy V proportional to :",
     "question_gu": "",
     "options_en": [
       "x",
@@ -1922,7 +1922,7 @@
     "id": "physical_dec02_q09",
     "paper_id": "physical_dec02",
     "exam": "December 2002",
-    "question_en": "The total energy of a particle moving in an attractive inverse square force field is given by E = (1/2)m ṙ² − k/r + l²/(2mr²), k > 0. The turning points of the motion are given by :",
+    "question_en": "The total energy of a particle moving in an attractive inverse square force field is given by E = (1/2)m \\(\\dot{r}\\)² − k/r + l²/(2mr²), k > 0. The turning points of the motion are given by :",
     "question_gu": "",
     "options_en": [
       "E = 0",
@@ -2087,7 +2087,7 @@
     "id": "physical_dec02_q14",
     "paper_id": "physical_dec02",
     "exam": "December 2002",
-    "question_en": "If an electric field is given in a certain region by Eₓ = 0, Eᵧ = 0, E_z = kz, where k is a nonzero constant, which of the following is true?",
+    "question_en": "If an electric field is given in a certain region by Eₓ = 0, \\(E_{y}\\) = 0, \\(E_{z}\\) = kz, where k is a nonzero constant, which of the following is true?",
     "question_gu": "",
     "options_en": [
       "There is a charge density in the region",
@@ -2156,10 +2156,10 @@
     "question_en": "Which of the following is not part of Maxwell's equations?",
     "question_gu": "",
     "options_en": [
-      "F⃗ = q(E⃗ + v⃗ × B⃗)",
-      "∇·E⃗ = ρ/ε₀",
-      "∇·B⃗ = 0",
-      "∇×E⃗ = −∂B⃗/∂t"
+      "\\(\\vec{F}\\) = q(\\(\\vec{E}\\) + \\(\\vec{v}\\) × \\(\\vec{B}\\))",
+      "∇·\\(\\vec{E}\\) = ρ/ε₀",
+      "∇·\\(\\vec{B}\\) = 0",
+      "∇×\\(\\vec{E}\\) = −∂\\(\\vec{B}\\)/∂t"
     ],
     "options_gu": [],
     "answer": "A",
@@ -2186,7 +2186,7 @@
     "id": "physical_dec02_q17",
     "paper_id": "physical_dec02",
     "exam": "December 2002",
-    "question_en": "A charged particle of mass m enters a region of uniform magnetic field B⃗ with velocity v⃗ making an angle of 30° with the direction of the magnetic field. The path of such a particle is :",
+    "question_en": "A charged particle of mass m enters a region of uniform magnetic field \\(\\vec{B}\\) with velocity \\(\\vec{v}\\) making an angle of 30° with the direction of the magnetic field. The path of such a particle is :",
     "question_gu": "",
     "options_en": [
       "Circular",
@@ -2219,12 +2219,12 @@
     "id": "physical_dec02_q18",
     "paper_id": "physical_dec02",
     "exam": "December 2002",
-    "question_en": "The scalar and vector potentials are given by Φ = 0, A⃗ = a(ct − |X|)² k̂, |X| < ct; = 0, |X| > ct, where a is a constant. The electric field then is :",
+    "question_en": "The scalar and vector potentials are given by Φ = 0, \\(\\vec{A}\\) = a(ct − |X|)² \\(\\hat{k}\\), |X| < ct; = 0, |X| > ct, where a is a constant. The electric field then is :",
     "question_gu": "",
     "options_en": [
-      "−(ct − |X|) k̂, |X| < ct; 0, |X| > ct",
-      "0, |X| < ct; −(ct − |X|) k̂, |X| > ct",
-      "−2ac(ct − |X|) k̂, |X| < ct; 0, |X| > ct",
+      "−(ct − |X|) \\(\\hat{k}\\), |X| < ct; 0, |X| > ct",
+      "0, |X| < ct; −(ct − |X|) \\(\\hat{k}\\), |X| > ct",
+      "−2ac(ct − |X|) \\(\\hat{k}\\), |X| < ct; 0, |X| > ct",
       "Zero"
     ],
     "options_gu": [],
@@ -2354,10 +2354,10 @@
     "question_en": "The wave vector k of propagation of electromagnetic wave in a plasma is given by k² = (1/c²)(ω² − ωₚ²), where ωₚ is the constant plasma frequency. The group velocity is given by :",
     "question_gu": "",
     "options_en": [
-      "c/(1 − ωₚ²/ω²)¹ᐟ²",
+      "c/(1 − ωₚ²/ω²)\\(^{1/2}\\)",
       "c(1 − ωₚ²/ω²)",
       "cω/ωₚ",
-      "c(1 − ωₚ²/ω²)¹ᐟ²"
+      "c(1 − ωₚ²/ω²)\\(^{1/2}\\)"
     ],
     "options_gu": [],
     "answer": "D",
@@ -2388,8 +2388,8 @@
     "question_gu": "",
     "options_en": [
       "1/(x² + a²)",
-      "e^(ax)",
-      "e^(−ax)",
+      "e\\(^{ax}\\)",
+      "e\\(^{-ax}\\)",
       "x²"
     ],
     "options_gu": [],
@@ -2422,8 +2422,8 @@
     "options_en": [
       "cos kx",
       "sin kx",
-      "e^(kx)",
-      "e^(ikx)"
+      "e\\(^{kx}\\)",
+      "e\\(^{ikx}\\)"
     ],
     "options_gu": [],
     "answer": "D",
@@ -2450,7 +2450,7 @@
     "id": "physical_dec02_q25",
     "paper_id": "physical_dec02",
     "exam": "December 2002",
-    "question_en": "A system is known to be in the normalized state described by the wave function ψ(θ,φ) = (1/√30){5Y₄³ + Y₆³ − 2Y₆⁰}, where Y_l^m(θ,φ) are the spherical harmonics. The probability density of finding the system in a state with azimuthal quantum number m = 3 is :",
+    "question_en": "A system is known to be in the normalized state described by the wave function ψ(θ,φ) = (1/√30){5Y₄³ + Y₆³ − 2Y₆⁰}, where \\(Y_{l}\\)\\(^{m}\\)(θ,φ) are the spherical harmonics. The probability density of finding the system in a state with azimuthal quantum number m = 3 is :",
     "question_gu": "",
     "options_en": [
       "0",
@@ -2516,13 +2516,13 @@
     "id": "physical_dec02_q27",
     "paper_id": "physical_dec02",
     "exam": "December 2002",
-    "question_en": "The spherical harmonics Y_lm(θ,φ) are the eigenfunctions of :",
+    "question_en": "The spherical harmonics \\(Y_{lm}\\)(θ,φ) are the eigenfunctions of :",
     "question_gu": "",
     "options_en": [
-      "L² and L_z",
-      "L_x, L_y and L_z",
-      "L⃗ and L_z",
-      "L² and L_x"
+      "L² and \\(L_{z}\\)",
+      "\\(L_{x}\\), \\(L_{y}\\) and \\(L_{z}\\)",
+      "\\(\\vec{L}\\) and \\(L_{z}\\)",
+      "L² and \\(L_{x}\\)"
     ],
     "options_gu": [],
     "answer": "A",
@@ -2582,13 +2582,13 @@
     "id": "physical_dec02_q29",
     "paper_id": "physical_dec02",
     "exam": "December 2002",
-    "question_en": "For angular momentum J⃗, in the quantum mechanical context the value of the commutator [(Jₓ + Jᵧ + J_z), J²] is :",
+    "question_en": "For angular momentum \\(\\vec{J}\\), in the quantum mechanical context the value of the commutator [(Jₓ + \\(J_{y}\\) + \\(J_{z}\\)), J²] is :",
     "question_gu": "",
     "options_en": [
       "0",
       "iħJₓ",
-      "iħJᵧ",
-      "iħJ_z"
+      "iħ\\(J_{y}\\)",
+      "iħ\\(J_{z}\\)"
     ],
     "options_gu": [],
     "answer": "A",
@@ -3311,9 +3311,9 @@
     "question_en": "Given a matrix A = [[cos φ, sin φ], [−sin φ, cos φ]], the eigenvalues of A are:",
     "question_gu": "",
     "options_en": [
-      "cos φ, e^{−iφ}",
-      "e^{iφ}, cos φ",
-      "e^{iφ}, sin φ",
+      "cos φ, e\\(^{-i\\phi }\\)",
+      "e\\(^{i\\phi }\\), cos φ",
+      "e\\(^{i\\phi }\\), sin φ",
       "sin φ, cos φ"
     ],
     "options_gu": [],
@@ -3342,7 +3342,7 @@
     "id": "physical_dec03_q02",
     "paper_id": "physical_dec03",
     "exam": "December 2003",
-    "question_en": "The poles of f(z) = 1/(e^z + 1) are:",
+    "question_en": "The poles of f(z) = 1/(e\\(^{z}\\) + 1) are:",
     "question_gu": "",
     "options_en": [
       "z = 0, 2πi, 4πi, …, 2nπi",
@@ -3379,10 +3379,10 @@
     "question_en": "Given a Lagrangian L = 1/2 m(ẋ² + ẏ²) − mgy, which statement is correct?",
     "question_gu": "",
     "options_en": [
-      "x is cyclic co-ordinate, p_x is constant but energy E is not constant",
-      "y is cyclic, p_y is constant and E is also constant",
-      "Both p_x and p_y are constant and therefore the energy is also constant",
-      "Both p_y and E are constant and x is cyclic co-ordinate"
+      "x is cyclic co-ordinate, \\(p_{x}\\) is constant but energy E is not constant",
+      "y is cyclic, \\(p_{y}\\) is constant and E is also constant",
+      "Both \\(p_{x}\\) and \\(p_{y}\\) are constant and therefore the energy is also constant",
+      "Both \\(p_{y}\\) and E are constant and x is cyclic co-ordinate"
     ],
     "options_gu": [],
     "answer": "B",
@@ -3447,10 +3447,10 @@
     "question_en": "The phase space diagram for free particle motion is: (The four options are phase-space diagrams; see the figure.)",
     "question_gu": "",
     "options_en": [
-      "Option A (see figure): a horizontal line p_x = p₀ traversed in the +x direction",
-      "Option B (see figure): lines p_x = +p₀ and p_x = −p₀ traversed in opposite directions",
-      "Option C (see figure): a closed rectangle in the (x, p_x, p_y) space",
-      "Option D (see figure): a closed square loop in the (p_x, p_y) plane"
+      "Option A (see figure): a horizontal line \\(p_{x}\\) = p₀ traversed in the +x direction",
+      "Option B (see figure): lines \\(p_{x}\\) = +p₀ and \\(p_{x}\\) = −p₀ traversed in opposite directions",
+      "Option C (see figure): a closed rectangle in the (x, \\(p_{x}\\), \\(p_{y}\\)) space",
+      "Option D (see figure): a closed square loop in the (\\(p_{x}\\), \\(p_{y}\\)) plane"
     ],
     "options_gu": [],
     "answer": "A",
@@ -3623,8 +3623,8 @@
     "options_en": [
       "ψ(x,t)=f(x)g(x)+g(x)f(t)",
       "ψ(x,t)=Af(x+vt)+Bf(x−vt)",
-      "ψ(x,t)=e^{ikx}/(x+vt)",
-      "ψ(x,t)=e^{−ikx}/(x−vt)"
+      "ψ(x,t)=e\\(^{ikx}\\)/(x+vt)",
+      "ψ(x,t)=e\\(^{-ikx}\\)/(x−vt)"
     ],
     "options_gu": [],
     "answer": "B",
@@ -3652,13 +3652,13 @@
     "id": "physical_dec03_q11",
     "paper_id": "physical_dec03",
     "exam": "December 2003",
-    "question_en": "Given a magnetic vector potential A(x,y,z) = 1/2 (y î − x ĵ) B₀, where B₀ is a constant, the magnetic induction produced is:",
+    "question_en": "Given a magnetic vector potential A(x,y,z) = 1/2 (y \\(\\hat{i}\\) − x \\(\\hat{j}\\)) B₀, where B₀ is a constant, the magnetic induction produced is:",
     "question_gu": "",
     "options_en": [
-      "B₀ k̂",
-      "B₀ ĵ",
-      "B₀ î",
-      "B₀xy/(x²+y²) k̂"
+      "B₀ \\(\\hat{k}\\)",
+      "B₀ \\(\\hat{j}\\)",
+      "B₀ \\(\\hat{i}\\)",
+      "B₀xy/(x²+y²) \\(\\hat{k}\\)"
     ],
     "options_gu": [],
     "answer": "A",
@@ -3720,13 +3720,13 @@
     "id": "physical_dec03_q13",
     "paper_id": "physical_dec03",
     "exam": "December 2003",
-    "question_en": "Consider an oscillating dipole with time variation q=q₀e^{iωt}. The dipole moment has its maximum value as p₀. The electric field E and magnetic field H:",
+    "question_en": "Consider an oscillating dipole with time variation q=q₀e\\(^{i\\omega t}\\). The dipole moment has its maximum value as p₀. The electric field E and magnetic field H:",
     "question_gu": "",
     "options_en": [
-      "varies as p₀ke^{ikr}/r sinθ",
-      "varies as p₀k²e^{ikr}/r sinθ",
-      "varies as p₀k²e^{ikr} sinθ",
-      "varies as p₀k²e^{ikr}/r"
+      "varies as p₀ke\\(^{ikr}\\)/r sinθ",
+      "varies as p₀k²e\\(^{ikr}\\)/r sinθ",
+      "varies as p₀k²e\\(^{ikr}\\) sinθ",
+      "varies as p₀k²e\\(^{ikr}\\)/r"
     ],
     "options_gu": [],
     "answer": "D",
@@ -3861,8 +3861,8 @@
     "question_en": "Poynting’s vector:",
     "question_gu": "",
     "options_en": [
-      "is proportional to (E²+B²)/2 · k̂ and is also energy density",
-      "is proportional to E·B·k̂ and gives intensity of e.m. wave",
+      "is proportional to (E²+B²)/2 · \\(\\hat{k}\\) and is also energy density",
+      "is proportional to E·B·\\(\\hat{k}\\) and gives intensity of e.m. wave",
       "is proportional to angular momentum of the wave",
       "is proportional to E×B and is proportional to the intensity of the wave"
     ],
@@ -3926,7 +3926,7 @@
     "id": "physical_dec03_q19",
     "paper_id": "physical_dec03",
     "exam": "December 2003",
-    "question_en": "Given a charge density ρ(r) = (q/(64πa⁵)) r² e^{−r/a} sin²θ, then:",
+    "question_en": "Given a charge density ρ(r) = (q/(64πa⁵)) r² e\\(^{-r/a}\\) sin²θ, then:",
     "question_gu": "",
     "options_en": [
       "It is a mixture of monopole and dipole charge distribution",
@@ -4130,7 +4130,7 @@
     "id": "physical_dec03_q25",
     "paper_id": "physical_dec03",
     "exam": "December 2003",
-    "question_en": "The eigenvalue of the L_z component of orbital angular momentum L can be:",
+    "question_en": "The eigenvalue of the \\(L_{z}\\) component of orbital angular momentum L can be:",
     "question_gu": "",
     "options_en": [
       "lℏ",
@@ -4266,7 +4266,7 @@
     "id": "physical_dec03_q29",
     "paper_id": "physical_dec03",
     "exam": "December 2003",
-    "question_en": "A particle is scattered by a spherically symmetric potential V(r). The incident wave is ψ=A exp(ikx) and the scattered wave is ψ_sc=A exp(ikx)+f(θ)exp(ikr)/r. Then the differential cross-section is:",
+    "question_en": "A particle is scattered by a spherically symmetric potential V(r). The incident wave is ψ=A exp(ikx) and the scattered wave is \\(\\psi_{sc}\\)=A exp(ikx)+f(θ)exp(ikr)/r. Then the differential cross-section is:",
     "question_gu": "",
     "options_en": [
       "|f(θ)|²",
@@ -4405,10 +4405,10 @@
     "question_en": "You are given a gas of 1 gm mole of N₂ molecules at NTP. Its temperature is raised to 100°C. Then the specific heat of the gas per molecule is:",
     "question_gu": "",
     "options_en": [
-      "(7/2)k_B T where T=373 K",
-      "(5/2)k_B T where T=373 K",
-      "(5/2)k_B T where T=100°C",
-      "(7/2)k_B T where T=100°C"
+      "(7/2)\\(k_{B}\\) T where T=373 K",
+      "(5/2)\\(k_{B}\\) T where T=373 K",
+      "(5/2)\\(k_{B}\\) T where T=100°C",
+      "(7/2)\\(k_{B}\\) T where T=100°C"
     ],
     "options_gu": [],
     "answer": "A",
@@ -4436,13 +4436,13 @@
     "id": "physical_dec03_q34",
     "paper_id": "physical_dec03",
     "exam": "December 2003",
-    "question_en": "If two states i and j having energies E_i and E_j respectively and have probabilities of occurring as P_i and P_j, then temperature of the system will be given by:",
+    "question_en": "If two states i and j having energies \\(E_{i}\\) and \\(E_{j}\\) respectively and have probabilities of occurring as \\(P_{i}\\) and \\(P_{j}\\), then temperature of the system will be given by:",
     "question_gu": "",
     "options_en": [
-      "T=(E_i−E_j)/(k ln(P_i/P_j))",
-      "T=(E_j−E_i)/(k ln(P_i/P_j))",
-      "T=−k(E_i−E_j)ln(P_i/P_j)",
-      "T=k ln(P_i/P_j)/(E_i−E_j)"
+      "T=(\\(E_{i}\\)−\\(E_{j}\\))/(k ln(\\(P_{i}\\)/\\(P_{j}\\)))",
+      "T=(\\(E_{j}\\)−\\(E_{i}\\))/(k ln(\\(P_{i}\\)/\\(P_{j}\\)))",
+      "T=−k(\\(E_{i}\\)−\\(E_{j}\\))ln(\\(P_{i}\\)/\\(P_{j}\\))",
+      "T=k ln(\\(P_{i}\\)/\\(P_{j}\\))/(\\(E_{i}\\)−\\(E_{j}\\))"
     ],
     "options_gu": [],
     "answer": "A",
@@ -4541,9 +4541,9 @@
     "question_en": "The value of chemical potential for photon gas is:",
     "question_gu": "",
     "options_en": [
-      "k_BT ln(λ³N/V), where λ=h/√(2πmk_BT) and N is number of photons in volume V",
-      "(k_BT/E) ln(λ³N/V), where E is energy of photon of frequency ω",
-      "k_BT ln(e^{ℏω/k_BT}−1)",
+      "\\(k_{B}\\)T ln(λ³N/V), where λ=h/√(2πmk_BT) and N is number of photons in volume V",
+      "(\\(k_{B}\\)T/E) ln(λ³N/V), where E is energy of photon of frequency ω",
+      "\\(k_{B}\\)T ln(e\\(^{\\hbar \\omega /k_{B}T}\\)−1)",
       "Zero"
     ],
     "options_gu": [],
@@ -4575,7 +4575,7 @@
     "question_en": "You are given N particles of spin 1/2 arranged in one line, and periodically placed. Distance between two spins is a. The length of line is L=Na. The system is at temperature T=0 K. The entropy of the spin system is:",
     "question_gu": "",
     "options_en": [
-      "S=k_B",
+      "S=\\(k_{B}\\)",
       "S=2k_BN",
       "S=Nk_B ln 2",
       "S=ln(2Nk_B)"
@@ -4609,10 +4609,10 @@
     "question_en": "Consider a black-body spectrum at an absolute temperature T. Then the energy density between ω and ω+dω:",
     "question_gu": "",
     "options_en": [
-      "goes as ω³e^{−ℏω/k_BT} at high frequencies and as k_BT·ω² at low frequencies",
-      "goes as (k_BT)ω² at high frequencies and as ω³e^{−ℏω/k_BT} at low frequencies",
-      "goes as e^{−ℏω/k_BT} at high frequencies and as e^{−ℏω/k_BT} at low frequencies",
-      "goes as (k_BT)ω at high frequencies and as e^{−ℏω/k_BT} at low frequencies"
+      "goes as ω³e\\(^{-\\hbar \\omega /k_{B}T}\\) at high frequencies and as \\(k_{B}\\)T·ω² at low frequencies",
+      "goes as (\\(k_{B}\\)T)ω² at high frequencies and as ω³e\\(^{-\\hbar \\omega /k_{B}T}\\) at low frequencies",
+      "goes as e\\(^{-\\hbar \\omega /k_{B}T}\\) at high frequencies and as e\\(^{-\\hbar \\omega /k_{B}T}\\) at low frequencies",
+      "goes as (\\(k_{B}\\)T)ω at high frequencies and as e\\(^{-\\hbar \\omega /k_{B}T}\\) at low frequencies"
     ],
     "options_gu": [],
     "answer": "A",
@@ -5179,17 +5179,17 @@
     "question_en": "A particle moves along an ellipse under a central force. If the centre of the ellipse is the force centre for a constant K, then force is:",
     "question_gu": "",
     "options_en": [
-      "−K r⃗",
-      "−K r⃗/r³",
-      "−K|r⃗|²",
-      "−K r⃗/r²"
+      "−K \\(\\vec{r}\\)",
+      "−K \\(\\vec{r}\\)/r³",
+      "−K|\\(\\vec{r}\\)|²",
+      "−K \\(\\vec{r}\\)/r²"
     ],
     "options_gu": [],
     "answer": "A",
     "topic": "Classical Mechanics",
     "difficulty": "Medium",
-    "explanation_en": "For an ellipse centred on the force centre the motion is that of an isotropic harmonic oscillator: F = −K r⃗.",
-    "explanation_gu": "Force centre ellipse ના કેન્દ્રમાં હોય ત્યારે ગતિ isotropic harmonic oscillator જેવી છે: F = −K r⃗.",
+    "explanation_en": "For an ellipse centred on the force centre the motion is that of an isotropic harmonic oscillator: F = −K \\(\\vec{r}\\).",
+    "explanation_gu": "Force centre ellipse ના કેન્દ્રમાં હોય ત્યારે ગતિ isotropic harmonic oscillator જેવી છે: F = −K \\(\\vec{r}\\).",
     "review_flag": false,
     "review_note": "Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
     "tip_en": "Official final key is authoritative.",
@@ -5466,7 +5466,7 @@
     "id": "physical_dec08_q15",
     "paper_id": "physical_dec08",
     "exam": "December 2008",
-    "question_en": "If the magnetic monopoles exist, which of these equations would have to be modified?\n(i) Curl H⃗ = J⃗ + ∂D⃗/∂t\n(ii) Curl E⃗ = −∂B⃗/∂t\n(iii) div D⃗ = ρ\n(iv) div B⃗ = 0",
+    "question_en": "If the magnetic monopoles exist, which of these equations would have to be modified?\n(i) Curl \\(\\vec{H}\\) = \\(\\vec{J}\\) + ∂\\(\\vec{D}\\)/∂t\n(ii) Curl \\(\\vec{E}\\) = −∂\\(\\vec{B}\\)/∂t\n(iii) div \\(\\vec{D}\\) = ρ\n(iv) div \\(\\vec{B}\\) = 0",
     "question_gu": "",
     "options_en": [
       "only (iv)",
@@ -5570,14 +5570,14 @@
       "½ ε₀ E²",
       "½ B²/μ₀",
       "½(ε₀E²+B²/μ₀)",
-      "(1/μ₀)(E⃗×B⃗)"
+      "(1/μ₀)(\\(\\vec{E}\\)×\\(\\vec{B}\\))"
     ],
     "options_gu": [],
     "answer": "D",
     "topic": "Electromagnetic Theory",
     "difficulty": "Medium",
-    "explanation_en": "Energy flux per unit area per unit time is the Poynting vector S = (1/μ₀)(E⃗×B⃗).",
-    "explanation_gu": "એકમ ક્ષેત્રફળ દીઠ એકમ સમયમાં વહેતી ઊર્જા Poynting vector S = (1/μ₀)(E⃗×B⃗) છે.",
+    "explanation_en": "Energy flux per unit area per unit time is the Poynting vector S = (1/μ₀)(\\(\\vec{E}\\)×\\(\\vec{B}\\)).",
+    "explanation_gu": "એકમ ક્ષેત્રફળ દીઠ એકમ સમયમાં વહેતી ઊર્જા Poynting vector S = (1/μ₀)(\\(\\vec{E}\\)×\\(\\vec{B}\\)) છે.",
     "review_flag": false,
     "review_note": "Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
     "tip_en": "Official final key is authoritative.",
@@ -5628,7 +5628,7 @@
     "id": "physical_dec08_q20",
     "paper_id": "physical_dec08",
     "exam": "December 2008",
-    "question_en": "The wavefunction of a particle is given by Ψ = e^(i(kx − ωt)). The x component of momentum of the particle is:",
+    "question_en": "The wavefunction of a particle is given by Ψ = e\\(^{i(kx - \\omega t)}\\). The x component of momentum of the particle is:",
     "question_gu": "",
     "options_en": [
       "ħω",
@@ -5887,13 +5887,13 @@
     "id": "physical_dec08_q28",
     "paper_id": "physical_dec08",
     "exam": "December 2008",
-    "question_en": "If L_± = L_x ± iL_y, then [L_+, L_−] =:",
+    "question_en": "If \\(L_{\\pm }\\) = \\(L_{x}\\) ± iL_y, then [\\(L_{+}\\), \\(L_{-}\\)] =:",
     "question_gu": "",
     "options_en": [
-      "−L_z",
-      "−L_+",
-      "L_+",
-      "L_z"
+      "−\\(L_{z}\\)",
+      "−\\(L_{+}\\)",
+      "\\(L_{+}\\)",
+      "\\(L_{z}\\)"
     ],
     "options_gu": [],
     "answer": "A",
@@ -5919,7 +5919,7 @@
     "id": "physical_dec08_q29",
     "paper_id": "physical_dec08",
     "exam": "December 2008",
-    "question_en": "An atomic state of hydrogen is represented by the following wave function: ψ(r, θ, φ) = (1/√(8π)) (1/a₀)^(3/2) (1 − r/2a₀) e^(−r/2a₀), where a₀ is a constant. The quantum numbers of the state are:",
+    "question_en": "An atomic state of hydrogen is represented by the following wave function: ψ(r, θ, φ) = (1/√(8π)) (1/a₀)\\(^{3/2}\\) (1 − r/2a₀) e\\(^{-r/2a_{0}}\\), where a₀ is a constant. The quantum numbers of the state are:",
     "question_gu": "",
     "options_en": [
       "n = 1, l = 0, m = 0",
@@ -6209,7 +6209,7 @@
     "id": "physical_dec08_q38",
     "paper_id": "physical_dec08",
     "exam": "December 2008",
-    "question_en": "A classical ideal gas restricted to region of two dimensions, that is it can move freely in two dimensions, while the third-dimension, its motion is not allowed. Then v_rms is given by:",
+    "question_en": "A classical ideal gas restricted to region of two dimensions, that is it can move freely in two dimensions, while the third-dimension, its motion is not allowed. Then \\(v_{rms}\\) is given by:",
     "question_gu": "",
     "options_en": [
       "√(kT/m)",
@@ -6633,9 +6633,9 @@
     "question_en": "The condition of solenoid vector field is :",
     "question_gu": "",
     "options_en": [
-      "grad A⃗ = 0",
-      "div A⃗ = 0",
-      "∇ × A⃗ = 0",
+      "grad \\(\\vec{A}\\) = 0",
+      "div \\(\\vec{A}\\) = 0",
+      "∇ × \\(\\vec{A}\\) = 0",
       "None of these"
     ],
     "options_gu": [],
@@ -6774,13 +6774,13 @@
     "id": "physical_dec19_q05",
     "paper_id": "physical_dec19",
     "exam": "December 2019",
-    "question_en": "If Jₙ(x) is Bessel's polynomial of order n, then [J₁/₂(x)]² + [J₋₁/₂(x)]² is :",
+    "question_en": "If \\(J_n(x)\\) is Bessel's polynomial of order n, then \\([J_{1/2}(x)]^2 + [J_{-1/2}(x)]^2\\) is :",
     "question_gu": "",
     "options_en": [
-      "√(2/πx) cos x",
-      "2/πx",
-      "πx",
-      "√(2 cos x) (πx)"
+      "\\(\\sqrt{2/(\\pi x)}\\,\\cos x\\)",
+      "\\(2/(\\pi x)\\)",
+      "\\(\\pi x\\)",
+      "\\(\\sqrt{2\\cos x}\\,(\\pi x)\\)"
     ],
     "options_gu": [],
     "answer": "B",
@@ -6996,8 +6996,8 @@
     "options_en": [
       "K⁺ → π⁰ e⁺ νₑ",
       "K⁻ + d → π⁺ + Σ⁻",
-      "K⁺ → Λ⁰ μ⁺ + ν_μ",
-      "μ⁻ + p → Λ⁰ + ν_μ"
+      "K⁺ → Λ⁰ μ⁺ + \\(\\nu_{\\mu}\\)",
+      "μ⁻ + p → Λ⁰ + \\(\\nu_{\\mu}\\)"
     ],
     "options_gu": [],
     "answer": "Z",
@@ -7100,7 +7100,7 @@
     "id": "physical_dec19_q13",
     "paper_id": "physical_dec19",
     "exam": "December 2019",
-    "question_en": "The conservation force F⃗ can be expressed in terms of potential energy V as :",
+    "question_en": "The conservation force \\(\\vec{F}\\) can be expressed in terms of potential energy V as :",
     "question_gu": "",
     "options_en": [
       "−∇V",
@@ -7356,8 +7356,8 @@
     "question_gu": "",
     "options_en": [
       "x′ = x",
-      "x′ = (x − vt)/(1 − v²/c²)^½",
-      "x′ = (x + vt)/(1 − v²/c²)^½",
+      "x′ = (x − vt)/(1 − v²/c²)\\(^{1/2}\\)",
+      "x′ = (x + vt)/(1 − v²/c²)\\(^{1/2}\\)",
       "x′ = x + vt"
     ],
     "options_gu": [],
@@ -7394,7 +7394,7 @@
       "∇² + (1/c²) ∂²/∂t²",
       "∇² − (1/c²) ∂²/∂t²",
       "(1/c²) ∂²/∂t²",
-      "∇⃗ + (1/c) ∂/∂t"
+      "\\(\\vec{\\nabla}\\) + (1/c) ∂/∂t"
     ],
     "options_gu": [],
     "answer": "B",
@@ -7427,10 +7427,10 @@
     "question_en": "If H is the constant of motion, then the value of commutator [[p, H], H] would be :",
     "question_gu": "",
     "options_en": [
-      "p̈",
+      "\\(\\ddot{p}\\)",
       "p",
       "ṗ",
-      "−p̈"
+      "−\\(\\ddot{p}\\)"
     ],
     "options_gu": [],
     "answer": "A",
@@ -7568,7 +7568,7 @@
     "id": "physical_dec19_q26",
     "paper_id": "physical_dec19",
     "exam": "December 2019",
-    "question_en": "If the vector potential A = αx x̂ + 2y ŷ − 3z ẑ satisfies the Coulomb gauge, the value of the constant α is :",
+    "question_en": "If the vector potential A = αx \\(\\hat{x}\\) + 2y ŷ − 3z ẑ satisfies the Coulomb gauge, the value of the constant α is :",
     "question_gu": "",
     "options_en": [
       "−1",
@@ -7676,7 +7676,7 @@
     "id": "physical_dec19_q29",
     "paper_id": "physical_dec19",
     "exam": "December 2019",
-    "question_en": "Which of the following are uniquely defined in electrodynamics ? (I) Scalar potential (II) Vector potential A⃗",
+    "question_en": "Which of the following are uniquely defined in electrodynamics ? (I) Scalar potential (II) Vector potential \\(\\vec{A}\\)",
     "question_gu": "",
     "options_en": [
       "I only",
@@ -7892,13 +7892,13 @@
     "id": "physical_dec19_q35",
     "paper_id": "physical_dec19",
     "exam": "December 2019",
-    "question_en": "Quantum mechanically the value of [(Lₓ + L_y + L_z), L²] is :",
+    "question_en": "Quantum mechanically the value of [(Lₓ + \\(L_{y}\\) + \\(L_{z}\\)), L²] is :",
     "question_gu": "",
     "options_en": [
       "0",
       "3l(l + 1)ℏ²",
       "l(l + 1)ℏ²",
-      "iℏ(Lₓ + L_y + L_z)"
+      "iℏ(Lₓ + \\(L_{y}\\) + \\(L_{z}\\))"
     ],
     "options_gu": [],
     "answer": "A",
@@ -8435,10 +8435,10 @@
     "question_en": "The partition function of two Bose particles each of which can occupy any of the two energy levels 0 and ε is :",
     "question_gu": "",
     "options_en": [
-      "1 + e^(−2ε/KT) + 2e^(−ε/KT)",
-      "1 + e^(−2ε/KT) + e^(−ε/KT)",
-      "2 + e^(−2ε/KT) + e^(−ε/KT)",
-      "e^(−2ε/KT) + e^(−ε/KT)"
+      "1 + e\\(^{-2\\varepsilon /KT}\\) + 2e\\(^{-\\varepsilon /KT}\\)",
+      "1 + e\\(^{-2\\varepsilon /KT}\\) + e\\(^{-\\varepsilon /KT}\\)",
+      "2 + e\\(^{-2\\varepsilon /KT}\\) + e\\(^{-\\varepsilon /KT}\\)",
+      "e\\(^{-2\\varepsilon /KT}\\) + e\\(^{-\\varepsilon /KT}\\)"
     ],
     "options_gu": [],
     "answer": "B",
@@ -8540,7 +8540,7 @@
     "id": "physical_dec19_q53",
     "paper_id": "physical_dec19",
     "exam": "December 2019",
-    "question_en": "For square lattice according to Ising model, k = J/(K_B T) becomes ferromagnetic when k equals to :",
+    "question_en": "For square lattice according to Ising model, k = J/(\\(K_{B}\\) T) becomes ferromagnetic when k equals to :",
     "question_gu": "",
     "options_en": [
       "0.4407",
@@ -8612,7 +8612,7 @@
     "id": "physical_dec19_q55",
     "paper_id": "physical_dec19",
     "exam": "December 2019",
-    "question_en": "The relation between critical temperature T_C and inversion temperature Tᵢ is T_C = X Tᵢ, then X = ?",
+    "question_en": "The relation between critical temperature \\(T_{C}\\) and inversion temperature Tᵢ is \\(T_{C}\\) = X Tᵢ, then X = ?",
     "question_gu": "",
     "options_en": [
       "27/16",
@@ -8867,10 +8867,10 @@
     "question_en": "Band Reject filter to reject frequencies between f₁ and f₂ (f₂ > f₁) can be constructed by :",
     "question_gu": "",
     "options_en": [
-      "Connecting LPF of f_C = f₁ followed by HPF of f_C = f₂ in series",
-      "Connecting LPF of f_C = f₂ followed by HPF of f_C = f₁ in series",
-      "Connecting inputs of both LPF of f_C = f₁ and HPF of f_C = f₂ and then summing their outputs",
-      "Connecting LPF of f_C = f₁ followed by LPF of f_C = f₂ in series"
+      "Connecting LPF of \\(f_{C}\\) = f₁ followed by HPF of \\(f_{C}\\) = f₂ in series",
+      "Connecting LPF of \\(f_{C}\\) = f₂ followed by HPF of \\(f_{C}\\) = f₁ in series",
+      "Connecting inputs of both LPF of \\(f_{C}\\) = f₁ and HPF of \\(f_{C}\\) = f₂ and then summing their outputs",
+      "Connecting LPF of \\(f_{C}\\) = f₁ followed by LPF of \\(f_{C}\\) = f₂ in series"
     ],
     "options_gu": [],
     "answer": "C",
@@ -9620,7 +9620,7 @@
     "id": "physical_dec19_q83",
     "paper_id": "physical_dec19",
     "exam": "December 2019",
-    "question_en": "The energy of an electron near the bottom of the band as a function of its wave vector k⃗ is given by E(k⃗) = E₀ − B + ½Ba²k², where E₀, B and a are constants. The effective mass of the electron near the bottom of the band is :",
+    "question_en": "The energy of an electron near the bottom of the band as a function of its wave vector \\(\\vec{k}\\) is given by E(\\(\\vec{k}\\)) = E₀ − B + ½Ba²k², where E₀, B and a are constants. The effective mass of the electron near the bottom of the band is :",
     "question_gu": "",
     "options_en": [
       "2ℏ²/(3Ba²)",
@@ -9656,13 +9656,13 @@
     "id": "physical_dec19_q84",
     "paper_id": "physical_dec19",
     "exam": "December 2019",
-    "question_en": "The relation between electron velocity V_F at the Fermi surface in the case of an ideal Fermi gas in three-dimensions and electron concentration n is expressed as :",
+    "question_en": "The relation between electron velocity \\(V_{F}\\) at the Fermi surface in the case of an ideal Fermi gas in three-dimensions and electron concentration n is expressed as :",
     "question_gu": "",
     "options_en": [
-      "V_F ∝ n^(2/3)",
-      "V_F ∝ n^(1/3)",
-      "V_F ∝ n",
-      "V_F ∝ n^(1/2)"
+      "\\(V_{F}\\) ∝ n\\(^{2/3}\\)",
+      "\\(V_{F}\\) ∝ n\\(^{1/3}\\)",
+      "\\(V_{F}\\) ∝ n",
+      "\\(V_{F}\\) ∝ n\\(^{1/2}\\)"
     ],
     "options_gu": [],
     "answer": "B",
@@ -9767,10 +9767,10 @@
     "question_en": "Heat capacity of superconducting state is proportional to :",
     "question_gu": "",
     "options_en": [
-      "K_B T",
-      "K_B T²",
-      "K_B T³",
-      "e^(−Δ/K_BT)"
+      "\\(K_{B}\\) T",
+      "\\(K_{B}\\) T²",
+      "\\(K_{B}\\) T³",
+      "e\\(^{-\\Delta /K_{B}T}\\)"
     ],
     "options_gu": [],
     "answer": "D",
@@ -10061,7 +10061,7 @@
       "ΔE ∝ (2l + 1)",
       "ΔE ∝ (2s + 1)",
       "ΔE ∝ (1 + s)",
-      "ΔE ∝ (2l + 1)^½"
+      "ΔE ∝ (2l + 1)\\(^{1/2}\\)"
     ],
     "options_gu": [],
     "answer": "A",
@@ -10271,12 +10271,12 @@
     "id": "physical_dec21_q02",
     "paper_id": "physical_dec21",
     "exam": "December 2021 (January 2022)",
-    "question_en": "If F⃗ is a conservative force field, then the value of curl F⃗ is",
+    "question_en": "If \\(\\vec{F}\\) is a conservative force field, then the value of curl \\(\\vec{F}\\) is",
     "question_gu": "",
     "options_en": [
       "0",
       "1",
-      "∇F⃗",
+      "∇\\(\\vec{F}\\)",
       "−1"
     ],
     "options_gu": [],
@@ -10343,13 +10343,13 @@
     "id": "physical_dec21_q04",
     "paper_id": "physical_dec21",
     "exam": "December 2021 (January 2022)",
-    "question_en": "If g_μν is covariant fundamental tensor of rank 2 and g^νσ is the contravariant fundamental tensor of rank 2, then their product g_μν g^νσ is",
+    "question_en": "If \\(g_{\\mu\\nu}\\) is covariant fundamental tensor of rank 2 and g\\(^{\\nu }\\)σ is the contravariant fundamental tensor of rank 2, then their product \\(g_{\\mu\\nu}\\) g\\(^{\\nu }\\)σ is",
     "question_gu": "",
     "options_en": [
       "contravariant tensor of rank 4",
       "covariant tensor of rank 4",
       "zero",
-      "δ_μ^σ"
+      "\\(\\delta_{\\mu}\\)\\(^{\\sigma }\\)"
     ],
     "options_gu": [],
     "answer": "D",
@@ -10415,7 +10415,7 @@
     "id": "physical_dec21_q06",
     "paper_id": "physical_dec21",
     "exam": "December 2021 (January 2022)",
-    "question_en": "The generating function F(x, t) = Σ(n=0 to ∞) Pₙ(x)tⁿ for the Legendre Polynomials Pₙ(x) is F(x, t) = (1 − 2xt + t²)^(−1/2). The value of P₃(−1) is",
+    "question_en": "The generating function F(x, t) = Σ(n=0 to ∞) Pₙ(x)tⁿ for the Legendre Polynomials Pₙ(x) is F(x, t) = (1 − 2xt + t²)\\(^{-1/2}\\). The value of P₃(−1) is",
     "question_gu": "",
     "options_en": [
       "5/2",
@@ -10560,13 +10560,13 @@
     "id": "physical_dec21_q10",
     "paper_id": "physical_dec21",
     "exam": "December 2021 (January 2022)",
-    "question_en": "The inverse (Laplace) transformation of e^(−√s) is",
+    "question_en": "The inverse (Laplace) transformation of e\\(^{-\\sqrt s}\\) is",
     "question_gu": "",
     "options_en": [
-      "(1/(2√π)) · e^(−1/4t) / t^(3/2)",
-      "(1/√π) · t^(3/2) / e^(−1/4t)",
-      "−(1/4t) / t^(3/2)",
-      "t^(3/2) / e^(−1/4t)"
+      "(1/(2√π)) · e\\(^{-1/4t}\\) / t\\(^{3/2}\\)",
+      "(1/√π) · t\\(^{3/2}\\) / e\\(^{-1/4t}\\)",
+      "−(1/4t) / t\\(^{3/2}\\)",
+      "t\\(^{3/2}\\) / e\\(^{-1/4t}\\)"
     ],
     "options_gu": [],
     "answer": "A",
@@ -10632,13 +10632,13 @@
     "id": "physical_dec21_q11",
     "paper_id": "physical_dec21",
     "exam": "December 2021 (January 2022)",
-    "question_en": "Bessel's function J₁/₂ is given by",
+    "question_en": "Bessel's function \\(J_{1/2}(x)\\) is given by",
     "question_gu": "",
     "options_en": [
-      "√(2π/x) sin x",
-      "√(2π/x) cos x",
-      "√(x/2π) cos x",
-      "√(2/πx) sin x"
+      "\\(\\sqrt{2\\pi/x}\\,\\sin x\\)",
+      "\\(\\sqrt{2\\pi/x}\\,\\cos x\\)",
+      "\\(\\sqrt{x/(2\\pi)}\\,\\cos x\\)",
+      "\\(\\sqrt{2/(\\pi x)}\\,\\sin x\\)"
     ],
     "options_gu": [],
     "answer": "D",
@@ -10704,7 +10704,7 @@
     "id": "physical_dec21_q13",
     "paper_id": "physical_dec21",
     "exam": "December 2021 (January 2022)",
-    "question_en": "Assertion (A): Newton's first law of motion is a special case of the Newton's second law of motion.\nReason (R): The state of rest can be considered as a special case of state of uniform motion when V⃗ = 0.",
+    "question_en": "Assertion (A): Newton's first law of motion is a special case of the Newton's second law of motion.\nReason (R): The state of rest can be considered as a special case of state of uniform motion when \\(\\vec{V}\\) = 0.",
     "question_gu": "",
     "options_en": [
       "Assertion (A) is true, but Reason (R) is false",
@@ -10776,7 +10776,7 @@
     "id": "physical_dec21_q15",
     "paper_id": "physical_dec21",
     "exam": "December 2021 (January 2022)",
-    "question_en": "Choose the appropriate example for the forces.\na. F⃗ = ma⃗, a = constant\nb. F⃗ = F⃗(r⃗)\nc. F⃗ = F⃗(t)\nd. F⃗ = F⃗(ṙ)\ni. The frictional force experienced by a particle moving in a viscous medium\nii. The force experienced by a particle due to earth's gravity, near the surface of earth\niii. The force experienced by a charged particle in an alternating field\niv. The force experienced by a particle performing linear simple harmonic motion",
+    "question_en": "Choose the appropriate example for the forces.\na. \\(\\vec{F}\\) = m\\(\\vec{a}\\), a = constant\nb. \\(\\vec{F}\\) = \\(\\vec{F}\\)(\\(\\vec{r}\\))\nc. \\(\\vec{F}\\) = \\(\\vec{F}\\)(t)\nd. \\(\\vec{F}\\) = \\(\\vec{F}\\)(ṙ)\ni. The frictional force experienced by a particle moving in a viscous medium\nii. The force experienced by a particle due to earth's gravity, near the surface of earth\niii. The force experienced by a charged particle in an alternating field\niv. The force experienced by a particle performing linear simple harmonic motion",
     "question_gu": "",
     "options_en": [
       "a-ii, b-iv, c-iii, d-i",
@@ -10817,8 +10817,8 @@
     "options_en": [
       "T = ∫ from x₁ to x₂ [2 / (v(x₂) − v(x₁))] dx",
       "T = ∫ from x₁ to x₂ [(v(x₂) − v(x₁)) / 2] dx",
-      "T = ∫ from x₁ to x₂ [(v(x₂) − v(x₁)) / 2m]^(1/2) dx",
-      "T = ∫ from x₁ to x₂ [m / (2{v(x₂) − v(x₁)})]^(1/2) dx"
+      "T = ∫ from x₁ to x₂ [(v(x₂) − v(x₁)) / 2m]\\(^{1/2}\\) dx",
+      "T = ∫ from x₁ to x₂ [m / (2{v(x₂) − v(x₁)})]\\(^{1/2}\\) dx"
     ],
     "options_gu": [],
     "answer": "D",
@@ -11033,10 +11033,10 @@
     "question_en": "The Hamiltonian's canonical equations of motion in terms of Poisson Brackets are",
     "question_gu": "",
     "options_en": [
-      "q̇ = [H, p], ṗ = [H, q]",
-      "q̇ = [p, H], ṗ = [q, H]",
-      "q̇ = [H, q], ṗ = [H, p]",
-      "q̇ = [q, H], ṗ = [p, H]"
+      "\\(\\dot{q}\\) = [H, p], ṗ = [H, q]",
+      "\\(\\dot{q}\\) = [p, H], ṗ = [q, H]",
+      "\\(\\dot{q}\\) = [H, q], ṗ = [H, p]",
+      "\\(\\dot{q}\\) = [q, H], ṗ = [p, H]"
     ],
     "options_gu": [],
     "answer": "D",
@@ -11357,10 +11357,10 @@
     "question_en": "Poynting vector is expressed as",
     "question_gu": "",
     "options_en": [
-      "S⃗ = E⃗ × B⃗",
-      "S⃗ = ε₀(E⃗ × B⃗)",
-      "S⃗ = μ₀(E⃗ × B⃗)",
-      "S⃗ = (1/μ₀)(E⃗ × B⃗)"
+      "\\(\\vec{S}\\) = \\(\\vec{E}\\) × \\(\\vec{B}\\)",
+      "\\(\\vec{S}\\) = ε₀(\\(\\vec{E}\\) × \\(\\vec{B}\\))",
+      "\\(\\vec{S}\\) = μ₀(\\(\\vec{E}\\) × \\(\\vec{B}\\))",
+      "\\(\\vec{S}\\) = (1/μ₀)(\\(\\vec{E}\\) × \\(\\vec{B}\\))"
     ],
     "options_gu": [],
     "answer": "D",
@@ -11426,13 +11426,13 @@
     "id": "physical_dec21_q33",
     "paper_id": "physical_dec21",
     "exam": "December 2021 (January 2022)",
-    "question_en": "If in an electromagnetic wave E⃗ and B⃗ are in phase and mutually perpendicular, then their (real) amplitude are related as",
+    "question_en": "If in an electromagnetic wave \\(\\vec{E}\\) and \\(\\vec{B}\\) are in phase and mutually perpendicular, then their (real) amplitude are related as",
     "question_gu": "",
     "options_en": [
-      "B⃗₀ = (1/c)E⃗₀",
-      "B⃗₀ = cE⃗₀",
-      "B⃗₀ = c²E⃗₀",
-      "B⃗₀ = (1/c²)E⃗₀"
+      "\\(\\vec{B}_{0}\\) = (1/c)\\(\\vec{E}_{0}\\)",
+      "\\(\\vec{B}_{0}\\) = c\\(\\vec{E}_{0}\\)",
+      "\\(\\vec{B}_{0}\\) = c²\\(\\vec{E}_{0}\\)",
+      "\\(\\vec{B}_{0}\\) = (1/c²)\\(\\vec{E}_{0}\\)"
     ],
     "options_gu": [],
     "answer": "A",
@@ -11642,7 +11642,7 @@
     "id": "physical_dec21_q39",
     "paper_id": "physical_dec21",
     "exam": "December 2021 (January 2022)",
-    "question_en": "If σ is the Dirac matrices, then σₓ σ_y =",
+    "question_en": "If σ is the Dirac matrices, then σₓ \\(\\sigma_{y}\\) =",
     "question_gu": "",
     "options_en": [
       "Σ²",
@@ -11786,12 +11786,12 @@
     "id": "physical_dec21_q43",
     "paper_id": "physical_dec21",
     "exam": "December 2021 (January 2022)",
-    "question_en": "If L⃗ is the angular momentum given by L⃗ = Lₓî + L_yĵ + L_zk̂, the value of L⃗ × L⃗ is",
+    "question_en": "If \\(\\vec{L}\\) is the angular momentum given by \\(\\vec{L}\\) = Lₓî + \\(L_{y}\\)ĵ + \\(L_{z}\\)\\(\\hat{k}\\), the value of \\(\\vec{L}\\) × \\(\\vec{L}\\) is",
     "question_gu": "",
     "options_en": [
-      "iℏL⃗",
-      "iℏL_z",
-      "L_z",
+      "iℏ\\(\\vec{L}\\)",
+      "iℏ\\(L_{z}\\)",
+      "\\(L_{z}\\)",
       "Zero"
     ],
     "options_gu": [],
@@ -12009,7 +12009,7 @@
       "E",
       "E²",
       "√E",
-      "E^(3/2)"
+      "E\\(^{3/2}\\)"
     ],
     "options_gu": [],
     "answer": "C",
@@ -12183,7 +12183,7 @@
     "id": "physical_dec21_q54",
     "paper_id": "physical_dec21",
     "exam": "December 2021 (January 2022)",
-    "question_en": "The ground state energy E₀ of the system in terms of the Fermi energy E_F and the number of electrons N is given by",
+    "question_en": "The ground state energy E₀ of the system in terms of the Fermi energy \\(E_{F}\\) and the number of electrons N is given by",
     "question_gu": "",
     "options_en": [
       "(1/2)NE_F",
@@ -12292,7 +12292,7 @@
     "id": "physical_dec21_q57",
     "paper_id": "physical_dec21",
     "exam": "December 2021 (January 2022)",
-    "question_en": "The collector current in the circuit given below is (Vcc = +10.7 V, collector resistor 1 kΩ, 100 kΩ feedback resistor from collector to base, V_BE = 0.7 V, β_dc = 100)",
+    "question_en": "The collector current in the circuit given below is (Vcc = +10.7 V, collector resistor 1 kΩ, 100 kΩ feedback resistor from collector to base, \\(V_{BE}\\) = 0.7 V, \\(\\beta_{dc}\\) = 100)",
     "question_gu": "",
     "options_en": [
       "5 mA",
@@ -12474,7 +12474,7 @@
     "id": "physical_dec21_q62",
     "paper_id": "physical_dec21",
     "exam": "December 2021 (January 2022)",
-    "question_en": "The output voltage (V_out) in the network given below is (see figure)",
+    "question_en": "The output voltage (\\(V_{out}\\)) in the network given below is (see figure)",
     "question_gu": "",
     "options_en": [
       "2V",
@@ -13200,8 +13200,8 @@
     "options_en": [
       "2K/M",
       "2M/K",
-      "(2K/M)^(1/2)",
-      "(2M/K)^(1/2)"
+      "(2K/M)\\(^{1/2}\\)",
+      "(2M/K)\\(^{1/2}\\)"
     ],
     "options_gu": [],
     "answer": "C",
@@ -13667,7 +13667,7 @@
     "question_gu": "",
     "options_en": [
       "P → e⁺ + νₑ : Baryon number",
-      "P → e⁺ + ν̄ₑ : Lepton number",
+      "P → e⁺ + \\(\\bar{\\nu}_{e}\\) : Lepton number",
       "n + π⁺ → π⁻ + P : Charge",
       "n + π⁺ → π⁰ + P : Baryon number"
     ],
@@ -13735,13 +13735,13 @@
     "id": "physical_dec21_q97",
     "paper_id": "physical_dec21",
     "exam": "December 2021 (January 2022)",
-    "question_en": "A pion at rest decays into muon and neutrino π → μ + ν. The relativistic velocity of muon (μ) in terms of m_π and m_μ is given by",
+    "question_en": "A pion at rest decays into muon and neutrino π → μ + ν. The relativistic velocity of muon (μ) in terms of \\(m_{\\pi}\\) and \\(m_{\\mu}\\) is given by",
     "question_gu": "",
     "options_en": [
-      "((m_π² + m_μ²)/(m_π² − m_μ²)) c",
-      "((m_π² − m_μ²)/(m_π² + m_μ²)) c",
-      "(m_π²/m_μ²) c",
-      "(m_μ²/m_π²) c"
+      "((\\(m_{\\pi}\\)² + \\(m_{\\mu}\\)²)/(\\(m_{\\pi}\\)² − \\(m_{\\mu}\\)²)) c",
+      "((\\(m_{\\pi}\\)² − \\(m_{\\mu}\\)²)/(\\(m_{\\pi}\\)² + \\(m_{\\mu}\\)²)) c",
+      "(\\(m_{\\pi}\\)²/\\(m_{\\mu}\\)²) c",
+      "(\\(m_{\\mu}\\)²/\\(m_{\\pi}\\)²) c"
     ],
     "options_gu": [],
     "answer": "B",
@@ -13855,7 +13855,7 @@
     "answer": "C",
     "topic": "Mathematical Methods of Physics",
     "difficulty": "Medium",
-    "explanation_en": "For the piecewise function, a₀=(1/π)∫₀^π2V₀dt=2V₀ and aₙ=(1/π)∫₀^π2V₀cos(nt)dt=0. Also bₙ=(1/π)∫₀^π2V₀sin(nt)dt=2V₀(1−cos nπ)/(nπ), which is 4V₀/(nπ) for odd n and zero for even n. Hence C.",
+    "explanation_en": "For the piecewise function, a₀=(1/π)∫₀\\(^{\\pi }\\)2V₀dt=2V₀ and aₙ=(1/π)∫₀\\(^{\\pi }\\)2V₀cos(nt)dt=0. Also bₙ=(1/π)∫₀\\(^{\\pi }\\)2V₀sin(nt)dt=2V₀(1−cos nπ)/(nπ), which is 4V₀/(nπ) for odd n and zero for even n. Hence C.",
     "explanation_gu": "a₀=(1/π)∫₀^π2V₀dt=2V₀ અને aₙ=0 મળે છે. bₙ=2V₀(1−cos nπ)/(nπ), તેથી odd n માટે 4V₀/(nπ) અને even n માટે zero. એટલે C સાચો જવાબ છે.",
     "review_flag": false,
     "review_note": "Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
@@ -13975,7 +13975,7 @@
     "id": "physical_dec24_q05",
     "paper_id": "physical_dec24",
     "exam": "December 2024",
-    "question_en": "The value of the integral G(F)=∫₋∞^∞δ(x)e^(i2πFx)dx, where δ(x) is the Dirac delta, is:",
+    "question_en": "The value of the integral G(F)=∫₋∞\\(^{\\infty}\\)δ(x)e\\(^{i2\\pi Fx}\\)dx, where δ(x) is the Dirac delta, is:",
     "question_gu": "Dirac delta function માટે G(F)=∫₋∞^∞δ(x)e^(i2πFx)dx નું મૂલ્ય શું છે?",
     "options_en": [
       "G(F)=0",
@@ -13987,7 +13987,7 @@
     "answer": "B",
     "topic": "Mathematical Methods of Physics",
     "difficulty": "Easy",
-    "explanation_en": "Using the sifting property ∫δ(x)g(x)dx=g(0), we obtain G(F)=e^(i2πF·0)=1.",
+    "explanation_en": "Using the sifting property ∫δ(x)g(x)dx=g(0), we obtain G(F)=e\\(^{i2\\pi F\\cdot 0}\\)=1.",
     "explanation_gu": "Dirac deltaની sifting propertyથી ∫δ(x)g(x)dx=g(0). તેથી G(F)=e^0=1. જવાબ B.",
     "review_flag": false,
     "review_note": "Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
@@ -14054,7 +14054,7 @@
     "answer": "C",
     "topic": "Mathematical Methods of Physics",
     "difficulty": "Medium",
-    "explanation_en": "Write the function as (n²−1)/(1+n)². Using (1+n)^−2=1−2n+3n²−..., multiplication gives −1+2n−2n²+..., so the second term is 2n.",
+    "explanation_en": "Write the function as (n²−1)/(1+n)². Using (1+n)\\(^{-2}\\)=1−2n+3n²−..., multiplication gives −1+2n−2n²+..., so the second term is 2n.",
     "explanation_gu": "(n²−1)/(1+n)² લખો. (1+n)^−2=1−2n+3n²−... વાપરતાં expansion −1+2n−2n²+... મળે છે. તેથી second term 2n, એટલે C.",
     "review_flag": false,
     "review_note": "Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
@@ -14345,19 +14345,19 @@
     "id": "physical_dec24_q15",
     "paper_id": "physical_dec24",
     "exam": "December 2024",
-    "question_en": "The Lagrangian for a particle of mass m moving in a central force field is L=(m/2)(ṙ²+r²θ̇²)+k/r. Which represents a conserved quantity?",
+    "question_en": "The Lagrangian for a particle of mass m moving in a central force field is L=(m/2)(\\(\\dot{r}\\)²+r²\\(\\dot{\\theta}\\)²)+k/r. Which represents a conserved quantity?",
     "question_gu": "Central force fieldમાં L=(m/2)(ṙ²+r²θ̇²)+k/r હોય તો conserved quantity કયું છે?",
     "options_en": [
-      "mr²θ̇",
-      "mrθ̇²−k/r²",
-      "mr²θ̇²",
-      "mṙ"
+      "mr²\\(\\dot{\\theta}\\)",
+      "mr\\(\\dot{\\theta}\\)²−k/r²",
+      "mr²\\(\\dot{\\theta}\\)²",
+      "m\\(\\dot{r}\\)"
     ],
     "options_gu": [],
     "answer": "A",
     "topic": "Classical Mechanics",
     "difficulty": "Medium",
-    "explanation_en": "The coordinate θ does not appear explicitly in L, so θ is cyclic. Its conjugate momentum pθ=∂L/∂θ̇=mr²θ̇ is conserved. Hence A.",
+    "explanation_en": "The coordinate θ does not appear explicitly in L, so θ is cyclic. Its conjugate momentum pθ=∂L/∂\\(\\dot{\\theta}\\)=mr²\\(\\dot{\\theta}\\) is conserved. Hence A.",
     "explanation_gu": "Lagrangianમાં θ explicitly નથી, એટલે θ cyclic coordinate છે. તેથી pθ=∂L/∂θ̇=mr²θ̇ conserved છે. A.",
     "review_flag": false,
     "review_note": "Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
@@ -14522,7 +14522,7 @@
     "answer": "D",
     "topic": "Classical Mechanics",
     "difficulty": "Medium",
-    "explanation_en": "Using H = Σ pᵢq̇ᵢ − L and pₓ=2k²ẋ, pᵧ=2k²ẏ, we get H = k²(ẋ²+ẏ²)+m²(x+y)². This is option D.",
+    "explanation_en": "Using H = Σ pᵢ\\(\\dot{q}_{i}\\) − L and pₓ=2k²ẋ, \\(p_{y}\\)=2k²ẏ, we get H = k²(ẋ²+ẏ²)+m²(x+y)². This is option D.",
     "explanation_gu": "pₓ=∂L/∂ẋ=2k²ẋ અને pᵧ=2k²ẏ. તેથી H=pₓẋ+pᵧẏ−L = k²(ẋ²+ẏ²)+m²(x+y)². એટલે D.",
     "review_flag": false,
     "review_note": "Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
@@ -14576,7 +14576,7 @@
     "id": "physical_dec24_q22",
     "paper_id": "physical_dec24",
     "exam": "December 2024",
-    "question_en": "The Lagrangian L(qᵢ, q̇ᵢ, t) is defined for all cyclic coordinates. Select the correct statement from below.",
+    "question_en": "The Lagrangian L(qᵢ, \\(\\dot{q}_{i}\\), t) is defined for all cyclic coordinates. Select the correct statement from below.",
     "question_gu": "",
     "options_en": [
       "The canonical conjugates pᵢ to qᵢ are conserved",
@@ -14712,16 +14712,16 @@
     "question_en": "N charged drops each of charge q and radius r coalesce to form a big drop of radius R and charge Q. If V is the electric potential and E is the electric field at the surface of the drop, then",
     "question_gu": "q charge અને r radius ધરાવતા N charged drops ભેગા થઈ R radius અને Q chargeનો મોટો drop બનાવે છે. Surface પર potential V અને field E માટે કયું relation સાચું છે?",
     "options_en": [
-      "E_big = N^(2/3) E_small",
-      "V_big = N^(1/3) E_small",
-      "E_small = N^(2/3) E_big",
-      "V_big = N^(2/3) V_small"
+      "\\(E_{big}\\) = N\\(^{2/3}\\) \\(E_{small}\\)",
+      "\\(V_{big}\\) = N\\(^{1/3}\\) \\(E_{small}\\)",
+      "\\(E_{small}\\) = N\\(^{2/3}\\) \\(E_{big}\\)",
+      "\\(V_{big}\\) = N\\(^{2/3}\\) \\(V_{small}\\)"
     ],
     "options_gu": [],
     "answer": "D",
     "topic": "Electromagnetic Theory",
     "difficulty": "Medium",
-    "explanation_en": "Charge conservation gives Q=Nq and volume conservation gives R=N^(1/3)r. Since V∝Q/R, V_big/V_small=N/(N^(1/3))=N^(2/3). Hence D.",
+    "explanation_en": "Charge conservation gives Q=Nq and volume conservation gives R=N\\(^{1/3}\\)r. Since V∝Q/R, \\(V_{big}\\)/\\(V_{small}\\)=N/(N\\(^{1/3}\\))=N\\(^{2/3}\\). Hence D.",
     "explanation_gu": "Q=Nq અને volume conservationથી R=N^(1/3)r. કારણ કે V∝Q/R, તેથી V_big/V_small=N^(2/3). એટલે D.",
     "review_flag": false,
     "review_note": "Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
@@ -14775,13 +14775,13 @@
     "id": "physical_dec24_q28",
     "paper_id": "physical_dec24",
     "exam": "December 2024",
-    "question_en": "Consider a uniformly magnetized circular cylinder of radius R with its axis coinciding with the z-axis. The magnetization inside the cylinder is M⃗ = M₀ẑ. H⃗(r⃗) and B⃗(r⃗) everywhere in space is",
+    "question_en": "Consider a uniformly magnetized circular cylinder of radius R with its axis coinciding with the z-axis. The magnetization inside the cylinder is \\(\\vec{M}\\) = M₀ẑ. \\(\\vec{H}\\)(\\(\\vec{r}\\)) and \\(\\vec{B}\\)(\\(\\vec{r}\\)) everywhere in space is",
     "question_gu": "",
     "options_en": [
-      "H⃗(r⃗) = 0, B⃗(r⃗) = μ₀M₀ẑ for r < R",
-      "H⃗(r⃗) = 0, B⃗(r⃗) = 0 for r < R",
-      "H⃗(r⃗) = μ₀M₀ẑ, B⃗(r⃗) = 0 for r < R",
-      "H⃗(r⃗) = M₀ẑ, B⃗(r⃗) = 0 for r > R"
+      "\\(\\vec{H}\\)(\\(\\vec{r}\\)) = 0, \\(\\vec{B}\\)(\\(\\vec{r}\\)) = μ₀M₀ẑ for r < R",
+      "\\(\\vec{H}\\)(\\(\\vec{r}\\)) = 0, \\(\\vec{B}\\)(\\(\\vec{r}\\)) = 0 for r < R",
+      "\\(\\vec{H}\\)(\\(\\vec{r}\\)) = μ₀M₀ẑ, \\(\\vec{B}\\)(\\(\\vec{r}\\)) = 0 for r < R",
+      "\\(\\vec{H}\\)(\\(\\vec{r}\\)) = M₀ẑ, \\(\\vec{B}\\)(\\(\\vec{r}\\)) = 0 for r > R"
     ],
     "options_gu": [],
     "answer": "A",
@@ -14809,7 +14809,7 @@
     "id": "physical_dec24_q29",
     "paper_id": "physical_dec24",
     "exam": "December 2024",
-    "question_en": "A pair of scalar (V) and vector (A⃗) potentials are given by V(r⃗, t) = 0, A⃗(r⃗, t) = −(1/4πε₀)(qt/r²) r̂, where r̂ is the unit vector along r⃗. Which of the following is TRUE?",
+    "question_en": "A pair of scalar (V) and vector (\\(\\vec{A}\\)) potentials are given by V(\\(\\vec{r}\\), t) = 0, \\(\\vec{A}\\)(\\(\\vec{r}\\), t) = −(1/4πε₀)(qt/r²) \\(\\hat{r}\\), where \\(\\hat{r}\\) is the unit vector along \\(\\vec{r}\\). Which of the following is TRUE?",
     "question_gu": "",
     "options_en": [
       "The pair of potentials satisfy Coulomb and Lorenz gauge conditions",
@@ -15289,7 +15289,7 @@
     "answer": "B",
     "topic": "Quantum Mechanics",
     "difficulty": "Medium",
-    "explanation_en": "For ψ=Ae^(−bx²), d²ψ/dx²=(4b²x²−2b)ψ. For the normalized Gaussian, ⟨x²⟩=1/(4b). Thus ⟨T⟩=−(ℏ²/2m)⟨d²/dx²⟩=ℏ²b/(2m).",
+    "explanation_en": "For ψ=Ae\\(^{-bx^{2}}\\), d²ψ/dx²=(4b²x²−2b)ψ. For the normalized Gaussian, ⟨x²⟩=1/(4b). Thus ⟨T⟩=−(ℏ²/2m)⟨d²/dx²⟩=ℏ²b/(2m).",
     "explanation_gu": "ψ=Ae^(−bx²) માટે d²ψ/dx²=(4b²x²−2b)ψ અને normalized Gaussianમાં ⟨x²⟩=1/(4b). તેથી ⟨T⟩=ℏ²b/(2m).",
     "review_flag": false,
     "review_note": "",
@@ -15500,12 +15500,12 @@
     "question_no": 49,
     "year": "December 2024",
     "subject_id": "physical_sciences",
-    "question_en": "For a system of N independent quantum harmonic oscillators, the canonical partition function is given by Z=exp(−Nβℏω/2)/[1−exp(−βℏω)]^N. The internal energy of the system will be",
+    "question_en": "For a system of N independent quantum harmonic oscillators, the canonical partition function is given by Z=exp(−Nβℏω/2)/[1−exp(−βℏω)]\\(^{N}\\). The internal energy of the system will be",
     "question_gu": "",
     "answer": "A",
     "topic": "Thermodynamic and Statistical Physics",
     "difficulty": "Medium",
-    "explanation_en": "Use U=−∂lnZ/∂β. Since lnZ=−Nβℏω/2−N ln(1−e^(−βℏω)), differentiation gives U=N[ℏω/2+ℏω/(e^(βℏω)−1)].",
+    "explanation_en": "Use U=−∂lnZ/∂β. Since lnZ=−Nβℏω/2−N ln(1−e\\(^{-\\beta \\hbar \\omega }\\)), differentiation gives U=N[ℏω/2+ℏω/(e\\(^{\\beta \\hbar \\omega }\\)−1)].",
     "explanation_gu": "U=−∂lnZ/∂β વાપરો. lnZ=−Nβℏω/2−N ln(1−e^(−βℏω))માંથી U=N[ℏω/2+ℏω/(e^(βℏω)−1)] મળે છે. તેથી A.",
     "review_flag": false,
     "review_note": "",
@@ -15556,10 +15556,10 @@
     "syllabus_mapping_note": "Unit 5 (Thermodynamic and Statistical Physics) of the official GSET Physical Sciences syllabus (code 02); topic taken from the official unit text. Checked 2026-12-13.",
     "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)",
     "options_en": [
-      "e^(−βε)",
-      "e^(βε)",
-      "1 + e^(−βε)",
-      "1 − e^(−βε)"
+      "e\\(^{-\\beta \\varepsilon }\\)",
+      "e\\(^{\\beta \\varepsilon }\\)",
+      "1 + e\\(^{-\\beta \\varepsilon }\\)",
+      "1 − e\\(^{-\\beta \\varepsilon }\\)"
     ],
     "options_gu": [],
     "verification_status": "retyped_from_official_question_paper_2026-12-13",
@@ -15613,7 +15613,7 @@
     "answer": "A",
     "topic": "Condensed Matter Physics",
     "difficulty": "Easy",
-    "explanation_en": "For a three-dimensional free electron gas, the Fermi energy and hence Fermi temperature scale as n^(2/3). If n becomes 8n, TF becomes 8^(2/3)TF=4TF.",
+    "explanation_en": "For a three-dimensional free electron gas, the Fermi energy and hence Fermi temperature scale as n\\(^{2/3}\\). If n becomes 8n, TF becomes 8\\(^{2/3}\\)TF=4TF.",
     "explanation_gu": "3-D free electron gas માટે EF અને TF ∝ n^(2/3). તેથી n → 8n થાય તો TF → 8^(2/3)TF = 4TF.",
     "review_flag": false,
     "review_note": "",
@@ -15681,9 +15681,9 @@
     "question_en": "Consider a triatomic molecule of the shape shown in the figure below (a non-linear, triangular molecule) in 3 dimensions. The heat capacity of this molecule at high temperature is [Temperature much higher than the vibrational and rotational energy scales of the molecule but lower than its bond dissociation energies]",
     "question_gu": "",
     "options_en": [
-      "(3/2)k_B",
+      "(3/2)\\(k_{B}\\)",
       "3k_B",
-      "(9/2)k_B",
+      "(9/2)\\(k_{B}\\)",
       "6k_B"
     ],
     "options_gu": [],
@@ -15827,13 +15827,13 @@
     "id": "physical_dec24_q58",
     "paper_id": "physical_dec24",
     "exam": "December 2024",
-    "question_en": "Partition function for a gas of photons is given as ln z = π²v(k_B T)³/(45 ħ³ c³). The specific heat of the photon gas varies with temperature as",
+    "question_en": "Partition function for a gas of photons is given as ln z = π²v(\\(k_{B}\\) T)³/(45 ħ³ c³). The specific heat of the photon gas varies with temperature as",
     "question_gu": "",
     "options_en": [
-      "C ∝ T^(1/3)",
+      "C ∝ T\\(^{1/3}\\)",
       "C ∝ T²",
       "C ∝ T³",
-      "C ∝ T^(2/3)"
+      "C ∝ T\\(^{2/3}\\)"
     ],
     "options_gu": [],
     "answer": "C",
@@ -15871,7 +15871,7 @@
     "answer": "B",
     "topic": "Thermodynamic and Statistical Physics",
     "difficulty": "Medium",
-    "explanation_en": "For two equal amounts of distinguishable ideal gases, the entropy of mixing is ΔS_mix = N_A k_B ln 2 + N_B k_B ln 2 = 2Nk_B ln2. Therefore B is correct.",
+    "explanation_en": "For two equal amounts of distinguishable ideal gases, the entropy of mixing is Δ\\(S_{mix}\\) = \\(N_{A}\\) \\(k_{B}\\) ln 2 + \\(N_{B}\\) \\(k_{B}\\) ln 2 = 2Nk_B ln2. Therefore B is correct.",
     "explanation_gu": "બે સમાન માત્રાના distinguishable ideal gases માટે ΔS_mix = Nk_B ln2 + Nk_B ln2 = 2Nk_B ln2. તેથી B સાચું છે.",
     "review_flag": false,
     "review_note": "",
@@ -15907,7 +15907,7 @@
     "answer": "A",
     "topic": "Thermodynamic and Statistical Physics",
     "difficulty": "Medium",
-    "explanation_en": "Use S = −k_B Σ p_i ln p_i. Substituting 1/2, 1/3 and 1/6 gives S = k_B[(2/3)ln2 + (1/2)ln3], which is option A.",
+    "explanation_en": "Use S = −\\(k_{B}\\) Σ \\(p_{i}\\) ln \\(p_{i}\\). Substituting 1/2, 1/3 and 1/6 gives S = \\(k_{B}\\)[(2/3)ln2 + (1/2)ln3], which is option A.",
     "explanation_gu": "Gibbs entropy S = −k_B Σp_i ln p_i. 1/2, 1/3 અને 1/6 મૂકી simplify કરતાં S = k_B[(2/3)ln2 + (1/2)ln3] મળે છે, એટલે A.",
     "review_flag": false,
     "review_note": "",
@@ -15922,10 +15922,10 @@
     "syllabus_mapping_note": "Unit 5 (Thermodynamic and Statistical Physics) of the official GSET Physical Sciences syllabus (code 02); topic taken from the official unit text. Checked 2026-12-13.",
     "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)",
     "options_en": [
-      "(1/2)k_B ln 3 + (2/3)k_B ln 2",
-      "(1/2)k_B ln 2 + (1/6)k_B ln 3",
-      "(1/2)k_B ln 2 + (2/3)k_B ln 3",
-      "(1/2)k_B ln 3"
+      "(1/2)\\(k_{B}\\) ln 3 + (2/3)\\(k_{B}\\) ln 2",
+      "(1/2)\\(k_{B}\\) ln 2 + (1/6)\\(k_{B}\\) ln 3",
+      "(1/2)\\(k_{B}\\) ln 2 + (2/3)\\(k_{B}\\) ln 3",
+      "(1/2)\\(k_{B}\\) ln 3"
     ],
     "options_gu": [],
     "verification_status": "retyped_from_official_question_paper_2026-12-13",
@@ -15974,12 +15974,12 @@
     "question_no": 62,
     "year": "December 2024",
     "subject_id": "physical_sciences",
-    "question_en": "Find out the differential input voltage (V_id) in the negative feedback amplifier shown. Given A_v = −500, β = −0.1 and V_s = 0.1 V.",
+    "question_en": "Find out the differential input voltage (\\(V_{id}\\)) in the negative feedback amplifier shown. Given \\(A_{v}\\) = −500, β = −0.1 and \\(V_{s}\\) = 0.1 V.",
     "question_gu": "",
     "answer": "C",
     "topic": "Electronics and Experimental Methods",
     "difficulty": "Medium",
-    "explanation_en": "For the shown feedback loop, Vo=A_v Vid and Vid=Vs−βVo. Therefore Vid=Vs/(1−βA_v)=0.1/[1−(−0.1)(−500)]=0.1/51≈0.00196 V≈0.002 V. Thus C.",
+    "explanation_en": "For the shown feedback loop, Vo=\\(A_{v}\\) Vid and Vid=Vs−βVo. Therefore Vid=Vs/(1−β\\(A_{v}\\))=0.1/[1−(−0.1)(−500)]=0.1/51≈0.00196 V≈0.002 V. Thus C.",
     "explanation_gu": "Vo=A_v Vid અને Vid=Vs−βVo. તેથી Vid=Vs/(1−βA_v)=0.1/[1−(−0.1)(−500)]≈0.00196 V≈0.002 V. તેથી C.",
     "review_flag": false,
     "review_note": "",
@@ -16193,7 +16193,7 @@
     "question_no": 68,
     "year": "December 2024",
     "subject_id": "physical_sciences",
-    "question_en": "A solar cell has an open circuit voltage (V_OC) of 0.6 V and short circuit current (I_SC) of 2.5 A and fill factor of 0.7. If the incident power of light on the solar cell is 20 W, its efficiency is",
+    "question_en": "A solar cell has an open circuit voltage (\\(V_{OC}\\)) of 0.6 V and short circuit current (\\(I_{SC}\\)) of 2.5 A and fill factor of 0.7. If the incident power of light on the solar cell is 20 W, its efficiency is",
     "question_gu": "",
     "answer": "B",
     "topic": "Electronics and Experimental Methods",
@@ -16270,7 +16270,7 @@
     "answer": "C",
     "topic": "Atomic and Molecular Physics",
     "difficulty": "Easy",
-    "explanation_en": "From the Duane-Hunt law, the minimum X-ray wavelength is λ_min=hc/(eV), so wavelength is inversely proportional to accelerating voltage V. Therefore C.",
+    "explanation_en": "From the Duane-Hunt law, the minimum X-ray wavelength is \\(\\lambda_{min}\\)=hc/(eV), so wavelength is inversely proportional to accelerating voltage V. Therefore C.",
     "explanation_gu": "Duane-Hunt law મુજબ λ_min=hc/(eV), એટલે wavelength ∝1/V. તેથી C.",
     "review_flag": false,
     "review_note": "",
@@ -16301,12 +16301,12 @@
     "question_no": 71,
     "year": "December 2024",
     "subject_id": "physical_sciences",
-    "question_en": "The emission wavelength for the transition ¹D₂ → ¹F₃ is 3122 Å. The ratio of population of the final states at a temperature 5000 K is (h = 6.626 × 10⁻³⁴ J s, k_B = 1.380 × 10⁻²³ J/K)",
+    "question_en": "The emission wavelength for the transition ¹D₂ → ¹F₃ is 3122 Å. The ratio of population of the final states at a temperature 5000 K is (h = 6.626 × 10⁻³⁴ J s, \\(k_{B}\\) = 1.380 × 10⁻²³ J/K)",
     "question_gu": "",
     "answer": "C",
     "topic": "Atomic and Molecular Physics",
     "difficulty": "Easy",
-    "explanation_en": "ΔE = hc/λ = (6.626×10⁻³⁴ × 3×10⁸)/(3122×10⁻¹⁰) ≈ 6.37×10⁻¹⁹ J. kT = 1.38×10⁻²³ × 5000 = 6.9×10⁻²⁰ J, so ΔE/kT ≈ 9.23 and N(upper)/N(lower) = e^(−9.23) ≈ 9.8×10⁻⁵. Official key: C.",
+    "explanation_en": "ΔE = hc/λ = (6.626×10⁻³⁴ × 3×10⁸)/(3122×10⁻¹⁰) ≈ 6.37×10⁻¹⁹ J. kT = 1.38×10⁻²³ × 5000 = 6.9×10⁻²⁰ J, so ΔE/kT ≈ 9.23 and N(upper)/N(lower) = e\\(^{-9.23}\\) ≈ 9.8×10⁻⁵. Official key: C.",
     "explanation_gu": "",
     "review_flag": false,
     "review_note": "",
@@ -16445,12 +16445,12 @@
     "question_no": 75,
     "year": "December 2024",
     "subject_id": "physical_sciences",
-    "question_en": "A sample shows an ESR signal at magnetic field 0.2 T and frequency 5.6 GHz. The g-factor of the sample is [Given μ_B (Bohr magneton) = 9.274 × 10⁻²⁴ J/T]",
+    "question_en": "A sample shows an ESR signal at magnetic field 0.2 T and frequency 5.6 GHz. The g-factor of the sample is [Given \\(\\mu_{B}\\) (Bohr magneton) = 9.274 × 10⁻²⁴ J/T]",
     "question_gu": "",
     "answer": "B",
     "topic": "Atomic and Molecular Physics",
     "difficulty": "Medium",
-    "explanation_en": "ESR condition hν = gμ_B B gives g = hν/(μ_B B) = (6.626×10⁻³⁴ × 5.6×10⁹)/(9.274×10⁻²⁴ × 0.2) ≈ 2.0 (option C). The official final key is B (1.9), which is retained for scoring.",
+    "explanation_en": "ESR condition hν = gμ_B B gives g = hν/(\\(\\mu_{B}\\) B) = (6.626×10⁻³⁴ × 5.6×10⁹)/(9.274×10⁻²⁴ × 0.2) ≈ 2.0 (option C). The official final key is B (1.9), which is retained for scoring.",
     "explanation_gu": "",
     "review_flag": true,
     "review_note": "Official key conflicts with physics; official key retained. Direct calculation gives g ≈ 2.0 (option C).",
@@ -16517,12 +16517,12 @@
     "question_no": 77,
     "year": "December 2024",
     "subject_id": "physical_sciences",
-    "question_en": "Is the reaction pp̄ → π⁺ π⁻ allowed?",
+    "question_en": "Is the reaction p\\(\\bar{p}\\) → π⁺ π⁻ allowed?",
     "question_gu": "",
     "answer": "A",
     "topic": "Nuclear and Particle Physics",
     "difficulty": "Easy",
-    "explanation_en": "pp̄ annihilation into π⁺π⁻ conserves charge (0 → 0), baryon number (1 − 1 = 0 → 0) and lepton number, so it is allowed via the strong interaction. Official key: A.",
+    "explanation_en": "p\\(\\bar{p}\\) annihilation into π⁺π⁻ conserves charge (0 → 0), baryon number (1 − 1 = 0 → 0) and lepton number, so it is allowed via the strong interaction. Official key: A.",
     "explanation_gu": "",
     "review_flag": false,
     "review_note": "",
@@ -16630,7 +16630,7 @@
     "answer": "B",
     "topic": "Nuclear and Particle Physics",
     "difficulty": "Medium",
-    "explanation_en": "Left-handed neutrinos form the upper member of the weak isospin doublet (ν_e, e⁻)_L, so T₃ = +1/2. Official key: B.",
+    "explanation_en": "Left-handed neutrinos form the upper member of the weak isospin doublet (\\(\\nu_{e}\\), e⁻)_L, so T₃ = +1/2. Official key: B.",
     "explanation_gu": "",
     "review_flag": false,
     "review_note": "",
@@ -16807,7 +16807,7 @@
     "id": "physical_dec24_q85",
     "paper_id": "physical_dec24",
     "exam": "December 2024",
-    "question_en": "For a nucleus exhibiting rotational spectra the energy levels are given by E_J = ħ²/(2I) J(J+1). If the moment of inertia (I) is 3 × 10⁻⁴⁷ kgm², what is the energy of the first excited rotational state ?",
+    "question_en": "For a nucleus exhibiting rotational spectra the energy levels are given by \\(E_{J}\\) = ħ²/(2I) J(J+1). If the moment of inertia (I) is 3 × 10⁻⁴⁷ kgm², what is the energy of the first excited rotational state ?",
     "question_gu": "",
     "options_en": [
       "0.11 MeV",
@@ -17031,10 +17031,10 @@
     "question_en": "The equilibrium concentration of a Frenkel defect in crystals is given by",
     "question_gu": "",
     "options_en": [
-      "n_f = N exp[−E_f/KT]",
-      "n_f = NN′ exp[−E_f/KT]",
-      "n_f = NN′ exp[−E_f/2KT]",
-      "n_f = NN′ exp[−2E_f/KT]"
+      "\\(n_{f}\\) = N exp[−\\(E_{f}\\)/KT]",
+      "\\(n_{f}\\) = NN′ exp[−\\(E_{f}\\)/KT]",
+      "\\(n_{f}\\) = NN′ exp[−\\(E_{f}\\)/2KT]",
+      "\\(n_{f}\\) = NN′ exp[−2E_f/KT]"
     ],
     "options_gu": [],
     "answer": "C",
@@ -17064,19 +17064,19 @@
     "id": "physical_dec24_q92",
     "paper_id": "physical_dec24",
     "exam": "December 2024",
-    "question_en": "The dispersion relation for electrons in the conduction band of a semiconductor is given by E = E₀ + αk², where α and E₀ are constants. If ω_c is the cyclotron frequency of the conduction band electrons in magnetic field B⃗, calculate the value of α.",
+    "question_en": "The dispersion relation for electrons in the conduction band of a semiconductor is given by E = E₀ + αk², where α and E₀ are constants. If \\(\\omega_{c}\\) is the cyclotron frequency of the conduction band electrons in magnetic field \\(\\vec{B}\\), calculate the value of α.",
     "question_gu": "",
     "options_en": [
-      "ħ²ω_c/(2eB)",
-      "ħ²ω_c/(4eB)",
-      "ħ²ω_c/(eB)",
-      "2ħ²ω_c/(eB)"
+      "ħ²\\(\\omega_{c}\\)/(2eB)",
+      "ħ²\\(\\omega_{c}\\)/(4eB)",
+      "ħ²\\(\\omega_{c}\\)/(eB)",
+      "2ħ²\\(\\omega_{c}\\)/(eB)"
     ],
     "options_gu": [],
     "answer": "A",
     "topic": "Condensed Matter Physics",
     "difficulty": "Medium",
-    "explanation_en": "From E = E₀ + αk², the effective mass is m* = ħ²/(2α). The cyclotron frequency is ω_c = eB/m* = 2αeB/ħ², so α = ħ²ω_c/(2eB). Official key: A.",
+    "explanation_en": "From E = E₀ + αk², the effective mass is m* = ħ²/(2α). The cyclotron frequency is \\(\\omega_{c}\\) = eB/m* = 2αeB/ħ², so α = ħ²\\(\\omega_{c}\\)/(2eB). Official key: A.",
     "explanation_gu": "",
     "review_flag": false,
     "review_note": "",
@@ -17251,10 +17251,10 @@
     "question_en": "The maximum allowed frequency (ωf)max for optical branch in one dimensional diatomic lattice with force constant K is given by",
     "question_gu": "",
     "options_en": [
-      "(ωf)max = [2K(1/M + 1/m)]^(1/2)",
-      "(ωf)max = [K(1/M + 1/m)]^(1/2)",
-      "(ωf)max = [2K/M]^(1/2)",
-      "(ωf)max = [2M/K]^(1/2)"
+      "(ωf)max = [2K(1/M + 1/m)]\\(^{1/2}\\)",
+      "(ωf)max = [K(1/M + 1/m)]\\(^{1/2}\\)",
+      "(ωf)max = [2K/M]\\(^{1/2}\\)",
+      "(ωf)max = [2M/K]\\(^{1/2}\\)"
     ],
     "options_gu": [],
     "answer": "A",
@@ -17626,8 +17626,8 @@
     "question_en": "The Lagrangian defining the motion of a charged particle in an electromagnetic field with potentials φ and A is:",
     "question_gu": "",
     "options_en": [
-      "(1/2)m r²(θ̇² + sin²θ φ̇²) − φ",
-      "(1/2)m(ṙ² + r²θ̇² + ż²) − φ",
+      "(1/2)m r²(\\(\\dot{\\theta}\\)² + sin²θ \\(\\dot{\\phi}\\)²) − φ",
+      "(1/2)m(\\(\\dot{r}\\)² + r²\\(\\dot{\\theta}\\)² + \\(\\dot{z}\\)²) − φ",
       "(1/2)m v² + qφ − (q/c)(A·v)",
       "(1/2)m v² − qφ + (q/c)(A·v)"
     ],
@@ -17660,9 +17660,9 @@
     "question_gu": "",
     "options_en": [
       "H = H(q₁, q₂, …, qₙ, p₁, p₂, …, pₙ, t)",
-      "L = L(q₁, q₂, …, qₙ, q̇₁, q̇₂, …, q̇ₙ, t)",
+      "L = L(q₁, q₂, …, qₙ, \\(\\dot{q}_{1}\\), \\(\\dot{q}_{2}\\), …, \\(\\dot{q}_{n}\\), t)",
       "H = H(q₁, q₂, …, qₖ₋₁, qₖ₊₁, …, qₙ, p₁, p₂, …, pₖ₋₁, α, pₖ₊₁, …, pₙ, t)",
-      "L = L(q₁, q₂, …, qₙ, q̇₁, q̇₂, …, q̇ₖ₋₁, q̇ₖ, q̇ₖ₊₁, …, q̇ₙ, t)"
+      "L = L(q₁, q₂, …, qₙ, \\(\\dot{q}_{1}\\), \\(\\dot{q}_{2}\\), …, \\(\\dot{q}_{k-1}\\), \\(\\dot{q}_{k}\\), \\(\\dot{q}_{k+1}\\), …, \\(\\dot{q}_{n}\\), t)"
     ],
     "options_gu": [],
     "answer": "C",
@@ -17767,7 +17767,7 @@
     "answer": "D",
     "topic": "Condensed Matter Physics",
     "difficulty": "Medium",
-    "explanation_en": "The official key gives D. For ω = ω₀ sin(ka/2), v_g = (aω₀/2)cos(ka/2) is never larger than v_p = ω/k, which points to C. The official key is kept for scoring; this item is flagged.",
+    "explanation_en": "The official key gives D. For ω = ω₀ sin(ka/2), \\(v_{g}\\) = (aω₀/2)cos(ka/2) is never larger than \\(v_{p}\\) = ω/k, which points to C. The official key is kept for scoring; this item is flagged.",
     "explanation_gu": "સત્તાવાર key D આપે છે. ω = ω₀ sin(ka/2) માટે v_g = (aω₀/2)cos(ka/2) ક્યારેય v_p = ω/k થી વધુ નથી, જે C તરફ દોરે છે. Scoring માટે સત્તાવાર key રાખી છે; આ પ્રશ્ન flag કર્યો છે.",
     "review_flag": true,
     "review_note": "Official key conflicts with physics; official key retained. For ω = ω₀ sin(ka/2), v_g = (aω₀/2)cos(ka/2) ≤ v_p = ω/k for all k, so the group velocity is never larger than the phase velocity (option C).",
@@ -17888,13 +17888,13 @@
     "id": "physical_jan02_q17",
     "paper_id": "physical_jan02",
     "exam": "January 2002",
-    "question_en": "A charged particle with charge +q and velocity vₓ î + vᵧ ĵ (vₓ ≠ 0, vᵧ ≠ 0) enters a magnetic field k̂B. After entering the field:",
+    "question_en": "A charged particle with charge +q and velocity vₓ î + \\(v_{y}\\) ĵ (vₓ ≠ 0, \\(v_{y}\\) ≠ 0) enters a magnetic field \\(\\hat{k}\\)B. After entering the field:",
     "question_gu": "",
     "options_en": [
-      "both vₓ and vᵧ would remain constant",
-      "vₓ would change, but vᵧ remains constant",
-      "vᵧ would change, but vₓ remains constant",
-      "both vₓ and vᵧ would change"
+      "both vₓ and \\(v_{y}\\) would remain constant",
+      "vₓ would change, but \\(v_{y}\\) remains constant",
+      "\\(v_{y}\\) would change, but vₓ remains constant",
+      "both vₓ and \\(v_{y}\\) would change"
     ],
     "options_gu": [],
     "answer": "D",
@@ -17993,7 +17993,7 @@
       "ρ = constant for r < R, ρ = 0 for r > R",
       "ρ ∝ r for r < R, ρ ∝ 1/r for r > R",
       "ρ = 0 for r < R, ρ = constant for r > R",
-      "ρ ∝ e^(−r/R) for all r"
+      "ρ ∝ e\\(^{-r/R}\\) for all r"
     ],
     "options_gu": [],
     "answer": "A",
@@ -18020,7 +18020,7 @@
     "id": "physical_jan02_q21",
     "paper_id": "physical_jan02",
     "exam": "January 2002",
-    "question_en": "A uniform and constant magnetic field B⃗ is directed perpendicularly into the plane of the page everywhere within a rectangular region as shown above. A wire circuit in the shape of a semicircle is uniformly rotated counterclockwise in the plane of the page about an axis at A. The axis is ⊥ to the page at the edge of the field, and is at the centre of straight line portion of the wire. The e.m.f. generated is best described by:",
+    "question_en": "A uniform and constant magnetic field \\(\\vec{B}\\) is directed perpendicularly into the plane of the page everywhere within a rectangular region as shown above. A wire circuit in the shape of a semicircle is uniformly rotated counterclockwise in the plane of the page about an axis at A. The axis is ⊥ to the page at the edge of the field, and is at the centre of straight line portion of the wire. The e.m.f. generated is best described by:",
     "question_gu": "",
     "options_en": [
       "triangular wave",
@@ -18188,7 +18188,7 @@
     "id": "physical_jan02_q26",
     "paper_id": "physical_jan02",
     "exam": "January 2002",
-    "question_en": "The φ-dependence of wavefunction of a particle in central force field is given by e^(±imφ). Here m has to be an integer because of the requirement that:",
+    "question_en": "The φ-dependence of wavefunction of a particle in central force field is given by e\\(^{\\pm im\\phi }\\). Here m has to be an integer because of the requirement that:",
     "question_gu": "",
     "options_en": [
       "the wavefunction has to be continuous",
@@ -18254,7 +18254,7 @@
     "id": "physical_jan02_q28",
     "paper_id": "physical_jan02",
     "exam": "January 2002",
-    "question_en": "The following function cannot represent a correct wavefunction of a particle, because: ψ = A e^(x/x₀) for x < 0; ψ = A x₀/(x + x₀) for x > 0, x₀ > 0",
+    "question_en": "The following function cannot represent a correct wavefunction of a particle, because: ψ = A e\\(^{x/x_{0}}\\) for x < 0; ψ = A x₀/(x + x₀) for x > 0, x₀ > 0",
     "question_gu": "",
     "options_en": [
       "it diverges at X = +∞",
@@ -18652,7 +18652,7 @@
     "id": "physical_jan02_q40",
     "paper_id": "physical_jan02",
     "exam": "January 2002",
-    "question_en": "If Debye temperature of solid A is twice that of solid B, the ratio of lattice specific heats C_VA/C_VB at low temperatures, assuming Debye’s theory, would be given by:",
+    "question_en": "If Debye temperature of solid A is twice that of solid B, the ratio of lattice specific heats \\(C_{V}\\)A/\\(C_{V}\\)B at low temperatures, assuming Debye’s theory, would be given by:",
     "question_gu": "",
     "options_en": [
       "8",
@@ -18688,10 +18688,10 @@
     "question_en": "Which one of the following statements is true?",
     "question_gu": "",
     "options_en": [
-      "Both Einstein and Debye models give C_V → 3R at high temperatures",
-      "Both Einstein and Debye models give C_V ∝ T³ at low temperatures",
-      "In Einstein’s model C_V ∝ T³ at low temperatures but not so in Debye’s model",
-      "In Debye’s model C_V → 3R at high temperatures but not so in Einstein’s"
+      "Both Einstein and Debye models give \\(C_{V}\\) → 3R at high temperatures",
+      "Both Einstein and Debye models give \\(C_{V}\\) ∝ T³ at low temperatures",
+      "In Einstein’s model \\(C_{V}\\) ∝ T³ at low temperatures but not so in Debye’s model",
+      "In Debye’s model \\(C_{V}\\) → 3R at high temperatures but not so in Einstein’s"
     ],
     "options_gu": [],
     "answer": "A",
@@ -18722,9 +18722,9 @@
     "question_gu": "",
     "options_en": [
       "1/2 N₀",
-      "N₀/(1 + e^(−ε/kT))",
-      "N₀ e^(−ε/kT)",
-      "1/2 N₀ e^(−ε/kT)"
+      "N₀/(1 + e\\(^{-\\varepsilon /kT}\\))",
+      "N₀ e\\(^{-\\varepsilon /kT}\\)",
+      "1/2 N₀ e\\(^{-\\varepsilon /kT}\\)"
     ],
     "options_gu": [],
     "answer": "B",
@@ -19188,7 +19188,7 @@
       "dF/dt = 0",
       " ∇·F = 0",
       " ∇×F = 0",
-      " ∮F·dr = 0"
+      " \\(\\oint\\)F·dr = 0"
     ],
     "options_gu": [],
     "answer": "C",
@@ -20205,12 +20205,12 @@
     "id": "physical_jul04_q37",
     "paper_id": "physical_jul04",
     "exam": "July 2004",
-    "question_en": "By using the Maxwell distribution of velocities one can evaluate the root mean square velocity U_rms by:",
+    "question_en": "By using the Maxwell distribution of velocities one can evaluate the root mean square velocity \\(U_{rms}\\) by:",
     "question_gu": "",
     "options_en": [
-      "(kT/m)^(1/2)",
-      "(3/2)(kT/m)^(1/2)",
-      "(3kT/m)^(1/2)",
+      "(kT/m)\\(^{1/2}\\)",
+      "(3/2)(kT/m)\\(^{1/2}\\)",
+      "(3kT/m)\\(^{1/2}\\)",
       "3kTm"
     ],
     "options_gu": [],
@@ -20321,7 +20321,7 @@
     "answer": "A",
     "topic": "Condensed Matter Physics",
     "difficulty": "Medium",
-    "explanation_en": "ν_D = k_Bθ_D/h = (1.38×10⁻²³ × 450)/(6.63×10⁻³⁴) ≈ 9×10¹² Hz, i.e. of order 10¹³ Hz.",
+    "explanation_en": "\\(\\nu_{D}\\) = \\(k_{B}\\)\\(\\theta_{D}\\)/h = (1.38×10⁻²³ × 450)/(6.63×10⁻³⁴) ≈ 9×10¹² Hz, i.e. of order 10¹³ Hz.",
     "explanation_gu": "ν_D = k_Bθ_D/h = (1.38×10⁻²³ × 450)/(6.63×10⁻³⁴) ≈ 9×10¹² Hz, એટલે 10¹³ Hz ના ક્રમનું.",
     "review_flag": false,
     "review_note": "Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
@@ -20706,7 +20706,7 @@
     "id": "physical_jul06_q02",
     "paper_id": "physical_jul06",
     "exam": "July 2006",
-    "question_en": "What is the value of ∫∫∫ F·dxdydz over the region x² + y² + z² < 16, where F = (x² + y² + z²)(x î + y ĵ + z k̂)?",
+    "question_en": "What is the value of ∫∫∫ F·dxdydz over the region x² + y² + z² < 16, where F = (x² + y² + z²)(x î + y ĵ + z \\(\\hat{k}\\))?",
     "question_gu": "",
     "options_en": [
       "4π",
@@ -20740,13 +20740,13 @@
     "id": "physical_jul06_q03",
     "paper_id": "physical_jul06",
     "exam": "July 2006",
-    "question_en": "The Lagrangian of a particle of mass M moving in a plane is given by L = ½M(vₓ² + vᵧ²) + a(xvᵧ − yvₓ), where vₓ and vᵧ are velocity components and a is a constant. The canonical momenta of the particle are given by:",
+    "question_en": "The Lagrangian of a particle of mass M moving in a plane is given by L = ½M(vₓ² + \\(v_{y}\\)²) + a(xvᵧ − yvₓ), where vₓ and \\(v_{y}\\) are velocity components and a is a constant. The canonical momenta of the particle are given by:",
     "question_gu": "",
     "options_en": [
-      "pₓ = Mvₓ and pᵧ = Mvᵧ",
-      "pₓ = Mvₓ + ay and pᵧ = Mvᵧ + ax",
-      "pₓ = Mvₓ − ay and pᵧ = Mvᵧ + ax",
-      "pₓ = Mvₓ − ay and pᵧ = Mvᵧ − ax"
+      "pₓ = Mvₓ and \\(p_{y}\\) = Mvᵧ",
+      "pₓ = Mvₓ + ay and \\(p_{y}\\) = Mvᵧ + ax",
+      "pₓ = Mvₓ − ay and \\(p_{y}\\) = Mvᵧ + ax",
+      "pₓ = Mvₓ − ay and \\(p_{y}\\) = Mvᵧ − ax"
     ],
     "options_gu": [],
     "answer": "C",
@@ -20843,13 +20843,13 @@
     "id": "physical_jul06_q06",
     "paper_id": "physical_jul06",
     "exam": "July 2006",
-    "question_en": "The Lagrangian of a particle moving in a plane under the influence of a central potential is given by L = ½m(ṙ² + r²θ̇²) − V(r). The generalised momenta corresponding to r and θ are given by:",
+    "question_en": "The Lagrangian of a particle moving in a plane under the influence of a central potential is given by L = ½m(ṙ² + r²\\(\\dot{\\theta}\\)²) − V(r). The generalised momenta corresponding to r and θ are given by:",
     "question_gu": "",
     "options_en": [
-      "mṙ and mr²θ̇",
-      "mr and mrθ̇",
-      "mr² and mr²θ̇",
-      "mr² and mr²θ̇²"
+      "mṙ and mr²\\(\\dot{\\theta}\\)",
+      "mr and mr\\(\\dot{\\theta}\\)",
+      "mr² and mr²\\(\\dot{\\theta}\\)",
+      "mr² and mr²\\(\\dot{\\theta}\\)²"
     ],
     "options_gu": [],
     "answer": "A",
@@ -20880,10 +20880,10 @@
     "question_en": "The Hamiltonian corresponding to the Lagrangian L = ax² + by² − kxy is:",
     "question_gu": "",
     "options_en": [
-      "pₓ²/(2a) + pᵧ²/(2b) + kxy",
-      "pₓ²/(4a) + pᵧ²/(4b) − kxy",
-      "pₓ²/(4a) + pᵧ²/(4b) + kxy",
-      "(pₓ²+pᵧ²)/(4ab) + kxy"
+      "pₓ²/(2a) + \\(p_{y}\\)²/(2b) + kxy",
+      "pₓ²/(4a) + \\(p_{y}\\)²/(4b) − kxy",
+      "pₓ²/(4a) + \\(p_{y}\\)²/(4b) + kxy",
+      "(pₓ²+\\(p_{y}\\)²)/(4ab) + kxy"
     ],
     "options_gu": [],
     "answer": "C",
@@ -21047,13 +21047,13 @@
     "id": "physical_jul06_q12",
     "paper_id": "physical_jul06",
     "exam": "July 2006",
-    "question_en": "An infinite x−y plane is a non-conducting surface, with surface charge density σ as measured by an observer at rest on the surface. A second observer moves with velocity v x̂ relative to the surface at a height h above it. Which expression gives the electric field measured by the second observer?",
+    "question_en": "An infinite x−y plane is a non-conducting surface, with surface charge density σ as measured by an observer at rest on the surface. A second observer moves with velocity v \\(\\hat{x}\\) relative to the surface at a height h above it. Which expression gives the electric field measured by the second observer?",
     "question_gu": "",
     "options_en": [
-      "σ/(2ε₀) ẑ",
-      "σ/(2ε₀)√(1−v²/c²) ẑ",
-      "σ/(2ε₀√(1−v²/c²)) ẑ",
-      "σ/(2ε₀)(√(1−v²/c²) ẑ + (v/c) x̂)"
+      "σ/(2ε₀) \\(\\hat{z}\\)",
+      "σ/(2ε₀)√(1−v²/c²) \\(\\hat{z}\\)",
+      "σ/(2ε₀√(1−v²/c²)) \\(\\hat{z}\\)",
+      "σ/(2ε₀)(√(1−v²/c²) \\(\\hat{z}\\) + (v/c) \\(\\hat{x}\\))"
     ],
     "options_gu": [],
     "answer": "C",
@@ -21081,7 +21081,7 @@
     "id": "physical_jul06_q13",
     "paper_id": "physical_jul06",
     "exam": "July 2006",
-    "question_en": "The electric field in an electromagnetic wave is described by E(r,t) = (ê₁E₁ + ê₂E₂)e^{i(kx−ωt)}, where ê₁ and ê₂ are mutually orthogonal unit vectors, both perpendicular to x, and E₁ and E₂ are two numbers. If E₂ = iE₁, then the electromagnetic wave is:",
+    "question_en": "The electric field in an electromagnetic wave is described by E(r,t) = (ê₁E₁ + ê₂E₂)e\\(^{i(kx-\\omega t)}\\), where ê₁ and ê₂ are mutually orthogonal unit vectors, both perpendicular to x, and E₁ and E₂ are two numbers. If E₂ = iE₁, then the electromagnetic wave is:",
     "question_gu": "",
     "options_en": [
       "plane polarized",
@@ -21217,12 +21217,12 @@
     "id": "physical_jul06_q17",
     "paper_id": "physical_jul06",
     "exam": "July 2006",
-    "question_en": "If the matrices σₓ, σᵧ and σ_z have their usual meaning, the value of [σₓ, σᵧ] is:",
+    "question_en": "If the matrices σₓ, \\(\\sigma_{y}\\) and \\(\\sigma_{z}\\) have their usual meaning, the value of [σₓ, \\(\\sigma_{y}\\)] is:",
     "question_gu": "",
     "options_en": [
       "iσ_z",
       "2iσ_z",
-      "σ_z",
+      "\\(\\sigma_{z}\\)",
       "2σ_z"
     ],
     "options_gu": [],
@@ -21251,13 +21251,13 @@
     "id": "physical_jul06_q18",
     "paper_id": "physical_jul06",
     "exam": "July 2006",
-    "question_en": "The value of [L_z, y] is",
+    "question_en": "The value of [\\(L_{z}\\), y] is",
     "question_gu": "",
     "options_en": [
       "−iℏx",
       "iℏx",
-      "−iℏL_x",
-      "iℏL_x"
+      "−iℏ\\(L_{x}\\)",
+      "iℏ\\(L_{x}\\)"
     ],
     "options_gu": [],
     "answer": "A",
@@ -21319,7 +21319,7 @@
     "id": "physical_jul06_q20",
     "paper_id": "physical_jul06",
     "exam": "July 2006",
-    "question_en": "A particle of mass m is represented by a wave equation ψ(x) = Ae^{ikx}, where k is wave vector and A is a constant. The magnitude of probability current density of the particle is:",
+    "question_en": "A particle of mass m is represented by a wave equation ψ(x) = Ae\\(^{ikx}\\), where k is wave vector and A is a constant. The magnitude of probability current density of the particle is:",
     "question_gu": "",
     "options_en": [
       "(ℏk/m)|A|²",
@@ -21390,10 +21390,10 @@
     "question_en": "The ground state wave function of the harmonic oscillator is:",
     "question_gu": "",
     "options_en": [
-      "ψ₀(x) = (mω/πℏ)^{1/4} exp(−mωx²/2ℏ)",
-      "ψ₀(x) = (πℏ/mω)^{1/4} exp(−mωx²/2ℏ)",
-      "ψ₀(x) = (mω/πℏ)^{1/4} exp(−mω²x²/2ℏ)",
-      "ψ₀(x) = (πℏ/mω)^{1/4} exp(−mω²x²/2ℏ)"
+      "ψ₀(x) = (mω/πℏ)\\(^{1/4}\\) exp(−mωx²/2ℏ)",
+      "ψ₀(x) = (πℏ/mω)\\(^{1/4}\\) exp(−mωx²/2ℏ)",
+      "ψ₀(x) = (mω/πℏ)\\(^{1/4}\\) exp(−mω²x²/2ℏ)",
+      "ψ₀(x) = (πℏ/mω)\\(^{1/4}\\) exp(−mω²x²/2ℏ)"
     ],
     "options_gu": [],
     "answer": "A",
@@ -21527,7 +21527,7 @@
     "question_gu": "",
     "options_en": [
       "has dimension of energy·time",
-      "has dimension of (length)^{-3/2}",
+      "has dimension of (length)\\(^{-3/2}\\)",
       "is a dimensionless quantity",
       "has dimension of energy"
     ],
@@ -21659,7 +21659,7 @@
     "id": "physical_jul06_q30",
     "paper_id": "physical_jul06",
     "exam": "July 2006",
-    "question_en": "There are N Fermi particles with energies ε₀, ε₁, ε₂, … ε_{N−1}. At absolute zero, they are distributed as:",
+    "question_en": "There are N Fermi particles with energies ε₀, ε₁, ε₂, … \\(\\varepsilon_{N-1}\\). At absolute zero, they are distributed as:",
     "question_gu": "",
     "options_en": [
       "one particle in each energy level",
@@ -21764,10 +21764,10 @@
     "question_en": "You are given N particles, each with spin 1/2. Its entropy at T = 0 K is:",
     "question_gu": "",
     "options_en": [
-      "k_B ln 2",
+      "\\(k_{B}\\) ln 2",
       "Nk_B/2",
       "Nk_B ln 2",
-      "k_B(ln 2)^N"
+      "\\(k_{B}\\)(ln 2)\\(^{N}\\)"
     ],
     "options_gu": [],
     "answer": "C",
@@ -21834,9 +21834,9 @@
     "question_gu": "",
     "options_en": [
       "3k_BN_A",
-      "(3/2)k_BN_A",
-      "(1/2)k_BN_A",
-      "k_BN_A"
+      "(3/2)\\(k_{B}\\)\\(N_{A}\\)",
+      "(1/2)\\(k_{B}\\)\\(N_{A}\\)",
+      "\\(k_{B}\\)\\(N_{A}\\)"
     ],
     "options_gu": [],
     "answer": "A",
@@ -21870,7 +21870,7 @@
       "1/2",
       "(N/2)ln2",
       "N ln2",
-      "(1/2)^N"
+      "(1/2)\\(^{N}\\)"
     ],
     "options_gu": [],
     "answer": "D",
@@ -21904,7 +21904,7 @@
       "Temperature of an emerging gas is T",
       "Temperature of an emerging gas is less than T",
       "Temperature of an emerging gas is more than T",
-      "Emerging gas obeys PV^γ = constant"
+      "Emerging gas obeys PV\\(^{\\gamma }\\) = constant"
     ],
     "options_gu": [],
     "answer": "A",
@@ -22068,7 +22068,7 @@
     "id": "physical_jul06_q42",
     "paper_id": "physical_jul06",
     "exam": "July 2006",
-    "question_en": "Which of the following gauge can measure vacuum in the range of 10^{-10} to 10^{-3} torr?",
+    "question_en": "Which of the following gauge can measure vacuum in the range of 10\\(^{-10}\\) to 10\\(^{-3}\\) torr?",
     "question_gu": "",
     "options_en": [
       "McLeod gauge",
@@ -22176,8 +22176,8 @@
     "options_en": [
       "c = (μ₀ε₀)⁻¹",
       "c = (μ₀/ε₀)",
-      "c = (ε₀/μ₀)^(−1/2)",
-      "c = (ε₀/μ₀)^(1/2)"
+      "c = (ε₀/μ₀)\\(^{-1/2}\\)",
+      "c = (ε₀/μ₀)\\(^{1/2}\\)"
     ],
     "options_gu": [],
     "answer": "C",
@@ -22212,7 +22212,7 @@
       "Q = S/P",
       "Q = P/S",
       "Q = PS",
-      "Q = e^{PS}"
+      "Q = e\\(^{PS}\\)"
     ],
     "options_gu": [],
     "answer": "C",
@@ -22376,7 +22376,7 @@
     "id": "physical_nov22_q01",
     "paper_id": "physical_nov22",
     "exam": "November 2022",
-    "question_en": "What is the directional derivative of φ(x, y, z) = x²yz + 4xz² at (1, −2, 1) in the direction of 2î − ĵ − 2k̂ ?",
+    "question_en": "What is the directional derivative of φ(x, y, z) = x²yz + 4xz² at (1, −2, 1) in the direction of 2î − ĵ − 2\\(\\hat{k}\\) ?",
     "question_gu": "",
     "options_en": [
       "13/3",
@@ -22412,7 +22412,7 @@
     "id": "physical_nov22_q02",
     "paper_id": "physical_nov22",
     "exam": "November 2022",
-    "question_en": "If A⃗ is such that ∇⃗ × A⃗ = 0, then A⃗ is called",
+    "question_en": "If \\(\\vec{A}\\) is such that \\(\\vec{\\nabla}\\) × \\(\\vec{A}\\) = 0, then \\(\\vec{A}\\) is called",
     "question_gu": "",
     "options_en": [
       "Irrotational",
@@ -22629,7 +22629,7 @@
     "id": "physical_nov22_q08",
     "paper_id": "physical_nov22",
     "exam": "November 2022",
-    "question_en": "The co-efficient of e^(ikx) in the Fourier expansion of u(x) = A sin²(αx) for k = −2α is",
+    "question_en": "The co-efficient of e\\(^{ikx}\\) in the Fourier expansion of u(x) = A sin²(αx) for k = −2α is",
     "question_gu": "",
     "options_en": [
       "A/4",
@@ -22773,13 +22773,13 @@
     "id": "physical_nov22_q11",
     "paper_id": "physical_nov22",
     "exam": "November 2022",
-    "question_en": "Bessel’s function J₋₁/₂(x) is given by",
+    "question_en": "Bessel’s function \\(J_{-1/2}(x)\\) is given by",
     "question_gu": "",
     "options_en": [
-      "√(2/(πx)) sin x",
-      "√(2/π) sin x",
-      "√(2/(πx)) cos x",
-      "√(2π/x) cos x"
+      "\\(\\sqrt{2/(\\pi x)}\\,\\sin x\\)",
+      "\\(\\sqrt{2/\\pi}\\,\\sin x\\)",
+      "\\(\\sqrt{2/(\\pi x)}\\,\\cos x\\)",
+      "\\(\\sqrt{2\\pi/x}\\,\\cos x\\)"
     ],
     "options_gu": [],
     "answer": "C",
@@ -22809,7 +22809,7 @@
     "id": "physical_nov22_q12",
     "paper_id": "physical_nov22",
     "exam": "November 2022",
-    "question_en": "The truncation error (E_TS) of Simpson’s 3/8 rule is equal to (where h = (a − b) and a < θₓ < b)",
+    "question_en": "The truncation error (\\(E_{TS}\\)) of Simpson’s 3/8 rule is equal to (where h = (a − b) and a < θₓ < b)",
     "question_gu": "",
     "options_en": [
       "−(3h⁵/80) f⁽⁴⁾(θₓ)",
@@ -22917,13 +22917,13 @@
     "id": "physical_nov22_q15",
     "paper_id": "physical_nov22",
     "exam": "November 2022",
-    "question_en": "If torque (N⃗) acting on a particle is zero,",
+    "question_en": "If torque (\\(\\vec{N}\\)) acting on a particle is zero,",
     "question_gu": "",
     "options_en": [
-      "Its angular momentum (L⃗) is zero",
-      "Its angular momentum (L⃗) is constant",
-      "r⃗ × F⃗ = 0",
-      "dL⃗/dt ≠ 0"
+      "Its angular momentum (\\(\\vec{L}\\)) is zero",
+      "Its angular momentum (\\(\\vec{L}\\)) is constant",
+      "\\(\\vec{r}\\) × \\(\\vec{F}\\) = 0",
+      "d\\(\\vec{L}\\)/dt ≠ 0"
     ],
     "options_gu": [],
     "answer": "B",
@@ -23136,7 +23136,7 @@
     "id": "physical_nov22_q21",
     "paper_id": "physical_nov22",
     "exam": "November 2022",
-    "question_en": "In the Minkowski space, the square of four-velocity V⃗ and the square of four momentum P⃗ are given as",
+    "question_en": "In the Minkowski space, the square of four-velocity \\(\\vec{V}\\) and the square of four momentum \\(\\vec{P}\\) are given as",
     "question_gu": "",
     "options_en": [
       "V² = −c², P² = −m₀²c²",
@@ -23749,13 +23749,13 @@
     "id": "physical_nov22_q38",
     "paper_id": "physical_nov22",
     "exam": "November 2022",
-    "question_en": "The two wave functions ψ_A(r) and ψ_B(r) are shown below (ψ_A has two equal positive peaks at a and b; ψ_B has a positive peak at a and a negative peak at b) :",
+    "question_en": "The two wave functions \\(\\psi_{A}\\)(r) and \\(\\psi_{B}\\)(r) are shown below (\\(\\psi_{A}\\) has two equal positive peaks at a and b; \\(\\psi_{B}\\) has a positive peak at a and a negative peak at b) :",
     "question_gu": "",
     "options_en": [
-      "ψ_A(r) and ψ_B(r) are symmetric",
-      "ψ_A(r) is symmetric and ψ_B(r) is antisymmetric",
-      "ψ_A(r) is antisymmetric and ψ_B(r) is symmetric",
-      "ψ_A(r) and ψ_B(r) are antisymmetric"
+      "\\(\\psi_{A}\\)(r) and \\(\\psi_{B}\\)(r) are symmetric",
+      "\\(\\psi_{A}\\)(r) is symmetric and \\(\\psi_{B}\\)(r) is antisymmetric",
+      "\\(\\psi_{A}\\)(r) is antisymmetric and \\(\\psi_{B}\\)(r) is symmetric",
+      "\\(\\psi_{A}\\)(r) and \\(\\psi_{B}\\)(r) are antisymmetric"
     ],
     "options_gu": [],
     "answer": "B",
@@ -23786,7 +23786,7 @@
     "id": "physical_nov22_q39",
     "paper_id": "physical_nov22",
     "exam": "November 2022",
-    "question_en": "The Pauli matrices σₓ = [[0, 1], [1, 0]] and σ_y = [[1, 0], [0, −1]], then σ_z is",
+    "question_en": "The Pauli matrices σₓ = [[0, 1], [1, 0]] and \\(\\sigma_{y}\\) = [[1, 0], [0, −1]], then \\(\\sigma_{z}\\) is",
     "question_gu": "",
     "options_en": [
       "[[i, 0], [0, i]]",
@@ -23823,7 +23823,7 @@
     "id": "physical_nov22_q40",
     "paper_id": "physical_nov22",
     "exam": "November 2022",
-    "question_en": "For Dirac matrices, if the eigenvalues are ±1, then for the following statements choose correct option: i. αₓ² + α_y² + α_z² = β² = 1; ii. αₓ² + α_y² + α_z² = β² = ±1; iii. αₓ² + α_y² + α_z² ≠ β²",
+    "question_en": "For Dirac matrices, if the eigenvalues are ±1, then for the following statements choose correct option: i. αₓ² + \\(\\alpha_{y}\\)² + \\(\\alpha_{z}\\)² = β² = 1; ii. αₓ² + \\(\\alpha_{y}\\)² + \\(\\alpha_{z}\\)² = β² = ±1; iii. αₓ² + \\(\\alpha_{y}\\)² + \\(\\alpha_{z}\\)² ≠ β²",
     "question_gu": "",
     "options_en": [
       "Only (i) is true",
@@ -23899,10 +23899,10 @@
     "question_en": "With reference to the Heisenberg picture, choose correct statement.",
     "question_gu": "",
     "options_en": [
-      "The state vector |ψ>_H remain independent of time and the time evolution is manifested entirely through variation of the linear operator A_H(t)",
-      "The state vector |ψ>_H remain dependent of time and the time evolution is manifested entirely through variation of the linear operator A_H(t)",
-      "The state vector |ψ>_H remain independent of time and the time evolution is not manifested entirely through variation of the linear operator A_H(t)",
-      "The state vector |ψ>_H remain dependent of time and the time evolution is not manifested entirely through variation of the linear operator A_H(t)"
+      "The state vector |ψ>_H remain independent of time and the time evolution is manifested entirely through variation of the linear operator \\(A_{H}\\)(t)",
+      "The state vector |ψ>_H remain dependent of time and the time evolution is manifested entirely through variation of the linear operator \\(A_{H}\\)(t)",
+      "The state vector |ψ>_H remain independent of time and the time evolution is not manifested entirely through variation of the linear operator \\(A_{H}\\)(t)",
+      "The state vector |ψ>_H remain dependent of time and the time evolution is not manifested entirely through variation of the linear operator \\(A_{H}\\)(t)"
     ],
     "options_gu": [],
     "answer": "A",
@@ -23937,7 +23937,7 @@
     "options_en": [
       "Dimensionless",
       "L⁻³",
-      "L^(−3/2)",
+      "L\\(^{-3/2}\\)",
       "L⁻¹"
     ],
     "options_gu": [],
@@ -24223,10 +24223,10 @@
     "question_en": "A system of two energy levels E₀ and E₁ is populated by N particles at temperature T. The particles populate the energy levels according to the classical distribution law. What is the average energy per particle ? Assume E₁ > E₀.",
     "question_gu": "",
     "options_en": [
-      "u = (E₀ + E₁e^(βΔE))/(1 + e^(βΔE))",
-      "u = (E₀ − E₁e^(βΔE))/(1 − e^(βΔE))",
-      "u = (E₀ + E₁e^(−βΔE))/(1 + e^(−βΔE))",
-      "u = (E₀ − E₁e^(−βΔE))/(1 − e^(−βΔE))"
+      "u = (E₀ + E₁e\\(^{\\beta \\Delta E}\\))/(1 + e\\(^{\\beta \\Delta E}\\))",
+      "u = (E₀ − E₁e\\(^{\\beta \\Delta E}\\))/(1 − e\\(^{\\beta \\Delta E}\\))",
+      "u = (E₀ + E₁e\\(^{-\\beta \\Delta E}\\))/(1 + e\\(^{-\\beta \\Delta E}\\))",
+      "u = (E₀ − E₁e\\(^{-\\beta \\Delta E}\\))/(1 − e\\(^{-\\beta \\Delta E}\\))"
     ],
     "options_gu": [],
     "answer": "C",
@@ -24328,7 +24328,7 @@
     "id": "physical_nov22_q54",
     "paper_id": "physical_nov22",
     "exam": "November 2022",
-    "question_en": "Bose-Einstein condensation temperature T_B refers to the temperature below which",
+    "question_en": "Bose-Einstein condensation temperature \\(T_{B}\\) refers to the temperature below which",
     "question_gu": "",
     "options_en": [
       "An assembly of Bose gas condenses to liquid state",
@@ -24436,7 +24436,7 @@
     "id": "physical_nov22_q57",
     "paper_id": "physical_nov22",
     "exam": "November 2022",
-    "question_en": "The collector current in the circuit given below is (+10.7 V supply, 100 kΩ base resistor, 1 kΩ collector resistor, 1 kΩ emitter resistor, V_BE = 0.7 V, β_dc = 100)",
+    "question_en": "The collector current in the circuit given below is (+10.7 V supply, 100 kΩ base resistor, 1 kΩ collector resistor, 1 kΩ emitter resistor, \\(V_{BE}\\) = 0.7 V, \\(\\beta_{dc}\\) = 100)",
     "question_gu": "",
     "options_en": [
       "10 mA",
@@ -24835,7 +24835,7 @@
     "id": "physical_nov22_q68",
     "paper_id": "physical_nov22",
     "exam": "November 2022",
-    "question_en": "If n_φ and n for an electron in an elliptical orbit are 1 and 2 respectively, then the ratio of semi-major axis and semi-minor axis is",
+    "question_en": "If \\(n_{\\phi}\\) and n for an electron in an elliptical orbit are 1 and 2 respectively, then the ratio of semi-major axis and semi-minor axis is",
     "question_gu": "",
     "options_en": [
       "0.5",
@@ -25051,7 +25051,7 @@
     "id": "physical_nov22_q74",
     "paper_id": "physical_nov22",
     "exam": "November 2022",
-    "question_en": "Consider the pure rotational spectrum of a diatomic rigid rotor. The separation between two consecutive lines (Δν̄) in the spectrum",
+    "question_en": "Consider the pure rotational spectrum of a diatomic rigid rotor. The separation between two consecutive lines (Δ\\(\\bar{\\nu}\\)) in the spectrum",
     "question_gu": "",
     "options_en": [
       "is directly proportional to the moment of inertia of the rotor",
@@ -25234,10 +25234,10 @@
     "question_en": "The potential energy of a diatomic molecule in terms of interatomic distance R is given by U(R) = −A/Rᵐ + B/Rⁿ, where A, B, m and n are constant characteristics for the MX-molecules. The equilibrium spacing between the atoms is",
     "question_gu": "",
     "options_en": [
-      "Re = (nB/mA)^(1/(n−m))",
-      "Re = (mA/nB)^(1/(m−n))",
-      "Re = (−mA/nB)^(1/(m−n))",
-      "Re = (−nB/mA)^(1/(m−n))"
+      "Re = (nB/mA)\\(^{1/(n-m)}\\)",
+      "Re = (mA/nB)\\(^{1/(m-n)}\\)",
+      "Re = (−mA/nB)\\(^{1/(m-n)}\\)",
+      "Re = (−nB/mA)\\(^{1/(m-n)}\\)"
     ],
     "options_gu": [],
     "answer": "A",
@@ -25270,10 +25270,10 @@
     "question_en": "Concentration of Frenkel imperfections in monoatomic solid at a certain temperature T is given by",
     "question_gu": "",
     "options_en": [
-      "n = (NNᵢ) exp(−E_F/2KT)",
-      "n = (NNᵢ) exp(E_F/2KT)",
-      "n = (NNᵢ)^(1/2) exp(E_F/2KT)",
-      "n = (NNᵢ)^(1/2) exp(−E_F/2KT)"
+      "n = (NNᵢ) exp(−\\(E_{F}\\)/2KT)",
+      "n = (NNᵢ) exp(\\(E_{F}\\)/2KT)",
+      "n = (NNᵢ)\\(^{1/2}\\) exp(\\(E_{F}\\)/2KT)",
+      "n = (NNᵢ)\\(^{1/2}\\) exp(−\\(E_{F}\\)/2KT)"
     ],
     "options_gu": [],
     "answer": "D",
@@ -25344,8 +25344,8 @@
     "options_en": [
       "2K/m",
       "2m/K",
-      "(2K/m)^(1/2)",
-      "(2m/K)^(1/2)"
+      "(2K/m)\\(^{1/2}\\)",
+      "(2m/K)\\(^{1/2}\\)"
     ],
     "options_gu": [],
     "answer": "C",
@@ -25591,7 +25591,7 @@
     "id": "physical_nov22_q89",
     "paper_id": "physical_nov22",
     "exam": "November 2022",
-    "question_en": "In a two dimensional square the ratio between the kinetic energies of an electron E_diagonal / E_midface",
+    "question_en": "In a two dimensional square the ratio between the kinetic energies of an electron \\(E_{diagonal}\\) / \\(E_{m}\\)idface",
     "question_gu": "",
     "options_en": [
       "π",
@@ -25738,10 +25738,10 @@
     "question_en": "If the binding energy of deutron is very small compared to depth of barrier, the radius of deutron becomes",
     "question_gu": "",
     "options_en": [
-      "(2r₀/π) √(E_B/V₀)",
-      "(2r₀/π) √(E_B + V₀)",
-      "(2r₀/π) √(E_B/(E_B − V₀))",
-      "(2r₀/π) √(V₀/E_B)"
+      "(2r₀/π) √(\\(E_{B}\\)/V₀)",
+      "(2r₀/π) √(\\(E_{B}\\) + V₀)",
+      "(2r₀/π) √(\\(E_{B}\\)/(\\(E_{B}\\) − V₀))",
+      "(2r₀/π) √(V₀/\\(E_{B}\\))"
     ],
     "options_gu": [],
     "answer": "D",
@@ -25846,10 +25846,10 @@
     "question_en": "Which of the following reactions violates lepton number conservation?",
     "question_gu": "",
     "options_en": [
-      "e⁺ + e⁻ → νₑ + ν̄ₑ",
+      "e⁺ + e⁻ → νₑ + \\(\\bar{\\nu}_{e}\\)",
       "e⁻ + p → νₑ + n",
       "e⁺ + n → p + νₑ",
-      "μ⁻ → e⁻ + ν_μ + ν̄ₑ"
+      "μ⁻ → e⁻ + \\(\\nu_{\\mu}\\) + \\(\\bar{\\nu}_{e}\\)"
     ],
     "options_gu": [],
     "answer": "C",
@@ -25879,13 +25879,13 @@
     "id": "physical_nov22_q97",
     "paper_id": "physical_nov22",
     "exam": "November 2022",
-    "question_en": "A pion at rest decays into a muon (μ) and neutrino and the equation is given by π → μ + ν. The energy of outgoing muon is (Assume m_ν = 0)",
+    "question_en": "A pion at rest decays into a muon (μ) and neutrino and the equation is given by π → μ + ν. The energy of outgoing muon is (Assume \\(m_{\\nu}\\) = 0)",
     "question_gu": "",
     "options_en": [
-      "(m_π² + m_μ²)c² / 2m_π",
-      "(m_π² + m_μ²)c²",
-      "m_π²c² / m_μ²",
-      "m_μ²c² / m_π²"
+      "(\\(m_{\\pi}\\)² + \\(m_{\\mu}\\)²)c² / 2m_π",
+      "(\\(m_{\\pi}\\)² + \\(m_{\\mu}\\)²)c²",
+      "\\(m_{\\pi}\\)²c² / \\(m_{\\mu}\\)²",
+      "\\(m_{\\mu}\\)²c² / \\(m_{\\pi}\\)²"
     ],
     "options_gu": [],
     "answer": "A",
@@ -26098,10 +26098,10 @@
     "question_en": "Laplace transform of a function F(t) is F(s) = ω/[(s + 2)² + ω²]. Its inverse Laplace transform is",
     "question_gu": "",
     "options_en": [
-      "e^(−ωt) sin(ωt)",
-      "e^(−t) sin(ωt)",
-      "e^(−2ωt) sin(ωt)",
-      "e^(−2t) sin(ωt)"
+      "e\\(^{-\\omega t}\\) sin(ωt)",
+      "e\\(^{-t}\\) sin(ωt)",
+      "e\\(^{-2\\omega t}\\) sin(ωt)",
+      "e\\(^{-2t}\\) sin(ωt)"
     ],
     "options_gu": [],
     "answer": "D",
@@ -26131,7 +26131,7 @@
     "id": "physical_nov23_q05",
     "paper_id": "physical_nov23",
     "exam": "November 2023",
-    "question_en": "Value of the integral ∫ from 1 to ∞ of δ(x) e^(ikx) dx, where δ(x) represents the Dirac delta function, is",
+    "question_en": "Value of the integral ∫ from 1 to ∞ of δ(x) e\\(^{ikx}\\) dx, where δ(x) represents the Dirac delta function, is",
     "question_gu": "",
     "options_en": [
       "0",
@@ -26203,7 +26203,7 @@
     "id": "physical_nov23_q07",
     "paper_id": "physical_nov23",
     "exam": "November 2023",
-    "question_en": "In the complex plane Ae^(i2πt) represents",
+    "question_en": "In the complex plane Ae\\(^{i2\\pi t}\\) represents",
     "question_gu": "",
     "options_en": [
       "Unit circle rotating once in a second",
@@ -26455,13 +26455,13 @@
     "id": "physical_nov23_q13",
     "paper_id": "physical_nov23",
     "exam": "November 2023",
-    "question_en": "The (distance)² between two points in special theory of relativity may be expressed as (η_μν = Minkowski metric, μ, ν = {0, 1, 2, 3}. Two points are A(x, y, z, t) and B(x′, y′, z′, t′).)",
+    "question_en": "The (distance)² between two points in special theory of relativity may be expressed as (\\(\\eta_{\\mu\\nu}\\) = Minkowski metric, μ, ν = {0, 1, 2, 3}. Two points are A(x, y, z, t) and B(x′, y′, z′, t′).)",
     "question_gu": "",
     "options_en": [
       "(x − x′)² + (y − y′)² + (z − z′)² + (t − t′)²",
       "(x − x′)² − (y − y′)² + (z − z′)² − (t − t′)²",
-      "δ_μν dx^μ dx^ν",
-      "η_μν dx^μ dx^ν"
+      "\\(\\delta_{\\mu\\nu}\\) dx\\(^{\\mu }\\) dx\\(^{\\nu }\\)",
+      "\\(\\eta_{\\mu\\nu}\\) dx\\(^{\\mu }\\) dx\\(^{\\nu }\\)"
     ],
     "options_gu": [],
     "answer": "D",
@@ -26707,7 +26707,7 @@
     "id": "physical_nov23_q20",
     "paper_id": "physical_nov23",
     "exam": "November 2023",
-    "question_en": "Consider small oscillations in a system of generalized coordinates qᵢ with three degrees of freedom. If ηᵢ denote the deviations of qᵢ from its equilibrium positions q̃ᵢ, i.e. qᵢ = q̃ᵢ + ηᵢ. Imagine that the potential V at the equilibrium Ṽ = 2. Then",
+    "question_en": "Consider small oscillations in a system of generalized coordinates qᵢ with three degrees of freedom. If ηᵢ denote the deviations of qᵢ from its equilibrium positions \\(\\tilde{q}_{i}\\), i.e. qᵢ = \\(\\tilde{q}_{i}\\) + ηᵢ. Imagine that the potential V at the equilibrium Ṽ = 2. Then",
     "question_gu": "",
     "options_en": [
       "V = (Vᵢⱼ ηᵢ ηⱼ), where Vᵢⱼ = (3 × 3) matrix",
@@ -26743,13 +26743,13 @@
     "id": "physical_nov23_q21",
     "paper_id": "physical_nov23",
     "exam": "November 2023",
-    "question_en": "The special theory of relativity is defined with one real time (t) coordinate and three space coordinates (x⃗). Select the correct option from the below statements.",
+    "question_en": "The special theory of relativity is defined with one real time (t) coordinate and three space coordinates (\\(\\vec{x}\\)). Select the correct option from the below statements.",
     "question_gu": "",
     "options_en": [
-      "t is periodic and x⃗ is aperiodic",
-      "(t, x⃗) are periodic coordinates",
-      "(t, x⃗) are aperiodic coordinates",
-      "t is aperiodic and x⃗ is periodic"
+      "t is periodic and \\(\\vec{x}\\) is aperiodic",
+      "(t, \\(\\vec{x}\\)) are periodic coordinates",
+      "(t, \\(\\vec{x}\\)) are aperiodic coordinates",
+      "t is aperiodic and \\(\\vec{x}\\) is periodic"
     ],
     "options_gu": [],
     "answer": "D",
@@ -26999,10 +26999,10 @@
     "question_en": "Which of the following is the most general expression for current density in the case of electromagnetic fields passing through a medium (J represents current density and f, b, p stands for true, bond and polarization respectively)?",
     "question_gu": "",
     "options_en": [
-      "J = J_f",
-      "J = J_f + J_b",
-      "J = J_f + J_b + J_p",
-      "J = J_f + J_b + J_p + μ₀ε₀ ∂E/∂t"
+      "J = \\(J_{f}\\)",
+      "J = \\(J_{f}\\) + \\(J_{b}\\)",
+      "J = \\(J_{f}\\) + \\(J_{b}\\) + \\(J_{p}\\)",
+      "J = \\(J_{f}\\) + \\(J_{b}\\) + \\(J_{p}\\) + μ₀ε₀ ∂E/∂t"
     ],
     "options_gu": [],
     "answer": "D",
@@ -27107,10 +27107,10 @@
     "question_en": "Which of the following represents a wave of fixed shape propagating in the z direction (v represents velocity and t represents time)?",
     "question_gu": "",
     "options_en": [
-      "E₀ e^(−a(3z² − vt))",
-      "E₀ e^(−3az²)",
-      "E₀ e^(−a(3z − vt))",
-      "E₀ e^(−3at²)"
+      "E₀ e\\(^{-a(3z^{2} - vt)}\\)",
+      "E₀ e\\(^{-3az^{2}}\\)",
+      "E₀ e\\(^{-a(3z - vt)}\\)",
+      "E₀ e\\(^{-3at^{2}}\\)"
     ],
     "options_gu": [],
     "answer": "C",
@@ -27284,7 +27284,7 @@
     "id": "physical_nov23_q36",
     "paper_id": "physical_nov23",
     "exam": "November 2023",
-    "question_en": "An eigen-function (e^(−ik⃗·x⃗)) describes the wave propagation in negative x⃗-direction. It ensures a positive eigen-value p. Then",
+    "question_en": "An eigen-function (e\\(^{-i\\vec{k}\\cdot \\vec{x}}\\)) describes the wave propagation in negative \\(\\vec{x}\\)-direction. It ensures a positive eigen-value p. Then",
     "question_gu": "",
     "options_en": [
       "p = +ħk",
@@ -27395,10 +27395,10 @@
     "question_en": "The relativistic equation of motion for a scalar sub-atomic particle of mass m in absence of a source is given by",
     "question_gu": "",
     "options_en": [
-      "(∂̄² + m²)φ = 0 only",
-      "(∂̄² − m²)φ = 0 only",
-      "(∂̄² ± m²)φ = 0",
-      "∂̄²φ = 0"
+      "(\\(\\bar{\\partial}\\)² + m²)φ = 0 only",
+      "(\\(\\bar{\\partial}\\)² − m²)φ = 0 only",
+      "(\\(\\bar{\\partial}\\)² ± m²)φ = 0",
+      "\\(\\bar{\\partial}\\)²φ = 0"
     ],
     "options_gu": [],
     "answer": "A",
@@ -27572,13 +27572,13 @@
     "id": "physical_nov23_q44",
     "paper_id": "physical_nov23",
     "exam": "November 2023",
-    "question_en": "Let ψ_a and ψ_b denote the wave functions of two particles satisfying the Pauli's exclusion principle. If (r⃗₁, r⃗₂) are the position vectors in arbitrary order of the particles, then the resultant wave function ψ̄ is proportional to",
+    "question_en": "Let \\(\\psi_{a}\\) and \\(\\psi_{b}\\) denote the wave functions of two particles satisfying the Pauli's exclusion principle. If (\\(\\vec{r}_{1}\\), \\(\\vec{r}_{2}\\)) are the position vectors in arbitrary order of the particles, then the resultant wave function \\(\\bar{\\psi}\\) is proportional to",
     "question_gu": "",
     "options_en": [
-      "(ψ_a(r₂) ψ_b(r₁) + ψ_b(r₂) ψ_a(r₁))",
-      "(ψ_a(r₂) ψ_b(r₁) − ψ_b(r₂) ψ_a(r₁))",
-      "(ψ_a(r₁) ψ_b(r₂))",
-      "(ψ_a(r₂) ψ_b(r₁))"
+      "(\\(\\psi_{a}\\)(r₂) \\(\\psi_{b}\\)(r₁) + \\(\\psi_{b}\\)(r₂) \\(\\psi_{a}\\)(r₁))",
+      "(\\(\\psi_{a}\\)(r₂) \\(\\psi_{b}\\)(r₁) − \\(\\psi_{b}\\)(r₂) \\(\\psi_{a}\\)(r₁))",
+      "(\\(\\psi_{a}\\)(r₁) \\(\\psi_{b}\\)(r₂))",
+      "(\\(\\psi_{a}\\)(r₂) \\(\\psi_{b}\\)(r₁))"
     ],
     "options_gu": [],
     "answer": "B",
@@ -27719,10 +27719,10 @@
     "question_en": "The relation between Boyle's temperature and critical temperature is",
     "question_gu": "",
     "options_en": [
-      "2T_B = (8/27)T_C",
-      "3T_B = (5/13)T_C",
-      "T_B = (3/2)T_C",
-      "T_B = (27/8)T_C"
+      "2T_B = (8/27)\\(T_{C}\\)",
+      "3T_B = (5/13)\\(T_{C}\\)",
+      "\\(T_{B}\\) = (3/2)\\(T_{C}\\)",
+      "\\(T_{B}\\) = (27/8)\\(T_{C}\\)"
     ],
     "options_gu": [],
     "answer": "D",
@@ -27824,13 +27824,13 @@
     "id": "physical_nov23_q51",
     "paper_id": "physical_nov23",
     "exam": "November 2023",
-    "question_en": "In a reversible cycle, the value of the integral ∮ dQ/T is",
+    "question_en": "In a reversible cycle, the value of the integral \\(\\oint\\) dQ/T is",
     "question_gu": "",
     "options_en": [
-      "∮ dQ/T > 0",
-      "∮ dQ/T < 0",
-      "∮ dQ/T = 0",
-      "∮ dQ/T = constant"
+      "\\(\\oint\\) dQ/T > 0",
+      "\\(\\oint\\) dQ/T < 0",
+      "\\(\\oint\\) dQ/T = 0",
+      "\\(\\oint\\) dQ/T = constant"
     ],
     "options_gu": [],
     "answer": "C",
@@ -27968,7 +27968,7 @@
     "id": "physical_nov23_q55",
     "paper_id": "physical_nov23",
     "exam": "November 2023",
-    "question_en": "The relative probability of two states having energy difference of 4.8 × 10⁻²¹ J is e². Calculate the temperature (K_B = 1.38 × 10⁻²³).",
+    "question_en": "The relative probability of two states having energy difference of 4.8 × 10⁻²¹ J is e². Calculate the temperature (\\(K_{B}\\) = 1.38 × 10⁻²³).",
     "question_gu": "",
     "options_en": [
       "100.5 K",
@@ -28041,13 +28041,13 @@
     "id": "physical_nov23_q57",
     "paper_id": "physical_nov23",
     "exam": "November 2023",
-    "question_en": "If I_C(sat) = 5 mA then determine R_B and R_C for the transistor inverter shown below (V_CC = 10 V, β = 100, V_BE = 0.7 V; input Vᵢ is a 0 V / 10 V pulse and output V_C switches between 10 V and 0 V).",
+    "question_en": "If \\(I_{C}\\)(sat) = 5 mA then determine \\(R_{B}\\) and \\(R_{C}\\) for the transistor inverter shown below (\\(V_{C}\\)C = 10 V, β = 100, \\(V_{BE}\\) = 0.7 V; input Vᵢ is a 0 V / 10 V pulse and output \\(V_{C}\\) switches between 10 V and 0 V).",
     "question_gu": "",
     "options_en": [
-      "R_B = 186 kΩ and R_C = 2 kΩ",
-      "R_B = 2 kΩ and R_C = 186 kΩ",
-      "R_B = 100 kΩ and R_C = 4.7 kΩ",
-      "R_B = 4.7 kΩ and R_C = 100 kΩ"
+      "\\(R_{B}\\) = 186 kΩ and \\(R_{C}\\) = 2 kΩ",
+      "\\(R_{B}\\) = 2 kΩ and \\(R_{C}\\) = 186 kΩ",
+      "\\(R_{B}\\) = 100 kΩ and \\(R_{C}\\) = 4.7 kΩ",
+      "\\(R_{B}\\) = 4.7 kΩ and \\(R_{C}\\) = 100 kΩ"
     ],
     "options_gu": [],
     "answer": "A",
@@ -28114,13 +28114,13 @@
     "id": "physical_nov23_q59",
     "paper_id": "physical_nov23",
     "exam": "November 2023",
-    "question_en": "Find out the Load current (I_L) in the network shown below.",
+    "question_en": "Find out the Load current (\\(I_{L}\\)) in the network shown below.",
     "question_gu": "",
     "options_en": [
-      "I_L = −V_s/(R + Z_L)",
-      "I_L = +V_s/(R′ + Z_L)",
-      "I_L = +V_s/(R + R′)",
-      "I_L = −V_s/R"
+      "\\(I_{L}\\) = −\\(V_{s}\\)/(R + \\(Z_{L}\\))",
+      "\\(I_{L}\\) = +\\(V_{s}\\)/(R′ + \\(Z_{L}\\))",
+      "\\(I_{L}\\) = +\\(V_{s}\\)/(R + R′)",
+      "\\(I_{L}\\) = −\\(V_{s}\\)/R"
     ],
     "options_gu": [],
     "answer": "D",
@@ -28151,13 +28151,13 @@
     "id": "physical_nov23_q60",
     "paper_id": "physical_nov23",
     "exam": "November 2023",
-    "question_en": "Find out the output voltage (V₀) in the network shown below. (R-2R ladder network with source V_R feeding an inverting op-amp with 2R input resistor and 3R feedback resistor)",
+    "question_en": "Find out the output voltage (V₀) in the network shown below. (R-2R ladder network with source \\(V_{R}\\) feeding an inverting op-amp with 2R input resistor and 3R feedback resistor)",
     "question_gu": "",
     "options_en": [
-      "V_R/2",
-      "V_R/4",
-      "V_R/8",
-      "V_R/16"
+      "\\(V_{R}\\)/2",
+      "\\(V_{R}\\)/4",
+      "\\(V_{R}\\)/8",
+      "\\(V_{R}\\)/16"
     ],
     "options_gu": [],
     "answer": "B",
@@ -28406,7 +28406,7 @@
     "id": "physical_nov23_q67",
     "paper_id": "physical_nov23",
     "exam": "November 2023",
-    "question_en": "Identify the element which has a K_α X-ray line of wavelength 1.80 × 10⁻¹⁰ m.",
+    "question_en": "Identify the element which has a \\(K_{\\alpha}\\) X-ray line of wavelength 1.80 × 10⁻¹⁰ m.",
     "question_gu": "",
     "options_en": [
       "25 − Mn",
@@ -28698,8 +28698,8 @@
     "question_gu": "",
     "options_en": [
       "T",
-      "T^(−1/2)",
-      "T^(1/2)",
+      "T\\(^{-1/2}\\)",
+      "T\\(^{1/2}\\)",
       "T²"
     ],
     "options_gu": [],
@@ -28730,13 +28730,13 @@
     "id": "physical_nov23_q76",
     "paper_id": "physical_nov23",
     "exam": "November 2023",
-    "question_en": "For a diatomic molecule with the vibrational quantum number n and rotational quantum number J, the vibrational spacing ΔEₙ = Eₙ − Eₙ₋₁ and the rotational level spacing ΔE_J = E_J − E_(J−1) are approximately.",
+    "question_en": "For a diatomic molecule with the vibrational quantum number n and rotational quantum number J, the vibrational spacing ΔEₙ = Eₙ − Eₙ₋₁ and the rotational level spacing Δ\\(E_{J}\\) = \\(E_{J}\\) − E_(J−1) are approximately.",
     "question_gu": "",
     "options_en": [
-      "ΔEₙ = constant, ΔE_J = constant",
-      "ΔEₙ = constant, ΔE_J ∝ J",
-      "ΔEₙ ∝ n, ΔE_J ∝ J",
-      "ΔEₙ ∝ n, ΔE_J ∝ J²"
+      "ΔEₙ = constant, Δ\\(E_{J}\\) = constant",
+      "ΔEₙ = constant, Δ\\(E_{J}\\) ∝ J",
+      "ΔEₙ ∝ n, Δ\\(E_{J}\\) ∝ J",
+      "ΔEₙ ∝ n, Δ\\(E_{J}\\) ∝ J²"
     ],
     "options_gu": [],
     "answer": "B",
@@ -28802,13 +28802,13 @@
     "id": "physical_nov23_q78",
     "paper_id": "physical_nov23",
     "exam": "November 2023",
-    "question_en": "The interplanar spacing (d_hkl) of tetragonal crystal system is",
+    "question_en": "The interplanar spacing (\\(d_{h}\\)kl) of tetragonal crystal system is",
     "question_gu": "",
     "options_en": [
-      "[(4/3)(h² + hk + k²)/a² + l²/c²]^(−1/2)",
-      "[h²/a² + k²/b² + l²/c²]^(−1/2)",
-      "[(h² + k²)/a² + l²/c²]^(−1/2)",
-      "a(h² + k² + l²)^(−1/2)"
+      "[(4/3)(h² + hk + k²)/a² + l²/c²]\\(^{-1/2}\\)",
+      "[h²/a² + k²/b² + l²/c²]\\(^{-1/2}\\)",
+      "[(h² + k²)/a² + l²/c²]\\(^{-1/2}\\)",
+      "a(h² + k² + l²)\\(^{-1/2}\\)"
     ],
     "options_gu": [],
     "answer": "C",
@@ -28874,7 +28874,7 @@
     "id": "physical_nov23_q80",
     "paper_id": "physical_nov23",
     "exam": "November 2023",
-    "question_en": "The potential energy of a system of two atoms is given by U = −A/R⁶ + B/R¹². If the atoms form a stable bond with bond length 3 Å and the bond energy 1.8 eV, what is the critical separation R_c?",
+    "question_en": "The potential energy of a system of two atoms is given by U = −A/R⁶ + B/R¹². If the atoms form a stable bond with bond length 3 Å and the bond energy 1.8 eV, what is the critical separation \\(R_{c}\\)?",
     "question_gu": "",
     "options_en": [
       "2.33 Å",
@@ -28913,10 +28913,10 @@
     "question_en": "The vacancy concentration 'n' in a monoatomic solid at a certain temperature T is given by",
     "question_gu": "",
     "options_en": [
-      "N exp(E_V/KT)",
-      "N exp(−E_V/KT)",
-      "N exp(E_V/2KT)",
-      "N exp(−E_V/2KT)"
+      "N exp(\\(E_{V}\\)/KT)",
+      "N exp(−\\(E_{V}\\)/KT)",
+      "N exp(\\(E_{V}\\)/2KT)",
+      "N exp(−\\(E_{V}\\)/2KT)"
     ],
     "options_gu": [],
     "answer": "B",
@@ -28950,9 +28950,9 @@
     "question_gu": "",
     "options_en": [
       "2M/K",
-      "(2M/K)^(1/2)",
+      "(2M/K)\\(^{1/2}\\)",
       "2K/M",
-      "(2K/M)^(1/2)"
+      "(2K/M)\\(^{1/2}\\)"
     ],
     "options_gu": [],
     "answer": "D",
@@ -29059,7 +29059,7 @@
     "options_en": [
       "m* = ħ²/(2a²β cos ka)",
       "m* = [ħ/(2a²β cos ka)]²",
-      "m* = [ħ/(2a²β cos ka)]^(1/2)",
+      "m* = [ħ/(2a²β cos ka)]\\(^{1/2}\\)",
       "m* = ħ/(2a²β cos ka)"
     ],
     "options_gu": [],
@@ -29275,7 +29275,7 @@
     "options_en": [
       "V(r) = −αs²/r + Ar",
       "V(r) = (1/4πε₀) q₁q₂/r²",
-      "V(r) = −(g²/4π) e^(−r/R)/r",
+      "V(r) = −(g²/4π) e\\(^{-r/R}\\)/r",
       "V(r) = Ar + C"
     ],
     "options_gu": [],
@@ -29594,11 +29594,11 @@
     "id": "physical_nov25_q01",
     "paper_id": "physical_nov25",
     "exam": "November 2025",
-    "question_en": "Let A = [[2,1],[0,2]]. Then A^5 is",
+    "question_en": "Let A = [[2,1],[0,2]]. Then A\\(^{5}\\) is",
     "question_gu": "",
     "options_en": [
       "32I",
-      "2^5 A",
+      "2\\(^{5}\\) A",
       "16A − 80I",
       "80A − 128I"
     ],
@@ -29627,7 +29627,7 @@
     "id": "physical_nov25_q02",
     "paper_id": "physical_nov25",
     "exam": "November 2025",
-    "question_en": "Let M = [[4,1,−1],[2,1,1],[0,0,3]] and v = [1,2,0]^T. Then",
+    "question_en": "Let M = [[4,1,−1],[2,1,1],[0,0,3]] and v = [1,2,0]\\(^{T}\\). Then",
     "question_gu": "",
     "options_en": [
       "v is the eigenvector of M with eigenvalue 2",
@@ -29693,7 +29693,7 @@
     "id": "physical_nov25_q04",
     "paper_id": "physical_nov25",
     "exam": "November 2025",
-    "question_en": "Function f(x) = 4x(1−x) for −1≤x≤0 and 4x(1+x) for 0≤x≤1; its Fourier coefficient b_n is given by",
+    "question_en": "Function f(x) = 4x(1−x) for −1≤x≤0 and 4x(1+x) for 0≤x≤1; its Fourier coefficient \\(b_{n}\\) is given by",
     "question_gu": "",
     "options_en": [
       "32/(π³n³) for odd n and 0 for even n",
@@ -29759,7 +29759,7 @@
     "id": "physical_nov25_q06",
     "paper_id": "physical_nov25",
     "exam": "November 2025",
-    "question_en": "The Laplace transform of t e^(−2t) cos(3t) is",
+    "question_en": "The Laplace transform of t e\\(^{-2t}\\) cos(3t) is",
     "question_gu": "",
     "options_en": [
       "(s+2)/[(s+2)²+9]",
@@ -29792,7 +29792,7 @@
     "id": "physical_nov25_q07",
     "paper_id": "physical_nov25",
     "exam": "November 2025",
-    "question_en": "The coefficient of x^8 in Taylor series expansion of f(x)=cos(x²) about x=2π is",
+    "question_en": "The coefficient of x\\(^{8}\\) in Taylor series expansion of f(x)=cos(x²) about x=2π is",
     "question_gu": "",
     "options_en": [
       "1/8",
@@ -30155,13 +30155,13 @@
     "id": "physical_nov25_q17",
     "paper_id": "physical_nov25",
     "exam": "November 2025",
-    "question_en": "The Lagrangian of a particle moving in a plane is L = ẋ ẏ − x² − y². In polar coordinates, the canonical momentum p_r conjugate to r is",
+    "question_en": "The Lagrangian of a particle moving in a plane is L = \\(\\dot{x}\\) \\(\\dot{y}\\) − x² − y². In polar coordinates, the canonical momentum \\(p_{r}\\) conjugate to r is",
     "question_gu": "",
     "options_en": [
-      "ṙ sinθ + r θ̇ cosθ",
-      "ṙ sinθ + r θ̈ cosθ",
-      "ṙ sin2θ + r θ̇ cos2θ",
-      "ṙ sin2θ + r θ̈ cos2θ"
+      "\\(\\dot{r}\\) sinθ + r \\(\\dot{\\theta}\\) cosθ",
+      "\\(\\dot{r}\\) sinθ + r \\(\\ddot{\\theta}\\) cosθ",
+      "\\(\\dot{r}\\) sin2θ + r \\(\\dot{\\theta}\\) cos2θ",
+      "\\(\\dot{r}\\) sin2θ + r \\(\\ddot{\\theta}\\) cos2θ"
     ],
     "options_gu": [],
     "answer": "C",
@@ -30221,7 +30221,7 @@
     "id": "physical_nov25_q19",
     "paper_id": "physical_nov25",
     "exam": "November 2025",
-    "question_en": "Consider a transformation Q=pq^s, p=q^r, where r,s are constants. This transformation is canonical if",
+    "question_en": "Consider a transformation Q=pq\\(^{s}\\), p=q\\(^{r}\\), where r,s are constants. This transformation is canonical if",
     "question_gu": "",
     "options_en": [
       "r=−1 and s=2",
@@ -30254,7 +30254,7 @@
     "id": "physical_nov25_q20",
     "paper_id": "physical_nov25",
     "exam": "November 2025",
-    "question_en": "Two events, 10^−7 s apart in time, take place at two points 50 m apart on x-axis. Find the speed of an observer moving along x-axis who observes the two events simultaneously, and the spatial separation Δx′.",
+    "question_en": "Two events, 10\\(^{-7}\\) s apart in time, take place at two points 50 m apart on x-axis. Find the speed of an observer moving along x-axis who observes the two events simultaneously, and the spatial separation Δx′.",
     "question_gu": "",
     "options_en": [
       "v=2c/5, Δx′=25 m",
@@ -30422,10 +30422,10 @@
     "question_en": "A uniform magnetic field in the +z direction passes through a circular metal loop of radius 1 cm and resistance 1 Ω in the xy plane. Field strength is reduced from 10 T to 9 T in 1 s. Charge transferred across any point is approximately",
     "question_gu": "",
     "options_en": [
-      "3.1×10^−4 C",
-      "3.4×10^−4 C",
-      "4.2×10^−4 C",
-      "5.2×10^−4 C"
+      "3.1×10\\(^{-4}\\) C",
+      "3.4×10\\(^{-4}\\) C",
+      "4.2×10\\(^{-4}\\) C",
+      "5.2×10\\(^{-4}\\) C"
     ],
     "options_gu": [],
     "answer": "A",
@@ -30452,7 +30452,7 @@
     "id": "physical_nov25_q26",
     "paper_id": "physical_nov25",
     "exam": "November 2025",
-    "question_en": "A pair of scalar and vector potentials are given by V = V₀ (Constant) and A⃗ = A₀ sin(kx − ωt) ŷ. Which of the following statement is true?",
+    "question_en": "A pair of scalar and vector potentials are given by V = V₀ (Constant) and \\(\\vec{A}\\) = A₀ sin(kx − ωt) ŷ. Which of the following statement is true?",
     "question_gu": "",
     "options_en": [
       "They satisfy Coulomb and Lorenz gauges",
@@ -30485,7 +30485,7 @@
     "id": "physical_nov25_q27",
     "paper_id": "physical_nov25",
     "exam": "November 2025",
-    "question_en": "Unpolarized light of intensity 100 W/m² is incident on an air-glass interface. n_air=1, n_glass=1.6 and angle of incidence is 58°. The reflected intensity is",
+    "question_en": "Unpolarized light of intensity 100 W/m² is incident on an air-glass interface. \\(n_{a}\\)ir=1, \\(n_{g}\\)lass=1.6 and angle of incidence is 58°. The reflected intensity is",
     "question_gu": "",
     "options_en": [
       "0 W/m²",
@@ -30521,10 +30521,10 @@
     "question_en": "The time-dependent position of a point charge of 1 mC is x(t)=3t³+2t. The power radiated by this charge at t=1 s is approximately",
     "question_gu": "",
     "options_en": [
-      "3.6×10^−29 W",
-      "7.2×10^−29 W",
-      "14.4×10^−29 W",
-      "28.8×10^−29 W"
+      "3.6×10\\(^{-29}\\) W",
+      "7.2×10\\(^{-29}\\) W",
+      "14.4×10\\(^{-29}\\) W",
+      "28.8×10\\(^{-29}\\) W"
     ],
     "options_gu": [],
     "answer": "B",
@@ -30551,7 +30551,7 @@
     "id": "physical_nov25_q29",
     "paper_id": "physical_nov25",
     "exam": "November 2025",
-    "question_en": "In a region, volume charge density varies as ρ(t)=ρ₀e^(−t), with ρ₀=5 mC/m³. At t=0, the divergence of current density J is",
+    "question_en": "In a region, volume charge density varies as ρ(t)=ρ₀e\\(^{-t}\\), with ρ₀=5 mC/m³. At t=0, the divergence of current density J is",
     "question_gu": "",
     "options_en": [
       "1 mA/m³",
@@ -30617,7 +30617,7 @@
     "id": "physical_nov25_q31",
     "paper_id": "physical_nov25",
     "exam": "November 2025",
-    "question_en": "Polarized light has E_x=E₀cos(ωt) and E_y=E₀cos(ωt+π/2). Passing through an ideal polarizer at 45° to x-axis, transmitted intensity in terms of incident intensity I₀ is",
+    "question_en": "Polarized light has \\(E_{x}\\)=E₀cos(ωt) and \\(E_{y}\\)=E₀cos(ωt+π/2). Passing through an ideal polarizer at 45° to x-axis, transmitted intensity in terms of incident intensity I₀ is",
     "question_gu": "",
     "options_en": [
       "I₀/4",
@@ -30650,13 +30650,13 @@
     "id": "physical_nov25_q32",
     "paper_id": "physical_nov25",
     "exam": "November 2025",
-    "question_en": "A particle of charge 1.6×10^−19 C and mass 9.1×10^−31 kg enters uniform E=3×10^4 V/m and B=2.02 T. Its initial velocity is v₀ x̂ and it moves undeflected. Find v₀.",
+    "question_en": "A particle of charge 1.6×10\\(^{-19}\\) C and mass 9.1×10\\(^{-31}\\) kg enters uniform E=3×10\\(^{4}\\) V/m and B=2.02 T. Its initial velocity is v₀ \\(\\hat{x}\\) and it moves undeflected. Find v₀.",
     "question_gu": "",
     "options_en": [
-      "1.0×10^4 m/s",
-      "1.2×10^4 m/s",
-      "1.5×10^4 m/s",
-      "2.0×10^4 m/s"
+      "1.0×10\\(^{4}\\) m/s",
+      "1.2×10\\(^{4}\\) m/s",
+      "1.5×10\\(^{4}\\) m/s",
+      "2.0×10\\(^{4}\\) m/s"
     ],
     "options_gu": [],
     "answer": "C",
@@ -30683,7 +30683,7 @@
     "id": "physical_nov25_q33",
     "paper_id": "physical_nov25",
     "exam": "November 2025",
-    "question_en": "A plane electromagnetic wave is normally incident on a surface with ε_r=4. Incident electric-field magnitude is 100 V/m. The transmitted electric-field magnitude is",
+    "question_en": "A plane electromagnetic wave is normally incident on a surface with \\(\\varepsilon_{r}\\)=4. Incident electric-field magnitude is 100 V/m. The transmitted electric-field magnitude is",
     "question_gu": "",
     "options_en": [
       "33.3 V/m",
@@ -30749,12 +30749,12 @@
     "id": "physical_nov25_q35",
     "paper_id": "physical_nov25",
     "exam": "November 2025",
-    "question_en": "A sphere of linear dielectric material has embedded uniform free charge density ρ. Find potential at the centre relative to infinity, radius R, dielectric constant ε_r.",
+    "question_en": "A sphere of linear dielectric material has embedded uniform free charge density ρ. Find potential at the centre relative to infinity, radius R, dielectric constant \\(\\varepsilon_{r}\\).",
     "question_gu": "",
     "options_en": [
       "ρR²/(3ε₀)(1+1/(2ε_r))",
       "ρR²/(2ε₀)(1+1/(3ε_r))",
-      "ρR²/(3ε₀)(1+1/ε_r)",
+      "ρR²/(3ε₀)(1+1/\\(\\varepsilon_{r}\\))",
       "ρR²/ε₀(1+1/(2ε_r))"
     ],
     "options_gu": [],
@@ -30881,7 +30881,7 @@
     "id": "physical_nov25_q39",
     "paper_id": "physical_nov25",
     "exam": "November 2025",
-    "question_en": "Consider a state which is given in terms of three orthonormal vectors |φ₁⟩, |φ₂⟩ and |φ₃⟩ as follows: |ψ⟩ = (1/√15)|φ₁⟩ + (1/√3)|φ₂⟩ + (1/√5)|φ₃⟩, where |φₙ⟩ are eigenstates of operator B̂ such that B̂|φₙ⟩ = (3n² − 1)|φₙ⟩ where n = 1, 2, 3, ... Find the expectation value of B̂ for the state |ψ⟩.",
+    "question_en": "Consider a state which is given in terms of three orthonormal vectors |φ₁⟩, |φ₂⟩ and |φ₃⟩ as follows: |ψ⟩ = (1/√15)|φ₁⟩ + (1/√3)|φ₂⟩ + (1/√5)|φ₃⟩, where |φₙ⟩ are eigenstates of operator \\(\\hat{B}\\) such that \\(\\hat{B}\\)|φₙ⟩ = (3n² − 1)|φₙ⟩ where n = 1, 2, 3, ... Find the expectation value of \\(\\hat{B}\\) for the state |ψ⟩.",
     "question_gu": "",
     "options_en": [
       "15",
@@ -30918,7 +30918,7 @@
     "question_en": "Which one is NOT correct expression of Hamiltonian in terms of creation, annihilation and number operators for linear Harmonic oscillator?",
     "question_gu": "",
     "options_en": [
-      "Ĥ = ℏω(N̂ + 1/2)",
+      "Ĥ = ℏω(\\(\\hat{N}\\) + 1/2)",
       "Ĥ = ℏω(aa† + 1/2)",
       "Ĥ = ℏω(a†a + 1/2)",
       "Ĥ = ℏω(aa† − 1/2)"
@@ -31014,7 +31014,7 @@
     "id": "physical_nov25_q43",
     "paper_id": "physical_nov25",
     "exam": "November 2025",
-    "question_en": "A spin half particle is in a linear superposition (0.8|↑⟩ + 0.6|↓⟩) of its spin up and spin down states. If |↑⟩ and |↓⟩ are the eigenstates of σ_z, then what is the expectation value of operator (2σ_z + σ_x)? Here symbols have their usual meanings.",
+    "question_en": "A spin half particle is in a linear superposition (0.8|↑⟩ + 0.6|↓⟩) of its spin up and spin down states. If |↑⟩ and |↓⟩ are the eigenstates of \\(\\sigma_{z}\\), then what is the expectation value of operator (2σ_z + \\(\\sigma_{x}\\))? Here symbols have their usual meanings.",
     "question_gu": "",
     "options_en": [
       "0.48",
@@ -31048,13 +31048,13 @@
     "id": "physical_nov25_q44",
     "paper_id": "physical_nov25",
     "exam": "November 2025",
-    "question_en": "If L̂ and p̂ be the angular and linear momentum operators, respectively, for a particle. The commutator [L̂ₓ, p̂_z] is",
+    "question_en": "If \\(\\hat{L}\\) and \\(\\hat{p}\\) be the angular and linear momentum operators, respectively, for a particle. The commutator [\\(\\hat{L}_{x}\\), \\(\\hat{p}\\)_z] is",
     "question_gu": "",
     "options_en": [
-      "iℏp_y",
+      "iℏ\\(p_{y}\\)",
       "0",
-      "−iℏp_y",
-      "ℏp_y"
+      "−iℏ\\(p_{y}\\)",
+      "ℏ\\(p_{y}\\)"
     ],
     "options_gu": [],
     "answer": "C",
@@ -31314,7 +31314,7 @@
     "id": "physical_nov25_q52",
     "paper_id": "physical_nov25",
     "exam": "November 2025",
-    "question_en": "A system of 4 non-interacting particles with distinguishable magnetic spins of magnetic moment μ_B is kept in external magnetic field B. The number of microstates corresponding to total energy magnitude E=2μ_BB is",
+    "question_en": "A system of 4 non-interacting particles with distinguishable magnetic spins of magnetic moment \\(\\mu_{B}\\) is kept in external magnetic field B. The number of microstates corresponding to total energy magnitude E=2μ_BB is",
     "question_gu": "",
     "options_en": [
       "2",
@@ -31347,13 +31347,13 @@
     "id": "physical_nov25_q53",
     "paper_id": "physical_nov25",
     "exam": "November 2025",
-    "question_en": "For a 2D free electron gas, electron density n and Fermi energy E_F are related by",
+    "question_en": "For a 2D free electron gas, electron density n and Fermi energy \\(E_{F}\\) are related by",
     "question_gu": "",
     "options_en": [
-      "n=(2mE_F)^(3/2)/(3π²ℏ³)",
+      "n=(2mE_F)\\(^{3/2}\\)/(3π²ℏ³)",
       "n=mE_F/(πℏ²)",
       "n=mE_F/(2π²ℏ²)",
-      "n=(2mE_F)^(3/2)/(πℏ²)"
+      "n=(2mE_F)\\(^{3/2}\\)/(πℏ²)"
     ],
     "options_gu": [],
     "answer": "C",
@@ -31380,7 +31380,7 @@
     "id": "physical_nov25_q54",
     "paper_id": "physical_nov25",
     "exam": "November 2025",
-    "question_en": "For photon gas, u=aT^4 and P=4/3 (as printed). If energy per unit volume is written as α aT^3, the value of α is",
+    "question_en": "For photon gas, u=aT\\(^{4}\\) and P=4/3 (as printed). If energy per unit volume is written as α aT\\(^{3}\\), the value of α is",
     "question_gu": "",
     "options_en": [
       "1.33",
@@ -31413,7 +31413,7 @@
     "id": "physical_nov25_q55",
     "paper_id": "physical_nov25",
     "exam": "November 2025",
-    "question_en": "For a Bose-Einstein condensate at fixed N,V, if T/T_c=1/4, the ratio N₀/N is",
+    "question_en": "For a Bose-Einstein condensate at fixed N,V, if T/\\(T_{c}\\)=1/4, the ratio N₀/N is",
     "question_gu": "",
     "options_en": [
       "1/8",
@@ -31479,13 +31479,13 @@
     "id": "physical_nov25_q57",
     "paper_id": "physical_nov25",
     "exam": "November 2025",
-    "question_en": "The partition function of a single gas molecule is Z_a. For N non-interacting gas molecules, the partition function is",
+    "question_en": "The partition function of a single gas molecule is \\(Z_{a}\\). For N non-interacting gas molecules, the partition function is",
     "question_gu": "",
     "options_en": [
-      "(Z_a)^N/N!",
-      "(Z_a)^N/N",
-      "(Z_a)^N",
-      "N(Z_a)^N"
+      "(\\(Z_{a}\\))\\(^{N}\\)/N!",
+      "(\\(Z_{a}\\))\\(^{N}\\)/N",
+      "(\\(Z_{a}\\))\\(^{N}\\)",
+      "N(\\(Z_{a}\\))\\(^{N}\\)"
     ],
     "options_gu": [],
     "answer": "A",
@@ -31778,7 +31778,7 @@
     "id": "physical_nov25_q66",
     "paper_id": "physical_nov25",
     "exam": "November 2025",
-    "question_en": "A Silicon solar cell has the following parameters: Open circuit voltage V_OC = 0.6 V; Short circuit current I_SC = 40 mA; Maximum power point V_mp = 0.48 V, I_mp = 36 mA. Calculate Fill Factor (FF) and power conversion efficiency (η) of the solar cell. Assume the incident power is 100 mW.",
+    "question_en": "A Silicon solar cell has the following parameters: Open circuit voltage \\(V_{OC}\\) = 0.6 V; Short circuit current \\(I_{SC}\\) = 40 mA; Maximum power point \\(V_{m}\\)p = 0.48 V, \\(I_{m}\\)p = 36 mA. Calculate Fill Factor (FF) and power conversion efficiency (η) of the solar cell. Assume the incident power is 100 mW.",
     "question_gu": "",
     "options_en": [
       "FF = 0.72 and η = 17.28%",
@@ -32242,7 +32242,7 @@
     "id": "physical_nov25_q80",
     "paper_id": "physical_nov25",
     "exam": "November 2025",
-    "question_en": "The charge density of a nucleus is ρ(r) = ρ₀e^(−r/a). What is the RMS radius of the nucleus in terms of a?",
+    "question_en": "The charge density of a nucleus is ρ(r) = ρ₀e\\(^{-r/a}\\). What is the RMS radius of the nucleus in terms of a?",
     "question_gu": "",
     "options_en": [
       "a",
@@ -32279,10 +32279,10 @@
     "question_en": "The mean moment of a nucleon in a nucleus of mass number A varies as",
     "question_gu": "",
     "options_en": [
-      "P ∝ A^(−2/3)",
-      "P ∝ A^(−1)",
-      "P ∝ A^(−1/2)",
-      "P ∝ A^(−1/3)"
+      "P ∝ A\\(^{-2/3}\\)",
+      "P ∝ A\\(^{-1}\\)",
+      "P ∝ A\\(^{-1/2}\\)",
+      "P ∝ A\\(^{-1/3}\\)"
     ],
     "options_gu": [],
     "answer": "D",
@@ -32410,7 +32410,7 @@
     "id": "physical_nov25_q85",
     "paper_id": "physical_nov25",
     "exam": "November 2025",
-    "question_en": "n → p + e⁻ + ν̄ₑ decays at rest. Given mₙ = 939.6 MeV/c², mₚ = 938.3 MeV/c², mₑ = 0.511 MeV/c² and m_ν̄ₑ = 0. If in a particular decay, the neutron as well as proton (created due to decay) are at rest, then the energy of anti-neutron is",
+    "question_en": "n → p + e⁻ + \\(\\bar{\\nu}_{e}\\) decays at rest. Given mₙ = 939.6 MeV/c², mₚ = 938.3 MeV/c², mₑ = 0.511 MeV/c² and \\(m_{\\bar{\\nu}_{e}}\\) = 0. If in a particular decay, the neutron as well as proton (created due to decay) are at rest, then the energy of anti-neutron is",
     "question_gu": "",
     "options_en": [
       "0.549 MeV",
@@ -32480,10 +32480,10 @@
     "question_en": "If decay constant of a radioactive sample is λ per minute, then the fraction that decays in the fifth minute is",
     "question_gu": "",
     "options_en": [
-      "e^(−4λ)",
-      "e^(−5λ)",
-      "e^(−4λ) − e^(−5λ) (printed as e^(−4λ−5λ))",
-      "e^(−4λ) + e^(−5λ)"
+      "e\\(^{-4\\lambda }\\)",
+      "e\\(^{-5\\lambda }\\)",
+      "e\\(^{-4\\lambda }\\) − e\\(^{-5\\lambda }\\) (printed as e\\(^{-4\\lambda -5\\lambda }\\))",
+      "e\\(^{-4\\lambda }\\) + e\\(^{-5\\lambda }\\)"
     ],
     "options_gu": [],
     "answer": "C",
@@ -32544,13 +32544,13 @@
     "id": "physical_nov25_q89",
     "paper_id": "physical_nov25",
     "exam": "November 2025",
-    "question_en": "The critical current I_c flowing through a superconducting ring of radius r is given by",
+    "question_en": "The critical current \\(I_{c}\\) flowing through a superconducting ring of radius r is given by",
     "question_gu": "",
     "options_en": [
-      "I_c=2πH_c/r",
-      "I_c=2πH_c/r²",
-      "I_c=2πH_c",
-      "I_c=2πH_c r"
+      "\\(I_{c}\\)=2π\\(H_{c}\\)/r",
+      "\\(I_{c}\\)=2π\\(H_{c}\\)/r²",
+      "\\(I_{c}\\)=2π\\(H_{c}\\)",
+      "\\(I_{c}\\)=2π\\(H_{c}\\) r"
     ],
     "options_gu": [],
     "answer": "D",
@@ -32577,7 +32577,7 @@
     "id": "physical_nov25_q90",
     "paper_id": "physical_nov25",
     "exam": "November 2025",
-    "question_en": "As a function of elastic stiffness constants C_ij, the longitudinal acoustic-wave velocity V_L along [110] in a cubic crystal is",
+    "question_en": "As a function of elastic stiffness constants \\(C_{i}\\)j, the longitudinal acoustic-wave velocity \\(V_{L}\\) along [110] in a cubic crystal is",
     "question_gu": "",
     "options_en": [
       "√(C11/ρ)",
@@ -32644,7 +32644,7 @@
     "id": "physical_nov25_q92",
     "paper_id": "physical_nov25",
     "exam": "November 2025",
-    "question_en": "For ε_k=E₀−α−2β cos(ka), the effective mass m* is",
+    "question_en": "For \\(\\varepsilon_{k}\\)=E₀−α−2β cos(ka), the effective mass m* is",
     "question_gu": "",
     "options_en": [
       "ℏ²/(4a²β cos ka)",
@@ -32680,10 +32680,10 @@
     "question_en": "The concentration n of Schottky imperfections in an ionic solid at temperature T is",
     "question_gu": "",
     "options_en": [
-      "N exp(E_p/k_BT)",
-      "N exp(E_p/2k_BT)",
-      "N exp(−E_p/k_BT)",
-      "N exp(−E_p/2k_BT)"
+      "N exp(\\(E_{p}\\)/\\(k_{B}\\)T)",
+      "N exp(\\(E_{p}\\)/2k_BT)",
+      "N exp(−\\(E_{p}\\)/\\(k_{B}\\)T)",
+      "N exp(−\\(E_{p}\\)/2k_BT)"
     ],
     "options_gu": [],
     "answer": "D",
@@ -32975,13 +32975,13 @@
     "id": "physical_oct10_q03",
     "paper_id": "physical_oct10",
     "exam": "24th October 2010",
-    "question_en": "If A⃗ · (B⃗ × C⃗) = 0 in 3-dimensional space, then:",
+    "question_en": "If \\(\\vec{A}\\) · (\\(\\vec{B}\\) × \\(\\vec{C}\\)) = 0 in 3-dimensional space, then:",
     "question_gu": "",
     "options_en": [
-      "A⃗, B⃗, C⃗ are coplanar",
-      "A⃗ is a null vector",
-      "A⃗, B⃗, C⃗ form a complete set of vectors in 3-dimensional space",
-      "Three vectors A⃗, B⃗ and C⃗ are mutually orthogonal"
+      "\\(\\vec{A}\\), \\(\\vec{B}\\), \\(\\vec{C}\\) are coplanar",
+      "\\(\\vec{A}\\) is a null vector",
+      "\\(\\vec{A}\\), \\(\\vec{B}\\), \\(\\vec{C}\\) form a complete set of vectors in 3-dimensional space",
+      "Three vectors \\(\\vec{A}\\), \\(\\vec{B}\\) and \\(\\vec{C}\\) are mutually orthogonal"
     ],
     "options_gu": [],
     "answer": "A",
@@ -33242,10 +33242,10 @@
     "question_en": "Which of the following suggests that the electrostatic field is conservative?",
     "question_gu": "",
     "options_en": [
-      "∇ · E⃗ = 0",
-      "∇ × E⃗ = 0",
-      "∇ · E⃗ = ρ/ε₀",
-      "∇²E⃗ = 0"
+      "∇ · \\(\\vec{E}\\) = 0",
+      "∇ × \\(\\vec{E}\\) = 0",
+      "∇ · \\(\\vec{E}\\) = ρ/ε₀",
+      "∇²\\(\\vec{E}\\) = 0"
     ],
     "options_gu": [],
     "answer": "B",
@@ -33475,8 +33475,8 @@
     "options_en": [
       "cos kx",
       "sin kx",
-      "e^(−kx)",
-      "e^(ikx)"
+      "e\\(^{-kx}\\)",
+      "e\\(^{ikx}\\)"
     ],
     "options_gu": [],
     "answer": "D",
@@ -33869,10 +33869,10 @@
     "question_en": "The K-map for a 3 input circuit is shown below (rows AB = 00, 01, 11, 10; columns C = 0, 1; 1s at AB=00 C=1, AB=01 C=0, AB=11 C=1, AB=10 C=0). What would be its logical expression?",
     "question_gu": "",
     "options_en": [
-      "ĀB̄ + C̄",
-      "ĀBC + ABC + AB̄C",
+      "Ā\\(\\bar{B}\\) + \\(\\bar{C}\\)",
+      "ĀBC + ABC + A\\(\\bar{B}\\)C",
       "A ⊕ B ⊕ C",
-      "ĀB + AC̄ + B̄C"
+      "ĀB + A\\(\\bar{C}\\) + \\(\\bar{B}\\)C"
     ],
     "options_gu": [],
     "answer": "C",
@@ -34399,15 +34399,15 @@
     "question_gu": "",
     "options_en": [
       "2",
-      "2^(1/2)",
-      "2^(1/3)",
+      "2\\(^{1/2}\\)",
+      "2\\(^{1/3}\\)",
       "√(26/14)"
     ],
     "options_gu": [],
     "answer": "C",
     "topic": "Nuclear and Particle Physics",
     "difficulty": "Medium",
-    "explanation_en": "R = R₀A^(1/3), so R(Fe-56)/R(Si-28) = (56/28)^(1/3) = 2^(1/3).",
+    "explanation_en": "R = R₀A\\(^{1/3}\\), so R(Fe-56)/R(Si-28) = (56/28)\\(^{1/3}\\) = 2\\(^{1/3}\\).",
     "explanation_gu": "R = R₀A^(1/3), એટલે R(Fe-56)/R(Si-28) = (56/28)^(1/3) = 2^(1/3).",
     "review_flag": false,
     "review_note": "",
@@ -34923,13 +34923,13 @@
     "id": "physical_oct11_q12",
     "paper_id": "physical_oct11",
     "exam": "16th October 2011",
-    "question_en": "Two parallel large metal plates carry +Q and −Q respectively. A test charge placed between them experiences a force F⃗. Now the plates are moved apart so that the separation between them is doubled. The force on test charge will now be:",
+    "question_en": "Two parallel large metal plates carry +Q and −Q respectively. A test charge placed between them experiences a force \\(\\vec{F}\\). Now the plates are moved apart so that the separation between them is doubled. The force on test charge will now be:",
     "question_gu": "",
     "options_en": [
-      "F⃗/2",
-      "F⃗/4",
-      "F⃗/√2",
-      "F⃗"
+      "\\(\\vec{F}\\)/2",
+      "\\(\\vec{F}\\)/4",
+      "\\(\\vec{F}\\)/√2",
+      "\\(\\vec{F}\\)"
     ],
     "options_gu": [],
     "answer": "D",
@@ -34959,10 +34959,10 @@
     "question_en": "Electric field is called conservative field. Which of the following relation is responsible for its conservative nature?",
     "question_gu": "",
     "options_en": [
-      "∇ · E⃗ = ρ/ε₀",
-      "∇ · E⃗ = 0",
-      "∇ × E⃗ = 0",
-      "∇²E⃗ = 0"
+      "∇ · \\(\\vec{E}\\) = ρ/ε₀",
+      "∇ · \\(\\vec{E}\\) = 0",
+      "∇ × \\(\\vec{E}\\) = 0",
+      "∇²\\(\\vec{E}\\) = 0"
     ],
     "options_gu": [],
     "answer": "C",
@@ -35188,13 +35188,13 @@
     "id": "physical_oct11_q20",
     "paper_id": "physical_oct11",
     "exam": "16th October 2011",
-    "question_en": "σₓ, σᵧ, σ_z are the Pauli spin matrices. Which one of the following relations is true?",
+    "question_en": "σₓ, \\(\\sigma_{y}\\), \\(\\sigma_{z}\\) are the Pauli spin matrices. Which one of the following relations is true?",
     "question_gu": "",
     "options_en": [
-      "σₓσᵧ = iσ_z",
-      "σₓσᵧ = σ_z",
-      "σₓσᵧ = −iσₓσᵧ",
-      "σₓσᵧ = σᵧσₓ"
+      "σₓ\\(\\sigma_{y}\\) = iσ_z",
+      "σₓ\\(\\sigma_{y}\\) = \\(\\sigma_{z}\\)",
+      "σₓ\\(\\sigma_{y}\\) = −iσₓ\\(\\sigma_{y}\\)",
+      "σₓ\\(\\sigma_{y}\\) = \\(\\sigma_{y}\\)σₓ"
     ],
     "options_gu": [],
     "answer": "A",
@@ -35324,7 +35324,7 @@
     "question_gu": "",
     "options_en": [
       "T",
-      "T^(3/2)",
+      "T\\(^{3/2}\\)",
       "T²",
       "T³"
     ],
@@ -35332,7 +35332,7 @@
     "answer": "A",
     "topic": "Thermodynamic and Statistical Physics",
     "difficulty": "Medium",
-    "explanation_en": "For a degenerate Fermi gas only electrons within k_BT of the Fermi level are excited, so C_V ∝ T.",
+    "explanation_en": "For a degenerate Fermi gas only electrons within \\(k_{B}\\)T of the Fermi level are excited, so \\(C_{V}\\) ∝ T.",
     "explanation_gu": "Degenerate Fermi gas માં ફક્ત Fermi level ની k_BT અંદરના કણો excite થાય છે, એટલે C_V ∝ T.",
     "review_flag": false,
     "review_note": "",
@@ -35353,7 +35353,7 @@
     "id": "physical_oct11_q25",
     "paper_id": "physical_oct11",
     "exam": "16th October 2011",
-    "question_en": "In a case of a monatomic ideal gas containing N molecules, the specific heat at constant volume C_V of a gas at temperature T is:",
+    "question_en": "In a case of a monatomic ideal gas containing N molecules, the specific heat at constant volume \\(C_{V}\\) of a gas at temperature T is:",
     "question_gu": "",
     "options_en": [
       "(1/2)Nk",
@@ -35419,7 +35419,7 @@
     "id": "physical_oct11_q27",
     "paper_id": "physical_oct11",
     "exam": "16th October 2011",
-    "question_en": "The resolution of a 4 bit R − 2R ladder network having R = 10 kΩ and V_ref = 10 V is:",
+    "question_en": "The resolution of a 4 bit R − 2R ladder network having R = 10 kΩ and \\(V_{r}\\)ef = 10 V is:",
     "question_gu": "",
     "options_en": [
       "62.5 μA",
@@ -35651,13 +35651,13 @@
     "id": "physical_oct11_q34",
     "paper_id": "physical_oct11",
     "exam": "16th October 2011",
-    "question_en": "The sheet resistivity ρₛ of a sample of thickness t is measured by four probe method. The bulk resistivity ρ_b is given by:",
+    "question_en": "The sheet resistivity ρₛ of a sample of thickness t is measured by four probe method. The bulk resistivity \\(\\rho_{b}\\) is given by:",
     "question_gu": "",
     "options_en": [
-      "ρ_b = ρₛ/t Ω-m",
-      "ρ_b = ρₛ · t Ω-m",
-      "ρ_b = ρₛ/2t Ω-m",
-      "ρ_b = ρₛ/t² Ω-m"
+      "\\(\\rho_{b}\\) = ρₛ/t Ω-m",
+      "\\(\\rho_{b}\\) = ρₛ · t Ω-m",
+      "\\(\\rho_{b}\\) = ρₛ/2t Ω-m",
+      "\\(\\rho_{b}\\) = ρₛ/t² Ω-m"
     ],
     "options_gu": [],
     "answer": "B",
@@ -35822,7 +35822,7 @@
       "√T",
       "T",
       "T²",
-      "T^(−1/2)"
+      "T\\(^{-1/2}\\)"
     ],
     "options_gu": [],
     "answer": "A",
@@ -35918,8 +35918,8 @@
     "question_en": "The density of orbitals for free electron gas in two dimension is:",
     "question_gu": "",
     "options_en": [
-      "∝ E^(1/2)",
-      "∝ E^(−1/2)",
+      "∝ E\\(^{1/2}\\)",
+      "∝ E\\(^{-1/2}\\)",
       "∝ E",
       "Independent of E"
     ],
@@ -35981,7 +35981,7 @@
     "id": "physical_oct11_q44",
     "paper_id": "physical_oct11",
     "exam": "16th October 2011",
-    "question_en": "For n-type of semiconductor, the Hall coefficient R_H will be:",
+    "question_en": "For n-type of semiconductor, the Hall coefficient \\(R_{H}\\) will be:",
     "question_gu": "",
     "options_en": [
       "+ve",
@@ -36083,9 +36083,9 @@
     "question_en": "The contribution to the total binding energy of the nucleus ᴬ_Z X by the surface term is proportional to:",
     "question_gu": "",
     "options_en": [
-      "A^(−1/3)",
-      "A^(1/3)",
-      "A^(2/3)",
+      "A\\(^{-1/3}\\)",
+      "A\\(^{1/3}\\)",
+      "A\\(^{2/3}\\)",
       "A"
     ],
     "options_gu": [],
@@ -36146,7 +36146,7 @@
     "id": "physical_oct11_q49",
     "paper_id": "physical_oct11",
     "exam": "16th October 2011",
-    "question_en": "The decay of a free neutron: n → p + e⁻ + ν̄ₑ",
+    "question_en": "The decay of a free neutron: n → p + e⁻ + \\(\\bar{\\nu}_{e}\\)",
     "question_gu": "",
     "options_en": [
       "does not occur because of strangeness conservation",
@@ -36527,7 +36527,7 @@
     "options_en": [
       "v = 0",
       "∂v/∂qₖ = 0",
-      "∂v/∂q̇ₖ = 0",
+      "∂v/∂\\(\\dot{q}_{k}\\) = 0",
       "∂v/∂ṗₖ = 0"
     ],
     "options_gu": [],
@@ -36769,10 +36769,10 @@
     "question_en": "Which of the following is correct?",
     "question_gu": "",
     "options_en": [
-      "[L², L_z] = 0",
-      "[L², L_z] = iħL_z",
-      "[L, L_z] = 0",
-      "[Lₓ, L_y] = 0"
+      "[L², \\(L_{z}\\)] = 0",
+      "[L², \\(L_{z}\\)] = iħ\\(L_{z}\\)",
+      "[L, \\(L_{z}\\)] = 0",
+      "[Lₓ, \\(L_{y}\\)] = 0"
     ],
     "options_gu": [],
     "answer": "A",
@@ -36801,7 +36801,7 @@
     "id": "physical_oct14_q18",
     "paper_id": "physical_oct14",
     "exam": "19th October 2014",
-    "question_en": "Eigen function of a rigid dumb-bell rotating about its centre is given by ψ = A e^(imφ) where 'm' is the quantum number and 'A' is a constant. Which of the following values of 'A' will properly normalize the eigen function?",
+    "question_en": "Eigen function of a rigid dumb-bell rotating about its centre is given by ψ = A e\\(^{im\\phi }\\) where 'm' is the quantum number and 'A' is a constant. Which of the following values of 'A' will properly normalize the eigen function?",
     "question_gu": "",
     "options_en": [
       "√(2π)",
@@ -36942,10 +36942,10 @@
     "question_en": "Consider a simple harmonic oscillator at a temperature T, with allowed energy levels Eₙ = hν(n + 1/2); n = 0, 1, 2, ..... The ratio of the probabilities of occupying mth level to that of (m + 1)th level is given by (with β ≡ 1/kT):",
     "question_gu": "",
     "options_en": [
-      "e^(−βhν)",
-      "e^(βhν)",
-      "e^(−βhν/2)",
-      "e^(−βhν/2)/(1 − e^(−βhν))"
+      "e\\(^{-\\beta h\\nu }\\)",
+      "e\\(^{\\beta h\\nu }\\)",
+      "e\\(^{-\\beta h\\nu /2}\\)",
+      "e\\(^{-\\beta h\\nu /2}\\)/(1 − e\\(^{-\\beta h\\nu }\\))"
     ],
     "options_gu": [],
     "answer": "B",
@@ -37013,8 +37013,8 @@
     "options_en": [
       "E",
       "E⁰",
-      "E^(1/2)",
-      "E^(−1/2)"
+      "E\\(^{1/2}\\)",
+      "E\\(^{-1/2}\\)"
     ],
     "options_gu": [],
     "answer": "B",
@@ -37150,7 +37150,7 @@
     "options_en": [
       "A + 1 = 1",
       "A + A = A",
-      "(A + B)(A + B̄) = A",
+      "(A + B)(A + \\(\\bar{B}\\)) = A",
       "A + Ā = 0"
     ],
     "options_gu": [],
@@ -38367,7 +38367,7 @@
     "id": "physical_sep13_q14",
     "paper_id": "physical_sep13",
     "exam": "22nd September 2013",
-    "question_en": "E⃗/B⃗ has the dimension of :",
+    "question_en": "\\(\\vec{E}\\)/\\(\\vec{B}\\) has the dimension of :",
     "question_gu": "",
     "options_en": [
       "Velocity",
@@ -38400,7 +38400,7 @@
     "id": "physical_sep13_q15",
     "paper_id": "physical_sep13",
     "exam": "22nd September 2013",
-    "question_en": "Listed below are the Maxwell’s equations of electromagnetism. If the magnetic monopoles exist, which of these equations have to be modified? (I) curl H⃗ = J⃗ + ∂D⃗/∂t; (II) curl E⃗ = −∂B⃗/∂t; (III) div D⃗ = ρ; (IV) div B⃗ = 0",
+    "question_en": "Listed below are the Maxwell’s equations of electromagnetism. If the magnetic monopoles exist, which of these equations have to be modified? (I) curl \\(\\vec{H}\\) = \\(\\vec{J}\\) + ∂\\(\\vec{D}\\)/∂t; (II) curl \\(\\vec{E}\\) = −∂\\(\\vec{B}\\)/∂t; (III) div \\(\\vec{D}\\) = ρ; (IV) div \\(\\vec{B}\\) = 0",
     "question_gu": "",
     "options_en": [
       "(IV) only",
@@ -39682,7 +39682,7 @@
     "question_no": 3,
     "year": "September 2016",
     "subject_id": "physical_sciences",
-    "question_en": "What is the value of ∭ (∇·F) dxdydz over the region x² + y² + z² ≤ 16, where F = (x² + y² + z²)(xi + yj + zk) ?",
+    "question_en": "What is the value of \\(\\iiint\\) (∇·F) dxdydz over the region x² + y² + z² ≤ 16, where F = (x² + y² + z²)(xi + yj + zk) ?",
     "question_gu": "",
     "answer": "D",
     "topic": "Mathematical Methods of Physics",
@@ -40375,7 +40375,7 @@
     "syllabus_mapping_note": "Unit 4 (Quantum Mechanics) of the official GSET Physical Sciences syllabus (code 02); topic taken from the official unit text. Checked 2026-12-13.",
     "exam": "September 2016",
     "options_en": [
-      "L⁻³ᐟ²",
+      "L\\(^{-3/2}\\)",
       "L⁻³",
       "dimensionless",
       "L³"
@@ -40456,7 +40456,7 @@
       "Liquid Heᴵ to liquid Heᴵᴵ",
       "Ferromagnetic to paramagnetic phase transition",
       "Ice converts into water",
-      "Superconducting state to normal state transition at T_c"
+      "Superconducting state to normal state transition at \\(T_{c}\\)"
     ],
     "options_gu": [],
     "answer_source": "Official final answer key (GSET September 2016, Physical Sciences Paper-II)",
@@ -41580,8 +41580,8 @@
     "options_en": [
       "v⁻¹",
       "v",
-      "v¹ᐟ²",
-      "v⁻¹ᐟ²"
+      "v\\(^{1/2}\\)",
+      "v\\(^{-1/2}\\)"
     ],
     "options_gu": [],
     "answer_source": "Official final answer key (GSET September 2016, Physical Sciences Paper-II)",
@@ -41676,13 +41676,13 @@
     "id": "physical_sep18_q01",
     "paper_id": "physical_sep18",
     "exam": "September 2018",
-    "question_en": "Which of the following is a tensor of order zero for vectors A⃗ and B⃗ ?",
+    "question_en": "Which of the following is a tensor of order zero for vectors \\(\\vec{A}\\) and \\(\\vec{B}\\) ?",
     "question_gu": "",
     "options_en": [
-      "A⃗ + B⃗",
-      "A⃗ − B⃗",
-      "A⃗ · B⃗",
-      "A⃗ × B⃗"
+      "\\(\\vec{A}\\) + \\(\\vec{B}\\)",
+      "\\(\\vec{A}\\) − \\(\\vec{B}\\)",
+      "\\(\\vec{A}\\) · \\(\\vec{B}\\)",
+      "\\(\\vec{A}\\) × \\(\\vec{B}\\)"
     ],
     "options_gu": [],
     "answer": "C",
@@ -41748,7 +41748,7 @@
     "id": "physical_sep18_q03",
     "paper_id": "physical_sep18",
     "exam": "September 2018",
-    "question_en": "Laplace transformation of e^(−2t) − e^(−3t) is :",
+    "question_en": "Laplace transformation of e\\(^{-2t}\\) − e\\(^{-3t}\\) is :",
     "question_gu": "",
     "options_en": [
       "1/(s² + 3s + 6)",
@@ -41787,10 +41787,10 @@
     "question_en": "In the numerical integration by Simpson's 1/3 rule, the dominant error is given by :",
     "question_gu": "",
     "options_en": [
-      "(−h²/90) f^(vii)(0)",
-      "(−h²/90) f^(iv)(0)",
-      "(−h²/90) f^(vi)(0)",
-      "(−h²/90) f^(v)(0)"
+      "(−h²/90) f\\(^{(vii)}\\)(0)",
+      "(−h²/90) f\\(^{(iv)}\\)(0)",
+      "(−h²/90) f\\(^{(vi)}\\)(0)",
+      "(−h²/90) f\\(^{(v)}\\)(0)"
     ],
     "options_gu": [],
     "answer": "B",
@@ -41820,7 +41820,7 @@
     "id": "physical_sep18_q05",
     "paper_id": "physical_sep18",
     "exam": "September 2018",
-    "question_en": "The value of integral ∮_c (3z + 4)/(z(2z + 1)) dz, where c is the circle |z| = 1 is :",
+    "question_en": "The value of integral \\(\\oint\\)_c (3z + 4)/(z(2z + 1)) dz, where c is the circle |z| = 1 is :",
     "question_gu": "",
     "options_en": [
       "2πi",
@@ -42219,10 +42219,10 @@
     "question_en": "The Lagrangian of a particle in motion is L = (1/2)m(ẋ² + ẏ² + ż²) − V(x, y, z). Then from the Lagrangian equations of motion one can have :",
     "question_gu": "",
     "options_en": [
-      "m r⃗̈ = ∇V",
-      "m r⃗̈ = −∇V",
-      "m r⃗̈ = ∇V̇",
-      "m r⃗̈ = −∇V̈"
+      "m \\(\\ddot{\\vec{r}}\\) = ∇V",
+      "m \\(\\ddot{\\vec{r}}\\) = −∇V",
+      "m \\(\\ddot{\\vec{r}}\\) = ∇\\(\\dot{V}\\)",
+      "m \\(\\ddot{\\vec{r}}\\) = −∇\\(\\ddot{V}\\)"
     ],
     "options_gu": [],
     "answer": "B",
@@ -42364,10 +42364,10 @@
     "question_en": "The incorrect relation for Poisson brackets is :",
     "question_gu": "",
     "options_en": [
-      "[L_y, p_y] = 0",
-      "[L_x, p_x] = 0",
-      "[L_y, p_z] = L_x",
-      "[L_x, p_y] = p_z"
+      "[\\(L_{y}\\), \\(p_{y}\\)] = 0",
+      "[\\(L_{x}\\), \\(p_{x}\\)] = 0",
+      "[\\(L_{y}\\), \\(p_{z}\\)] = \\(L_{x}\\)",
+      "[\\(L_{x}\\), \\(p_{y}\\)] = \\(p_{z}\\)"
     ],
     "options_gu": [],
     "answer": "C",
@@ -42618,7 +42618,7 @@
     "options_en": [
       "Charge",
       "e/m ratio for a neutron",
-      "E⃗ · B⃗ for electromagnetic wave in vacuum",
+      "\\(\\vec{E}\\) · \\(\\vec{B}\\) for electromagnetic wave in vacuum",
       "e/m ratio for an electron"
     ],
     "options_gu": [],
@@ -42654,7 +42654,7 @@
     "options_en": [
       "(Q₀²/2C) (constant)",
       "(Q₀²/2C) cos²(t/√(LC))",
-      "(Q₀²/2C) e^(−t/√(LC))",
+      "(Q₀²/2C) e\\(^{-t/\\sqrt (LC)}\\)",
       "(Q₀²/2C) cos(t/√(LC))"
     ],
     "options_gu": [],
@@ -42686,7 +42686,7 @@
     "id": "physical_sep18_q28",
     "paper_id": "physical_sep18",
     "exam": "September 2018",
-    "question_en": "In a certain medium, em-wave is represented by E⃗ = 10 cos(10⁸t − 4y) î V/m, where î is unit vector in x-direction. What type of medium is it ?",
+    "question_en": "In a certain medium, em-wave is represented by \\(\\vec{E}\\) = 10 cos(10⁸t − 4y) î V/m, where î is unit vector in x-direction. What type of medium is it ?",
     "question_gu": "",
     "options_en": [
       "Free space",
@@ -42830,7 +42830,7 @@
     "id": "physical_sep18_q32",
     "paper_id": "physical_sep18",
     "exam": "September 2018",
-    "question_en": "Listed below are the Maxwell's equations of electrodynamics. If magnetic monopoles exist, which of these equations have to be modified? I. ∇×H⃗ = J⃗ + ∂D⃗/∂t II. ∇×E⃗ = −∂B⃗/∂t III. ∇·D⃗ = ρ IV. ∇·B⃗ = 0",
+    "question_en": "Listed below are the Maxwell's equations of electrodynamics. If magnetic monopoles exist, which of these equations have to be modified? I. ∇×\\(\\vec{H}\\) = \\(\\vec{J}\\) + ∂\\(\\vec{D}\\)/∂t II. ∇×\\(\\vec{E}\\) = −∂\\(\\vec{B}\\)/∂t III. ∇·\\(\\vec{D}\\) = ρ IV. ∇·\\(\\vec{B}\\) = 0",
     "question_gu": "",
     "options_en": [
       "IV only",
@@ -42938,7 +42938,7 @@
     "id": "physical_sep18_q35",
     "paper_id": "physical_sep18",
     "exam": "September 2018",
-    "question_en": "Quantum mechanically the value of (r⃗·p⃗ − p⃗·r⃗) turns out to be :",
+    "question_en": "Quantum mechanically the value of (\\(\\vec{r}\\)·\\(\\vec{p}\\) − \\(\\vec{p}\\)·\\(\\vec{r}\\)) turns out to be :",
     "question_gu": "",
     "options_en": [
       "iℏ",
@@ -43087,7 +43087,7 @@
     "options_en": [
       "l(l + 1)",
       "m",
-      "[l(l + 1)]^(1/2)",
+      "[l(l + 1)]\\(^{1/2}\\)",
       "l"
     ],
     "options_gu": [],
@@ -43302,7 +43302,7 @@
     "question_gu": "",
     "options_en": [
       "βmc²",
-      "c α⃗ · p⃗",
+      "c \\(\\vec{\\alpha}\\) · \\(\\vec{p}\\)",
       "(mc/ℏ)²",
       "−ℏ²c²∇²"
     ],
@@ -43519,9 +43519,9 @@
     "question_gu": "",
     "options_en": [
       "zero",
-      "1/2 E_F",
-      "2/3 E_F",
-      "3/5 E_F"
+      "1/2 \\(E_{F}\\)",
+      "2/3 \\(E_{F}\\)",
+      "3/5 \\(E_{F}\\)"
     ],
     "options_gu": [],
     "answer": "D",
@@ -43551,7 +43551,7 @@
     "id": "physical_sep18_q52",
     "paper_id": "physical_sep18",
     "exam": "September 2018",
-    "question_en": "Bose-Einstein transition temperature T_C refers to the temperature below which :",
+    "question_en": "Bose-Einstein transition temperature \\(T_{C}\\) refers to the temperature below which :",
     "question_gu": "",
     "options_en": [
       "Fermions turn into Bosons",
@@ -43590,10 +43590,10 @@
     "question_en": "If Q is the canonical partition function for the system and q is the single particle partition function. N = number of particles in the system. The particles are identical. Then :",
     "question_gu": "",
     "options_en": [
-      "Q = q^N/N!",
+      "Q = q\\(^{N}\\)/N!",
       "Q = Nq",
       "Q = qN ln N",
-      "Q = q^N"
+      "Q = q\\(^{N}\\)"
     ],
     "options_gu": [],
     "answer": "A",
@@ -43628,8 +43628,8 @@
     "options_en": [
       "Nε",
       "(3/2) NkT",
-      "Nε e^(−ε/kT)",
-      "Nε/(e^(ε/kT) + 1)"
+      "Nε e\\(^{-\\varepsilon /kT}\\)",
+      "Nε/(e\\(^{\\varepsilon /kT}\\) + 1)"
     ],
     "options_gu": [],
     "answer": "D",
@@ -44452,7 +44452,7 @@
     "id": "physical_sep18_q77",
     "paper_id": "physical_sep18",
     "exam": "September 2018",
-    "question_en": "A diatomic molecule has vibrational states with energies E_v = A(v + 1/2) and rotational states with energies E_j = B(j + 1)j where v and j are non-negative integers. Considering transitions with selection rules Δv = ± 1 and Δj = ± 1 and initial and final states restricted to v ≤ 1 and j ≤ 2, what is the largest allowed energy for transition ?",
+    "question_en": "A diatomic molecule has vibrational states with energies \\(E_{v}\\) = A(v + 1/2) and rotational states with energies \\(E_{j}\\) = B(j + 1)j where v and j are non-negative integers. Considering transitions with selection rules Δv = ± 1 and Δj = ± 1 and initial and final states restricted to v ≤ 1 and j ≤ 2, what is the largest allowed energy for transition ?",
     "question_gu": "",
     "options_en": [
       "A − 3B",
@@ -44524,13 +44524,13 @@
     "id": "physical_sep18_q79",
     "paper_id": "physical_sep18",
     "exam": "September 2018",
-    "question_en": "If K⃗ is wave vector of incident X-ray and G⃗ be the reciprocal lattice vector, then condition for Bragg reflection is given by :",
+    "question_en": "If \\(\\vec{K}\\) is wave vector of incident X-ray and \\(\\vec{G}\\) be the reciprocal lattice vector, then condition for Bragg reflection is given by :",
     "question_gu": "",
     "options_en": [
-      "K⃗ = G⃗",
-      "|K⃗| = |G⃗|",
-      "2K⃗·G⃗ = G²",
-      "K⃗ = G⃗/2"
+      "\\(\\vec{K}\\) = \\(\\vec{G}\\)",
+      "|\\(\\vec{K}\\)| = |\\(\\vec{G}\\)|",
+      "2\\(\\vec{K}\\)·\\(\\vec{G}\\) = G²",
+      "\\(\\vec{K}\\) = \\(\\vec{G}\\)/2"
     ],
     "options_gu": [],
     "answer": "C",
@@ -44560,7 +44560,7 @@
     "id": "physical_sep18_q80",
     "paper_id": "physical_sep18",
     "exam": "September 2018",
-    "question_en": "The energy E(K⃗) of electrons of wave vector K⃗ in a solid is given by E(K⃗) = AK² + BK⁴, where A and B are constants. What is the value of effective mass of the electrons at |K⃗| = K₀ :",
+    "question_en": "The energy E(\\(\\vec{K}\\)) of electrons of wave vector \\(\\vec{K}\\) in a solid is given by E(\\(\\vec{K}\\)) = AK² + BK⁴, where A and B are constants. What is the value of effective mass of the electrons at |\\(\\vec{K}\\)| = K₀ :",
     "question_gu": "",
     "options_en": [
       "ℏ²/(2A + 12K₀²)",
@@ -44669,13 +44669,13 @@
     "id": "physical_sep18_q83",
     "paper_id": "physical_sep18",
     "exam": "September 2018",
-    "question_en": "The temperature (T) dependence of magnetic susceptibility (χ) of a ferromagnetic substance with Curie temperature (T_C) is given by :",
+    "question_en": "The temperature (T) dependence of magnetic susceptibility (χ) of a ferromagnetic substance with Curie temperature (\\(T_{C}\\)) is given by :",
     "question_gu": "",
     "options_en": [
-      "C/(T − T_C), for T < T_C",
-      "C/(T − T_C), for T > T_C",
-      "C/(T + T_C) for T > T_C",
-      "C/(T + T_C) for all temperatures"
+      "C/(T − \\(T_{C}\\)), for T < \\(T_{C}\\)",
+      "C/(T − \\(T_{C}\\)), for T > \\(T_{C}\\)",
+      "C/(T + \\(T_{C}\\)) for T > \\(T_{C}\\)",
+      "C/(T + \\(T_{C}\\)) for all temperatures"
     ],
     "options_gu": [],
     "answer": "B",
@@ -44708,10 +44708,10 @@
     "question_en": "In thermal equilibrium at low temperature T, the occupancy of a phonon mode of frequency ω is given by : (k = Boltzmann constant)",
     "question_gu": "",
     "options_en": [
-      "1/(e^(ℏω/kT) − 1)",
-      "1/(e^(−ℏω/kT) + 1)",
+      "1/(e\\(^{\\hbar \\omega /kT}\\) − 1)",
+      "1/(e\\(^{-\\hbar \\omega /kT}\\) + 1)",
       "ℏω/kT",
-      "e^(−ℏω/kT)"
+      "e\\(^{-\\hbar \\omega /kT}\\)"
     ],
     "options_gu": [],
     "answer": "A",
@@ -44817,10 +44817,10 @@
     "question_en": "The number of Frenkel defects in a crystal of N lattice sites and Nᵢ interstitial sites at a temperature (T) is given by : (k = Boltzmann constant)",
     "question_gu": "",
     "options_en": [
-      "n = (NNᵢ)^(1/2) e^(−E_F/2kT), for n < N and n << Nᵢ",
-      "n = (N/Nᵢ)^(1/2) e^(−E_F/2kT), for n << N and n << Nᵢ",
-      "n = (NNᵢ) e^(−E_F/2kT), for n << N and n << Nᵢ",
-      "n = (NNᵢ)^(1/2) e^(−E_F/2kT), for n << N and n << Nᵢ"
+      "n = (NNᵢ)\\(^{1/2}\\) e\\(^{-E_{F}/2kT}\\), for n < N and n << Nᵢ",
+      "n = (N/Nᵢ)\\(^{1/2}\\) e\\(^{-E_{F}/2kT}\\), for n << N and n << Nᵢ",
+      "n = (NNᵢ) e\\(^{-E_{F}/2kT}\\), for n << N and n << Nᵢ",
+      "n = (NNᵢ)\\(^{1/2}\\) e\\(^{-E_{F}/2kT}\\), for n << N and n << Nᵢ"
     ],
     "options_gu": [],
     "answer": "A",
@@ -44853,10 +44853,10 @@
     "question_en": "Effect of temperature on Fermi energy gives the following relation :",
     "question_gu": "",
     "options_en": [
-      "E_F(T) = E_F(0)[1 − (π²/12)(kT/E_F(0))²]",
-      "E_F(T) = E_F(0)[1 + (π/12)(kT/E_F(0))²]",
-      "E_F(T) = E_F(0)[1 + (π²/12)(kT/E_F(0))]²",
-      "E_F(T) = E_F(0)[1 + (π²/12)(kT/E_F(0))³]"
+      "\\(E_{F}\\)(T) = \\(E_{F}\\)(0)[1 − (π²/12)(kT/\\(E_{F}\\)(0))²]",
+      "\\(E_{F}\\)(T) = \\(E_{F}\\)(0)[1 + (π/12)(kT/\\(E_{F}\\)(0))²]",
+      "\\(E_{F}\\)(T) = \\(E_{F}\\)(0)[1 + (π²/12)(kT/\\(E_{F}\\)(0))]²",
+      "\\(E_{F}\\)(T) = \\(E_{F}\\)(0)[1 + (π²/12)(kT/\\(E_{F}\\)(0))³]"
     ],
     "options_gu": [],
     "answer": "A",
@@ -44886,7 +44886,7 @@
     "id": "physical_sep18_q89",
     "paper_id": "physical_sep18",
     "exam": "September 2018",
-    "question_en": "The effective mass of electrons for lower and upper positions of E vs K̄ curve is :",
+    "question_en": "The effective mass of electrons for lower and upper positions of E vs \\(\\bar{K}\\) curve is :",
     "question_gu": "",
     "options_en": [
       "Negative everywhere",
@@ -45246,7 +45246,7 @@
     "id": "physical_sep18_q99",
     "paper_id": "physical_sep18",
     "exam": "September 2018",
-    "question_en": "Which conservation law is violated in the proposed decay ? μ⁺ → π⁺ + ν̄_μ",
+    "question_en": "Which conservation law is violated in the proposed decay ? μ⁺ → π⁺ + \\(\\bar{\\nu}\\)_μ",
     "question_gu": "",
     "options_en": [
       "Lepton conservation",
