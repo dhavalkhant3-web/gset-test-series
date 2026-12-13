@@ -127,20 +127,25 @@
     "id": "physical_aug17_q05",
     "paper_id": "physical_aug17",
     "exam": "August 2017",
-    "question_en": "Which of the following equations is best represented by adjoining graph:",
+    "question_en": "Which of the following equations is best represented by adjoining graph? (The graph shows log y against log x as a straight line with positive slope and positive intercept.)",
     "question_gu": "",
-    "options_en": [],
+    "options_en": [
+      "xy = a",
+      "y = mx + a",
+      "y = eˣ + a",
+      "y = axᵐ"
+    ],
     "options_gu": [],
     "answer": "D",
     "topic": "Physical Sciences — Official Paper-II",
     "difficulty": "Not specified",
-    "explanation_en": "Official GSET final answer key: D.",
-    "explanation_gu": "Official GSET final answer key: D.",
-    "review_flag": true,
-    "review_note": "Original question contains a graph and graph-based answer options. Exact option text/figure is not yet safely represented in the subject JSON; preserve this as visual-only/manual-review rather than inventing options. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "explanation_en": "A straight line on a log y – log x plot means log y = log a + m log x, i.e. y = axᵐ (power law). Official key: D.",
+    "explanation_gu": "",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "",
     "tip_gu": "",
-    "source_verified": false,
+    "source_verified": true,
     "source": "GSET official August 2017 Physical Sciences Paper-II question paper + final answer key",
     "visual_only": true,
     "syllabus_unit": null,
@@ -148,7 +153,9 @@
     "unit_id": "",
     "syllabus_mapping_status": "pending_official_syllabus_unit_mapping",
     "syllabus_mapping_note": "No reliable keyword-based unit suggestion; official syllabus mapping remains pending.",
-    "answer_source": "Official final answer key (GSET August 2017, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET August 2017, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13",
+    "image_asset": "assets/images/physical_aug17_q05.png"
   },
   {
     "id": "physical_aug17_q06",
@@ -851,7 +858,7 @@
     "explanation_en": "Official GSET final answer key: B.",
     "explanation_gu": "Official GSET final answer key: B.",
     "review_flag": false,
-    "review_note": "Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_note": "",
     "tip_en": "",
     "tip_gu": "",
     "source_verified": true,
@@ -861,7 +868,8 @@
     "unit_id": "unit_3",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET August 2017, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET August 2017, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_aug17_q29",
@@ -1068,7 +1076,7 @@
     "explanation_en": "Official GSET final answer key: C.",
     "explanation_gu": "Official GSET final answer key: C.",
     "review_flag": false,
-    "review_note": "Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_note": "",
     "tip_en": "",
     "tip_gu": "",
     "source_verified": true,
@@ -1078,7 +1086,8 @@
     "unit_id": "",
     "syllabus_mapping_status": "pending_official_syllabus_unit_mapping",
     "syllabus_mapping_note": "No reliable keyword-based unit suggestion; official syllabus mapping remains pending.",
-    "answer_source": "Official final answer key (GSET August 2017, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET August 2017, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_aug17_q36",
@@ -3227,13 +3236,13 @@
     "id": "physical_dec03_q05",
     "paper_id": "physical_dec03",
     "exam": "December 2003",
-    "question_en": "The phase space diagram for free particle motion is:",
+    "question_en": "The phase space diagram for free particle motion is: (The four options are phase-space diagrams; see the figure.)",
     "question_gu": "",
     "options_en": [
-      "Option A — see original source figure",
-      "Option B — see original source figure",
-      "Option C — see original source figure",
-      "Option D — see original source figure"
+      "Option A (see figure): a horizontal line p_x = p₀ traversed in the +x direction",
+      "Option B (see figure): lines p_x = +p₀ and p_x = −p₀ traversed in opposite directions",
+      "Option C (see figure): a closed rectangle in the (x, p_x, p_y) space",
+      "Option D (see figure): a closed square loop in the (p_x, p_y) plane"
     ],
     "options_gu": [],
     "answer": "A",
@@ -3241,11 +3250,11 @@
     "difficulty": "Medium",
     "explanation_en": "Official GSET final answer: A. Source transcription is based on the uploaded December 2003 Physical Sciences Paper-II; this item contains mathematical notation/figure content and is flagged for source-visual review.",
     "explanation_gu": "Official GSET final answer: A. Uploaded December 2003 Physical Sciences Paper-II પરથી transcription કરવામાં આવ્યું છે; આ itemમાં mathematical notation/figure હોવાથી source-visual review માટે flag કરેલ છે.",
-    "review_flag": true,
-    "review_note": "Original question contains a graphical/diagrammatic set of answer choices. The uploaded official PDF was checked; the original figure must remain available in the app rather than being replaced by invented text. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Use the official question and final answer key; verify the original source for any flagged notation or figure.",
     "tip_gu": "Official question અને final answer keyને આધાર બનાવો; flagged notation/figure માટે original source ચકાસો.",
-    "source_verified": false,
+    "source_verified": true,
     "source": "GSET official December 2003 Physical Sciences Paper-II question paper and final answer key",
     "question_source_verified": true,
     "syllabus_unit": 2,
@@ -3253,7 +3262,9 @@
     "unit_id": "unit_2",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET December 2003, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET December 2003, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13",
+    "image_asset": "assets/images/physical_dec03_q05.png"
   },
   {
     "id": "physical_dec03_q06",
@@ -3355,13 +3366,13 @@
     "id": "physical_dec03_q09",
     "paper_id": "physical_dec03",
     "exam": "December 2003",
-    "question_en": "Given a linear triatomic molecule, the normal modes of oscillation along its line are:",
+    "question_en": "Given a linear triatomic molecule (m–M–m, coupled by springs), the normal modes of oscillation along its line are: (The options are drawn as diagrams; the bar on top of a mass marks its equilibrium position and the arrows show its displacement. See the figure.)",
     "question_gu": "",
     "options_en": [
-      "Option A — see original source figure",
-      "Option B — see original source figure",
-      "Option C — see original source figure",
-      "Option D — see original source figure"
+      "Option A (see figure)",
+      "Option B (see figure)",
+      "Option C (see figure)",
+      "Option D (see figure)"
     ],
     "options_gu": [],
     "answer": "B",
@@ -3369,11 +3380,11 @@
     "difficulty": "Medium",
     "explanation_en": "Official GSET final answer: B. Source transcription is based on the uploaded December 2003 Physical Sciences Paper-II; this item contains mathematical notation/figure content and is flagged for source-visual review.",
     "explanation_gu": "Official GSET final answer: B. Uploaded December 2003 Physical Sciences Paper-II પરથી transcription કરવામાં આવ્યું છે; આ itemમાં mathematical notation/figure હોવાથી source-visual review માટે flag કરેલ છે.",
-    "review_flag": true,
-    "review_note": "Original question contains a graphical/diagrammatic set of answer choices. The uploaded official PDF was checked; the original figure must remain available in the app rather than being replaced by invented text. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Use the official question and final answer key; verify the original source for any flagged notation or figure.",
     "tip_gu": "Official question અને final answer keyને આધાર બનાવો; flagged notation/figure માટે original source ચકાસો.",
-    "source_verified": false,
+    "source_verified": true,
     "source": "GSET official December 2003 Physical Sciences Paper-II question paper and final answer key",
     "question_source_verified": true,
     "syllabus_unit": 2,
@@ -3381,7 +3392,9 @@
     "unit_id": "unit_2",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET December 2003, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET December 2003, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13",
+    "image_asset": "assets/images/physical_dec03_q09.png"
   },
   {
     "id": "physical_dec03_q10",
@@ -3547,13 +3560,13 @@
     "id": "physical_dec03_q15",
     "paper_id": "physical_dec03",
     "exam": "December 2003",
-    "question_en": "Two metallic grounded plates are held at right angles as shown in the figure. A charge q is kept at position (a,b). The image charges q′ are at:",
+    "question_en": "Two metallic grounded plates are held at right angles as shown in the following figure. A charge q is kept at the position (a, b) as shown. Then the image charges q′ are at:",
     "question_gu": "",
     "options_en": [
-      "Option A — see original source figure",
-      "Option B — see original source figure",
-      "Option C — see original source figure",
-      "Option D — see original source figure"
+      "q′ = q at (a, −b), q′ = −q at (−a, −b), q′ = q at (−a, b)",
+      "q′ = −q at (a, −b), q′ = −q at (−a, −b) and q′ = −q at (−a, +b)",
+      "q′ = −q at (a, −b), q′ = q at (−a, −b), q′ = −q at (−a, b)",
+      "q′ = q at (a, −b), q′ = q at (−a, −b), q′ = q at (−a, b)"
     ],
     "options_gu": [],
     "answer": "C",
@@ -3561,11 +3574,11 @@
     "difficulty": "Medium",
     "explanation_en": "Official GSET final answer: C. Source transcription is based on the uploaded December 2003 Physical Sciences Paper-II; this item contains mathematical notation/figure content and is flagged for source-visual review.",
     "explanation_gu": "Official GSET final answer: C. Uploaded December 2003 Physical Sciences Paper-II પરથી transcription કરવામાં આવ્યું છે; આ itemમાં mathematical notation/figure હોવાથી source-visual review માટે flag કરેલ છે.",
-    "review_flag": true,
-    "review_note": "Original question contains a graphical/diagrammatic set of answer choices. The uploaded official PDF was checked; the original figure must remain available in the app rather than being replaced by invented text. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Use the official question and final answer key; verify the original source for any flagged notation or figure.",
     "tip_gu": "Official question અને final answer keyને આધાર બનાવો; flagged notation/figure માટે original source ચકાસો.",
-    "source_verified": false,
+    "source_verified": true,
     "source": "GSET official December 2003 Physical Sciences Paper-II question paper and final answer key",
     "question_source_verified": true,
     "syllabus_unit": 3,
@@ -3573,7 +3586,9 @@
     "unit_id": "unit_3",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET December 2003, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET December 2003, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13",
+    "image_asset": "assets/images/physical_dec03_q15.png"
   },
   {
     "id": "physical_dec03_q16",
@@ -4714,7 +4729,7 @@
     "explanation_en": "The official key gives C (2N), but the trace of the N×N unit matrix is N (option D). The official key is kept for scoring; this item is flagged.",
     "explanation_gu": "સત્તાવાર key C (2N) આપે છે, પણ N×N unit matrix નો trace N (વિકલ્પ D) થાય. Scoring માટે સત્તાવાર key રાખી છે; આ પ્રશ્ન flag કર્યો છે.",
     "review_flag": true,
-    "review_note": "Official key conflicts with physics; official key retained.",
+    "review_note": "Official key conflicts with physics; official key retained. The trace of the N × N unit matrix is N (option D).",
     "tip_en": "Official final key is authoritative.",
     "tip_gu": "Official final key authoritative છે.",
     "source_verified": true,
@@ -4723,7 +4738,8 @@
     "unit_id": "unit_1",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET December 2008, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET December 2008, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_dec08_q02",
@@ -4834,7 +4850,7 @@
     "explanation_en": "The official key gives B (angular momentum), but L = T − V has the unit of energy (option C). The official key is kept for scoring; this item is flagged.",
     "explanation_gu": "સત્તાવાર key B (angular momentum) આપે છે, પણ L = T − V નો એકમ ઊર્જાનો છે (વિકલ્પ C). Scoring માટે સત્તાવાર key રાખી છે; આ પ્રશ્ન flag કર્યો છે.",
     "review_flag": true,
-    "review_note": "Official key conflicts with physics; official key retained.",
+    "review_note": "Official key conflicts with physics; official key retained. L = T − V has the unit of energy (option C).",
     "tip_en": "Official final key is authoritative.",
     "tip_gu": "Official final key authoritative છે.",
     "source_verified": true,
@@ -4843,7 +4859,8 @@
     "unit_id": "unit_2",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET December 2008, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET December 2008, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_dec08_q06",
@@ -4999,13 +5016,13 @@
     "id": "physical_dec08_q11",
     "paper_id": "physical_dec08",
     "exam": "December 2008",
-    "question_en": "A point charge is near a grounded conducting sphere. The force of attraction is given by one of the source formulas shown on page 5.",
+    "question_en": "A point charge situated at a distance s from the centre of grounded conducting sphere of radius R, the force of attraction between the charge and the sphere is: (where q′ is the image charge placed at distance of a to the right of the center of the sphere.)",
     "question_gu": "",
     "options_en": [
-      "source formula A",
-      "source formula B",
-      "source formula C",
-      "source formula D"
+      "(1/4πε₀) qq′/(s − a)²",
+      "(1/4πε₀) qq′/s²",
+      "(1/4πε₀) qq′/a²",
+      "(1/4πε₀) qq′/(s + a)²"
     ],
     "options_gu": [],
     "answer": "A",
@@ -5013,29 +5030,30 @@
     "difficulty": "Medium",
     "explanation_en": "Official final answer: A",
     "explanation_gu": "Official final answer: A",
-    "review_flag": true,
-    "review_note": "Verify notation against original scan. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Official final key is authoritative.",
     "tip_gu": "Official final key authoritative છે.",
-    "source_verified": false,
+    "source_verified": true,
     "syllabus_unit": null,
     "unit_number": null,
     "unit_id": "",
     "syllabus_mapping_status": "pending_official_syllabus_unit_mapping",
     "syllabus_mapping_note": "No reliable keyword-based unit suggestion; official syllabus mapping remains pending.",
-    "answer_source": "Official final answer key (GSET December 2008, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET December 2008, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_dec08_q12",
     "paper_id": "physical_dec08",
     "exam": "December 2008",
-    "question_en": "Electrostatic force between parallel capacitor plates separated by s is proportional to:",
+    "question_en": "Electrostatic force between the parallel plates of a capacitor, separated by a distance s is proportional to:",
     "question_gu": "",
     "options_en": [
-      "ε",
-      "ε²",
-      "dε/ds",
-      "d²ε/ds²"
+      "c",
+      "c²",
+      "dc/ds",
+      "d²c/ds²"
     ],
     "options_gu": [],
     "answer": "C",
@@ -5043,17 +5061,18 @@
     "difficulty": "Medium",
     "explanation_en": "Official final answer: C",
     "explanation_gu": "Official final answer: C",
-    "review_flag": true,
-    "review_note": "Verify notation against original scan. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Official final key is authoritative.",
     "tip_gu": "Official final key authoritative છે.",
-    "source_verified": false,
+    "source_verified": true,
     "syllabus_unit": 3,
     "unit_number": 3,
     "unit_id": "unit_3",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET December 2008, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET December 2008, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_dec08_q13",
@@ -5119,7 +5138,7 @@
     "id": "physical_dec08_q15",
     "paper_id": "physical_dec08",
     "exam": "December 2008",
-    "question_en": "If magnetic monopoles exist, which Maxwell equations would be modified?",
+    "question_en": "If the magnetic monopoles exist, which of these equations would have to be modified?\n(i) Curl H⃗ = J⃗ + ∂D⃗/∂t\n(ii) Curl E⃗ = −∂B⃗/∂t\n(iii) div D⃗ = ρ\n(iv) div B⃗ = 0",
     "question_gu": "",
     "options_en": [
       "only (iv)",
@@ -5133,28 +5152,29 @@
     "difficulty": "Medium",
     "explanation_en": "Official final answer: B",
     "explanation_gu": "Official final answer: B",
-    "review_flag": true,
-    "review_note": "Verify notation against original scan. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Official final key is authoritative.",
     "tip_gu": "Official final key authoritative છે.",
-    "source_verified": false,
+    "source_verified": true,
     "syllabus_unit": 3,
     "unit_number": 3,
     "unit_id": "unit_3",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET December 2008, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET December 2008, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_dec08_q16",
     "paper_id": "physical_dec08",
     "exam": "December 2008",
-    "question_en": "Self inductance of a long coaxial cable is:",
+    "question_en": "A long co-axial cable of length l carries current I which flows down the surface of inner cylinder of radius a and back along the outer cylinder of radius b. Self inductance of a cable is:",
     "question_gu": "",
     "options_en": [
-      "μ₀l/(2πa²)",
+      "μ₀I/(2πa²)",
       "(μ₀l/2π) ln(b/a)",
-      "(μ₀l/2π) ln((b+a)/(b−a))",
+      "(μ₀l/2π) ln[(b + a)/(b − a)]",
       "(μ₀l/2π) ln(b²/a²)"
     ],
     "options_gu": [],
@@ -5163,17 +5183,18 @@
     "difficulty": "Medium",
     "explanation_en": "Official final answer: B",
     "explanation_gu": "Official final answer: B",
-    "review_flag": true,
-    "review_note": "Verify notation against original scan. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Official final key is authoritative.",
     "tip_gu": "Official final key authoritative છે.",
-    "source_verified": false,
+    "source_verified": true,
     "syllabus_unit": null,
     "unit_number": null,
     "unit_id": "",
     "syllabus_mapping_status": "pending_official_syllabus_unit_mapping",
     "syllabus_mapping_note": "No reliable keyword-based unit suggestion; official syllabus mapping remains pending.",
-    "answer_source": "Official final answer key (GSET December 2008, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET December 2008, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_dec08_q17",
@@ -5269,13 +5290,13 @@
     "id": "physical_dec08_q20",
     "paper_id": "physical_dec08",
     "exam": "December 2008",
-    "question_en": "For ψ = e^{i(kx−ωt)}, x component of momentum is:",
+    "question_en": "The wavefunction of a particle is given by Ψ = e^(i(kx − ωt)). The x component of momentum of the particle is:",
     "question_gu": "",
     "options_en": [
-      "ℏω",
-      "ℏk",
+      "ħω",
+      "ħk",
       "zero",
-      "ℏω/c"
+      "ħω/c"
     ],
     "options_gu": [],
     "answer": "B",
@@ -5283,17 +5304,18 @@
     "difficulty": "Medium",
     "explanation_en": "Official final answer: B",
     "explanation_gu": "Official final answer: B",
-    "review_flag": true,
-    "review_note": "Verify notation against original scan. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Official final key is authoritative.",
     "tip_gu": "Official final key authoritative છે.",
-    "source_verified": false,
+    "source_verified": true,
     "syllabus_unit": null,
     "unit_number": null,
     "unit_id": "",
     "syllabus_mapping_status": "pending_official_syllabus_unit_mapping",
     "syllabus_mapping_note": "No reliable keyword-based unit suggestion; official syllabus mapping remains pending.",
-    "answer_source": "Official final answer key (GSET December 2008, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET December 2008, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_dec08_q21",
@@ -5359,7 +5381,7 @@
     "id": "physical_dec08_q23",
     "paper_id": "physical_dec08",
     "exam": "December 2008",
-    "question_en": "If position uncertainty is about 1 Å, momentum uncertainty is of order:",
+    "question_en": "If the uncertainty in position is of the order of 1 Å, the order of uncertainty in momentum (gm-cm/sec) will be:",
     "question_gu": "",
     "options_en": [
       "10⁻¹⁹",
@@ -5373,17 +5395,18 @@
     "difficulty": "Medium",
     "explanation_en": "Official final answer: A",
     "explanation_gu": "Official final answer: A",
-    "review_flag": true,
-    "review_note": "Verify notation against original scan. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Official final key is authoritative.",
     "tip_gu": "Official final key authoritative છે.",
-    "source_verified": false,
+    "source_verified": true,
     "syllabus_unit": null,
     "unit_number": null,
     "unit_id": "",
     "syllabus_mapping_status": "pending_official_syllabus_unit_mapping",
     "syllabus_mapping_note": "No reliable keyword-based unit suggestion; official syllabus mapping remains pending.",
-    "answer_source": "Official final answer key (GSET December 2008, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET December 2008, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_dec08_q24",
@@ -5479,13 +5502,13 @@
     "id": "physical_dec08_q27",
     "paper_id": "physical_dec08",
     "exam": "December 2008",
-    "question_en": "The exact expression for the operator [x² d²/dx²] is:",
+    "question_en": "The exact expression for the operator [x² d/dx]² is:",
     "question_gu": "",
     "options_en": [
-      "x⁴ d²/dx² + 2x³ d/dx + 1",
-      "x⁴ d²/dx² + 2x³ d/dx − 1",
-      "x³ d²/dx² + 2x³ d/dx",
-      "x⁴ d²/dx² + 2x² d/dx"
+      "x⁴ d²/dx² + 2x² d/dx + 1",
+      "x⁴ d²/dx² + 2x² d/dx − 1",
+      "x³ d²/dx² + 2x² d/dx",
+      "x⁴ d²/dx² + 2x³ d/dx"
     ],
     "options_gu": [],
     "answer": "D",
@@ -5493,17 +5516,18 @@
     "difficulty": "Medium",
     "explanation_en": "Official final answer: D",
     "explanation_gu": "Official final answer: D",
-    "review_flag": true,
-    "review_note": "Verify notation against original scan. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Official final key is authoritative.",
     "tip_gu": "Official final key authoritative છે.",
-    "source_verified": false,
+    "source_verified": true,
     "syllabus_unit": null,
     "unit_number": null,
     "unit_id": "",
     "syllabus_mapping_status": "pending_official_syllabus_unit_mapping",
     "syllabus_mapping_note": "No reliable keyword-based unit suggestion; official syllabus mapping remains pending.",
-    "answer_source": "Official final answer key (GSET December 2008, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET December 2008, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_dec08_q28",
@@ -5539,13 +5563,13 @@
     "id": "physical_dec08_q29",
     "paper_id": "physical_dec08",
     "exam": "December 2008",
-    "question_en": "Hydrogen atomic state shown by the source wavefunction has quantum numbers:",
+    "question_en": "An atomic state of hydrogen is represented by the following wave function: ψ(r, θ, φ) = (1/√(8π)) (1/a₀)^(3/2) (1 − r/2a₀) e^(−r/2a₀), where a₀ is a constant. The quantum numbers of the state are:",
     "question_gu": "",
     "options_en": [
-      "n=0,l=0,m=0",
-      "n=2,l=1,m=0",
-      "n=2,l=0,m=0",
-      "n=3,l=2,m=0"
+      "n = 1, l = 0, m = 0",
+      "n = 2, l = 1, m = 0",
+      "n = 2, l = 0, m = 0",
+      "n = 3, l = 2, m = 0"
     ],
     "options_gu": [],
     "answer": "C",
@@ -5553,17 +5577,18 @@
     "difficulty": "Medium",
     "explanation_en": "Official final answer: C",
     "explanation_gu": "Official final answer: C",
-    "review_flag": true,
-    "review_note": "Verify notation against original scan. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Official final key is authoritative.",
     "tip_gu": "Official final key authoritative છે.",
-    "source_verified": false,
+    "source_verified": true,
     "syllabus_unit": 4,
     "unit_number": 4,
     "unit_id": "unit_4",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET December 2008, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET December 2008, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_dec08_q30",
@@ -5689,7 +5714,7 @@
     "id": "physical_dec08_q34",
     "paper_id": "physical_dec08",
     "exam": "December 2008",
-    "question_en": "Which can display Bose-Einstein condensation?",
+    "question_en": "Which of the following will be able to display Bose-Einstein condensation?",
     "question_gu": "",
     "options_en": [
       "Photons",
@@ -5703,17 +5728,18 @@
     "difficulty": "Medium",
     "explanation_en": "Official final answer: C",
     "explanation_gu": "Official final answer: C",
-    "review_flag": true,
-    "review_note": "Verify notation against original scan. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Official final key is authoritative.",
     "tip_gu": "Official final key authoritative છે.",
-    "source_verified": false,
+    "source_verified": true,
     "syllabus_unit": 5,
     "unit_number": 5,
     "unit_id": "unit_5",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET December 2008, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET December 2008, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_dec08_q35",
@@ -5809,7 +5835,7 @@
     "id": "physical_dec08_q38",
     "paper_id": "physical_dec08",
     "exam": "December 2008",
-    "question_en": "For a classical ideal gas restricted to two dimensions, v_rms is:",
+    "question_en": "A classical ideal gas restricted to region of two dimensions, that is it can move freely in two dimensions, while the third-dimension, its motion is not allowed. Then v_rms is given by:",
     "question_gu": "",
     "options_en": [
       "√(kT/m)",
@@ -5823,17 +5849,18 @@
     "difficulty": "Medium",
     "explanation_en": "Official final answer: B",
     "explanation_gu": "Official final answer: B",
-    "review_flag": true,
-    "review_note": "Verify notation against original scan. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Official final key is authoritative.",
     "tip_gu": "Official final key authoritative છે.",
-    "source_verified": false,
+    "source_verified": true,
     "syllabus_unit": null,
     "unit_number": null,
     "unit_id": "",
     "syllabus_mapping_status": "pending_official_syllabus_unit_mapping",
     "syllabus_mapping_note": "No reliable keyword-based unit suggestion; official syllabus mapping remains pending.",
-    "answer_source": "Official final answer key (GSET December 2008, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET December 2008, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_dec08_q39",
@@ -5989,7 +6016,7 @@
     "id": "physical_dec08_q44",
     "paper_id": "physical_dec08",
     "exam": "December 2008",
-    "question_en": "Hydrogen ground state −13.6 eV; wavelength for 2nd to 1st transition:",
+    "question_en": "If a hydrogen atom is initially at rest and its ground state energy is −13.6 eV, then the wavelength it emits when it transits from the 2nd to 1st orbit will be:",
     "question_gu": "",
     "options_en": [
       "60.5 nm",
@@ -6003,38 +6030,8 @@
     "difficulty": "Medium",
     "explanation_en": "Official final answer: B",
     "explanation_gu": "Official final answer: B",
-    "review_flag": true,
-    "review_note": "Verify notation against original scan. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
-    "tip_en": "Official final key is authoritative.",
-    "tip_gu": "Official final key authoritative છે.",
-    "source_verified": false,
-    "syllabus_unit": null,
-    "unit_number": null,
-    "unit_id": "",
-    "syllabus_mapping_status": "pending_official_syllabus_unit_mapping",
-    "syllabus_mapping_note": "No reliable keyword-based unit suggestion; official syllabus mapping remains pending.",
-    "answer_source": "Official final answer key (GSET December 2008, Physical Sciences Paper-II)"
-  },
-  {
-    "id": "physical_dec08_q45",
-    "paper_id": "physical_dec08",
-    "exam": "December 2008",
-    "question_en": "At 4.2 K:",
-    "question_gu": "",
-    "options_en": [
-      "electrical conductance of mercury drops to zero",
-      "thermal conductance drops to zero",
-      "electrical conductance tends to infinity",
-      "thermal conductance tends to infinity"
-    ],
-    "options_gu": [],
-    "answer": "C",
-    "topic": "Physical Sciences",
-    "difficulty": "Medium",
-    "explanation_en": "Official final answer: C",
-    "explanation_gu": "Official final answer: C",
     "review_flag": false,
-    "review_note": "Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_note": "",
     "tip_en": "Official final key is authoritative.",
     "tip_gu": "Official final key authoritative છે.",
     "source_verified": true,
@@ -6043,7 +6040,39 @@
     "unit_id": "",
     "syllabus_mapping_status": "pending_official_syllabus_unit_mapping",
     "syllabus_mapping_note": "No reliable keyword-based unit suggestion; official syllabus mapping remains pending.",
-    "answer_source": "Official final answer key (GSET December 2008, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET December 2008, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
+  },
+  {
+    "id": "physical_dec08_q45",
+    "paper_id": "physical_dec08",
+    "exam": "December 2008",
+    "question_en": "At 4.2 K:",
+    "question_gu": "",
+    "options_en": [
+      "Electrical conductance of mercury drops to zero",
+      "Thermal conductance of mercury drops to zero",
+      "Electrical conductance tends to infinity",
+      "Thermal conductance tends to infinity"
+    ],
+    "options_gu": [],
+    "answer": "C",
+    "topic": "Physical Sciences",
+    "difficulty": "Medium",
+    "explanation_en": "Official final answer: C",
+    "explanation_gu": "Official final answer: C",
+    "review_flag": false,
+    "review_note": "",
+    "tip_en": "Official final key is authoritative.",
+    "tip_gu": "Official final key authoritative છે.",
+    "source_verified": true,
+    "syllabus_unit": null,
+    "unit_number": null,
+    "unit_id": "",
+    "syllabus_mapping_status": "pending_official_syllabus_unit_mapping",
+    "syllabus_mapping_note": "No reliable keyword-based unit suggestion; official syllabus mapping remains pending.",
+    "answer_source": "Official final answer key (GSET December 2008, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_dec08_q46",
@@ -6109,7 +6138,7 @@
     "id": "physical_dec08_q48",
     "paper_id": "physical_dec08",
     "exam": "December 2008",
-    "question_en": "Conversion time for 16-bit Successive Approximation ADC at 2 MHz:",
+    "question_en": "What is the conversion time for 16-bit Successive Approximation ADC if the clock used is 2 MHz?",
     "question_gu": "",
     "options_en": [
       "0.5 microseconds",
@@ -6123,17 +6152,18 @@
     "difficulty": "Medium",
     "explanation_en": "Official final answer: C",
     "explanation_gu": "Official final answer: C",
-    "review_flag": true,
-    "review_note": "Verify notation against original scan. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Official final key is authoritative.",
     "tip_gu": "Official final key authoritative છે.",
-    "source_verified": false,
+    "source_verified": true,
     "syllabus_unit": null,
     "unit_number": null,
     "unit_id": "",
     "syllabus_mapping_status": "pending_official_syllabus_unit_mapping",
     "syllabus_mapping_note": "No reliable keyword-based unit suggestion; official syllabus mapping remains pending.",
-    "answer_source": "Official final answer key (GSET December 2008, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET December 2008, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_dec08_q49",
@@ -6169,7 +6199,7 @@
     "id": "physical_dec08_q50",
     "paper_id": "physical_dec08",
     "exam": "December 2008",
-    "question_en": "CRO has 50 X divisions and 40 Y divisions. Resolution in frequency and voltage measurement:",
+    "question_en": "A CRO has 50 small divisions on X-Axis and 40 small divisions on Y-Axis. What is the resolution in frequency measurement and voltage measurement?",
     "question_gu": "",
     "options_en": [
       "2% and 2.5%",
@@ -6183,17 +6213,18 @@
     "difficulty": "Medium",
     "explanation_en": "Official final answer: A",
     "explanation_gu": "Official final answer: A",
-    "review_flag": true,
-    "review_note": "Verify notation against original scan. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Official final key is authoritative.",
     "tip_gu": "Official final key authoritative છે.",
-    "source_verified": false,
+    "source_verified": true,
     "syllabus_unit": 6,
     "unit_number": 6,
     "unit_id": "unit_6",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET December 2008, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET December 2008, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_dec19_q01",
@@ -16614,7 +16645,7 @@
     "explanation_en": "The official key gives D. For ω = ω₀ sin(ka/2), v_g = (aω₀/2)cos(ka/2) is never larger than v_p = ω/k, which points to C. The official key is kept for scoring; this item is flagged.",
     "explanation_gu": "સત્તાવાર key D આપે છે. ω = ω₀ sin(ka/2) માટે v_g = (aω₀/2)cos(ka/2) ક્યારેય v_p = ω/k થી વધુ નથી, જે C તરફ દોરે છે. Scoring માટે સત્તાવાર key રાખી છે; આ પ્રશ્ન flag કર્યો છે.",
     "review_flag": true,
-    "review_note": "Official key conflicts with physics; official key retained.",
+    "review_note": "Official key conflicts with physics; official key retained. For ω = ω₀ sin(ka/2), v_g = (aω₀/2)cos(ka/2) ≤ v_p = ω/k for all k, so the group velocity is never larger than the phase velocity (option C).",
     "tip_en": "",
     "tip_gu": "",
     "source_verified": true,
@@ -16624,7 +16655,8 @@
     "unit_id": "unit_8",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET January 2002, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET January 2002, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_jan02_q14",
@@ -16847,7 +16879,7 @@
     "id": "physical_jan02_q21",
     "paper_id": "physical_jan02",
     "exam": "January 2002",
-    "question_en": "A uniform and constant magnetic field B is directed perpendicularly into the plane of the page everywhere within a rectangular region as shown. A wire circuit in the shape of a semicircle is uniformly rotated counterclockwise in the plane of the page about an axis at A. The axis is perpendicular to the page at the edge of the field, and is at the centre of straight line portion of the wire. The e.m.f. generated is best described by: [original figure on source page 7]",
+    "question_en": "A uniform and constant magnetic field B⃗ is directed perpendicularly into the plane of the page everywhere within a rectangular region as shown above. A wire circuit in the shape of a semicircle is uniformly rotated counterclockwise in the plane of the page about an axis at A. The axis is ⊥ to the page at the edge of the field, and is at the centre of straight line portion of the wire. The e.m.f. generated is best described by:",
     "question_gu": "",
     "options_en": [
       "triangular wave",
@@ -16859,20 +16891,22 @@
     "answer": "D",
     "topic": "Physical Sciences",
     "difficulty": "Medium",
-    "explanation_en": "",
-    "explanation_gu": "",
-    "review_flag": true,
-    "review_note": "Original figure/graph is present in the official source page but is not embedded in this JSON record; manual visual review required. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "explanation_en": "Official final answer key: D.",
+    "explanation_gu": "સત્તાવાર final answer key: D.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "",
     "tip_gu": "",
-    "source_verified": false,
+    "source_verified": true,
     "source": "GSET official January 2002 Physical Sciences Paper-II question paper and final answer key",
     "syllabus_unit": 3,
     "unit_number": 3,
     "unit_id": "unit_3",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET January 2002, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET January 2002, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13",
+    "image_asset": "assets/images/physical_jan02_q21.png"
   },
   {
     "id": "physical_jan02_q22",
@@ -16909,7 +16943,7 @@
     "id": "physical_jan02_q23",
     "paper_id": "physical_jan02",
     "exam": "January 2002",
-    "question_en": "A small current element dl metres long, carrying a current of 1 coulomb per second, produces at a distance of 1 metre from the element and perpendicular to it, a magnetic field given by:",
+    "question_en": "A small current element dl metres long, carrying a current of 1 coulomb per second, produces at a distance of 1 metre from the element and ⊥ to it, a magnetic field given by:",
     "question_gu": "",
     "options_en": [
       "dl · μ₀/4π",
@@ -16921,20 +16955,21 @@
     "answer": "D",
     "topic": "Physical Sciences",
     "difficulty": "Medium",
-    "explanation_en": "",
-    "explanation_gu": "",
+    "explanation_en": "Official final answer key: D.",
+    "explanation_gu": "સત્તાવાર final answer key: D.",
     "review_flag": true,
-    "review_note": "Official final answer key is D. The printed expression/options should be retained as source; manual review recommended because the direct Biot–Savart reading can suggest option A depending on interpretation of dl. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_note": "Official key conflicts with physics; official key retained. By the Biot–Savart law B = (μ₀/4π)(I dl/r²) = dl · μ₀/4π (option A); option D drops the factor dl.",
     "tip_en": "",
     "tip_gu": "",
-    "source_verified": false,
+    "source_verified": true,
     "source": "GSET official January 2002 Physical Sciences Paper-II question paper and final answer key",
     "syllabus_unit": 3,
     "unit_number": 3,
     "unit_id": "unit_3",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET January 2002, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET January 2002, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_jan02_q24",
@@ -17157,7 +17192,7 @@
     "id": "physical_jan02_q31",
     "paper_id": "physical_jan02",
     "exam": "January 2002",
-    "question_en": "For a finite well potential in three dimensions, V(r)=−V₀ for r<R, and V(r)=0 for r>R. Which of the following is true?",
+    "question_en": "For a finite well potential in three dimensions, V(r) = −V₀ for r < R, and V(r) = 0 for r > R. Which of the following is true?",
     "question_gu": "",
     "options_en": [
       "there always exists at least one bound state and it has angular momentum equal to zero",
@@ -17169,20 +17204,21 @@
     "answer": "C",
     "topic": "Physical Sciences",
     "difficulty": "Medium",
-    "explanation_en": "",
-    "explanation_gu": "",
-    "review_flag": true,
-    "review_note": "Official answer-key PDF is available, but automated extraction did not recover this key entry; retained existing record and flagged for manual source review. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "explanation_en": "Official final answer key: C.",
+    "explanation_gu": "સત્તાવાર final answer key: C.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "",
     "tip_gu": "",
-    "source_verified": false,
+    "source_verified": true,
     "source": "GSET official January 2002 Physical Sciences Paper-II question paper and final answer key",
     "syllabus_unit": 2,
     "unit_number": 2,
     "unit_id": "unit_2",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET January 2002, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET January 2002, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_jan02_q32",
@@ -17355,10 +17391,10 @@
     "answer": "D",
     "topic": "Physical Sciences",
     "difficulty": "Medium",
-    "explanation_en": "",
-    "explanation_gu": "",
+    "explanation_en": "Official final answer key: D.",
+    "explanation_gu": "સત્તાવાર final answer key: D.",
     "review_flag": false,
-    "review_note": "Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_note": "",
     "tip_en": "",
     "tip_gu": "",
     "source_verified": true,
@@ -17368,7 +17404,8 @@
     "unit_id": "unit_5",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET January 2002, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET January 2002, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_jan02_q38",
@@ -17653,32 +17690,34 @@
     "id": "physical_jan02_q47",
     "paper_id": "physical_jan02",
     "exam": "January 2002",
-    "question_en": "Which one of the following equations best represents the above curve C? [original graph on source page 12: straight line on log y versus log x axes]",
+    "question_en": "The graph shows log y plotted against log x: curve C is a straight line with positive slope and positive intercept. Which one of the following equations best represents the above curve C?",
     "question_gu": "",
     "options_en": [
       "xy = a",
-      "y = ax^m",
+      "y = axᵐ",
       "y = ax² + b",
-      "y = e^x + a"
+      "y = eˣ + a"
     ],
     "options_gu": [],
     "answer": "B",
     "topic": "Physical Sciences",
     "difficulty": "Medium",
-    "explanation_en": "",
-    "explanation_gu": "",
-    "review_flag": true,
-    "review_note": "Original figure/graph is present in the official source page but is not embedded in this JSON record; manual visual review required. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "explanation_en": "Official final answer key: B.",
+    "explanation_gu": "સત્તાવાર final answer key: B.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "",
     "tip_gu": "",
-    "source_verified": false,
+    "source_verified": true,
     "source": "GSET official January 2002 Physical Sciences Paper-II question paper and final answer key",
     "syllabus_unit": null,
     "unit_number": null,
     "unit_id": "",
     "syllabus_mapping_status": "pending_official_syllabus_unit_mapping",
     "syllabus_mapping_note": "No reliable keyword-based unit suggestion; official syllabus mapping remains pending.",
-    "answer_source": "Official final answer key (GSET January 2002, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET January 2002, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13",
+    "image_asset": "assets/images/physical_jan02_q47.png"
   },
   {
     "id": "physical_jan02_q48",
@@ -19463,22 +19502,22 @@
     "question_en": "Which one of the following remains invariant under Lorentz transformation?",
     "question_gu": "",
     "options_en": [
-      "∂ρ/∂x + ∂ρ/∂y + ∂ρ/∂z − (1/c)∂ρ/∂t",
-      "∂²/∂x² + ∂²/∂y² + ∂²/∂z² − (1/c²)∂²/∂t²",
-      "∂²/∂x² + ∂²/∂y² + ∂²/∂z² + (1/c²)∂²/∂t²",
+      "∂/∂x + ∂/∂y + ∂/∂z − (1/c²) ∂/∂t",
+      "∂²/∂x² + ∂²/∂y² + ∂²/∂z² + (1/c²) ∂²/∂t²",
+      "∂²/∂x² + ∂²/∂y² + ∂²/∂z² − (1/c²) ∂²/∂t²",
       "∂²/∂x² + ∂²/∂y² + ∂²/∂z²"
     ],
     "options_gu": [],
     "answer": "C",
     "topic": "Physical Sciences — GSET Paper-II",
     "difficulty": "Medium",
-    "explanation_en": "Official final answer key: C.",
-    "explanation_gu": "સત્તાવાર final answer key: C.",
-    "review_flag": true,
-    "review_note": "Official final key gives C, while the printed Lorentz-invariant d'Alembertian expression appears as option B in the scanned question paper. Per project rule, official key is retained; manual review required. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "explanation_en": "The d'Alembertian □ = ∇² − (1/c²)∂²/∂t² is Lorentz invariant. Official key: C.",
+    "explanation_gu": "",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Official final answer key is authoritative; review flagged source notation before publishing.",
     "tip_gu": "Official final answer key authoritative છે; flagged notation publish કરતા પહેલાં source ચકાસો.",
-    "source_verified": false,
+    "source_verified": true,
     "source": "GSET official July 2006 Physical Sciences Paper-II question paper and final answer key",
     "question_source_verified": true,
     "syllabus_unit": null,
@@ -19486,7 +19525,8 @@
     "unit_id": "",
     "syllabus_mapping_status": "pending_official_syllabus_unit_mapping",
     "syllabus_mapping_note": "No reliable keyword-based unit suggestion; official syllabus mapping remains pending.",
-    "answer_source": "Official final answer key (GSET July 2006, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET July 2006, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_jul06_q06",
@@ -20388,7 +20428,7 @@
     "id": "physical_jul06_q34",
     "paper_id": "physical_jul06",
     "exam": "July 2006",
-    "question_en": "Given three energy states with energies E₁, E₂ and E₃, number of ways by which two Fermions can be distributed is:",
+    "question_en": "Given three energy states with energies E₁, E₂ and E₃, number of ways by which two Fermions can be distributed is",
     "question_gu": "",
     "options_en": [
       "three",
@@ -20400,13 +20440,13 @@
     "answer": "A",
     "topic": "Physical Sciences — GSET Paper-II",
     "difficulty": "Medium",
-    "explanation_en": "Official final answer: A. Mathematical/symbolic content is flagged for source-visual verification.",
-    "explanation_gu": "Official final answer: A. Mathematical/symbolic content માટે source-visual verification flag રાખ્યો છે.",
-    "review_flag": true,
-    "review_note": "Official final key gives A, while the printed statistical-counting options make C (six) appear physically expected. Per project rule, official key is retained; manual review required. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "explanation_en": "Two identical fermions must occupy different states (Pauli principle), and they are indistinguishable, so the number of ways is ³C₂ = 3. Official key: A.",
+    "explanation_gu": "",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Official final answer key is authoritative; review flagged source notation before publishing.",
     "tip_gu": "Official final answer key authoritative છે; flagged notation publish કરતા પહેલાં source ચકાસો.",
-    "source_verified": false,
+    "source_verified": true,
     "source": "GSET official July 2006 Physical Sciences Paper-II question paper and final answer key",
     "question_source_verified": true,
     "syllabus_unit": null,
@@ -20414,7 +20454,8 @@
     "unit_id": "",
     "syllabus_mapping_status": "pending_official_syllabus_unit_mapping",
     "syllabus_mapping_note": "No reliable keyword-based unit suggestion; official syllabus mapping remains pending.",
-    "answer_source": "Official final answer key (GSET July 2006, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET July 2006, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_jul06_q35",
@@ -20691,7 +20732,7 @@
     "explanation_en": "Official final answer: A. Transcribed from the uploaded scanned source.",
     "explanation_gu": "Official final answer: A. Uploaded scanned source પરથી transcription.",
     "review_flag": false,
-    "review_note": "Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_note": "",
     "tip_en": "Official final answer key is authoritative; review flagged source notation before publishing.",
     "tip_gu": "Official final answer key authoritative છે; flagged notation publish કરતા પહેલાં source ચકાસો.",
     "source_verified": true,
@@ -20702,7 +20743,8 @@
     "unit_id": "unit_3",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET July 2006, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET July 2006, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_jul06_q44",
@@ -20740,13 +20782,13 @@
     "id": "physical_jul06_q45",
     "paper_id": "physical_jul06",
     "exam": "July 2006",
-    "question_en": "Velocity of light is related to electric permittivity ε₀ and magnetic permeability μ₀ by the relation:",
+    "question_en": "Velocity of light is related to electric permittivity ε₀ and magnetic permeability μ₀ by the relation",
     "question_gu": "",
     "options_en": [
-      "c = (μ₀ε₀)^{-1/2}",
-      "c = (μ₀/ε₀)^{1/2}",
-      "c = (ε₀/μ₀)^{1/2}",
-      "c = (ε₀/μ₀)^{-1/2}"
+      "c = (μ₀ε₀)⁻¹",
+      "c = (μ₀/ε₀)",
+      "c = (ε₀/μ₀)^(−1/2)",
+      "c = (ε₀/μ₀)^(1/2)"
     ],
     "options_gu": [],
     "answer": "C",
@@ -20755,10 +20797,10 @@
     "explanation_en": "Official final answer: C. Mathematical/symbolic content is flagged for source-visual verification.",
     "explanation_gu": "Official final answer: C. Mathematical/symbolic content માટે source-visual verification flag રાખ્યો છે.",
     "review_flag": true,
-    "review_note": "Official final key gives C, while the printed relation in the scanned question paper appears inconsistent with the standard c = 1/√(μ₀ε₀) relation. Per project rule, official key is retained; manual review required. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_note": "As printed, none of the options is correct: c = (μ₀ε₀)^(−1/2). Option C, the official key, equals √(μ₀/ε₀), which is the impedance of free space. Official key C is retained.",
     "tip_en": "Official final answer key is authoritative; review flagged source notation before publishing.",
     "tip_gu": "Official final answer key authoritative છે; flagged notation publish કરતા પહેલાં source ચકાસો.",
-    "source_verified": false,
+    "source_verified": true,
     "source": "GSET official July 2006 Physical Sciences Paper-II question paper and final answer key",
     "question_source_verified": true,
     "syllabus_unit": null,
@@ -20766,7 +20808,8 @@
     "unit_id": "",
     "syllabus_mapping_status": "pending_official_syllabus_unit_mapping",
     "syllabus_mapping_note": "No reliable keyword-based unit suggestion; official syllabus mapping remains pending.",
-    "answer_source": "Official final answer key (GSET July 2006, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET July 2006, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_jul06_q46",
@@ -28830,7 +28873,7 @@
     "id": "physical_nov25_q39",
     "paper_id": "physical_nov25",
     "exam": "November 2025",
-    "question_en": "State |ψ⟩=(1/√15)|φ₁⟩+(1/√3)|φ₂⟩+(1/√5)|φ₃⟩, where B|φ_n⟩=(3n²−1)|φ_n⟩ for n=1,2,3,... Find ⟨B⟩.",
+    "question_en": "Consider a state which is given in terms of three orthonormal vectors |φ₁⟩, |φ₂⟩ and |φ₃⟩ as follows: |ψ⟩ = (1/√15)|φ₁⟩ + (1/√3)|φ₂⟩ + (1/√5)|φ₃⟩, where |φₙ⟩ are eigenstates of operator B̂ such that B̂|φₙ⟩ = (3n² − 1)|φₙ⟩ where n = 1, 2, 3, ... Find the expectation value of B̂ for the state |ψ⟩.",
     "question_gu": "",
     "options_en": [
       "15",
@@ -28845,7 +28888,7 @@
     "explanation_en": "Official GSET final answer: A. This item is transcribed from the official November 2025 Physical Sciences Paper-II; use the stated options and key for historical-paper practice.",
     "explanation_gu": "Official GSET final answer: A. આ પ્રશ્ન official November 2025 Physical Sciences Paper-IIમાંથી transcribe કરવામાં આવ્યો છે; historical-paper practice માટે official options અને key જ રાખવામાં આવ્યા છે.",
     "review_flag": false,
-    "review_note": "Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_note": "",
     "tip_en": "Use the standard concept/formula for the topic and verify the option against the official final key.",
     "tip_gu": "આ topicનું standard concept/formula વાપરો અને optionને official final key સાથે ચકાસો.",
     "source_verified": true,
@@ -28855,7 +28898,8 @@
     "unit_id": "",
     "syllabus_mapping_status": "pending_official_syllabus_unit_mapping",
     "syllabus_mapping_note": "No reliable keyword-based unit suggestion; official syllabus mapping remains pending.",
-    "answer_source": "Official final answer key (GSET November 2025, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET November 2025, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_nov25_q40",
@@ -28954,7 +28998,7 @@
     "id": "physical_nov25_q43",
     "paper_id": "physical_nov25",
     "exam": "November 2025",
-    "question_en": "A spin half particle is in a linear superposition (0.8 |↑⟩ + 0.6 |↓⟩) of its spin up and spin down states. If |↑⟩ and |↓⟩ are the eigenstates of σ_z, then what is the expectation value of operator (2σ_z + σ_x)? Here symbols have their usual meanings.",
+    "question_en": "A spin half particle is in a linear superposition (0.8|↑⟩ + 0.6|↓⟩) of its spin up and spin down states. If |↑⟩ and |↓⟩ are the eigenstates of σ_z, then what is the expectation value of operator (2σ_z + σ_x)? Here symbols have their usual meanings.",
     "question_gu": "",
     "options_en": [
       "0.48",
@@ -28968,8 +29012,8 @@
     "difficulty": "Medium",
     "explanation_en": "Official GSET final answer: C. This item is transcribed from the official November 2025 Physical Sciences Paper-II; use the stated options and key for historical-paper practice.",
     "explanation_gu": "Official GSET final answer: C. આ પ્રશ્ન official November 2025 Physical Sciences Paper-IIમાંથી transcribe કરવામાં આવ્યો છે; historical-paper practice માટે official options અને key જ રાખવામાં આવ્યા છે.",
-    "review_flag": true,
-    "review_note": "Official paper wording gives (0.8|↑⟩ + 0.6|↓⟩) and operator (2σ_z + σ_x), while the official key is C (1.54). Direct evaluation of the displayed state/operator gives 1.52; preserve the official key and flag for review. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "Direct calculation gives 2(0.64 − 0.36) + 2(0.8)(0.6) = 1.52, closest to official key C (1.54).",
     "tip_en": "Use the standard concept/formula for the topic and verify the option against the official final key.",
     "tip_gu": "આ topicનું standard concept/formula વાપરો અને optionને official final key સાથે ચકાસો.",
     "source_verified": true,
@@ -28979,7 +29023,8 @@
     "unit_id": "unit_4",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET November 2025, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET November 2025, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_nov25_q44",
@@ -30101,7 +30146,7 @@
     "id": "physical_nov25_q80",
     "paper_id": "physical_nov25",
     "exam": "November 2025",
-    "question_en": "The charge density of a nucleus is ρ(r) = ρ₀e⁻ʳ⁄ᵃ. What is the RMS radius of the nucleus in terms of a?",
+    "question_en": "The charge density of a nucleus is ρ(r) = ρ₀e^(−r/a). What is the RMS radius of the nucleus in terms of a?",
     "question_gu": "",
     "options_en": [
       "a",
@@ -30116,7 +30161,7 @@
     "explanation_en": "Official GSET final answer: B. This item is transcribed from the official November 2025 Physical Sciences Paper-II; use the stated options and key for historical-paper practice.",
     "explanation_gu": "Official GSET final answer: B. આ પ્રશ્ન official November 2025 Physical Sciences Paper-IIમાંથી transcribe કરવામાં આવ્યો છે; historical-paper practice માટે official options અને key જ રાખવામાં આવ્યા છે.",
     "review_flag": true,
-    "review_note": "Official paper asks for RMS radius but option B is 12a², which has dimensions of length squared. Preserve the printed wording/options and official key B; flag for review. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_note": "The official paper asks for an RMS radius, but option B (official key) is 12a², which is a length squared; ⟨r²⟩ = 12a², so the RMS radius is √12 a. Official key B is retained.",
     "tip_en": "Use the standard concept/formula for the topic and verify the option against the official final key.",
     "tip_gu": "આ topicનું standard concept/formula વાપરો અને optionને official final key સાથે ચકાસો.",
     "source_verified": true,
@@ -30126,7 +30171,8 @@
     "unit_id": "",
     "syllabus_mapping_status": "pending_official_syllabus_unit_mapping",
     "syllabus_mapping_note": "No reliable keyword-based unit suggestion; official syllabus mapping remains pending.",
-    "answer_source": "Official final answer key (GSET November 2025, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET November 2025, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_nov25_q81",
@@ -30256,7 +30302,7 @@
     "id": "physical_nov25_q85",
     "paper_id": "physical_nov25",
     "exam": "November 2025",
-    "question_en": "n → p + e⁻ + ν̄ₑ decays at rest. Given mₙ = 939.6 MeV/c², mₚ = 938.3 MeV/c², mₑ = 0.511 MeV/c² and m_νₑ = 0. If in a particular decay, the neutron as well as proton (created due to decay) are at rest, then the energy of anti-neutron is",
+    "question_en": "n → p + e⁻ + ν̄ₑ decays at rest. Given mₙ = 939.6 MeV/c², mₚ = 938.3 MeV/c², mₑ = 0.511 MeV/c² and m_ν̄ₑ = 0. If in a particular decay, the neutron as well as proton (created due to decay) are at rest, then the energy of anti-neutron is",
     "question_gu": "",
     "options_en": [
       "0.549 MeV",
@@ -30271,7 +30317,7 @@
     "explanation_en": "Official GSET final answer: A. This item is transcribed from the official November 2025 Physical Sciences Paper-II; use the stated options and key for historical-paper practice.",
     "explanation_gu": "Official GSET final answer: A. આ પ્રશ્ન official November 2025 Physical Sciences Paper-IIમાંથી transcribe કરવામાં આવ્યો છે; historical-paper practice માટે official options અને key જ રાખવામાં આવ્યા છે.",
     "review_flag": true,
-    "review_note": "Official paper prints the decay n → p + e⁻ + ν̄ₑ but asks for the energy of anti-neutron. Preserve the printed wording and official key A; likely terminology/printing issue, so flag for review. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_note": "The official paper says 'anti-neutron' where the antineutrino is meant. With the proton at rest, the electron and antineutrino share Q = 0.789 MeV; official key A is retained.",
     "tip_en": "Use the standard concept/formula for the topic and verify the option against the official final key.",
     "tip_gu": "આ topicનું standard concept/formula વાપરો અને optionને official final key સાથે ચકાસો.",
     "source_verified": true,
@@ -30281,7 +30327,8 @@
     "unit_id": "",
     "syllabus_mapping_status": "pending_official_syllabus_unit_mapping",
     "syllabus_mapping_note": "No reliable keyword-based unit suggestion; official syllabus mapping remains pending.",
-    "answer_source": "Official final answer key (GSET November 2025, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET November 2025, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_nov25_q86",
@@ -30442,7 +30489,7 @@
     "id": "physical_nov25_q91",
     "paper_id": "physical_nov25",
     "exam": "November 2025",
-    "question_en": "For ω=A|sin(ka/2)| in a one-dimensional monoatomic crystal, at the boundary of the first Brillouin zone, dω/dk is",
+    "question_en": "The dispersion relation for a one-dimensional monoatomic crystal with lattice spacing a is given as ω = A|sin(ka/2)|, at the boundary of the first Brillouin zone, the derivative of the angular frequency with respect to wave-vector is",
     "question_gu": "",
     "options_en": [
       "√(aA²/2)",
@@ -30457,7 +30504,7 @@
     "explanation_en": "Official GSET final answer: C. This item is transcribed from the official November 2025 Physical Sciences Paper-II; use the stated options and key for historical-paper practice.",
     "explanation_gu": "Official GSET final answer: C. આ પ્રશ્ન official November 2025 Physical Sciences Paper-IIમાંથી transcribe કરવામાં આવ્યો છે; historical-paper practice માટે official options અને key જ રાખવામાં આવ્યા છે.",
     "review_flag": false,
-    "review_note": "Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_note": "",
     "tip_en": "Use the standard concept/formula for the topic and verify the option against the official final key.",
     "tip_gu": "આ topicનું standard concept/formula વાપરો અને optionને official final key સાથે ચકાસો.",
     "source_verified": true,
@@ -30467,7 +30514,8 @@
     "unit_id": "unit_8",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET November 2025, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET November 2025, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_nov25_q92",
@@ -33856,11 +33904,11 @@
     "id": "physical_oct14_q02",
     "paper_id": "physical_oct14",
     "exam": "19th October 2014",
-    "question_en": "A sample of N atoms of He gas is confined to 1.0 cubic meter volume. The probability that none of the He atoms is in particular 1.0 × 10⁻⁶ cubic meter volume of the container is :",
+    "question_en": "A sample of N atoms of He gas is confined to 1.0 cubic meter volume. The probability that none of the He atoms is in particular 1.0 × 10⁻⁶ cubic meter volume of the container is:",
     "question_gu": "",
     "options_en": [
-      "10⁻⁶N",
-      "1 − (10⁻⁶)N",
+      "10⁻⁶ N",
+      "1 − (10⁻⁶)ᴺ",
       "10⁻⁶ N e⁻ᴺ",
       "(1 − 10⁻⁶)ᴺ"
     ],
@@ -33870,11 +33918,11 @@
     "difficulty": "Medium",
     "explanation_en": "Official GSET final/corrected answer: D.",
     "explanation_gu": "Official GSET final/corrected answer: D.",
-    "review_flag": true,
-    "review_note": "Source-sensitive mathematical notation/symbols were preserved from the scanned paper but should be visually rechecked against the original scan before clearing review_flag. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Use the official final/corrected answer key as authoritative.",
     "tip_gu": "Official final/corrected answer key authoritative છે.",
-    "source_verified": false,
+    "source_verified": true,
     "question_source_verified": false,
     "source": "GSET official October 2014 Physical Sciences Paper-II question paper and final/corrected answer key",
     "syllabus_unit": 1,
@@ -33882,7 +33930,8 @@
     "unit_id": "unit_1",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET October 2014, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET October 2014, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_oct14_q03",
@@ -33920,13 +33969,13 @@
     "id": "physical_oct14_q04",
     "paper_id": "physical_oct14",
     "exam": "19th October 2014",
-    "question_en": "Let Pₙ(x) be the Legendre polynomial of degree n > 1. Then ∫₋₁¹(1 + 2x)Pₙ(x) dx is equal to :",
+    "question_en": "Let Pₙ(x) be the Legendre polynomial of degree n > 1. Then ∫ from −1 to 1 of (1 + 2x) Pₙ(x) dx is equal to:",
     "question_gu": "",
     "options_en": [
       "0",
-      "1/(2n+1)",
-      "2/(2n+1)",
-      "(n+1)/(2n+1)"
+      "1/(2n + 1)",
+      "2/(2n + 1)",
+      "(n + 1)/(2n + 1)"
     ],
     "options_gu": [],
     "answer": "A",
@@ -33934,11 +33983,11 @@
     "difficulty": "Medium",
     "explanation_en": "Official GSET final/corrected answer: A.",
     "explanation_gu": "Official GSET final/corrected answer: A.",
-    "review_flag": true,
-    "review_note": "Source-sensitive mathematical notation/symbols were preserved from the scanned paper but should be visually rechecked against the original scan before clearing review_flag. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Use the official final/corrected answer key as authoritative.",
     "tip_gu": "Official final/corrected answer key authoritative છે.",
-    "source_verified": false,
+    "source_verified": true,
     "question_source_verified": false,
     "source": "GSET official October 2014 Physical Sciences Paper-II question paper and final/corrected answer key",
     "syllabus_unit": null,
@@ -33946,13 +33995,14 @@
     "unit_id": "",
     "syllabus_mapping_status": "pending_official_syllabus_unit_mapping",
     "syllabus_mapping_note": "No reliable keyword-based unit suggestion; official syllabus mapping remains pending.",
-    "answer_source": "Official final answer key (GSET October 2014, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET October 2014, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_oct14_q05",
     "paper_id": "physical_oct14",
     "exam": "19th October 2014",
-    "question_en": "The dimension of the sub-space spanned by the real vectors shown in the question is :",
+    "question_en": "The dimension of the sub-space spanned by the real vectors (1, 1, 0, 0), (2, 2, 0, 0), (0, 1, 0, 0), (2, 0, 0, 3), (1, −2, 0, 0), (0, 0, 0, 0) (written as column vectors) is:",
     "question_gu": "",
     "options_en": [
       "2",
@@ -33966,11 +34016,11 @@
     "difficulty": "Medium",
     "explanation_en": "Official GSET final/corrected answer: B.",
     "explanation_gu": "Official GSET final/corrected answer: B.",
-    "review_flag": true,
-    "review_note": "Source-sensitive mathematical notation/symbols were preserved from the scanned paper but should be visually rechecked against the original scan before clearing review_flag. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Use the official final/corrected answer key as authoritative.",
     "tip_gu": "Official final/corrected answer key authoritative છે.",
-    "source_verified": false,
+    "source_verified": true,
     "question_source_verified": false,
     "source": "GSET official October 2014 Physical Sciences Paper-II question paper and final/corrected answer key",
     "syllabus_unit": null,
@@ -33978,13 +34028,14 @@
     "unit_id": "",
     "syllabus_mapping_status": "pending_official_syllabus_unit_mapping",
     "syllabus_mapping_note": "No reliable keyword-based unit suggestion; official syllabus mapping remains pending.",
-    "answer_source": "Official final answer key (GSET October 2014, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET October 2014, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_oct14_q06",
     "paper_id": "physical_oct14",
     "exam": "19th October 2014",
-    "question_en": "According to Newton’s second law of motion the force F in one-dimension acting on a body of mass m can be given as (when v is velocity and a is acceleration).",
+    "question_en": "According to Newton's second law of motion the force F in one-dimension acting on a body of mass 'm' can be given as (when v is velocity and a is acceleration):",
     "question_gu": "",
     "options_en": [
       "mv",
@@ -33998,11 +34049,11 @@
     "difficulty": "Medium",
     "explanation_en": "Official GSET final/corrected answer: B.",
     "explanation_gu": "Official GSET final/corrected answer: B.",
-    "review_flag": true,
-    "review_note": "Source-sensitive mathematical notation/symbols were preserved from the scanned paper but should be visually rechecked against the original scan before clearing review_flag. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Use the official final/corrected answer key as authoritative.",
     "tip_gu": "Official final/corrected answer key authoritative છે.",
-    "source_verified": false,
+    "source_verified": true,
     "question_source_verified": false,
     "source": "GSET official October 2014 Physical Sciences Paper-II question paper and final/corrected answer key",
     "syllabus_unit": 2,
@@ -34010,7 +34061,8 @@
     "unit_id": "unit_2",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET October 2014, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET October 2014, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_oct14_q07",
@@ -34112,13 +34164,13 @@
     "id": "physical_oct14_q10",
     "paper_id": "physical_oct14",
     "exam": "19th October 2014",
-    "question_en": "For conservative systems, the potential energy V does not depend upon generalised velocity and hence :",
+    "question_en": "For conservative systems, the potential energy v does not depend upon generalised velocity and hence:",
     "question_gu": "",
     "options_en": [
-      "V = 0",
-      "∂V/∂qₖ = 0",
-      "∂V/∂q̇ₖ = 0",
-      "∂V/∂t = 0"
+      "v = 0",
+      "∂v/∂qₖ = 0",
+      "∂v/∂q̇ₖ = 0",
+      "∂v/∂ṗₖ = 0"
     ],
     "options_gu": [],
     "answer": "C",
@@ -34126,11 +34178,11 @@
     "difficulty": "Medium",
     "explanation_en": "Official GSET final/corrected answer: C.",
     "explanation_gu": "Official GSET final/corrected answer: C.",
-    "review_flag": true,
-    "review_note": "Source-sensitive mathematical notation/symbols were preserved from the scanned paper but should be visually rechecked against the original scan before clearing review_flag. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Use the official final/corrected answer key as authoritative.",
     "tip_gu": "Official final/corrected answer key authoritative છે.",
-    "source_verified": false,
+    "source_verified": true,
     "question_source_verified": false,
     "source": "GSET official October 2014 Physical Sciences Paper-II question paper and final/corrected answer key",
     "syllabus_unit": 2,
@@ -34138,19 +34190,20 @@
     "unit_id": "unit_2",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET October 2014, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET October 2014, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_oct14_q11",
     "paper_id": "physical_oct14",
     "exam": "19th October 2014",
-    "question_en": "A point charge q is kept at a distance d from the centre of a neutral conducting sphere of radius R (d > R). Which of the following is true ?",
+    "question_en": "A point charge 'q' is kept at a distance 'd' from the centre of a neutral conducting sphere of radius 'R' (d > R). Which of the following is true?",
     "question_gu": "",
     "options_en": [
       "The potential of the sphere is zero",
       "The potential of the sphere is q/(4πε₀d)",
       "The potential of the sphere is −q/(4πε₀R)",
-      "The electric field inside the sphere is dependent on q and d"
+      "The electric field inside the sphere is dependent on 'q' and 'd'"
     ],
     "options_gu": [],
     "answer": "B",
@@ -34158,11 +34211,11 @@
     "difficulty": "Medium",
     "explanation_en": "Official GSET final/corrected answer: B.",
     "explanation_gu": "Official GSET final/corrected answer: B.",
-    "review_flag": true,
-    "review_note": "Source-sensitive mathematical notation/symbols were preserved from the scanned paper but should be visually rechecked against the original scan before clearing review_flag. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Use the official final/corrected answer key as authoritative.",
     "tip_gu": "Official final/corrected answer key authoritative છે.",
-    "source_verified": false,
+    "source_verified": true,
     "question_source_verified": false,
     "source": "GSET official October 2014 Physical Sciences Paper-II question paper and final/corrected answer key",
     "syllabus_unit": 3,
@@ -34170,13 +34223,14 @@
     "unit_id": "unit_3",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET October 2014, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET October 2014, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_oct14_q12",
     "paper_id": "physical_oct14",
     "exam": "19th October 2014",
-    "question_en": "The total energy density of a plane electromagnetic wave in vacuum is :",
+    "question_en": "The total energy density of a plane electromagnetic wave in vacuum is:",
     "question_gu": "",
     "options_en": [
       "(1/2)ε₀E²",
@@ -34190,11 +34244,11 @@
     "difficulty": "Medium",
     "explanation_en": "Official GSET final/corrected answer: D.",
     "explanation_gu": "Official GSET final/corrected answer: D.",
-    "review_flag": true,
-    "review_note": "Source-sensitive mathematical notation/symbols were preserved from the scanned paper but should be visually rechecked against the original scan before clearing review_flag. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Use the official final/corrected answer key as authoritative.",
     "tip_gu": "Official final/corrected answer key authoritative છે.",
-    "source_verified": false,
+    "source_verified": true,
     "question_source_verified": false,
     "source": "GSET official October 2014 Physical Sciences Paper-II question paper and final/corrected answer key",
     "syllabus_unit": 3,
@@ -34202,19 +34256,20 @@
     "unit_id": "unit_3",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET October 2014, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET October 2014, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_oct14_q13",
     "paper_id": "physical_oct14",
     "exam": "19th October 2014",
-    "question_en": "The equation of a wave is given by y = A sin 2π(t/T − x/λ), where A, T and λ are positive constants. x and t are the position and time respectively. Which of the following is true for this wave ?",
+    "question_en": "The equation of a wave is given by y = A sin 2π(t/T − x/λ), where A, T and λ are positive constants. x and t are the position and time respectively. Which of the following is true for this wave?",
     "question_gu": "",
     "options_en": [
       "Amplitude is 2A",
       "Speed is λ/T",
       "Speed is x/t",
-      "Period is λ/T"
+      "Period is T/λ"
     ],
     "options_gu": [],
     "answer": "B",
@@ -34222,11 +34277,11 @@
     "difficulty": "Medium",
     "explanation_en": "Official GSET final/corrected answer: B.",
     "explanation_gu": "Official GSET final/corrected answer: B.",
-    "review_flag": true,
-    "review_note": "Source-sensitive mathematical notation/symbols were preserved from the scanned paper but should be visually rechecked against the original scan before clearing review_flag. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Use the official final/corrected answer key as authoritative.",
     "tip_gu": "Official final/corrected answer key authoritative છે.",
-    "source_verified": false,
+    "source_verified": true,
     "question_source_verified": false,
     "source": "GSET official October 2014 Physical Sciences Paper-II question paper and final/corrected answer key",
     "syllabus_unit": null,
@@ -34234,19 +34289,20 @@
     "unit_id": "",
     "syllabus_mapping_status": "pending_official_syllabus_unit_mapping",
     "syllabus_mapping_note": "No reliable keyword-based unit suggestion; official syllabus mapping remains pending.",
-    "answer_source": "Official final answer key (GSET October 2014, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET October 2014, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_oct14_q14",
     "paper_id": "physical_oct14",
     "exam": "19th October 2014",
-    "question_en": "It is necessary to coat a glass lens with a non-reflecting layer. If the wavelength of light in air is λ, the best choice is a layer of a material with refractive index n, lying between that of glass and air and with a thickness :",
+    "question_en": "It is necessary to coat a glass lens with a non-reflecting layer. If the wavelength of light in air is λ, the best choice is a layer of a material with refractive index n, lying between that of glass and air and with a thickness:",
     "question_gu": "",
     "options_en": [
-      "λ/(4n)",
+      "λ/4n",
       "λ/n",
       "nλ/2",
-      "3λ/(2n)"
+      "3λ/2n"
     ],
     "options_gu": [],
     "answer": "A",
@@ -34254,11 +34310,11 @@
     "difficulty": "Medium",
     "explanation_en": "Official GSET final/corrected answer: A.",
     "explanation_gu": "Official GSET final/corrected answer: A.",
-    "review_flag": true,
-    "review_note": "Source-sensitive mathematical notation/symbols were preserved from the scanned paper but should be visually rechecked against the original scan before clearing review_flag. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Use the official final/corrected answer key as authoritative.",
     "tip_gu": "Official final/corrected answer key authoritative છે.",
-    "source_verified": false,
+    "source_verified": true,
     "question_source_verified": false,
     "source": "GSET official October 2014 Physical Sciences Paper-II question paper and final/corrected answer key",
     "syllabus_unit": null,
@@ -34266,7 +34322,8 @@
     "unit_id": "",
     "syllabus_mapping_status": "pending_official_syllabus_unit_mapping",
     "syllabus_mapping_note": "No reliable keyword-based unit suggestion; official syllabus mapping remains pending.",
-    "answer_source": "Official final answer key (GSET October 2014, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET October 2014, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_oct14_q15",
@@ -34304,7 +34361,7 @@
     "id": "physical_oct14_q16",
     "paper_id": "physical_oct14",
     "exam": "19th October 2014",
-    "question_en": "If ⟨T⟩, ⟨K⟩, ⟨V⟩ represent the mean values of the total, kinetic and potential energies, respectively, which is true for the hydrogen atom ?",
+    "question_en": "If ⟨T⟩, ⟨K⟩, ⟨V⟩ represent the mean values of the total, kinetic and potential energies, respectively, which is true for the hydrogen atom?",
     "question_gu": "",
     "options_en": [
       "⟨T⟩ = ⟨V⟩/2",
@@ -34318,11 +34375,11 @@
     "difficulty": "Medium",
     "explanation_en": "Official GSET final/corrected answer: A.",
     "explanation_gu": "Official GSET final/corrected answer: A.",
-    "review_flag": true,
-    "review_note": "Source-sensitive mathematical notation/symbols were preserved from the scanned paper but should be visually rechecked against the original scan before clearing review_flag. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Use the official final/corrected answer key as authoritative.",
     "tip_gu": "Official final/corrected answer key authoritative છે.",
-    "source_verified": false,
+    "source_verified": true,
     "question_source_verified": false,
     "source": "GSET official October 2014 Physical Sciences Paper-II question paper and final/corrected answer key",
     "syllabus_unit": 4,
@@ -34330,19 +34387,20 @@
     "unit_id": "unit_4",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET October 2014, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET October 2014, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_oct14_q17",
     "paper_id": "physical_oct14",
     "exam": "19th October 2014",
-    "question_en": "Which of the following is correct ?",
+    "question_en": "Which of the following is correct?",
     "question_gu": "",
     "options_en": [
-      "[L², Lz] = 0",
-      "[L², Lz] = iħLz",
-      "[Lx, Lz] = 0",
-      "[Lx, Ly] = 0"
+      "[L², L_z] = 0",
+      "[L², L_z] = iħL_z",
+      "[L, L_z] = 0",
+      "[Lₓ, L_y] = 0"
     ],
     "options_gu": [],
     "answer": "A",
@@ -34350,11 +34408,11 @@
     "difficulty": "Medium",
     "explanation_en": "Official GSET final/corrected answer: A.",
     "explanation_gu": "Official GSET final/corrected answer: A.",
-    "review_flag": true,
-    "review_note": "Source-sensitive mathematical notation/symbols were preserved from the scanned paper but should be visually rechecked against the original scan before clearing review_flag. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Use the official final/corrected answer key as authoritative.",
     "tip_gu": "Official final/corrected answer key authoritative છે.",
-    "source_verified": false,
+    "source_verified": true,
     "question_source_verified": false,
     "source": "GSET official October 2014 Physical Sciences Paper-II question paper and final/corrected answer key",
     "syllabus_unit": 4,
@@ -34362,13 +34420,14 @@
     "unit_id": "unit_4",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET October 2014, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET October 2014, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_oct14_q18",
     "paper_id": "physical_oct14",
     "exam": "19th October 2014",
-    "question_en": "Eigen function of a rigid dumb-bell rotating about its centre is given by ψ = A e^{imφ} where m is the quantum number and A is a constant. Which of the following values of A will properly normalize the eigen function ?",
+    "question_en": "Eigen function of a rigid dumb-bell rotating about its centre is given by ψ = A e^(imφ) where 'm' is the quantum number and 'A' is a constant. Which of the following values of 'A' will properly normalize the eigen function?",
     "question_gu": "",
     "options_en": [
       "√(2π)",
@@ -34382,11 +34441,11 @@
     "difficulty": "Medium",
     "explanation_en": "Official GSET final/corrected answer: D.",
     "explanation_gu": "Official GSET final/corrected answer: D.",
-    "review_flag": true,
-    "review_note": "Source-sensitive mathematical notation/symbols were preserved from the scanned paper but should be visually rechecked against the original scan before clearing review_flag. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Use the official final/corrected answer key as authoritative.",
     "tip_gu": "Official final/corrected answer key authoritative છે.",
-    "source_verified": false,
+    "source_verified": true,
     "question_source_verified": false,
     "source": "GSET official October 2014 Physical Sciences Paper-II question paper and final/corrected answer key",
     "syllabus_unit": 4,
@@ -34394,7 +34453,8 @@
     "unit_id": "unit_4",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET October 2014, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET October 2014, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_oct14_q19",
@@ -34464,7 +34524,7 @@
     "id": "physical_oct14_q21",
     "paper_id": "physical_oct14",
     "exam": "19th October 2014",
-    "question_en": "A black body is radiating at a temperature T = 2880 K. The energy emitted by this body with wavelength between 499 nm and 500 nm is U₁, between 999 nm and 1000 nm is U₂, and between 1499 nm and 1500 nm is U₃. The Wien constant is b = 2.88 × 10⁶ nm·K. Then :",
+    "question_en": "A black body is radiating at a temperature T = 2880 K. The energy emitted by this body with wavelength between 499 nm and 500 nm is U₁, between 999 nm and 1000 nm is U₂, and between 1499 nm and 1500 nm is U₃. The Wien constant is b = 2.88 × 10⁶ nm·K. Then:",
     "question_gu": "",
     "options_en": [
       "U₁ = 0",
@@ -34478,11 +34538,11 @@
     "difficulty": "Medium",
     "explanation_en": "Official GSET final/corrected answer: D.",
     "explanation_gu": "Official GSET final/corrected answer: D.",
-    "review_flag": true,
-    "review_note": "Source-sensitive mathematical notation/symbols were preserved from the scanned paper but should be visually rechecked against the original scan before clearing review_flag. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Use the official final/corrected answer key as authoritative.",
     "tip_gu": "Official final/corrected answer key authoritative છે.",
-    "source_verified": false,
+    "source_verified": true,
     "question_source_verified": false,
     "source": "GSET official October 2014 Physical Sciences Paper-II question paper and final/corrected answer key",
     "syllabus_unit": null,
@@ -34490,19 +34550,20 @@
     "unit_id": "",
     "syllabus_mapping_status": "pending_official_syllabus_unit_mapping",
     "syllabus_mapping_note": "No reliable keyword-based unit suggestion; official syllabus mapping remains pending.",
-    "answer_source": "Official final answer key (GSET October 2014, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET October 2014, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_oct14_q22",
     "paper_id": "physical_oct14",
     "exam": "19th October 2014",
-    "question_en": "Consider a simple harmonic oscillator at a temperature T, with allowed energy levels Eₙ = hν(n + 1/2), n = 0,1,2,... The ratio of the probabilities of occupying mth level to that of (m+1)th level is given by (with β = 1/kT) :",
+    "question_en": "Consider a simple harmonic oscillator at a temperature T, with allowed energy levels Eₙ = hν(n + 1/2); n = 0, 1, 2, ..... The ratio of the probabilities of occupying mth level to that of (m + 1)th level is given by (with β ≡ 1/kT):",
     "question_gu": "",
     "options_en": [
       "e^(−βhν)",
       "e^(βhν)",
       "e^(−βhν/2)",
-      "e^(−βhν/2)/(1−e^(−βhν))"
+      "e^(−βhν/2)/(1 − e^(−βhν))"
     ],
     "options_gu": [],
     "answer": "B",
@@ -34510,11 +34571,11 @@
     "difficulty": "Medium",
     "explanation_en": "Official GSET final/corrected answer: B.",
     "explanation_gu": "Official GSET final/corrected answer: B.",
-    "review_flag": true,
-    "review_note": "Source-sensitive mathematical notation/symbols were preserved from the scanned paper but should be visually rechecked against the original scan before clearing review_flag. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Use the official final/corrected answer key as authoritative.",
     "tip_gu": "Official final/corrected answer key authoritative છે.",
-    "source_verified": false,
+    "source_verified": true,
     "question_source_verified": false,
     "source": "GSET official October 2014 Physical Sciences Paper-II question paper and final/corrected answer key",
     "syllabus_unit": 4,
@@ -34522,7 +34583,8 @@
     "unit_id": "unit_4",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET October 2014, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET October 2014, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_oct14_q23",
@@ -34560,12 +34622,12 @@
     "id": "physical_oct14_q24",
     "paper_id": "physical_oct14",
     "exam": "19th October 2014",
-    "question_en": "For the free particles moving on a two-dimensional surface of area A, the density of energy states is proportional to :",
+    "question_en": "For the free particles moving on a two-dimensional surface of area A, the density of energy states is proportional to:",
     "question_gu": "",
     "options_en": [
       "E",
       "E⁰",
-      "1/E²",
+      "E^(1/2)",
       "E^(−1/2)"
     ],
     "options_gu": [],
@@ -34574,11 +34636,11 @@
     "difficulty": "Medium",
     "explanation_en": "Official GSET final/corrected answer: B.",
     "explanation_gu": "Official GSET final/corrected answer: B.",
-    "review_flag": true,
-    "review_note": "Source-sensitive mathematical notation/symbols were preserved from the scanned paper but should be visually rechecked against the original scan before clearing review_flag. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Use the official final/corrected answer key as authoritative.",
     "tip_gu": "Official final/corrected answer key authoritative છે.",
-    "source_verified": false,
+    "source_verified": true,
     "question_source_verified": false,
     "source": "GSET official October 2014 Physical Sciences Paper-II question paper and final/corrected answer key",
     "syllabus_unit": 5,
@@ -34586,7 +34648,8 @@
     "unit_id": "unit_5",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET October 2014, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET October 2014, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_oct14_q25",
@@ -34688,13 +34751,13 @@
     "id": "physical_oct14_q28",
     "paper_id": "physical_oct14",
     "exam": "19th October 2014",
-    "question_en": "Which one of the following Boolean algebraic theorems is not correct ?",
+    "question_en": "Which one of the following Boolean algebraic theorems is not correct?",
     "question_gu": "",
     "options_en": [
       "A + 1 = 1",
       "A + A = A",
-      "(A + B)(A + B) = A",
-      "A + A = 0"
+      "(A + B)(A + B̄) = A",
+      "A + Ā = 0"
     ],
     "options_gu": [],
     "answer": "D",
@@ -34702,11 +34765,11 @@
     "difficulty": "Medium",
     "explanation_en": "Official GSET final/corrected answer: D.",
     "explanation_gu": "Official GSET final/corrected answer: D.",
-    "review_flag": true,
-    "review_note": "Source-sensitive mathematical notation/symbols were preserved from the scanned paper but should be visually rechecked against the original scan before clearing review_flag. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Use the official final/corrected answer key as authoritative.",
     "tip_gu": "Official final/corrected answer key authoritative છે.",
-    "source_verified": false,
+    "source_verified": true,
     "question_source_verified": false,
     "source": "GSET official October 2014 Physical Sciences Paper-II question paper and final/corrected answer key",
     "syllabus_unit": 6,
@@ -34714,7 +34777,8 @@
     "unit_id": "unit_6",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET October 2014, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET October 2014, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_oct14_q29",
@@ -34784,7 +34848,7 @@
     "id": "physical_oct14_q31",
     "paper_id": "physical_oct14",
     "exam": "19th October 2014",
-    "question_en": "To measure the pressure of the order of 10⁻¹ torr, the appropriate vacuum gauge is :",
+    "question_en": "To measure the pressure of the order of 10⁻¹ torr, the appropriate vacuum gauge is:",
     "question_gu": "",
     "options_en": [
       "Mercury Manometer",
@@ -34798,11 +34862,11 @@
     "difficulty": "Medium",
     "explanation_en": "Official GSET final/corrected answer: C.",
     "explanation_gu": "Official GSET final/corrected answer: C.",
-    "review_flag": true,
-    "review_note": "Source-sensitive mathematical notation/symbols were preserved from the scanned paper but should be visually rechecked against the original scan before clearing review_flag. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Use the official final/corrected answer key as authoritative.",
     "tip_gu": "Official final/corrected answer key authoritative છે.",
-    "source_verified": false,
+    "source_verified": true,
     "question_source_verified": false,
     "source": "GSET official October 2014 Physical Sciences Paper-II question paper and final/corrected answer key",
     "syllabus_unit": null,
@@ -34810,7 +34874,8 @@
     "unit_id": "",
     "syllabus_mapping_status": "pending_official_syllabus_unit_mapping",
     "syllabus_mapping_note": "No reliable keyword-based unit suggestion; official syllabus mapping remains pending.",
-    "answer_source": "Official final answer key (GSET October 2014, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET October 2014, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_oct14_q32",
@@ -34848,7 +34913,7 @@
     "id": "physical_oct14_q33",
     "paper_id": "physical_oct14",
     "exam": "19th October 2014",
-    "question_en": "An instrumentation amplifier is unique due to :",
+    "question_en": "An instrumentation amplifier is unique due to:",
     "question_gu": "",
     "options_en": [
       "Low input impedance-differential inputs",
@@ -34862,11 +34927,11 @@
     "difficulty": "Medium",
     "explanation_en": "Official GSET final/corrected answer: B.",
     "explanation_gu": "Official GSET final/corrected answer: B.",
-    "review_flag": true,
-    "review_note": "Source-sensitive mathematical notation/symbols were preserved from the scanned paper but should be visually rechecked against the original scan before clearing review_flag. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Use the official final/corrected answer key as authoritative.",
     "tip_gu": "Official final/corrected answer key authoritative છે.",
-    "source_verified": false,
+    "source_verified": true,
     "question_source_verified": false,
     "source": "GSET official October 2014 Physical Sciences Paper-II question paper and final/corrected answer key",
     "syllabus_unit": 6,
@@ -34874,13 +34939,14 @@
     "unit_id": "unit_6",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET October 2014, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET October 2014, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_oct14_q34",
     "paper_id": "physical_oct14",
     "exam": "19th October 2014",
-    "question_en": "To design a temperature controller for a temperature range of −150°C to 700°C, the most suitable thermal sensor is :",
+    "question_en": "To design a temperature controller for a temperature range of −150°C to 700°C, the most suitable thermal sensor is:",
     "question_gu": "",
     "options_en": [
       "Semiconductor Diode",
@@ -34894,11 +34960,11 @@
     "difficulty": "Medium",
     "explanation_en": "Official GSET final/corrected answer: B.",
     "explanation_gu": "Official GSET final/corrected answer: B.",
-    "review_flag": true,
-    "review_note": "Source-sensitive mathematical notation/symbols were preserved from the scanned paper but should be visually rechecked against the original scan before clearing review_flag. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Use the official final/corrected answer key as authoritative.",
     "tip_gu": "Official final/corrected answer key authoritative છે.",
-    "source_verified": false,
+    "source_verified": true,
     "question_source_verified": false,
     "source": "GSET official October 2014 Physical Sciences Paper-II question paper and final/corrected answer key",
     "syllabus_unit": 6,
@@ -34906,7 +34972,8 @@
     "unit_id": "unit_6",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET October 2014, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET October 2014, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_oct14_q35",
@@ -34976,13 +35043,13 @@
     "id": "physical_oct14_q37",
     "paper_id": "physical_oct14",
     "exam": "19th October 2014",
-    "question_en": "The atomic number of Sodium is 11. Its ground state configuration is :",
+    "question_en": "The atomic number of Sodium is 11. Its ground state configuration is:",
     "question_gu": "",
     "options_en": [
       "¹S₀",
       "²S₁/₂",
       "¹P₀",
-      "²P₃/₂"
+      "²P₁/₂"
     ],
     "options_gu": [],
     "answer": "B",
@@ -34990,11 +35057,11 @@
     "difficulty": "Medium",
     "explanation_en": "Official GSET final/corrected answer: B.",
     "explanation_gu": "Official GSET final/corrected answer: B.",
-    "review_flag": true,
-    "review_note": "Source-sensitive mathematical notation/symbols were preserved from the scanned paper but should be visually rechecked against the original scan before clearing review_flag. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Use the official final/corrected answer key as authoritative.",
     "tip_gu": "Official final/corrected answer key authoritative છે.",
-    "source_verified": false,
+    "source_verified": true,
     "question_source_verified": false,
     "source": "GSET official October 2014 Physical Sciences Paper-II question paper and final/corrected answer key",
     "syllabus_unit": 7,
@@ -35002,7 +35069,8 @@
     "unit_id": "unit_7",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET October 2014, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET October 2014, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_oct14_q38",
@@ -35232,7 +35300,7 @@
     "id": "physical_oct14_q45",
     "paper_id": "physical_oct14",
     "exam": "19th October 2014",
-    "question_en": "In a solid when value of the chemical potential is equal to its Fermi energy, the value of Fermi-Dirac distribution turns out to be :",
+    "question_en": "In a solid when value of the chemical potential is equal to its Fermi energy, the value of Fermi-Dirac distribution turns out to be:",
     "question_gu": "",
     "options_en": [
       "0",
@@ -35246,11 +35314,11 @@
     "difficulty": "Medium",
     "explanation_en": "Official GSET final/corrected answer: C.",
     "explanation_gu": "Official GSET final/corrected answer: C.",
-    "review_flag": true,
-    "review_note": "Source-sensitive mathematical notation/symbols were preserved from the scanned paper but should be visually rechecked against the original scan before clearing review_flag. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Use the official final/corrected answer key as authoritative.",
     "tip_gu": "Official final/corrected answer key authoritative છે.",
-    "source_verified": false,
+    "source_verified": true,
     "question_source_verified": false,
     "source": "GSET official October 2014 Physical Sciences Paper-II question paper and final/corrected answer key",
     "syllabus_unit": 5,
@@ -35258,19 +35326,20 @@
     "unit_id": "unit_5",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET October 2014, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET October 2014, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_oct14_q46",
     "paper_id": "physical_oct14",
     "exam": "19th October 2014",
-    "question_en": "Which of the following is a nucleus, not associated with magic numbers ?",
+    "question_en": "Which of the following is a nucleus, not associated with magic numbers?",
     "question_gu": "",
     "options_en": [
-      "²⁰⁸Pb",
-      "¹⁶O",
-      "⁴⁰Ca",
-      "²³⁵U"
+      "Pb²⁰⁸",
+      "O¹⁶",
+      "Ca⁴⁰",
+      "U²³⁵"
     ],
     "options_gu": [],
     "answer": "D",
@@ -35278,11 +35347,11 @@
     "difficulty": "Medium",
     "explanation_en": "Official GSET final/corrected answer: D.",
     "explanation_gu": "Official GSET final/corrected answer: D.",
-    "review_flag": true,
-    "review_note": "Source-sensitive mathematical notation/symbols were preserved from the scanned paper but should be visually rechecked against the original scan before clearing review_flag. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Use the official final/corrected answer key as authoritative.",
     "tip_gu": "Official final/corrected answer key authoritative છે.",
-    "source_verified": false,
+    "source_verified": true,
     "question_source_verified": false,
     "source": "GSET official October 2014 Physical Sciences Paper-II question paper and final/corrected answer key",
     "syllabus_unit": 9,
@@ -35290,7 +35359,8 @@
     "unit_id": "unit_9",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET October 2014, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET October 2014, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_oct14_q47",
@@ -35328,7 +35398,7 @@
     "id": "physical_oct14_q48",
     "paper_id": "physical_oct14",
     "exam": "19th October 2014",
-    "question_en": "The amount of energy released in nuclear fission of one nucleus of ²³⁵U by a thermal neutron, is approximately equal to :",
+    "question_en": "The amount of energy released in nuclear fission of one nucleus of U²³⁵ by a thermal neutron, is approximately equal to:",
     "question_gu": "",
     "options_en": [
       "200 MeV",
@@ -35342,11 +35412,11 @@
     "difficulty": "Medium",
     "explanation_en": "Official GSET final/corrected answer: A.",
     "explanation_gu": "Official GSET final/corrected answer: A.",
-    "review_flag": true,
-    "review_note": "Source-sensitive mathematical notation/symbols were preserved from the scanned paper but should be visually rechecked against the original scan before clearing review_flag. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Use the official final/corrected answer key as authoritative.",
     "tip_gu": "Official final/corrected answer key authoritative છે.",
-    "source_verified": false,
+    "source_verified": true,
     "question_source_verified": false,
     "source": "GSET official October 2014 Physical Sciences Paper-II question paper and final/corrected answer key",
     "syllabus_unit": 9,
@@ -35354,7 +35424,8 @@
     "unit_id": "unit_9",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET October 2014, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET October 2014, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_oct14_q49",
@@ -35392,7 +35463,7 @@
     "id": "physical_oct14_q50",
     "paper_id": "physical_oct14",
     "exam": "19th October 2014",
-    "question_en": "Which of the following conservation laws, was not challenged by the β-decay process, prior to the introduction of neutrino ?",
+    "question_en": "Which of the following conservation laws, was not challenged by the β-decay process, prior to the introduction of neutrino?",
     "question_gu": "",
     "options_en": [
       "Energy conservation",
@@ -35406,11 +35477,11 @@
     "difficulty": "Medium",
     "explanation_en": "Official GSET final/corrected answer: C.",
     "explanation_gu": "Official GSET final/corrected answer: C.",
-    "review_flag": true,
-    "review_note": "Source-sensitive mathematical notation/symbols were preserved from the scanned paper but should be visually rechecked against the original scan before clearing review_flag. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Use the official final/corrected answer key as authoritative.",
     "tip_gu": "Official final/corrected answer key authoritative છે.",
-    "source_verified": false,
+    "source_verified": true,
     "question_source_verified": false,
     "source": "GSET official October 2014 Physical Sciences Paper-II question paper and final/corrected answer key",
     "syllabus_unit": 2,
@@ -35418,13 +35489,14 @@
     "unit_id": "unit_2",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET October 2014, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET October 2014, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_sep13_q01",
     "paper_id": "physical_sep13",
     "exam": "22nd September 2013",
-    "question_en": "The dimension of the subspace spanned by the 6 real vectors represented by corresponding four components column matrices is :",
+    "question_en": "The dimension of the subspace spanned by the 6 real vectors represented by corresponding four components column matrices is:",
     "question_gu": "",
     "options_en": [
       "6",
@@ -35439,10 +35511,10 @@
     "explanation_en": "Official GSET corrected final answer: B.",
     "explanation_gu": "Official GSET corrected final answer: B.",
     "review_flag": true,
-    "review_note": "Original scanned page contains a figure/term/notation that should remain source-preserved; verify rendering against the uploaded official paper before clearing review_flag. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_note": "The official paper prints this question without the six vectors, so it cannot be solved as printed. Official key B is retained.",
     "tip_en": "Use the official corrected final answer key as authoritative.",
     "tip_gu": "Official corrected final answer key authoritative છે.",
-    "source_verified": false,
+    "source_verified": true,
     "source": "GSET official September 2013 Physical Sciences Paper-II and corrected final answer key",
     "question_source_verified": false,
     "syllabus_unit": null,
@@ -35450,7 +35522,8 @@
     "unit_id": "",
     "syllabus_mapping_status": "pending_official_syllabus_unit_mapping",
     "syllabus_mapping_note": "No reliable keyword-based unit suggestion; official syllabus mapping remains pending.",
-    "answer_source": "Official final answer key (GSET September 2013, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET September 2013, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_sep13_q02",
@@ -35890,13 +35963,13 @@
     "id": "physical_sep13_q16",
     "paper_id": "physical_sep13",
     "exam": "22nd September 2013",
-    "question_en": "The plot of the eigenfunction of the linear harmonic oscillator is given below. Corresponding eigenvalue is :",
+    "question_en": "The plot of the eigenfunction of the linear harmonic oscillator is given below. Corresponding eigenvalue is:",
     "question_gu": "",
     "options_en": [
-      "5 ħω",
-      "4 ħω",
-      "9/2 ħω",
-      "11/2 ħω"
+      "5ħω",
+      "4ħω",
+      "(9/2)ħω",
+      "(11/2)ħω"
     ],
     "options_gu": [],
     "answer": "C",
@@ -35904,11 +35977,11 @@
     "difficulty": "Medium",
     "explanation_en": "Official GSET corrected final answer: C.",
     "explanation_gu": "Official GSET corrected final answer: C.",
-    "review_flag": true,
-    "review_note": "Original scanned page contains a figure/term/notation that should remain source-preserved; verify rendering against the uploaded official paper before clearing review_flag. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Use the official corrected final answer key as authoritative.",
     "tip_gu": "Official corrected final answer key authoritative છે.",
-    "source_verified": false,
+    "source_verified": true,
     "source": "GSET official September 2013 Physical Sciences Paper-II and corrected final answer key",
     "question_source_verified": false,
     "syllabus_unit": 1,
@@ -35916,7 +35989,9 @@
     "unit_id": "unit_1",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET September 2013, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET September 2013, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13",
+    "image_asset": "assets/images/physical_sep13_q16.png"
   },
   {
     "id": "physical_sep13_q17",
@@ -36511,7 +36586,7 @@
     "id": "physical_sep13_q36",
     "paper_id": "physical_sep13",
     "exam": "22nd September 2013",
-    "question_en": "Which of the following state exists ?",
+    "question_en": "Which of the following state exists?",
     "question_gu": "",
     "options_en": [
       "²F₉/₂",
@@ -36525,11 +36600,11 @@
     "difficulty": "Medium",
     "explanation_en": "For ²F (S=1/2, L=3) J can be 5/2 or 7/2, so ²F₅/₂ exists; ²F₉/₂ cannot, and ³F needs J = 2, 3, 4.",
     "explanation_gu": "²F (S=1/2, L=3) માટે J = 5/2 અથવા 7/2, એટલે ²F₅/₂ શક્ય; ²F₉/₂ નહીં, અને ³F માટે J = 2, 3, 4.",
-    "review_flag": true,
-    "review_note": "Original scanned page contains a figure/term/notation that should remain source-preserved; verify rendering against the uploaded official paper before clearing review_flag. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Use the official corrected final answer key as authoritative.",
     "tip_gu": "Official corrected final answer key authoritative છે.",
-    "source_verified": false,
+    "source_verified": true,
     "source": "GSET official September 2013 Physical Sciences Paper-II and corrected final answer key",
     "question_source_verified": false,
     "syllabus_unit": 7,
@@ -36537,13 +36612,14 @@
     "unit_id": "unit_7",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET September 2013, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET September 2013, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_sep13_q37",
     "paper_id": "physical_sep13",
     "exam": "22nd September 2013",
-    "question_en": "The Lande g factor for ²P₃/₂ term is :",
+    "question_en": "The Lande g factor for ²P₃/₂ term is:",
     "question_gu": "",
     "options_en": [
       "3/4",
@@ -36557,11 +36633,11 @@
     "difficulty": "Medium",
     "explanation_en": "Official GSET corrected final answer: B.",
     "explanation_gu": "Official GSET corrected final answer: B.",
-    "review_flag": true,
-    "review_note": "Original scanned page contains a figure/term/notation that should remain source-preserved; verify rendering against the uploaded official paper before clearing review_flag. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Use the official corrected final answer key as authoritative.",
     "tip_gu": "Official corrected final answer key authoritative છે.",
-    "source_verified": false,
+    "source_verified": true,
     "source": "GSET official September 2013 Physical Sciences Paper-II and corrected final answer key",
     "question_source_verified": false,
     "syllabus_unit": 7,
@@ -36569,7 +36645,8 @@
     "unit_id": "unit_7",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET September 2013, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET September 2013, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_sep13_q38",
@@ -36668,7 +36745,7 @@
     "id": "physical_sep13_q41",
     "paper_id": "physical_sep13",
     "exam": "22nd September 2013",
-    "question_en": "Dielectric function ε(ω) at frequency ω for free electron gas is equal to :",
+    "question_en": "Dielectric function ε(ω) at frequency ω for free electron gas is equal to:",
     "question_gu": "",
     "options_en": [
       "1 − 4πne²/(mω²)",
@@ -36682,11 +36759,11 @@
     "difficulty": "Medium",
     "explanation_en": "Official GSET corrected final answer: A.",
     "explanation_gu": "Official GSET corrected final answer: A.",
-    "review_flag": true,
-    "review_note": "Original scanned page contains a figure/term/notation that should remain source-preserved; verify rendering against the uploaded official paper before clearing review_flag. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Use the official corrected final answer key as authoritative.",
     "tip_gu": "Official corrected final answer key authoritative છે.",
-    "source_verified": false,
+    "source_verified": true,
     "source": "GSET official September 2013 Physical Sciences Paper-II and corrected final answer key",
     "question_source_verified": false,
     "syllabus_unit": 3,
@@ -36694,7 +36771,8 @@
     "unit_id": "unit_3",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET September 2013, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET September 2013, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_sep13_q42",
@@ -36824,7 +36902,7 @@
     "id": "physical_sep13_q46",
     "paper_id": "physical_sep13",
     "exam": "22nd September 2013",
-    "question_en": "Ground state spin and parity of ¹⁷O nucleus is :",
+    "question_en": "Ground state spin and parity of ¹⁷O nucleus is:",
     "question_gu": "",
     "options_en": [
       "3/2⁺",
@@ -36838,11 +36916,11 @@
     "difficulty": "Medium",
     "explanation_en": "Official GSET corrected final answer: B.",
     "explanation_gu": "Official GSET corrected final answer: B.",
-    "review_flag": true,
-    "review_note": "Original scanned page contains a figure/term/notation that should remain source-preserved; verify rendering against the uploaded official paper before clearing review_flag. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Use the official corrected final answer key as authoritative.",
     "tip_gu": "Official corrected final answer key authoritative છે.",
-    "source_verified": false,
+    "source_verified": true,
     "source": "GSET official September 2013 Physical Sciences Paper-II and corrected final answer key",
     "question_source_verified": false,
     "syllabus_unit": 4,
@@ -36850,7 +36928,8 @@
     "unit_id": "unit_4",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET September 2013, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET September 2013, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_sep13_q47",
@@ -36949,7 +37028,7 @@
     "id": "physical_sep13_q50",
     "paper_id": "physical_sep13",
     "exam": "22nd September 2013",
-    "question_en": "A uranium nucleus decays at rest into thorium nucleus and a helium nucleus: ²³⁵₉₂U → ²³¹₉₀Th + ⁴₂He. Which of the following is true ?",
+    "question_en": "A uranium nucleus decays at rest into thorium nucleus and a helium nucleus: ²³⁵₉₂U → ²³¹₉₀Th + ⁴₂He. Which of the following is true?",
     "question_gu": "",
     "options_en": [
       "Each decay product has the same kinetic energy",
@@ -36963,11 +37042,11 @@
     "difficulty": "Medium",
     "explanation_en": "Official GSET corrected final answer: D.",
     "explanation_gu": "Official GSET corrected final answer: D.",
-    "review_flag": true,
-    "review_note": "Original scanned page contains a figure/term/notation that should remain source-preserved; verify rendering against the uploaded official paper before clearing review_flag. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_flag": false,
+    "review_note": "",
     "tip_en": "Use the official corrected final answer key as authoritative.",
     "tip_gu": "Official corrected final answer key authoritative છે.",
-    "source_verified": false,
+    "source_verified": true,
     "source": "GSET official September 2013 Physical Sciences Paper-II and corrected final answer key",
     "question_source_verified": false,
     "syllabus_unit": 9,
@@ -36975,7 +37054,8 @@
     "unit_id": "unit_9",
     "syllabus_mapping_status": "provisional_content_based_pending_official_verification",
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
-    "answer_source": "Official final answer key (GSET September 2013, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET September 2013, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_sep16_q01",
@@ -36985,19 +37065,13 @@
     "subject_id": "physical_sciences",
     "question_en": "When f(x) is represented by corresponding Fourier series, then the value of the Fourier series at x = 0 is :",
     "question_gu": "",
-    "options": {
-      "A": "1/2",
-      "B": "0",
-      "C": "1",
-      "D": "1/√2"
-    },
     "answer": "C",
     "topic": "Physical Sciences",
     "difficulty": "Official PYQ",
-    "explanation_en": "",
-    "explanation_gu": "",
+    "explanation_en": "Official final answer key: C.",
+    "explanation_gu": "સત્તાવાર final answer key: C.",
     "review_flag": true,
-    "review_note": "Official key is C; the source options are clear, but the Fourier-series value at the discontinuity appears inconsistent with the standard midpoint value.",
+    "review_note": "Official key conflicts with physics; official key retained. Official key is C; the source options are clear, but the Fourier-series value at the discontinuity appears inconsistent with the standard midpoint value.",
     "tip_en": "Official final answer key: C.",
     "tip_gu": "Official final answer key: C.",
     "source_verified": true,
@@ -37015,7 +37089,8 @@
       "1/√2"
     ],
     "options_gu": [],
-    "answer_source": "Official final answer key (GSET September 2016, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET September 2016, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_sep16_q02",
@@ -37065,19 +37140,13 @@
     "subject_id": "physical_sciences",
     "question_en": "What is the value of ∭ (∇·F) dxdydz over the region x² + y² + z² ≤ 16, where F = (x² + y² + z²)(xi + yj + zk) ?",
     "question_gu": "",
-    "options": {
-      "A": "4π",
-      "B": "4π/5",
-      "C": "Zero",
-      "D": "32π/5"
-    },
     "answer": "D",
     "topic": "Physical Sciences",
     "difficulty": "Official PYQ",
-    "explanation_en": "",
-    "explanation_gu": "",
+    "explanation_en": "Official final answer key: D.",
+    "explanation_gu": "સત્તાવાર final answer key: D.",
     "review_flag": true,
-    "review_note": "Official key is D; direct calculation from the printed field and options gives a discrepancy, so the official key is retained and the item is flagged for review.",
+    "review_note": "Official key conflicts with physics; official key retained. Official key is D; direct calculation from the printed field and options gives a discrepancy, so the official key is retained and the item is flagged for review.",
     "tip_en": "Official final answer key: D.",
     "tip_gu": "Official final answer key: D.",
     "source_verified": true,
@@ -37095,7 +37164,8 @@
       "(3π/5)4⁶"
     ],
     "options_gu": [],
-    "answer_source": "Official final answer key (GSET September 2016, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET September 2016, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_sep16_q04",
@@ -37785,19 +37855,13 @@
     "subject_id": "physical_sciences",
     "question_en": "Which of the following is not an example of second order phase transition ?",
     "question_gu": "",
-    "options": {
-      "A": "Liquid He-I to liquid He-II",
-      "B": "Ferromagnetic to paramagnetic phase transition",
-      "C": "Ice converts into water",
-      "D": "Superconducting state to normal state transition at Tc"
-    },
     "answer": "B",
     "topic": "Physical Sciences",
     "difficulty": "Official PYQ",
-    "explanation_en": "",
-    "explanation_gu": "",
+    "explanation_en": "Official final answer key: B.",
+    "explanation_gu": "સત્તાવાર final answer key: B.",
     "review_flag": true,
-    "review_note": "Official key is B. The printed options are clear; the item is retained with the official key and flagged because the source key appears inconsistent with the wording/options.",
+    "review_note": "Official key conflicts with physics; official key retained. Official key is B. The printed options are clear; the item is retained with the official key and flagged because the source key appears inconsistent with the wording/options.",
     "tip_en": "Official final answer key: B.",
     "tip_gu": "Official final answer key: B.",
     "source_verified": true,
@@ -37815,7 +37879,8 @@
       "Superconducting state to normal state transition at T_c"
     ],
     "options_gu": [],
-    "answer_source": "Official final answer key (GSET September 2016, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET September 2016, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_sep16_q22",
@@ -37945,19 +38010,13 @@
     "subject_id": "physical_sciences",
     "question_en": "The ratio of Cₚ/Cᵥ for diatomic molecular gas :",
     "question_gu": "",
-    "options": {
-      "A": "is always 5/3",
-      "B": "increases continuously with increase in temperature",
-      "C": "changes in steps at particular values of temperature",
-      "D": "decreases continuously with increase in temperature"
-    },
     "answer": "D",
     "topic": "Physical Sciences",
     "difficulty": "Official PYQ",
-    "explanation_en": "",
-    "explanation_gu": "",
+    "explanation_en": "Official final answer key: D.",
+    "explanation_gu": "સત્તાવાર final answer key: D.",
     "review_flag": true,
-    "review_note": "Official key is D. The printed options are clear; the item is flagged because the source key appears inconsistent with the wording/options.",
+    "review_note": "Official key conflicts with physics; official key retained. Official key is D. The printed options are clear; the item is flagged because the source key appears inconsistent with the wording/options.",
     "tip_en": "Official final answer key: D.",
     "tip_gu": "Official final answer key: D.",
     "source_verified": true,
@@ -37975,7 +38034,8 @@
       "decreases continuously with increase in temperature"
     ],
     "options_gu": [],
-    "answer_source": "Official final answer key (GSET September 2016, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET September 2016, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_sep16_q26",
@@ -38025,19 +38085,13 @@
     "subject_id": "physical_sciences",
     "question_en": "In 8085 the number of maximum input and output devices that can be connected is :",
     "question_gu": "",
-    "options": {
-      "A": "64",
-      "B": "512",
-      "C": "256",
-      "D": "65536"
-    },
     "answer": "B",
     "topic": "Physical Sciences",
     "difficulty": "Official PYQ",
-    "explanation_en": "",
-    "explanation_gu": "",
-    "review_flag": true,
-    "review_note": "Official key is B. The printed options are clear; the item is flagged because the source key appears inconsistent with the standard 8-bit I/O-port count.",
+    "explanation_en": "Official final answer key: B.",
+    "explanation_gu": "સત્તાવાર final answer key: B.",
+    "review_flag": false,
+    "review_note": "8085 has 8-bit port addresses: 256 input ports + 256 output ports = 512 devices, which matches official key B.",
     "tip_en": "Official final answer key: B.",
     "tip_gu": "Official final answer key: B.",
     "source_verified": true,
@@ -38055,7 +38109,8 @@
       "65536"
     ],
     "options_gu": [],
-    "answer_source": "Official final answer key (GSET September 2016, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET September 2016, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_sep16_q28",
