@@ -14674,13 +14674,13 @@
     "id": "physical_dec24_q54",
     "paper_id": "physical_dec24",
     "exam": "December 2024",
-    "question_en": "Consider a triatomic molecule of the shape shown in the figure below in 3 dimensions. The heat capacity of this molecule at high temperature is [Temperature much higher than the vibrational and rotational energy scales of the molecule but lower than its bond dislocation energies]",
+    "question_en": "Consider a triatomic molecule of the shape shown in the figure below (a non-linear, triangular molecule) in 3 dimensions. The heat capacity of this molecule at high temperature is [Temperature much higher than the vibrational and rotational energy scales of the molecule but lower than its bond dissociation energies]",
     "question_gu": "",
     "options_en": [
-      "3/2 k_B",
-      "3 k_B",
-      "9/2 k_B",
-      "6 k_B"
+      "(3/2)k_B",
+      "3k_B",
+      "(9/2)k_B",
+      "6k_B"
     ],
     "options_gu": [],
     "answer": "D",
@@ -14689,7 +14689,7 @@
     "explanation_en": "Official GSET final answer key: D.",
     "explanation_gu": "Official GSET final answer key મુજબ જવાબ D છે.",
     "review_flag": false,
-    "review_note": "Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_note": "",
     "tip_en": "Verify equations, symbols, figures and scientific notation against the original GSET PDF.",
     "tip_gu": "Equation, symbol, figure અને scientific notation માટે original GSET PDF ચકાસો.",
     "source_verified": true,
@@ -14703,7 +14703,8 @@
     "syllabus_mapping_note": "Provisional keyword-based suggestion against the official syllabus_units.json unit titles; question-level confirmation against the complete official syllabus is still required.",
     "question_no": 54,
     "image_asset": "assets/images/physical_dec24_q54.png",
-    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_dec24_q55",
@@ -16048,13 +16049,13 @@
     "id": "physical_dec24_q94",
     "paper_id": "physical_dec24",
     "exam": "December 2024",
-    "question_en": "The graph between penetration depth (λ) and temperature (T) is given by",
+    "question_en": "The graph between penetration depth (λ) and temperature (T) is given by (the four options are graphs of λ against T starting at λ₀; see the figure):",
     "question_gu": "",
     "options_en": [
-      "Graph A — see original graph in question-paper image",
-      "Graph B — see original graph in question-paper image",
-      "Graph C — see original graph in question-paper image",
-      "Graph D — see original graph in question-paper image"
+      "Graph A: λ rises from λ₀ slowly at first, then steeply with T",
+      "Graph B: λ increases linearly from λ₀",
+      "Graph C: λ decreases from λ₀ and falls steeply",
+      "Graph D: λ decreases linearly from λ₀"
     ],
     "options_gu": [],
     "answer": "A",
@@ -16063,7 +16064,7 @@
     "explanation_en": "Official GSET final answer key: A.",
     "explanation_gu": "Official GSET final answer key મુજબ જવાબ A છે.",
     "review_flag": false,
-    "review_note": "Source-image/manual review required; OCR is not authoritative. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately. Source visual verification and official syllabus unit mapping remain independent pending tasks.",
+    "review_note": "",
     "tip_en": "Verify equations, symbols, figures and scientific notation against the original GSET PDF.",
     "tip_gu": "Equation, symbol, figure અને scientific notation માટે original GSET PDF ચકાસો.",
     "source_verified": true,
@@ -16077,7 +16078,8 @@
     "syllabus_mapping_note": "No reliable keyword-based unit suggestion; official syllabus mapping remains pending.",
     "question_no": 94,
     "image_asset": "assets/images/physical_dec24_q94.png",
-    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)"
+    "answer_source": "Official final answer key (GSET December 2024, Physical Sciences Paper-II)",
+    "verification_status": "retyped_from_official_question_paper_2026-12-13"
   },
   {
     "id": "physical_dec24_q95",
