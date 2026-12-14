@@ -107,7 +107,7 @@
     "printed_pages": "Q28-Q33 printed page 9; Q89-Q96 printed page 18; Q97-Q100 printed page 19.",
     "result": "Reconciled active-bank flags with the prior visual review record: all 18 stems and option sets were visually checked against the official scan and all stored answer letters matched the official final key. All 18 records now have source_verified=true and review_flag=false."
   },
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-14",
   "live_reconciliation_2026_11_18": {
     "basis": "Direct parse of canonical questions.json and questions_review_pending.json at PR #22 head eaed58933107b6a2bb51dff0358381a23db2716a, cross-checked with supplied v3 staging register.",
     "active_questions": 300,
@@ -126,33 +126,42 @@
     "note": "291 is an independent second-pass proofreading backlog, not 291 review_queue records. All 300 are currently active in questions.json and questions_review_pending.json is an empty array. Keep subject-level source_verified=false until the independent second pass is completed."
   },
   "last_second_pass_visual_review": {
-    "date": "2026-12-13",
-    "question_range": "November 2025 Q66-Q67, Q69-Q70",
+    "date": "2026-12-14",
+    "paper_id": "environmental_sciences_nov2025",
+    "question_range": "Q71-Q75",
     "official_question_paper_url": "https://gujaratset.ac.in/assets/papers/paperII/nov25/nov2526.pdf",
-    "official_final_key_url": "https://gujaratset.ac.in/assets/anskey/paperII/nov2526.pdf",
+    "official_final_key_url": "https://gujaratset.ac.in/assets/anskey/paperII/nov25/nov2526.pdf",
     "official_syllabus_url": "https://gujaratset.ac.in/assets/syllabus/26.pdf",
-    "printed_page": 14,
-    "pdf_page_index_zero_based": 13,
-    "visual_verified": 4,
-    "all_four_options_verified": 4,
-    "official_final_key_matches": 4,
+    "pdf_page_indexes_zero_based": [
+      14,
+      15
+    ],
+    "printed_pages": [
+      15,
+      16
+    ],
+    "visual_verified": 5,
+    "all_four_options_verified": 5,
+    "official_final_key_matches": 5,
     "final_key_letters": [
+      "A",
       "C",
+      "D",
       "B",
-      "C",
-      "C"
+      "B"
     ],
     "figures": 0,
     "tables": [],
-    "mapping_verified": 4,
+    "mapping_verified": 5,
     "mapping_pending": 0,
-    "new_question_ids": [
-      "GSET-ENV26-NOV2025-Q066",
-      "GSET-ENV26-NOV2025-Q067",
-      "GSET-ENV26-NOV2025-Q069",
-      "GSET-ENV26-NOV2025-Q070"
+    "question_ids": [
+      "GSET-ENV26-NOV2025-Q071",
+      "GSET-ENV26-NOV2025-Q072",
+      "GSET-ENV26-NOV2025-Q073",
+      "GSET-ENV26-NOV2025-Q074",
+      "GSET-ENV26-NOV2025-Q075"
     ],
-    "note": "Q66-Q67 and Q69-Q70 visually inspected; all stems/options match and key parity 4/4. Q68 was deliberately excluded because its ID already existed in the independent second-pass ledger."
+    "note": "Q71-Q74 visually checked on printed page 15; Q75 assertion/reason item checked on printed page 16. All five stems/options and Unit VIII placements match; no answer or mapping changes."
   },
   "second_pass_visual_verified_question_ids": [
     "GSET-ENV26-DEC2024-Q001",
@@ -424,9 +433,14 @@
     "GSET-ENV26-NOV2025-Q066",
     "GSET-ENV26-NOV2025-Q067",
     "GSET-ENV26-NOV2025-Q069",
-    "GSET-ENV26-NOV2025-Q070"
+    "GSET-ENV26-NOV2025-Q070",
+    "GSET-ENV26-NOV2025-Q071",
+    "GSET-ENV26-NOV2025-Q072",
+    "GSET-ENV26-NOV2025-Q073",
+    "GSET-ENV26-NOV2025-Q074",
+    "GSET-ENV26-NOV2025-Q075"
   ],
-  "second_pass_visual_verified_count": 270,
+  "second_pass_visual_verified_count": 275,
   "live_reconciliation_2026_11_19": {
     "basis": "Direct parse of the PR #22 branch canonical Environmental Sciences questions.json, cross-checked with the supplied v3 staging register and official GSET PDFs.",
     "canonical_questions": 300,
@@ -1102,5 +1116,46 @@
     "figures": 0,
     "tables": [],
     "note": "Q66-Q67 and Q69-Q70 second-pass verified. Q68 excluded because already in ledger. Existing mappings retained. No active/review counts changed; pre-existing 95-record ledger/embedded discrepancy remains."
+  },
+  "live_reconciliation_2026_12_14": {
+    "basis": "Direct PR #22 canonical questions.json and deduplicated independent second-pass ID ledger, cross-checked against official GSET November 2025 question-paper page images, final answer key and Code 26 syllabus.",
+    "canonical_questions": 300,
+    "active_questions": 295,
+    "review_flagged_questions": 5,
+    "source_verified": 300,
+    "answer_key_verified": 300,
+    "syllabus_mapping_verified": 297,
+    "syllabus_mapping_pending": 3,
+    "independent_second_pass_ledger_before": 270,
+    "independent_second_pass_ledger_after": 275,
+    "independent_second_pass_pending_after": 25,
+    "new_question_ids": [
+      "GSET-ENV26-NOV2025-Q071",
+      "GSET-ENV26-NOV2025-Q072",
+      "GSET-ENV26-NOV2025-Q073",
+      "GSET-ENV26-NOV2025-Q074",
+      "GSET-ENV26-NOV2025-Q075"
+    ],
+    "official_final_key_letters": [
+      "A",
+      "C",
+      "D",
+      "B",
+      "B"
+    ],
+    "official_final_key_matches": 5,
+    "printed_pages": [
+      15,
+      16
+    ],
+    "pdf_page_indexes_zero_based": [
+      14,
+      15
+    ],
+    "visual_stems_and_options_verified": 5,
+    "all_four_options_verified": 5,
+    "figures": 0,
+    "tables": [],
+    "note": "November 2025 Q71-Q75 independently second-pass visually verified. No question text, option, answer, mapping, source-verification or review flag changed. Existing ledger/embedded-marker discrepancy is not bulk-backfilled."
   }
 }
