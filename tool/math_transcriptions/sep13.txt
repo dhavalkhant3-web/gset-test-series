@@ -1,0 +1,306 @@
+# Mathematical Sciences Paper II, September 2013 (Code-01)
+# Source: official question paper sept1301.pdf and corrected answer key, downloaded from gujaratset.ac.in.
+### 1
+Let \(a_n=\frac13+\frac17+\cdots+\frac{1}{4n-1},\ n=1,2,\ldots\). Then which of the following is true ?
+A: \(\{a_n\}\) is unbounded having one limit point zero
+B: \(\{a_n\}\) is bounded having one limit point zero
+C: \(\{a_n\}\) is a Cauchy sequence of rationals converging to an irrational number
+D: \(\{a_n\}\) is not a Cauchy sequence
+### 2
+Every rational number x can be written in the form \(x=\frac mn\), where n > 0 and m and n are integers without any common divisors. When x = 0 we take n = 1. Define f on the set \(\mathbb{R}\) of real numbers as : \(f(x)=\begin{cases}0 & \text{if } x \text{ is irrational}\\ \frac1n & \text{if } x=\frac mn\end{cases}\). Then f satisfies :
+A: f is continuous on whole of \(\mathbb{R}\)
+B: f is continuous only at every irrational point
+C: f is continuous only at every rational point
+D: f is discontinuous at every point of \(\mathbb{R}\)
+### 3
+The equation \(2x-1-\sin x=0\) has :
+A: Exactly one real root
+B: Exactly two real roots
+C: Exactly four real roots
+D: Infinite number of real roots
+### 4
+Suppose \(f_n(x)=\frac{x}{1+nx^2}\) and f(x) = 0 for all \(x\in\mathbb{R}\), then for the sequence \(\{f_n\}\) which of the following is true ?
+A: \(\{f_n\}\) converges uniformly to f over [−1, 1] only
+B: \(\{f_n\}\) converges to f pointwise but not uniformly over any interval containing zero
+C: \(\{f_n\}\) converges uniformly to f only on some bounded interval \([-\lambda,\lambda],\ \lambda>0\)
+D: \(\{f_n\}\) converges uniformly to f over whole of \(\mathbb{R}\)
+### 5
+The equation \(|z-1|+|z+1|=2\sqrt2\) represents a :
+A: Circle
+B: Parabola
+C: Ellipse
+D: Hyperbola
+### 6
+Which of the following is true if the functions involved are complex-valued functions over complex domain \(\mathbb{C}\) :
+A: \(|\cos z|\le1\) for all \(z\in\mathbb{C}\)
+B: \(\int_\gamma\frac{\sin z}{z}\,dz=0\) where \(\gamma=\{z:|z|=1\}\)
+C: \(\int_\gamma\frac{\sin z}{z^2}\,dz=0\) where \(\gamma=\{z:|z|=1\}\)
+D: \(\int_\gamma\frac{\sin z}{z}\,dz=2\pi i\) where \(\gamma=\{z:|z|=1\}\)
+### 7
+If \(f(z)=\frac{2z}{(z+4)(z-1)^2}\), then Residue of f(z) at z = 1 is :
+A: \(\frac{8}{15}\)
+B: \(\frac{8}{25}\)
+C: \(\frac{8}{35}\)
+D: \(\frac{4}{15}\)
+### 8
+The number of \(3\times3\) matrices with eigenvalues 1, \(\sqrt2\) and \(\sqrt3\) is :
+A: three
+B: one
+C: six
+D: infinite
+### 9
+For what value of \(\lambda\) the set of vectors : \(\{(1,2,3,1),\ (3,2,1,\lambda),\ (2,6,10,3),\ (1,1,1,1)\}\) becomes linearly dependent ?
+A: 1
+B: 2
+C: 3
+D: Any value
+### 10
+The real values of k for which the linear system, \((k+1)x-y+2z=0,\ -2x+y+z=0,\ k^2x+3z=0\) has a non-trivial solution are :
+A: None
+B: Two in number
+C: Three in number
+D: Infinite
+### 11
+The real quadratic form \(3x_1^2+3x_2^2+6x_3^2-2x_1x_2-4x_1x_3\) is :
+A: Positive definite
+B: Negative definite
+C: Positive semidefinite
+D: Indefinite
+### 12
+If \(A=\begin{bmatrix}-3&-7&-5\\2&4&3\\1&2&2\end{bmatrix}\), then which of the following is true ?
+A: \(\begin{bmatrix}-3\\1\\1\end{bmatrix}\) is a characteristic vector of multiplicity 1
+B: \(\begin{bmatrix}-3\\1\\1\end{bmatrix}\) is a characteristic vector of multiplicity 2
+C: \(\begin{bmatrix}-3\\1\\1\end{bmatrix}\) is a characteristic vector of multiplicity 3
+D: \(\begin{bmatrix}-3\\1\\1\end{bmatrix}\) is not a characteristic vector of any eigenvalue
+### 13
+The probability distribution of a r.v. X is given below : \(P(X=0)=\alpha\) and \(P(X=2)=1-\alpha\). If the variance of X is 1, then which of the following is the value of \(\alpha\) ?
+A: 0
+B: 1
+C: \(\frac34\)
+D: \(\frac12\)
+### 14
+Suppose \(X_1,\ldots,X_n\) is a random sample of size n from uniform \(U(0,\theta)\). Then which of the following is the sampling distribution of \(y=\max(X_1,\ldots,X_n)\) ?
+A: \(G(y;\theta)=1-\left(\frac y\theta\right)^n,\ 0<y<\theta\)
+B: \(G(y;\theta)=\left(\frac y\theta\right)^n,\ 0<y<\theta\)
+C: \(G(y;\theta)=ny^{n-1}\theta^{-n},\ 0<y<\theta\)
+D: \(G(y;\theta)=1-\frac{ny}{\theta},\ 0<y<\theta\)
+### 15
+Two dice are thrown simultaneously and \(X_i\) denotes the score on the i-th die, i = 1, 2. Let \(X=\max(X_1,X_2)\). Then what is the value of \(P(X_1=2,\ X=2)\) ?
+A: \(\frac{1}{36}\)
+B: \(\frac{1}{18}\)
+C: \(\frac{1}{12}\)
+D: \(\frac16\)
+### 16
+If x and y are independent r.v.s. with distribution functions F and G respectively, then what is the distribution function of (x + y) ?
+A: \(\int F(x+y)\,dG(y)\)
+B: \(\int F(x-y)\,dG(y)\)
+C: \(F(x)+G(y)\)
+D: \(F(x)\,G(x)\)
+### 17
+Let x be a Poisson r.v. with \(Ex=\lambda\) and let y be a geometric r.v. with \(P(y=0)=P(x=0)\). Then which of the following holds true ?
+A: \(V(y)=Ey\)
+B: \(V(y)=e^{-\lambda}Ey\)
+C: \(V(y)=e^{\lambda}Ey\)
+D: \(V(y).E(y)=1\)
+### 18
+Let A and B be two independent events such that the probability of their simultaneous occurrence is \(\frac16\). If P(A will occur but B will not occur) = \(\frac13\), then which of the following holds true ?
+A: \(P(A)=\frac12,\ P(B)=\frac13\)
+B: \(P(A)=\frac13,\ P(B)=\frac12\)
+C: \(P(A)=\frac12=P(B)\)
+D: P(A) and P(B) cannot be determined
+### 19
+Consider the following L.P. Problem : Maximize \(\underline{c}'\underline{x}\) Subject to \(A\underline{x}=\underline{b},\ \underline{x}\ge\underline{0}\). Then which of the following is true ?
+A: \(\underline{x}_0\) is a feasible solution if \(\underline{x}_0\ge0\)
+B: \(\underline{x}_0\) is a feasible solution if \(A\underline{x}_0=\underline{b}\)
+C: \(\underline{x}_0\) is an optimal solution if \(A\underline{x}_0=\underline{b}\) and \(\underline{x}_0\ge\underline{0}\)
+D: None of the above
+### 20
+Consider an L.P. problem : Maximize \(3x_1+x_2\) Subject to \(x_1+2x_2\le4,\ 6x_1+2x_2\le11,\ x_1+x_2\le5,\ x_1,x_2\ge0\). Which of the following is true ? The L.P.P. has :
+A: Unique optimum solution
+B: Two optimum solutions
+C: Infinitely many optimum solutions
+D: No optimum solution
+### 21
+Let \(\{a_n\}\) be a sequence of real numbers. Consider the statements : (i) \(\{a_n\}\) converges. (ii) \(\{a_{2n}\},\ \{a_{3n}\},\ \{a_{2n+1}\}\) all converge. Then which of the following is true ?
+A: (i) \(\Rightarrow\) (ii) but (ii) \(\not\Rightarrow\) (i)
+B: (i) \(\not\Rightarrow\) (ii) but (ii) \(\Rightarrow\) (i)
+C: (i) \(\Rightarrow\) (ii) and (ii) \(\Rightarrow\) (i)
+D: (i) \(\not\Rightarrow\) (ii) and (ii) \(\not\Rightarrow\) (i)
+### 22
+Let A be the set of all polynomials with rational numbers as coefficients and B be the set of all transcendental numbers. Then which of the following is true ?
+A: A is uncountable and B is countable
+B: A is countable and B is uncountable
+C: A is countable and B is countable
+D: A is uncountable and B is uncountable
+### 23
+An example of a kernel function K(x, t) which is symmetric and separable is :
+A: \(e^{xt}\)
+B: \(\tan(x+t)\)
+C: \(\sin(x^2+t^2)\)
+D: \(\cos(xt)\)
+### 24
+Which of the following curves is characteristic for the first order PDE \(y\frac{\partial u}{\partial x}-x\frac{\partial u}{\partial y}=0\) ?
+A: \(x^2-y^2=1\)
+B: \(x^2+y^2=1\)
+C: \(y^2=x^2\)
+D: \(xy=1\)
+# Official key C; the characteristics satisfy dx/y = −dy/x, i.e. x² + y² = const, which is option B.
+### 25
+Let \(f(x)=x+\frac1x,\ x>0\). Then which of the following is true ?
+A: f is an unbounded function, which is not continuous at some points
+B: f is a bounded function and \(0\le f(x)\le2\) for all x > 0
+C: f is a bounded function and \(2\le f(x)<\infty\) for all x > 0
+D: f is an unbounded function, which is continuous everywhere
+### 26
+Let \(S=\{(x_1,x_2,x_3)\in\mathbb{R}^3:x_1^2+x_2^2+x_3^2=1\}\) and \(\Lambda\) be a circle lying on S. Suppose \(\Lambda\) does not contain the point (0, 0, 1). Then what is the stereographic projection of \(\Lambda\) on the complex plane ?
+A: A straight line
+B: A circle
+C: An ellipse
+D: A parabola
+### 27
+The image of \(\left\{z\in\mathbb{C}:|\operatorname{Im}z|<\frac\pi2\right\}\) under the exponential map is :
+A: interior of upper half of the unit circle
+B: right half plane
+C: exterior upper half of the unit circle
+D: left half plane
+### 28
+Which of the following methods gives the fastest approximation to the nth root \((n\in\mathbb{N})\) of a given positive real number ?
+A: Bisection method
+B: Newton-Raphson method
+C: Regula-Falsi method
+D: Fixed point iteration method
+### 29
+If the Lagrangian of a dynamical system, using generalized coordinates x, y is given by : \(L(x,y,\dot x,\dot y,t)=\frac12(\dot x^2-2\dot x\dot y+\dot y^2)+5xy\) then one of the Lagrange's equations is :
+A: \(\ddot x+\ddot y+5y=0\)
+B: \(\ddot x-\ddot y+5y=0\)
+C: \(\ddot x-\ddot y-5y=0\)
+D: \(\ddot x+\ddot y-5y=0\)
+### 30
+For a conservative dynamical system if the geometrical equations do not contain the time t explicitly and L, T, V represent the Lagrangian, the kinetic energy and the potential energy respectively, then :
+A: L − T = const
+B: T − V = const
+C: T + V = const
+D: L + V = const
+### 31
+Let G be a group of order 15 and H be a proper subgroup of G. Then which of the following is true ?
+A: H must be a cyclic group
+B: H must be abelian but need not be cyclic
+C: H may not be abelian but it must be cyclic
+D: H may be neither abelian nor cyclic
+### 32
+If N is a normal subgroup of G, then which of the following statements is false ?
+A: For every \(g\in G,\ gNg^{-1}=N\)
+B: Every left coset of N in G is a right coset of N in G
+C: Product of any two right cosets of N in G, is again a right coset of N in G
+D: N must be a cyclic subgroup of G
+### 33
+Let \(J(\sqrt2)=\{x\in\mathbb{R}\mid x=m+n\sqrt2,\ m \text{ and } n \text{ are integers}\}\) and \(\phi:J(\sqrt2)\to J(\sqrt2)\) be defined as \(\phi(m+n\sqrt2)=m-n\sqrt2\). Then which of the following is true ?
+A: \(J(\sqrt2)\) is not a group under usual addition of real numbers
+B: \(J(\sqrt2)\) is a ring and \(\phi\) is not a ring homomorphism
+C: \(J(\sqrt2)\) is a group under usual addition of real numbers but it is not a ring
+D: \(J(\sqrt2)\) is a ring and \(\phi\) is a ring homomorphism
+### 34
+Let E be the set of all even integers with usual addition and multiplication. Which of the following statements is false ?
+A: E is a commutative ring
+B: E is an integral domain
+C: E is a field
+D: E is an ideal of the ring of all integers
+### 35
+Let \(S_1=\{(x,y,z)\in\mathbb{R}^3\mid 2x-y+3z=5\}\) and \(S_2=\{(x,y,z)\in\mathbb{R}^3\mid x+y+z=0 \text{ and } 7x-5y-2z=0\}\). Then which of the following is true ?
+A: \(S_1\) is a 2-dimensional linear subspace of (the linear space) \(\mathbb{R}^3\) whereas \(S_2\) is a 1-dimensional linear subspace of \(\mathbb{R}^3\)
+B: \(S_1\) is not a linear subspace of \(\mathbb{R}^3\) and \(S_2\) is a 2-dimensional linear subspace of \(\mathbb{R}^3\)
+C: \(S_1\) is not a linear subspace of \(\mathbb{R}^3\) and \(S_2\) is a 1-dimensional linear subspace of \(\mathbb{R}^3\)
+D: Both \(S_1\) and \(S_2\) are 1-dimensional linear subspaces of \(\mathbb{R}^3\)
+### 36
+Let \(T:\mathbb{R}^3\to\mathbb{R}^3\) be defined as \(T(x,y,z)=(x-y,\ y-z,\ z-x)\). Then which of the following is true ?
+A: T is a one-one map and T is a linear transformation
+B: T is a linear transformation which is not a one-one map
+C: T is a one-one map but T is not a linear transformation
+D: T is neither a one-one map nor a linear transformation
+### 37
+Let T be a linear transformation from a linear space X to a linear space Y, M be the range of T and N the null space of T. Which of the following is true ?
+A: Both M and N must be finite dimensional linear subspaces
+B: If M is a finite dimensional linear subspace of Y, then N must be an infinite dimensional linear subspace of X
+C: If N is a finite dimensional linear subspace of X, then M must be an infinite dimensional linear subspace of Y
+D: Both M and N may be infinite dimensional linear subspaces
+### 38
+The Euler-Lagrange condition for extremals of the functional : \(\int_a^bF(x,y,y')\,dx\) is :
+A: \(F_y=\frac{d}{dx}(F_{y'})\)
+B: \(F_y=\frac{d}{dy'}(F_x)\)
+C: \(F_x=\frac{d}{dy}(F_{y'})\)
+D: \(F_{y'}=\frac{d}{dx}(F_y)\)
+### 39
+Let y(x) be the solution of \(\frac{d^2y}{dx^2}+3\frac{dy}{dx}+2y=\sin x,\ x\in\mathbb{R}\). Then \(\lim_{x\to\infty}y(x)\) :
+A: equals zero
+B: equals 1
+C: equals −1
+D: does not exist
+### 40
+Consider the differential equation \(y'=y^2-1,\ x>0\) together with initial condition \(y(0)=y_0\). Then for \(-1<y_0<1\), all the solutions y(x) are such that :
+A: \(y\to-\infty\) as \(x\to\infty\)
+B: \(y\to-1\) as \(x\to\infty\)
+C: graph of y(x) is concave downwards
+D: graph of y(x) is concave upwards
+### 41
+What is the singular solution of \(\left(\frac{dy}{dx}\right)^2+x\frac{dy}{dx}-y=0\) ?
+A: \(x^2+4y=0\)
+B: \(y=x+1\)
+C: \(y=0\)
+D: \(x^2+4y=1\)
+### 42
+The relation \(F(x,y,z,a,b)=0\) given F, where a, b are constants, satisfying the given partial differential equation \(f\left(x,y,z,\frac{\partial z}{\partial x},\frac{\partial z}{\partial y}\right)=0\) will represent its :
+A: general integral
+B: singular integral
+C: complete integral
+D: particular integral
+### 43
+The points (x, y) lying in the region \(-1<y<1,\ 0<x<2\), at which the equation \((y^2-1)\frac{\partial^2u}{\partial x^2}+2x\frac{\partial^2u}{\partial x\partial y}-\frac{\partial^2u}{\partial y^2}=x+y\), is parabolic, lie on a :
+A: straight line
+B: parabola
+C: hyperbola
+D: circle
+### 44
+Which of the following relations is implied by the characteristic equations of the differential equation z = pq, where \(p=\frac{\partial z}{\partial x},\ q=\frac{\partial z}{\partial y}\) ? (where a is an arbitrary constant)
+A: \(q=\sqrt{ap}\)
+B: \(p=a\sqrt q\)
+C: \(p=aq\)
+D: \(p=a/q\)
+### 45
+In a survey 20 observations on X were collected. The summary of the data is \(\sum x_i=100,\ \sum x_i^2=1000\). It was found that 2 observations were to be corrected. One record was wrongly taken as 10 instead of 11 and another one was also taken as 10 instead of 9. By what value \(s^2=\sum(x_i-\bar x)^2/n\) will increase after correction ?
+A: zero
+B: 0.1
+C: −0.1
+D: 0.2
+### 46
+Let \((x_i,y_i),\ i=1,2,\ldots,n\) be n pairs of observations. Suppose the linear model \(y=\beta x+\epsilon\) is to be fitted. There is no intercept in the model. Let the OLSE of \(\beta\) be \(\hat\beta\) and \(\hat y=\hat\beta x\). Which of the following equations hold ?
+(1) \(\hat\beta=\frac{\sum xy}{\sum x^2}\)
+(2) \(\hat\beta=\frac{\sum(x-\bar x)(y-\bar y)}{\sum(x-\bar x)^2}\)
+(3) \(\sum y=\sum\hat y\)
+A: 1 only
+B: 2 and 3 only
+C: 1 and 3 only
+D: 3 only
+### 47
+If \(X_1,\ldots,X_n\) are iid variables with \(E(X_1)=\mu\) and \(V(X_1)=\sigma^2\). Then which of the following is correct ?
+A: \(P\left(|\bar X-\mu|>c\frac{\sigma^2}{n}\right)\le\frac{1}{c^2}\)
+B: \(P\left(|\bar X-\mu|\ge c\frac{\sigma}{\sqrt n}\right)\le\frac{1}{c^2}\)
+C: \(P\left(|\bar X-\mu|>c^2\sigma\right)\le1-\frac{1}{c^2}\)
+D: \(P\left(|\bar X-\mu|<c\sigma\right)\le\frac{1}{c^2}\)
+### 48
+Let X and Y be independent r.v.s. Then what is the characteristic function of (X − Y) ?
+A: \(\phi_X(t)\,\phi_Y(t)\)
+B: \(\phi_X(t)-\phi_Y(t)\)
+C: \(\frac{\phi_X(t)}{\phi_Y(t)}\)
+D: \(\phi_X(t)\,\phi_Y(-t)\)
+### 49
+If \(X_n\xrightarrow{d}X\) and \(Y_n\xrightarrow{d}Y\), then for \(X_n+Y_n\xrightarrow{d}X+Y\), which of the following is an appropriate condition ?
+A: \(X_n\) and \(Y_n\) are independent, \(\forall n\ge1\)
+B: X and Y are independent
+C: X or Y is degenerate
+D: Both X and Y are degenerate
+### 50
+Let (X, Y) have joint distribution F(x, y). Then what is \(P(X>x;\ Y>y)\) ?
+A: \(1-F(x,y)\)
+B: \((1-F_X(x))(1-F_Y(y))\)
+C: \(1-F_X(x)F_Y(y)+F(x,y)\)
+D: \(1-F_X(x)-F_Y(y)+F(x,y)\)
