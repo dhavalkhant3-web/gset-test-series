@@ -1,0 +1,601 @@
+# Mathematical Sciences (01) Paper-II, November 2025 — transcribed from official question paper (nov2501.pdf)
+### 1
+Let \(f(x)=\begin{cases} x^2\sin\left(\frac{1}{x}\right), & x\neq 0\\ 0, & x=0\end{cases}\). Then which of the following is true ?
+A: f is continuous at \(x=0\) but not differentiable at 0
+B: f is differentiable at \(x=0\) and \(f'(0)=0\)
+C: f is differentiable at \(x=0\) and \(f'(0)=1\)
+D: f is not continuous at \(x=0\)
+### 2
+Let \(S_1\) be the set of roots of all the polynomial equations in one variable with integer coefficients and \(S_2\) be the set of all functions \(f:\mathbb{N}\to\{0,1,2\}\) where \(\mathbb{N}\) is the set of all natural numbers. Then,
+A: Both \(S_1\) and \(S_2\) are countable
+B: \(S_1\) is countable and \(S_2\) is uncountable
+C: \(S_1\) is uncountable and \(S_2\) is countable
+D: Both \(S_1\) and \(S_2\) are uncountable
+### 3
+Let \(a_n=1+(-1)^n+\frac{(-1)^n}{n}\) for all \(n\in\mathbb{N}\). Then \(\limsup_{n\to\infty}\{a_n\}=\) ______ and \(\liminf_{n\to\infty}\{a_n\}=\) ______
+A: 2 and 0
+B: 0 and \(-2\)
+C: 0 and 0
+D: 2 and \(-2\)
+### 4
+The improper integral \(\int_3^{\infty}\frac{dx}{x^2+x-2}\) ______.
+A: is divergent
+B: is convergent and its value is \(\frac{1}{3}\ln\left(\frac{5}{2}\right)\)
+C: is convergent and its value is \(\frac{1}{3}\ln\left(\frac{2}{5}\right)\)
+D: is convergent but exact value cannot be evaluated
+### 5
+Let \(g(x)=\begin{cases} 0 & \text{if } 0\le x\le \frac12\\ 1 & \text{if } \frac12<x\le 1\end{cases}\) and \(f_n(x)=\begin{cases} g(x) & \text{if } n \text{ is even}\\ g(1-x) & \text{if } n \text{ is odd}\end{cases}\). Then \(\liminf_{n\to\infty} f_n(x)=\) ______ and \(\lim_{n\to\infty}\int_0^1 f_n(x)\,dx=\) ______
+A: 1 and 0
+B: \(\frac12\) and 0
+C: 0 and 1
+D: 0 and \(\frac12\)
+### 6
+Let \(f(x,y)=ye^x\). Then the rate of change of f at the point \(P(0,2)\) in the direction from P to \(Q\left(2,\frac12\right)\) is
+A: 2.5
+B: 1
+C: \(\sqrt5\)
+D: 2
+### 7
+Let d be the discrete metric defined on \(\mathbb{R}\), that is, for all \(x,y\in\mathbb{R}\), \(d(x,y)=\begin{cases}0 & \text{if } x=y\\ 1 & \text{if } x\neq y\end{cases}\). Then the family of all compact subsets on \((\mathbb{R},d)\) is
+A: The family of all the singleton sets
+B: The power set of \(\mathbb{R}\)
+C: The family of all closed bounded intervals in \(\mathbb{R}\)
+D: The family of all finite subsets of \(\mathbb{R}\)
+### 8
+Consider \(\mathbb{R}\) with usual topology. Let \(O_n=\left(-\frac1n,\,1+\frac1n\right]\) for \(n=1,2,\ldots\) and \(O=\bigcap_{n=1}^{\infty}O_n\). Then which one of the following is true ?
+A: Each of \(O_n\)'s and O are open sets
+B: Each of \(O_n\)'s is not open, but O is open
+C: Each of \(O_n\)'s and O are closed sets
+D: Each of \(O_n\)'s is neither open nor closed and O is closed
+### 9
+Let \((Y,\mathcal{F})\) be a subspace of a topological space \((X,\tau)\). Then which of the following is true ?
+A: If A is open in \((Y,\mathcal{F})\) then A is open in \((X,\tau)\)
+B: If A is closed in \((Y,\mathcal{F})\) then A is closed in \((X,\tau)\)
+C: If A is closed in Y, then there is a \(\tau\) closed set H in X such that \(A=H\cap Y\)
+D: If A is closed in \((X,\tau)\) then A is closed in \((Y,\mathcal{F})\)
+### 10
+Let X be an infinite set and let \(p,q\in X\) with \(p\neq q\). Let a subset G of X be open if and only if \(G=X\) or \(G\cap\{p,q\}=\phi\). Let \(S=X\setminus\{p\}\) and \(T=X\setminus\{q\}\) and \(P=S\cap T\). Then which of the following is false ?
+A: S is compact in X
+B: T is compact in X
+C: X itself is compact
+D: P is compact
+### 11
+Let \(A=\begin{bmatrix}1&1&1\\1&1&1\\1&1&1\end{bmatrix}\). Then \(\lambda=0\) is an eigenvalue of A. What is the dimension of the eigenspace with respect to the eigenvalue \(\lambda\) ?
+A: 1
+B: 2
+C: 3
+D: 0
+### 12
+Let A be a \(3\times3\) real matrix whose eigenvalues are \(1,-1\) and 2. Then which of the following is NOT true ?
+A: \(A^3-2A^2-A+2I=0\)
+B: \(A^4=3A^3+A^2-2A\)
+C: \((A^2+I)(A-2I)=0\)
+D: \(A^{-1}=\frac{-A^2+2A+I}{2}\)
+### 13
+Let \(M(2,\mathbb{R})\) denote the set of all \(2\times2\) real matrices. Let \(A=\begin{bmatrix}0&1\\1&0\end{bmatrix}\). Define \(U=\{X\in M(2,\mathbb{R}) : AX=X\}\). Then
+A: \(\dim(U)=1\)
+B: \(\dim(U)=2\)
+C: \(\dim(U)=3\)
+D: U is not a subspace of \(M(2,\mathbb{R})\)
+### 14
+Let \(\mathbb{P}_n(\mathbb{R})\) represent the set of all polynomial of degree less than or equal to n over \(\mathbb{R}\). Let \(S,T:\mathbb{P}_n(\mathbb{R})\to\mathbb{P}_n(\mathbb{R})\) be linear transformations defined as \(T(p(x))=p(x)+x\,p'(x)\) and \(S(p(x))=p(x)-x\,p'(x)\). Then
+A: Both S and T are onto
+B: Both S and T are one-one
+C: T is one-one but S is not one-one
+D: T is not one-one but S is one-one
+### 15
+What is the diagonal quadratic form of \(2x_1^2+4x_1x_2+5x_2^2\) ?
+A: \(2y_1^2+4y_2^2=2x_1^2+4x_2^2\)
+B: \(6y_1^2+y_2^2=6x_1^2+x_2^2\)
+C: \(10y_1^2-4y_2^2=10x_1^2-4x_2^2\)
+D: \(y_1^2-6y_2^2=y_1^2-6x_2^2\)
+### 16
+Let A be a \(5\times5\) real matrix whose Jordan canonical form is given by \(\begin{bmatrix}4&0&0&0&0\\0&1&0&0&0\\0&0&4&0&0\\0&0&0&2&0\\0&0&0&0&2\end{bmatrix}\). Then what is the minimum polynomial of A ?
+A: \((x-4)(x-2)\)
+B: \((x-4)^2(x-2)^2\)
+C: \((x-4)^2(x-2)\)
+D: \((x-4)^3(x-2)^2\)
+### 17
+Let \(T:V\to W\) be a linear transformation from a vector space V to a vector space W. Then which one of the following is correct ?
+A: If \(\{v_1,v_2,\ldots,v_k\}\) is linearly independent then \(\{T(v_1),T(v_2),\ldots,T(v_k)\}\) is linearly independent
+B: If \(\{T(v_1),T(v_2),\ldots,T(v_k)\}\) is linearly independent then \(\{v_1,v_2,\ldots,v_k\}\) is linearly independent
+C: If \(\{v_1,v_2,\ldots,v_k\}\) spans V then \(\{T(v_1),T(v_2),\ldots,T(v_k)\}\) spans W
+D: If \(\{T(v_1),T(v_2),\ldots,T(v_k)\}\) spans W then \(\{v_1,v_2,\ldots,v_k\}\) spans V
+### 18
+Fix a \(3\times3\) real matrix of rank 1. Let \(M(3,\mathbb{R})\) denote the set of all \(3\times3\) real matrices. Define a linear transformation \(T:M(3,\mathbb{R})\to M(3,\mathbb{R})\) given by \(T(X)=AX\). Then what is dimension of \(\operatorname{Ker}(T)\) ?
+A: 3
+B: 0
+C: 6
+D: 4
+### 19
+Suppose \(f(z)\) is a bilinear transformation that maps \(-1\) to 0, 1 to \(\infty\) and 0 to \(-1\). Then what is \(f(\infty)\) ?
+A: 1
+B: 2
+C: \(-2\)
+D: \(\frac12\)
+### 20
+Let \(\mathbb{C}^*\) denote the set of non-zero complex numbers. Define \(f:\mathbb{C}^*\to\mathbb{C}\) as \(f(z)=ze^{1/z}\). Then which of the following is true ?
+A: 0 is an essential singularity of f
+B: 0 is a removable singularity of f
+C: 0 is a simple pole of f
+D: \(\operatorname{Res}(f;0)=0\)
+### 21
+Let \(z=x+iy\). Define \(f(z)=\cos(x)-i\sin(x)\) and \(g(z)=\cos(y)-i\sin(y)\). Then
+A: f and g are differentiable on \(\mathbb{C}\)
+B: f is differentiable on \(\mathbb{C}\) but g is not differentiable on \(\mathbb{C}\)
+C: f is not differentiable on \(\mathbb{C}\) but g is differentiable on \(\mathbb{C}\)
+D: Both f and g are nowhere differentiable on \(\mathbb{C}\)
+### 22
+Suppose \(\left|\int_{|z|=1} e^{1/z}\,dz\right|\le M\), then what can you say about M ?
+A: \(M=2\pi\)
+B: \(M=2\pi e\)
+C: \(M=\frac{1}{2\pi}\)
+D: \(M=\frac{1}{2\pi e}\)
+### 23
+If \(\gamma\) is a positively oriented circle \(|z-2i|=4\). Then what is \(\int_{\gamma}\frac{z\,dz}{z^2+9}\) ?
+A: \(2\pi i\)
+B: \(2\pi\)
+C: \(\pi i\)
+D: \(-\pi i\)
+### 24
+Let \(a\in\mathbb{C}\). Consider the power series \(\sum_{k=0}^{\infty} a^{k^2}z^k\). What is the radius of convergence R of this series ?
+A: \(R=1\) for all \(a\in\mathbb{C}\)
+B: \(R=\infty\) for \(|a|>1\), \(R=0\) for \(|a|<1\) and \(R=1\) if \(|a|=1\)
+C: \(R=0\) if \(|a|>1\), \(R=\infty\) if \(|a|<1\) and \(R=1\) if \(|a|=1\)
+D: \(R=\infty\) for all \(a\in\mathbb{C}\)
+### 25
+Let \(J_n\) be the set of the congruence classes mod n. Consider the two statements : 1. n is prime. 2. In \(J_n\), \([a][b]=[0]\) implies that \([a]=[0]\) or \([b]=[0]\). Then
+A: \(1\Rightarrow 2\) but \(2\not\Rightarrow 1\)
+B: \(1\not\Rightarrow 2\) but \(2\Rightarrow 1\)
+C: \(1\not\Rightarrow 2\) and \(2\not\Rightarrow 1\)
+D: \(1\Rightarrow 2\) and \(2\Rightarrow 1\)
+### 26
+Which of the following are groups under the respective operations ? 1. \(G_1=\{1,2,3\}\) under multiplication modulo 4. 2. \(G_2=\{1,2,3,4\}\) under multiplication modulo 5.
+A: Only \(G_1\)
+B: Only \(G_2\)
+C: Both \(G_1\) and \(G_2\)
+D: None of \(G_1\) and \(G_2\)
+### 27
+Let \(A_4\) be a group of all even permutations on the set \(\{1,2,3,4\}\) and let \(H=\{(1),(12),(34)\}\). Then
+A: H is not a subgroup of \(A_4\)
+B: H is a subgroup of \(A_4\) but not a normal subgroup of \(A_4\)
+C: H is a normal subgroup of \(A_4\)
+D: H is a subgroup of \(A_4\) but not a cyclic subgroup of \(A_4\)
+### 28
+Suppose R and S are commutative rings with unities. Let \(\phi:R\to S\) be a ring homomorphism and let I be a prime ideal of S and let \(\phi^{-1}(I)=\{x\in R \mid \phi(x)\in I\}\). Then
+A: \(\phi^{-1}(I)\) need not be an ideal of R
+B: \(\phi^{-1}(I)\) is an ideal of R but not a prime ideal of R
+C: \(\phi^{-1}(I)\) is a prime ideal of R
+D: \(\phi^{-1}(I)\) is a maximal ideal of R
+### 29
+Which of the following statements are true ? 1. There is no integral domain with exactly 6 elements. 2. Every finite integral domain is a field.
+A: Both 1 and 2 are true
+B: Only 1 is true
+C: Only 2 is true
+D: None of 1 and 2 is true
+### 30
+The polynomial \(f(x)=2x^2+4\) is
+A: Reducible over \(\mathbb{Z}\) as well as over \(\mathbb{Q}\)
+B: Irreducible over \(\mathbb{Z}\) as well as over \(\mathbb{Q}\)
+C: Reducible over \(\mathbb{Q}\) but not on \(\mathbb{Z}\)
+D: Reducible over \(\mathbb{Z}\) but not reducible over \(\mathbb{Q}\)
+### 31
+Consider the Initial Value Problem (IVP) \(\frac{dy}{dx}=y^2,\ y(0)=1\) on which of the interval solution to the above IVP exists at all points ?
+A: \((-\infty,\infty)\)
+B: \([-2,2]\)
+C: \((-\infty,1)\)
+D: \((0,\infty)\)
+### 32
+Consider a system of equations : \(y_1'=y_1,\ y_2'=-y_2\) then which of the following represents the saddle point to this system ?
+A: \((1,0)\)
+B: \((0,1)\)
+C: \((0,0)\)
+D: \((1,1)\)
+### 33
+Which of the following represents singular solution of \(y=x\frac{dy}{dx}+\left(\frac{dy}{dx}\right)^2\) ?
+A: \(y=\frac{-x^2}{4}\)
+B: \(y=x^2\)
+C: \(y=\frac{x^2}{2}\)
+D: \(y=\frac{x}{2}\)
+### 34
+Consider \(d\left(\tan^{-1}\left(\frac{y}{x}\right)\right)=0\), this differential represents which of the following differential equations ?
+A: \(x\,dx+y\,dy=0\)
+B: \(-y\,dx+x\,dy=0\)
+C: \(y\,dx+x\,dy=0\)
+D: \(x\,dx-y\,dy=0\)
+### 35
+Which of the following is solution of \(\frac{d^2y}{dx^2}-y=\sin x\) ?
+A: \(y=C_1e^{-2x}+C_2e^{-x}\)
+B: \(y=C_1e^{-x}+C_2e^{x}+\log x\)
+C: \(y=C_1e^{-x}+C_2e^{x}-\frac12\sin x\)
+D: \(y=C_1e^{-x}+C_2e^{x}+x\)
+### 36
+Which of the following is particular integral of \(x^3y'''-3x^2y''+6xy'-6y=x^4\ln x\) ?
+A: \(y_p=\frac{x^4}{6}\left(\ln x-\frac{11}{6}\right)\)
+B: \(y_p=\frac{x^3}{3}\left(\ln x-\frac{11}{6}\right)\)
+C: \(y_p=\frac{x^2}{2}\left(\ln x-\frac{11}{6}\right)\)
+D: \(y_p=\frac{x^4}{6}-\frac{11}{6}\)
+### 37
+Consider one dimensional heat equation \(\frac{\partial u}{\partial t}=\alpha^2\frac{\partial^2u}{\partial x^2},\ 0<x<\pi,\ t>0\) with boundary conditions \(u(0,t)=0,\ u(\pi,t)=0\) and initial condition \(u(x,0)=\sin x\), which of the following represents solution \(u(x,t)\) ?
+A: \(u(x,t)=\sin x\)
+B: \(u(x,t)=e^{-\alpha^2t}\sin x\)
+C: \(u(x,t)=e^{\alpha^2t}\sin x\)
+D: \(u(x,t)=\alpha^2e^{-t}\sin x\)
+### 38
+Consider \((1+y^2)u_{xx}+2xy\,u_{xy}+(1+x^2)u_{yy}+\sin(xy)u=0\). Then at point \((1,2)\) this equation is
+A: Elliptic
+B: Parabolic
+C: Hyperbolic
+D: Pair of lines
+### 39
+Which of the following is solution of \(\frac{\partial^2z}{\partial x^2}+4\frac{\partial^2z}{\partial x\partial y}-5\frac{\partial^2z}{\partial y^2}=0\) ? (where \(f_1,f_2\) are any arbitrary differentiable functions of its variables)
+A: \(z=f_1(y+x)+f_2(y-5x)\)
+B: \(z=f_1(y-x)+f_2(y-2x)\)
+C: \(z=f_1(y+x)+f_2(y+5x)\)
+D: \(z=f_1\left(\frac{y+x}{y+5x}\right)\)
+### 40
+Which of the following is solution of \(\left[\left(\frac{\partial z}{\partial x}\right)^2+\left(\frac{\partial z}{\partial y}\right)^2\right]y=\left(\frac{\partial z}{\partial y}\right)z\) ?
+A: \(z-a^2y^2=ax+b\)
+B: \(z^2-a^2y^2=ax+b\)
+C: \(z^2-ay=(ax+b)^2\)
+D: \(z^2-a^2y^2=(ax+b)^2\)
+### 41
+Which of the following is solution of \((mz-ny)\frac{\partial z}{\partial x}+(nx-lz)\frac{\partial z}{\partial y}=ly-mx\) ? (where 'f' is any arbitrary differentiable function of its variables)
+A: \(x+y+z=f(lx+my+nz)\)
+B: \(x^2+y^2+z^2=f(lx+my+nz)\)
+C: \(x^2+y^2+z^2=f(x+y+z)\)
+D: \(x+y+z=f(l+m+n)\)
+### 42
+Which of the following correctly lists the order of convergence of the numerical methods in increasing order ?
+A: Bisection < Secant < Newton-Raphson
+B: Secant < Bisection < Newton-Raphson
+C: Bisection < Newton-Raphson < Secant
+D: Newton-Raphson < Bisection < Secant
+### 43
+Suppose we use the secant method to approximate the value of \(\sqrt2\) using the equation \(x^2-2=0\) starting with \(x_0=1.5\) and \(x_1=1.4\). Then the next iteration gives approximately \(x_2=1.4176\). If the actual root correct upto 4 decimal places is 1.4142, then the absolute error and the percentage error at \(x_2\) are approximately
+A: 0.0034 and 0.24% respectively
+B: 0.0026 and 0.19% respectively
+C: 0.0015 and 0.10% respectively
+D: 0.0042 and 0.30% respectively
+### 44
+Consider the system of linear equations \(100x_1-20x_2-30x_3=1,\ -20x_1+100x_2-30x_3=1,\ -20x_1-30x_2+100x_3=1\). If a sequence \(x^{(k)}\) of approximation to the solution \(x^{*}\) of the above system is obtained by the Gauss-Seidel method starting with \(x^{(0)}=\begin{bmatrix}0\\0\\0\end{bmatrix}\). Then \(x^{(1)}=\) ______ approximately.
+A: \(\begin{bmatrix}0.01\\0.01\\0.01\end{bmatrix}\)
+B: \(\begin{bmatrix}0.01\\0.012\\0.0156\end{bmatrix}\)
+C: \(\begin{bmatrix}0.1\\0.1\\0.1\end{bmatrix}\)
+D: \(\begin{bmatrix}0.03\\0.03\\0.03\end{bmatrix}\)
+### 45
+Given the following values of \(y=f(x)\) at points \(x_0=-1,\ x_1=0,\ x_2=1,\ x_3=2\) and \(x_4=3\), the values of \(y=f(x)\) are \(y_0=f(x_0)=9,\ y_1=f(x_1)=5,\ y_2=f(x_2)=3,\ y_3=f(x_3)=\,?\) and \(y_4=f(x_4)=5\). Then what will be the missing value using the Newton's forward difference interpolation polynomial ?
+A: 5
+B: 2
+C: 4
+D: 3
+### 46
+Let \(f(x)=\ln(x)\). Suppose we approximate the definite integral \(\int_1^2 f(x)\,dx\) using the Trapezoidal rule with \(n=4\) subintervals, then what is the maximum error bound of this approximation ?
+A: \(\approx\frac{1}{192}\)
+B: \(\approx\frac{1}{48}\)
+C: \(\approx\frac{1}{24}\)
+D: \(\approx\frac{1}{12}\)
+### 47
+Consider the initial value problem \(\frac{dy}{dx}=x^2+y^2\) with \(y(0)=1\). If we use the Euler's explicit method with step-size \(h=0.1\) to approximate \(y(0.2)\), then what is its approximate value ?
+A: 1.242
+B: 1.232
+C: 1.222
+D: 1.210
+### 48
+The variation \(\delta I\) of a functional \(J(y)=\int_a^b F(x,y,y')\,dx\) is defined as
+A: Total differential of J
+B: First derivative of J
+C: Linear part of the change in J due to variation in y
+D: Higher order differential of J
+### 49
+Which of the following equations is satisfied by \(\phi(x,y,z)\) for which the mean square value of magnitude of the gradient over a certain region R of space is minimum, when \(\phi\) is given on the boundary of R ?
+A: \(\nabla^2\phi=0\)
+B: \(\nabla\phi=0\)
+C: \(\nabla\phi^2=0\)
+D: \(\nabla^2\phi^2=0\)
+### 50
+For which of the following value of y, \(I=\int_{x_1}^{x_2}(1+y'^2)^{1/2}\,dx\) is minimum ?
+A: \(y=Cx+D\)
+B: \(y=Cx^2+D\)
+C: \(y=Cx+Dx^2\)
+D: \(y=x^2\)
+### 51
+For \(F=y'^2\), which of the following is solution of Euler's equation ?
+A: \(y''=a\)
+B: \(y''=0\)
+C: \(y''=ax\)
+D: \(y''=ax+b\)
+### 52
+The initial value problem \(\frac{d^2y}{dx^2}+\lambda y=f(x),\ y(0)=1,\ y'(0)=0\), can be transformed to the integral equation
+A: \(y(x)=\lambda\int_0^x(\eta-x)y(\eta)\,d\eta\)
+B: \(y(x)=1-\int_0^x(\eta-x)f(\eta)\,d\eta\)
+C: \(y(x)=\lambda\int_0^x(\eta-x)y(\eta)\,d\eta+1-\int_0^x(\eta-x)f(\eta)\,d\eta\)
+D: \(y(x)=1+\int_0^x y(\eta)\,d\eta\)
+### 53
+Consider the integral equation \(y(x)=\lambda\int_0^1(1-3x\eta)y(\eta)\,d\eta\). Let the solution of this equation when \(\lambda=2\) be denoted by \(y_1(x)\) and the solution when \(\lambda=-2\) be denoted by \(y_2(x)\). Then \(y_1(x)=\) ______ and \(y_2(x)=\) ______.
+A: \(B(1-3x)\) and \(A(1-x)\)
+B: \(A(1-x)\) and \(B(1-3x)\)
+C: \(B(1-3x)\) and 0
+D: 0 and \(A(1-x)\)
+### 54
+Consider the integral equations : \(I_1:\ y(x)=\frac12+x-\int_0^x(x-t)y^2(t)\,dt\) and \(I_2:\ y(x)=1+\lambda\int_0^x(x-t)y(t)\,dt+\int_0^x(x-t)g(t)\,dt\). Then
+A: \(I_1\) is Volterra integral equation of second kind and \(I_2\) is Fredholm integral equation of second kind
+B: \(I_1\) is Fredholm integral equation of second kind and \(I_2\) is Volterra integral equation of second kind
+C: Both are Volterra integral equations of first kind
+D: Both are Fredholm integral equations of first kind
+### 55
+The resolvent Kernel for the integral equation \(g(s)=f(s)+\lambda\int_{-1}^{1}(st+s^2t^2)g(t)\,dt\) is
+A: \(\frac{st}{\left(1-\frac23\lambda\right)}+\frac{s^2t^2}{\left(1-\frac23\lambda\right)}\)
+B: \(\frac{st}{\left(1-\frac25\lambda\right)}+\frac{s^2t^2}{\left(1-\frac23\lambda\right)}\)
+C: \(\frac{st}{\left(1-\frac25\lambda\right)}+\frac{s^2t^2}{\left(1-\frac25\lambda\right)}\)
+D: \(\frac{st}{\left(1-\frac23\lambda\right)}+\frac{s^2t^2}{\left(1-\frac25\lambda\right)}\)
+### 56
+A particle of mass m is moving, then which of the following represents its kinetic energy in polar co-ordinate system ?
+A: \(T=\frac12m\left(r^2+(r\dot\theta)^2\right)\)
+B: \(T=\frac12m\left(\dot r^2+(r\dot\theta)^2\right)\)
+C: \(T=\frac12m(\dot r+r\dot\theta)^2\)
+D: \(T=\frac12m(r+\dot r\dot\theta)^2\)
+### 57
+If a Lagrangian for a certain system is given by \(L=\frac{m\dot x^2}{2}-ax^2-bx-c\), then which of the following represents Lagrange's equation of motion ?
+A: \(\ddot x=-\frac{(2ax+b)}{m}\)
+B: \(\ddot x=\frac{2ax+b}{m}\)
+C: \(\ddot x=-(2ax+b)\)
+D: \(\ddot x=2ax+b\)
+### 58
+With the usual notation for matrix form of Hamilton's equation of motion, which of the following is true ?
+A: \(J_{i(j+n)}=-\delta_{ij}\)
+B: \(J_{ij}=\delta_{ij}\)
+C: \(J_{ij}=-\delta_{ij}\)
+D: \(J_{i(j+n)}=\delta_{ij}\)
+### 59
+For system of n particles, which of the following represents canonical transformation generated by \(F_1(q_i,Q_i,t)\), where q, Q and H have their usual meaning ?
+A: \(p_i=\frac{\partial F_1}{\partial q_i},\ P_i=\frac{-\partial F_1}{\partial Q_i},\ K=H+\frac{\partial F_1}{\partial t}\)
+B: \(p_i=\frac{\partial F_1}{\partial \dot q_i},\ P_i=\frac{-\partial F_1}{\partial Q_i},\ K=H+\frac{\partial F_1}{\partial t}\)
+C: \(\dot p_i=\frac{\partial F_1}{\partial \dot q_i},\ P_i=\frac{-\partial F_1}{\partial Q_i},\ K=H+\frac{\partial F_1}{\partial t}\)
+D: \(p_i=\frac{\partial F_1}{\partial q_i},\ \dot P_i=\frac{-\partial F_1}{\partial Q_i},\ K=H+\frac{\partial F_1}{\partial t}\)
+### 60
+If the work done by force \(\vec F\) to move the particle of mass m from point 1 to point 2 is independent of path, then which of the following is NOT true ?
+A: \(\vec F=-\nabla V\), where V is a potential
+B: \(\oint_C \vec F\cdot d\vec r=0\)
+C: \(\operatorname{Curl}\vec F=\vec 0\)
+D: \(\operatorname{Div}\vec F=0\)
+### 61
+The expected value of the number of tails in two tosses of a coin is
+A: 0
+B: 1
+C: 2
+D: 3
+### 62
+Suppose \((X,Y)\) is a bivariate random variable, where \(Y=\begin{cases}1 & \text{with probability } \frac18\\ 2 & \text{with probability } \frac78\end{cases}\) and \(X\mid Y=\begin{cases}2Y & \text{with probability } \frac34\\ 3Y & \text{with probability } \frac14\end{cases}\). What is the value of \(E[X\mid Y=2]\) ?
+A: \(\frac{13}{4}\)
+B: \(\frac{15}{4}\)
+C: \(\frac{18}{4}\)
+D: \(\frac{29}{4}\)
+### 63
+Given a bivariate data as follows : \(\begin{array}{|c|c|}\hline X & Y\\\hline 1&1\\ 3&2\\ 4&4\\ 6&4\\ 8&5\\ 9&7\\ 11&8\\ 14&9\\\hline\end{array}\) What is the correlation coefficient between X and Y ?
+A: 0.932
+B: 0.952
+C: 0.968
+D: 0.977
+### 64
+Given \(r_{12}=0.82,\ r_{13}=0.77\) and \(r_{23}=0.80\), what is the value of \(r_{23.1}\) ?
+A: 0.42
+B: 0.46
+C: 0.49
+D: 0.52
+### 65
+Suppose that X and Y are independent random variables having the common density function : \(f(x)=\begin{cases}e^{-x}, & x>0\\ 0, & \text{otherwise}\end{cases}\). What is the density function of the random variable \(X|Y\) ?
+A: \(f_{X|Y}(a)=\frac{1}{a+1},\ 0<a<\infty\)
+B: \(f_{X|Y}(a)=\frac{2}{a+1},\ 0<a<\infty\)
+C: \(f_{X|Y}(a)=\frac{2}{a-1},\ 0<a<\infty\)
+D: \(f_{X|Y}(a)=\frac{1}{(a+1)^2},\ 0<a<\infty\)
+### 66
+Suppose that the probability that an item produced by a certain machine will be defective is 0.1. What is the probability that a sample of 10 items will contain atmost one defective item assuming that the quality of successive item is independent ?
+A: 0.736
+B: 0.692
+C: 0.587
+D: 0.452
+### 67
+Let \(X_1,X_2,\ldots,X_n\) be a random sample from in \(N_p(\mu,\Sigma)\) population. Then to test \(H_0:\mu=\mu_0\) against \(H_1:\mu\neq\mu_0\) one probability of type – I error is obtained as
+A: \(P\left[T^2<\frac{(n-1)p}{n}F_{p,\,n-p}(\alpha)\right]\)
+B: \(P\left[T^2>\frac{(n-1)p}{(n-p)}F_{n-1,\,n-p}(\alpha)\right]\)
+C: \(P\left[T^2>\frac{(n-1)p}{(n-p)}F_{p,\,n-p}(\alpha)\right]\)
+D: \(P\left[T^2<\frac{(n-1)p}{(n-p)}F_{p,\,n-p}(\alpha)\right]\)
+### 68
+Consider the following statements : I. If \(X_n\xrightarrow{P}X\), then \(\lim_{n\to\infty}P\{|X_n-X|<\varepsilon\}=0\), for \(\varepsilon>0\). II. If \(X_n\xrightarrow{as}X\), then \(P\{\lim_{n\to\infty}X_n=X\}=1\). Which of the following are true ?
+A: Only I is true
+B: Only II is true
+C: Both I and II are true
+D: Neither I nor II are true
+### 69
+Suppose \(\{X_K\}\) are independent sequence of random variables with \(P\{X_K=\pm2^K\}=\frac12\). Which of the following is correct ?
+A: The sequence obeys WLLN
+B: \(M_X(t)=\frac12\left(e^{2^Kt}+e^{-2^Kt}\right)\)
+C: \(\operatorname{Var}(S_n)/n^2\to\infty\) as \(n\to\infty\)
+D: \(\operatorname{Var}(S_n)=\frac34(4^n-1)\)
+### 70
+Let \(X\sim\operatorname{Uni}(-a,a)\). Determine a so that \(P(|X|<1)=P(|X|>2)\).
+A: 1
+B: 2
+C: 3
+D: 4
+### 71
+A bivariate normal (BVN) distribution is given as follows : \(f(x,y)=C\exp\{-[16(x-2)^2-12(x-2)(y+3)+9(y+3)^2]/216\}\). What is the value of correlation coefficient ?
+A: 1
+B: 1/2
+C: 1/3
+D: 1/4
+### 72
+In a One-way ANOVA model, if \(V_w\) is denoted as variation within treatments, then \(V_w/\sigma^2\) distributed as (Assume there are 'a' treatments and 'b' replications)
+A: F – distribution with \((a-1,\,b-1)\) df
+B: F – distribution with \((a-2,\,b-2)\) df
+C: Chi-square distribution with \((ab-1)\) df
+D: Chi-square distribution with \(a(b-1)\) df
+### 73
+Let Y be \(N(\mu,1)\), a normal variate and the conditional distribution of X given Y has exponential distributions with mean 2Y. Then the variance of X is
+A: \(4+4\mu^2\)
+B: \(6+4\mu^2\)
+C: \(8+\mu^2\)
+D: \(8+4\mu^2\)
+### 74
+An association study resulted in the following data : \(\begin{array}{|c|c|c|c|c|c|}\hline X&2&3&5&1&8\\\hline Y&25&25&20&30&16\\\hline\end{array}\) If a regression line of Y on X is to be fitted, then what is the slope of the line ?
+A: 1.52
+B: \(-1.88\)
+C: 1.2
+D: \(-1.68\)
+### 75
+Let X be a random variable having exponential distribution with mean \(\frac1\lambda,\ \lambda>0\). Consider the prior distribution of \(\lambda\) as \(g(\lambda)=\lambda e^{-\lambda},\ \lambda>0\). Then based on a single observation on X, the Bayes estimate of \(\frac1\lambda\) under squared error loss function is
+A: \(\frac{x+1}{2}\)
+B: \(\frac{x-1}{2}\)
+C: \(\frac{x+1}{3}\)
+D: \(\frac{x-1}{3}\)
+### 76
+Consider the following statements : I. Chebyshev's inequality is valid only for absolutely continuous distributions. II. Chebyshev's inequality is valid iff variance of the random variable exists. Which of the following are correct ?
+A: Only I is correct
+B: Only II is correct
+C: Both I and II are correct
+D: Neither I nor II is correct
+### 77
+Let X and Y be independent binomial random variables having respective parameters \((n,p)\) and \((m,p)\). What is the conditional probability mass function of X given \(X+Y=u\) ?
+A: \(\binom{m}{i}\binom{n}{u-i}\Big/\binom{n+m}{u}\)
+B: \(\binom{n}{i}\binom{m}{u}\Big/\binom{m+n}{u}\)
+C: \(\binom{n}{i}\binom{m}{u-i}\Big/\binom{m+n}{u}\)
+D: \(\binom{m}{u}\binom{n}{u-i}\Big/\binom{m+n}{u}\)
+### 78
+According to a survey reported by TOI (Times of India) on the implementation of NEP, it was found that 52 percent of the population was in favor of implementing the program with a margin of error of \(\pm4\) percent. Approximately, how many people participated in the survey ?
+A: 490
+B: 530
+C: 580
+D: 600
+### 79
+A sample of 50 transistors is simultaneously put on test that is to be ended when the \(15^{\text{th}}\) failure occurs. If the total time on test of all transistors is equal to 525 hrs, then what is the \(95^{\text{th}}\) confidential interval for the mean lifetime of a transistor assuming that the underlying distribution is exponential ? (Given that \(\chi^2_{.025,\,30}=46.98,\ \chi^2_{.975,\,30}=16.89\))
+A: (22.35, 73.48)
+B: (22.35, 62.17)
+C: (18.79, 62.17)
+D: (18.79, 73.48)
+### 80
+In a multiple linear regression model, the sum of squares of residual corresponding to \(n=8,\ k=2\) is obtained as 34.12. What is the estimate of \(\sigma^2\) ?
+A: 3.35
+B: 4.58
+C: 5.55
+D: 6.82
+### 81
+In a One-way ANOVA model \(X_{ij}\sim N(\mu_i,\sigma^2),\ i=1,2,\ldots,m,\ j=1,2,\ldots,n\). If \(H_0:\mu_1=\mu_2=\cdots=\mu_m\) is true, then what is the unbiased estimate of \(\sigma^2\) ? (\(SS_b\) : between sample sum of squares, \(SS_w\) : Within sample sum of squares)
+A: \(SS_b/(nm-1)\)
+B: \(SS_w/(nm-1)\)
+C: \(SS_b/(m-1)\)
+D: \(SS_w/(m-1)\)
+### 82
+A study to carry out Gender distribution of startup projects of various funding agencies are given below : \(\begin{array}{|l|c|c|c|c|}\hline \text{Gender / Agency} & \text{UGC} & \text{OST} & \text{CSIR} & \text{Total}\\\hline \text{Male} & 68 & 56 & 32 & 156\\\hline \text{Female} & 52 & 72 & 20 & 144\\\hline\end{array}\) What is the test statistic value if gender is independent of the funding agencies ?
+A: 5.58
+B: 6.43
+C: 7.12
+D: 8.19
+### 83
+The p-value corresponds to a sign-test is
+A: \(\min\left[P\left\{\operatorname{Bin}\left(n,\frac12\right)\le v\right\},\ P\left\{\operatorname{Bin}\left(n,\frac12\right)\ge v\right\}\right]\)
+B: \(\max\left[P\left\{\operatorname{Bin}\left(n,\frac12\right)\le v\right\},\ P\left\{\operatorname{Bin}\left(n,\frac12\right)\ge v\right\}\right]\)
+C: \(\min\left[P\left\{\operatorname{Bin}\left(n,\frac12\right)\le 1-v\right\},\ P\left\{\operatorname{Bin}\left(n,\frac12\right)\ge 1-v\right\}\right]\)
+D: \(\max\left[P\left\{\operatorname{Bin}\left(n,\frac12\right)\le 1-v\right\},\ P\left\{\operatorname{Bin}\left(n,\frac12\right)\ge 1-v\right\}\right]\)
+### 84
+A LPP is given as follows : Maximize \(Z=4x_1+x_2+2x_3\) Subject to \(x_1+x_2+x_3\le1,\ x_1+x_2-x_3\le0,\ x_1\ge0,\ x_2\ge0,\ x_3\ge0\). What is the maximum value of the function ?
+A: 1
+B: 2
+C: 3
+D: 4
+### 85
+The Poisson distribution with parameter \(\theta\) has pgf (probability generating function)
+A: \(e^{\theta(s+1)}\)
+B: \(e^{\theta s-1}\)
+C: \(e^{1-\theta s}\)
+D: \(e^{\theta(s-1)}\)
+### 86
+Given the transition probability matrix as \(P=\begin{pmatrix}0.75&0.25&0.00\\0.25&0.50&0.25\\0.00&0.75&0.25\end{pmatrix}\). What is the value of \(f_{12}^{(3)}\) if the state space is \(I=\{1,2,3\}\) ?
+A: 0.56
+B: 0.44
+C: 0.29
+D: 0.14
+### 87
+Consider the following statements : I. A class of essential state form a minimal closed class. II. A state i is transient iff \(\sum_{n=0}^{\infty}P_{ii}^{(n)}<\infty\). Which of the following are correct ?
+A: Only I is correct
+B: Only II is correct
+C: Both I and II are correct
+D: Neither I nor II is correct
+### 88
+Given the TPM as \(P=\begin{pmatrix}0.25&0.50&0.25\\0&0&1\\0.65&0.35&0\end{pmatrix}\) and the initial probabilities as \(P(X_0=i)=\frac13,\ i=1,2,3\). What is the value of \(P(X_1=1)\) ?
+A: 0.1
+B: 0.2
+C: 0.3
+D: 0.4
+### 89
+Given a Markov chain with state space \(I=\{1,2,3\}\) and \(P=\begin{pmatrix}0&1&0\\0.5&0&0.5\\0&1&0\end{pmatrix}\). What is the value of mean recurrence time of state 2 ?
+A: 0
+B: 1
+C: 2
+D: 3
+### 90
+If \(X(t)\) is a Poisson process, then the autocorrelation between \(X(2)\) and \(X(5)\) is
+A: 0.15
+B: 0.20
+C: 0.32
+D: 0.65
+### 91
+For a queueing model : \(M/M/1(\infty)/FCFS\) model, the probability of \(n^{\text{th}}\) realization is obtained as
+A: \(\rho(1-\rho)^n\)
+B: \(\rho^n(1-\rho)\)
+C: \(\rho^{n-1}(1-\rho)\)
+D: \(\rho(1-\rho)^{n-1}\)
+### 92
+A Markov process for which \(X_n=\sum_{j=0}^{\infty}\alpha^j\Sigma_{n-j}\)
+A: \(V(X_n)\to\infty\) as \(n\to\infty\)
+B: \(\operatorname{Cov}(X_n,X_k)\to0\) as \(n\to\infty\)
+C: \(\operatorname{Cov}(X_n,X_k)\to0\) as \(n\to\infty\)
+D: \(\operatorname{Cov}(X_n,X_k)\to\infty\) as \(n\to\infty\)
+### 93
+The Cramer-Rao lower bound for \(e^{-\theta}\) in Poisson distribution with parameter \(\theta\) is
+A: \(\frac{n}{\theta}e^{-2\theta}\)
+B: \(\frac{2\theta}{n}e^{-\theta}\)
+C: \(\frac{\theta}{n}e^{-2\theta}\)
+D: \(\frac{\theta^2}{n}e^{-2\theta}\)
+### 94
+One of the best way to model the stock price of a company for a particular period is using
+A: Renewal process
+B: Yule process
+C: Brownian motion process
+D: Autoregressive process
+### 95
+A negative binomial distribution is defined by the pmf \(p(Y=y)=\binom{y+r-1}{r-1}p^rq^y,\ y=0,1,2,3,\ldots;\ 0\le p,q\le1\). If \(\mu=\frac{rq}{p}\) is the mean of the distribution, then what is the moment estimator of the parameter p ?
+A: \(\frac{r}{\mu}\)
+B: \(\frac{r}{r+\mu}\)
+C: \(\frac{\mu}{r+\mu}\)
+D: \(\frac{\mu+r}{r}\)
+### 96
+The efficiency of median relative to mean in normal distribution is
+A: \(\pi\)
+B: \(\pi/2\)
+C: \(2/\pi\)
+D: \(\pi^2\)
+### 97
+"The unbiased estimators based on complete sufficient statistics are unique". This result is due to
+A: Cramer-Rao
+B: Neyman
+C: Lehman-Scheffee's
+D: S. Basu
+### 98
+In some institution, the proportion of left handed student is 30% in a sample of 100. What will be the 95% confidence interval for the population proportion ?
+A: (0.202, 0.8002)
+B: (0.2101, 0.3898)
+C: (0.3725, 0.4599)
+D: (0.3826, 0.5325)
+### 99
+The Kendall's statistic corresponds to a sample of size 7 is 4. What is the estimator associated with the parameter ?
+A: 0.190
+B: 0.165
+C: 0.178
+D: 0.212
+### 100
+The relative efficiency of two non-parametric tests is the ratio of
+A: Size of the two tests
+B: Power of the two tests
+C: Size of the two samples
+D: Two medians
