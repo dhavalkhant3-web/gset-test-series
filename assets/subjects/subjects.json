@@ -353,8 +353,10 @@
       "paper_ii_questions": 100,
       "paper_ii_marks": 200,
       "source_verified": false,
-      "papers_loaded": 0,
-      "questions_loaded": 0
+      "papers_loaded": 8,
+      "questions_loaded": 606,
+      "data_status": "606 canonical Geography Paper-II records across eight sessions: September 2016 (50), August 2017 (50), September 2018 (6/100), December 2021/January 2022 (100), November 2022 (100), November 2023 (100), December 2024 (100), and November 2025 (100). Live canonical reconciliation 2026-11-23: 304 active / 302 review-only; 604/606 source-verified; 606/606 official-final-key verified; 304 verified mappings, 15 provisional mapping candidates, 287 pending mappings. December 2024 Q1-Q10 retains six verified mappings and four holds; Q11-Q19 source/key reconciled with nine provisional mapping candidates (human approval required); Q20 source transcription remains unresolved at option-D pronoun; Q6 source transcription remains unresolved. November 2025 Q23 remains on official-key/content review and Q26 remains provisional. September 2018 Q7-Q100 remain untranscribed (94). Subject-level source_verified remains false.",
+      "questions_pending_review": 302
     },
     {
       "code": "25",
@@ -367,8 +369,10 @@
       "paper_ii_questions": 100,
       "paper_ii_marks": 200,
       "source_verified": false,
-      "papers_loaded": 0,
-      "questions_loaded": 0
+      "papers_loaded": 5,
+      "questions_loaded": 494,
+      "questions_pending_review": 7,
+      "data_status": "494 Paper-II questions across 5 sessions; 7 carry a review note. December 2024 has 94 of 100 questions; November 2025 is not in the app yet."
     },
     {
       "code": "26",
@@ -381,8 +385,18 @@
       "paper_ii_questions": 100,
       "paper_ii_marks": 200,
       "source_verified": false,
-      "papers_loaded": 0,
-      "questions_loaded": 0
+      "papers_loaded": 3,
+      "questions_loaded": 300,
+      "questions_pending_review": 5,
+      "data_status": "Live reconciliation 2026-12-05: 300 canonical questions; 295 active and 5 review-only (Nov 2023 Q8/Q9 mapping holds, Dec 2024 Q88 official-key/math conflict, Nov 2025 Q24 syllabus mapping hold, Nov 2025 Q26 matching-code ambiguity). All 300 source-verified and official-final-key matched. Verified Code 26 syllabus mappings: 297; pending: 3. Independent second-pass proofreading: 231/300 complete, 69 pending.",
+      "unit_mapping_status": "297/300 question-level mappings verified against official GSET Code 26 syllabus",
+      "unit_mapping_counts": {
+        "verified": 297,
+        "provisional": 0,
+        "pending": 3
+      },
+      "proofread_second_pass_pending": 69,
+      "proofread_second_pass_verified": 231
     },
     {
       "code": "27",
@@ -395,8 +409,16 @@
       "paper_ii_questions": 100,
       "paper_ii_marks": 200,
       "source_verified": false,
-      "papers_loaded": 0,
-      "questions_loaded": 0
+      "papers_loaded": 3,
+      "questions_loaded": 292,
+      "questions_pending_review": 0,
+      "data_status": "292 of 300 Paper-II questions across 3 sessions, all source-verified and matched with the official final key; the other 8 are held for syllabus-unit review.",
+      "unit_mapping_status": "205 verified, 94 provisional, 1 pending",
+      "unit_mapping_counts": {
+        "verified": 205,
+        "provisional": 94,
+        "pending": 1
+      }
     },
     {
       "code": "28",
@@ -409,8 +431,10 @@
       "paper_ii_questions": 100,
       "paper_ii_marks": 200,
       "source_verified": false,
-      "papers_loaded": 0,
-      "questions_loaded": 0
+      "papers_loaded": 3,
+      "questions_loaded": 300,
+      "data_status": "300 Paper-II questions across 3 sessions. Current bank: 300/300 marked source_verified at question level; official final-key reconciliation 300/300 recorded; Gujarati source text/options are populated for the 100-question November 2025 bilingual paper only. Mapping: 276 verified, 24 provisional, 0 pending after question-level review against the complete official GSET Code 28 syllabus; all 300 records now have unit_number/unit_id fields populated from existing syllabus_unit labels, with mapping status and flags retained. 40 review flags remain, including Nov 2023 Q88 and Dec 2024 Q49 expert-review concerns. Subject-level source_verified remains false while these review flags remain.",
+      "questions_pending_review": 40
     },
     {
       "code": "29",
@@ -453,8 +477,17 @@
       "paper_ii_questions": 100,
       "paper_ii_marks": 200,
       "source_verified": false,
-      "papers_loaded": 0,
-      "questions_loaded": 0
+      "papers_loaded": 3,
+      "questions_loaded": 300,
+      "data_status": "300 Paper-II questions across 3 sessions. Gujarati fields populated for all 300. Visual source-page proofreading complete for 300/300 (November 2023: 100/100; December 2024: 100/100; November 2025: 100/100); 0 question-text proofreading items remain. Question-text source_verified count is 300. Official final answer keys visually checked 300/300 with 0 mismatches. Syllabus mapping: 162 manually reviewed, 14 ambiguous, 124 provisional stream-specific. 212 review flags remain active pending mapping/content reconciliation.",
+      "unit_mapping_status": "partial_provisional_mapping_review_pending",
+      "unit_mapping_counts": {
+        "manually_reviewed": 162,
+        "ambiguous": 14,
+        "provisional": 124,
+        "pending": 0
+      },
+      "questions_pending_review": 212
     },
     {
       "code": "31",

@@ -716,7 +716,18 @@ class _UnitWiseTestPageState extends State<UnitWiseTestPage> {
     } catch (_) { if (mounted) setState(() => loadingSyllabus = false); }
   }
 
-  String _unitId(Map<String,dynamic> q) => (q['unit_id'] ?? q['unitId'] ?? '').toString().trim();
+  // Some banks store the unit only as a number (Forensic Science) or as "Unit IV"
+  // (Environmental Sciences, Social Work). Questions held for review stay unassigned.
+  String _unitId(Map<String,dynamic> q) {
+    final id = (q['unit_id'] ?? q['unitId'] ?? '').toString().trim();
+    if ((id.isNotEmpty && id != 'unit_NaN') || q['review_flag'] == true) return id;
+    final number = (q['syllabus_unit_number'] ?? '').toString().trim();
+    if (number.isNotEmpty) return number;
+    const roman = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X'];
+    final label = (q['syllabus_unit'] ?? '').toString().trim();
+    final index = label.startsWith('Unit ') ? roman.indexOf(label.substring(5).trim()) : -1;
+    return index >= 0 ? '${index + 1}' : id;
+  }
   String _unitName(Map<String,dynamic> q) => (q['unit'] ?? q['unit_name'] ?? q['unitName'] ?? '').toString().trim();
 
   // Use explicit unit metadata first, then the question's existing topic label.
