@@ -1822,7 +1822,7 @@ class _TestPageState extends State<TestPage> {
   Future<void> submit() async {
     if (selected == null || submitted) return;
     answers[i] = selected!; answered = answers.length;
-    final correct = q['answer'] as String;
+    final correct = (q['answer'] ?? 'Z').toString();
     if (!{'Z', 'X'}.contains(correct)) {
       final isRight = selected == correct;
       if (isRight) {
@@ -1842,7 +1842,7 @@ class _TestPageState extends State<TestPage> {
       m = {...m};
       for (var n = 0; n < widget.data.length; n++) {
         final item = widget.data[n];
-        final correct = item['answer'] as String;
+        final correct = (item['answer'] ?? 'Z').toString();
         final selectedAnswer = answers[n];
         if (!{'Z', 'X'}.contains(correct) && selectedAnswer != null) {
           final isRight = selectedAnswer == correct;
@@ -1885,7 +1885,7 @@ class _TestPageState extends State<TestPage> {
     if (finishing) return;
     finishing = true;
     timer?.cancel();
-    final evaluated = widget.data.where((e) => !{'Z', 'X'}.contains(e['answer'])).length;
+    final evaluated = widget.data.where((e) => !{'Z', 'X'}.contains((e['answer'] ?? 'Z').toString())).length;
     final prefs = await SharedPreferences.getInstance();
     final today = DateTime.now().toIso8601String().substring(0, 10);
     final previousDay = prefs.getString('gset_progress_day') ?? '';
@@ -2301,7 +2301,7 @@ class ReviewPage extends StatelessWidget {
   final String title; final List<Map<String, dynamic>> questions; final Map<int, String> answers; final bool gu;
   const ReviewPage({super.key, required this.title, required this.questions, required this.answers, required this.gu});
   @override Widget build(BuildContext context) => Scaffold(appBar: AppBar(title: Text(gu ? 'જવાબોની સમીક્ષા' : 'Answer Review')), body: ListView.builder(padding: const EdgeInsets.all(14), itemCount: questions.length, itemBuilder: (_, i) {
-    final q = questions[i]; final correct = q['answer'] as String; final selected = answers[i]; final notEval = {'Z', 'X'}.contains(correct); final ok = !notEval && selected == correct;
+    final q = questions[i]; final correct = (q['answer'] ?? 'Z').toString(); final selected = answers[i]; final notEval = {'Z', 'X'}.contains(correct); final ok = !notEval && selected == correct;
     return Card(margin: const EdgeInsets.only(bottom: 10), child: ExpansionTile(leading: CircleAvatar(child: Text('${i + 1}')), title: MathAwareText(text: _qText(q, gu, 'question')), subtitle: Text(selected == null ? (gu ? 'અનઉત્તરિત' : 'Unanswered') : '${gu ? 'તમારો જવાબ' : 'Your answer'}: $selected • ${notEval ? 'Not evaluated' : (ok ? 'Correct' : 'Wrong')}'), childrenPadding: const EdgeInsets.fromLTRB(16, 0, 16, 16), children: [Text('Correct Answer: ${notEval ? '—' : correct}'), if (!notEval && _qText(q, gu, 'explanation').isNotEmpty) ...[const SizedBox(height: 8), MathAwareText(text: _qText(q, gu, 'explanation'))], if (_qText(q, gu, 'tip').isNotEmpty) ...[const SizedBox(height: 8), Text('💡 Exam Tip: ${_qText(q, gu, 'tip')}', style: const TextStyle(fontWeight: FontWeight.w700))]]));
   }));
 }
