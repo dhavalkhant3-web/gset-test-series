@@ -1,0 +1,601 @@
+# Mathematical Sciences (01) Paper-II, December 2024 — transcribed from official question paper (dec2401.pdf)
+### 1
+Let \(a_n=1+\frac12+\cdots+\frac1n\) and \(b_n=1-\frac12+\frac13-\cdots+\frac{(-1)^{n-1}}{n},\ n\in\mathbb{N}\). Then
+A: \((a_n)_{n\in\mathbb{N}}\) and \((b_n)_{n\in\mathbb{N}}\) are monotone and converge in \(\mathbb{R}\)
+B: \((a_n)_{n\in\mathbb{N}}\) is monotone and converges in \(\mathbb{R}\) and \((b_n)_{n\in\mathbb{N}}\) is not monotone but converges in \(\mathbb{R}\)
+C: \((a_n)_{n\in\mathbb{N}}\) is monotone and does not converge in \(\mathbb{R}\), but \((b_n)_{n\in\mathbb{N}}\) is not monotone and converges in \(\mathbb{R}\)
+D: \((a_n)_{n\in\mathbb{N}}\) is monotone and does not converge in \(\mathbb{R}\) and \((b_n)_{n\in\mathbb{N}}\) is monotone and converges in \(\mathbb{R}\)
+### 2
+\(a_1=\sqrt2\) and \(a_{n+1}=\sqrt{2a_n}\) for all \(n\in\mathbb{N}\). Then
+A: \((a_n)_{n\in\mathbb{N}}\) does not converge in \(\mathbb{R}\)
+B: \((a_n)_{n\in\mathbb{N}}\) converges to 2
+C: \((a_n)_{n\in\mathbb{N}}\) converges to 1
+D: \((a_n)_{n\in\mathbb{N}}\) converges to 0
+### 3
+\(\lim_{x\to\infty} x\ln\left(\frac{x+1}{x}\right)\) for \(x>0\)
+A: is 0
+B: is 1
+C: is e
+D: does not exist in \(\mathbb{R}\)
+### 4
+Let \(f,g:\{(x,y)\in\mathbb{R}^2 \mid x^2+y^2<1\}\to\mathbb{R}^2\) be defined as \(f(x,y)=(x^2-y^2,\,2xy)\) and \(g(x,y)=(e^x\cos y,\,e^x\sin y)\). Then
+A: f and g are one-one
+B: f is one-one, but g is not one-one
+C: f is not one-one, but g is one-one
+D: Neither f nor g is one-one
+### 5
+Let \(f:[0,1]\to\mathbb{R}\) be continuous such that for all \(x\in[0,1]\), there exist \(a_x,b_x\in[a,b]\) with \(a_x\le x\le b_x,\ b_x-a_x>0\) and f is a constant on \([a_x,b_x]\). Then
+A: f is a constant on \([0,1]\)
+B: \(f(x)=0\) for some \(x\in[0,1]\)
+C: There is an \(x\in[0,1]\) such that \(f(x)\in\mathbb{Q}\)
+D: f maps \([0,1]\) onto \([0,1]\)
+### 6
+Let \(f(x)=x^{10}+x^9+\cdots+x-1\). Then
+A: \(f(x)\) admits 10 positive real roots
+B: \(f(x)\) admits 9 positive real roots
+C: \(f(x)\) admits exactly one positive real root
+D: \(f(x)\) admits no positive real root
+### 7
+Let f be a continuously differentiable function on \([0,1]\) such that \(f(1)=0\). Then
+A: There is \(x\in(0,1)\) such that \(f(x)=0\)
+B: There is \(x\in(0,1)\) such that \(f(x)=-f'(x)\)
+C: There is \(x\in(0,1)\) such that \(f'(x)=0\)
+D: There is \(x\in(0,1)\) such that \(f'(x)=\frac{-f(x)}{x}\)
+### 8
+For \(n\in\mathbb{N}\), define \(f_n(x)=\begin{cases} nx & \text{if } 0\le x\le\frac1n\\ 1 & \text{if } \frac1n<x\le1\end{cases}\). Then
+A: \((f_n)_{n\in\mathbb{N}}\) does not converge pointwise on \([0,1]\)
+B: \((f_n)_{n\in\mathbb{N}}\) converges pointwise to a function on \([0,1]\) that is not continuous
+C: \((f_n)_{n\in\mathbb{N}}\) converges pointwise to a continuous function on \([0,1]\)
+D: \((f_n)_n\) converges to a function uniformly on \([0,1]\)
+### 9
+Let \(f:[0,1]\to\mathbb{R}\) be defined as \(f(x)=\begin{cases}\sin x & \text{if } x\in\mathbb{Q}\\ \cos x & \text{if } x\notin\mathbb{Q}\end{cases}\). Then
+A: f is nowhere continuous on \([0,1]\)
+B: f is Rieman integrable on \([0,1]\)
+C: f is Lebesgue integrable on \([0,1]\), but not Rieman integrable
+D: f is of bounded variation on \([0,1]\)
+### 10
+Let \(f:\mathbb{R}^2\to\mathbb{R}\) be defined as \(f(x,y)=2x^3-3x^2+2y^3+3y^2\). Then
+A: f does not have a local maximum or a local minimum at any point in \(\mathbb{R}^2\)
+B: f admits a local maximum at some point and a local minimum at some point in \(\mathbb{R}^2\)
+C: f admits a local maximum at some point and does not admit a local minimum at any point in \(\mathbb{R}^2\)
+D: f admits a local minimum at some point and does not admit a local maximum at any point in \(\mathbb{R}^2\)
+### 11
+Let \(f(x)=(p_1(x))^{n_1}\cdots(p_k(x))^{n_k}\) be the characteristic polynomial of a linear map \(T:\mathbb{R}^n\to\mathbb{R}^n\) where \(p_1(x),\ldots,p_k(x)\) are irreducible polynomials over \(\mathbb{R}\) and \(n_1,\ldots,n_k\in\mathbb{N}\). If \(m(x)\) is the minimal polynomial of T, then
+A: \(p_j(x)\mid m(x)\) and \((p_j(x))^2\nmid m(x)\) for all \(j=1,\ldots,k\)
+B: \(m(x)=p_1(x),\ldots,p_k(x)\)
+C: \(f(x)\mid m(x)\)
+D: \(\exists\, l\in\mathbb{N}\) such that \(f(x)\mid(m(x))^l\)
+### 12
+Let V be a finite dimensional vector space and \(S,T:V\to V\) be linear maps. Then
+A: \(\operatorname{rank}(S\circ T)\ge\max\{\operatorname{rank}(S),\operatorname{rank}(T)\}\)
+B: \(\operatorname{rank}(S\circ T)=\operatorname{rank}(S)+\operatorname{rank}(T)\)
+C: \(\operatorname{rank}(S\circ T)=\operatorname{rank}(S)\cdot\operatorname{rank}(T)\)
+D: \(\operatorname{rank}(S\circ T)\le\min\{\operatorname{rank}(S),\operatorname{rank}(T)\}\)
+### 13
+\(V=\{(a_{ij})_{10\times10} : a_{ij}\in\mathbb{R},\ i,j=1,2,\ldots,10,\ a_{ij}=-a_{ji}\text{ for all } i,j,\ a_{i,\,10-i}=0\text{ for all } i\}\). Then \(\dim(V)=\)
+A: 40
+B: 41
+C: 44
+D: 45
+### 14
+The number of non-similar \(6\times6\) real matrices with \((x+1)^2(x-2)^2\) as minimal polynomial is
+A: 6
+B: 5
+C: 4
+D: 8
+### 15
+Let A, B and C be non-singular \(n\times n\) matrices such that \(AB=CA\). Then
+A: \(\det A=\det B\) and \(\operatorname{trace}(A)=\operatorname{trace}(B)\)
+B: \(\det B=\det C\) and \(\operatorname{trace}(B)=\operatorname{trace}(C)\)
+C: \(\det A=\det C\) and \(\operatorname{trace}(A)=\operatorname{trace}(C)\)
+D: \(\det A=\det B\) and \(\operatorname{trace}(B)=\operatorname{trace}(C)\)
+### 16
+\(\det\begin{bmatrix}1&0&0&2\\0&2&1&0\\0&1&1&0\\2&0&0&1\end{bmatrix}=\)
+A: 3
+B: 4
+C: 6
+D: 9
+### 17
+Let \(T:\mathbb{R}^2\to\mathbb{R}^2\) be defined by \(T(x,y)=(x+y,\,x-y)\). Then the minimal polynomial of T is
+A: \(x^2-2\)
+B: \(x^2-2x-1\)
+C: \((x+2)(x-2)\)
+D: \(x^2-x+1\)
+### 18
+Let \(V=\{f:[-1,1]\to\mathbb{R}\}\), \(V_1=\{f:[-1,1]\to\mathbb{R} \mid f(-x)=f(x)\text{ for all } x\in[-1,1]\}\), and \(V_2=\{f:[-1,1]\to\mathbb{R} \mid f(-x)=-f(x)\text{ for all } x\in[-1,1]\}\). Then,
+A: \(V=V_1\oplus V_2\)
+B: \(V=V_1+V_2\), but \(V\neq V_1\oplus V_2\)
+C: \(V\neq V_1+V_2\)
+D: \(V=V_1=V_2\)
+### 19
+If P is an orthogonal matrix, which one of the following is NOT true ?
+A: \(P^t\) is orthogonal
+B: \(P^{-1}\) is orthogonal
+C: \(P^2\) is orthogonal
+D: \(2P\) is orthogonal
+### 20
+Let A be a \(9\times9\) real matrix. Then the rank of \(\operatorname{ad}(A)\) is
+A: 0, 1 or 9
+B: 0 or 9
+C: 0, 1, 3 or 9
+D: Any integer from 0 to 9
+### 21
+Which one of the following functions f does NOT satisfy the formula ? \(|f(z)-f(w)|=|z-w|\)
+A: \(f(z)=iz+5\)
+B: \(f(z)=2z+2\)
+C: \(f(z)=\bar z+i\)
+D: \(f(z)=e^iz+e\)
+### 22
+Which one of the following equations does NOT represent a circle ?
+A: \(|z-1|=1\)
+B: \(|\bar z-i|=2\)
+C: \((z-i)(\bar z+i)=3\)
+D: \(|z^2-1|=1\)
+### 23
+Let \(p(t)=\sum_{n\ge0}a_nt^n,\ q(t)=\sum_{n\ge0}b_nt^n\) be any two power series. Which of the following statements is false ?
+A: If p and q have radius of convergence \(\ge r>0\), then pq also has radius of convergence positive
+B: Let \(p(t)q(t)=1\). If the radius of convergence of p is positive then so is the radius of convergence of q
+C: There is a unique power series \(p(t)\) such that \(p(0)=1\) and \(p^5(t)=1+5t\)
+D: There are atleast two different power series p such that \(p(0)=1\) and \(p^2(t)=1+t+t^2\)
+### 24
+The number of zeros of the polynomial \(z^7-4z^3+z-1\) is
+A: 1
+B: 2
+C: 3
+D: 4
+### 25
+A bilinear transformation \(f(z)\) is mapping the unit circle onto itself and \(f(1/2)=0\) and \(f(4)=3/2\). Then \(f(3)=\)
+A: 5
+B: \(-5\)
+C: 0
+D: \(\infty\)
+### 26
+The value of the indefinite integral \(\int_{-\infty}^{\infty}\frac{\sin x}{x(x^2-1)}\,dx\) is
+A: \(\pi(\cos1-1)\)
+B: \(\cos1-1\)
+C: \(\cos1-\sin1\)
+D: \(\pi(\cos1-\sin1)\)
+### 27
+A group G is cyclic if
+A: \(O(G)=25\)
+B: \(O(G)=35\)
+C: \(O(G)=45\)
+D: \(O(G)=55\)
+### 28
+Let \(R_1=\mathbb{Z}_3[i]\) and \(R_2=\mathbb{Z}_2[i]\), where i denotes an element z such that \(z^2=-1\) in the respective ring. Then
+A: \(R_1\) and \(R_2\) are fields
+B: \(R_1\) is a field and \(R_2\) is not a field
+C: \(R_1\) is not a field and \(R_2\) is a field
+D: Neither \(R_1\) nor \(R_2\) is a field
+### 29
+The number of maximal ideals in \(\mathbb{Z}_{2024}\) is
+A: 1
+B: 2
+C: 3
+D: 4
+### 30
+\((50!)^2\equiv\)
+A: 50 (mod 101)
+B: 51 (mod 101)
+C: 1 (mod 101)
+D: \(-1\) (mod 101)
+### 31
+Let \(R_1=\mathbb{Q}[x]/\langle 1+x+x^2+x^3\rangle\) and \(R_2=\mathbb{Q}[x]/\langle 1+x+x^2+x^3+x^4\rangle\). Then
+A: \(R_1\) and \(R_2\) are integral domains
+B: \(R_1\) is an integral domain and \(R_2\) is not an integral domain
+C: \(R_1\) is not an integral domain, but \(R_2\) is an integral domain
+D: Neither \(R_1\) nor \(R_2\) is an integral domain
+### 32
+In the ring \(\mathbb{Z}[i]\),
+A: 2 and 5 are irreducible
+B: 2 is irreducible, but 5 is not irreducible
+C: 2 is not irreducible, but 5 is irreducible
+D: Neither 2 nor 5 is irreducible
+### 33
+The minimal polynomial for \(1+i\) over \(\mathbb{Q}\) is
+A: \(x^2+2x+2\)
+B: \(x^2+2x-2\)
+C: \(x^2-2x-2\)
+D: \(x^2-2x+2\)
+### 34
+Let E be a field extension of a field F such that \([E:F]=p\) where p is a prime number. Then which one of the following is false ?
+A: \(\exists\,\alpha\in E\) and an irreducible polynomial \(f(x)\in F[x]\) such that \(\deg(f(x))>p\) and \(f(\alpha)=0\)
+B: \(E=F(\alpha)\) for all \(\alpha\in E\setminus F\)
+C: If \(f(\alpha)=0\) for some \(\alpha\in E\setminus F\) such that \(f(x)\in F[x]\) and \(\deg(f(x))=p\), then \(f(x)\) is irreducible over F
+D: If \(f(x)\in F[x]\) is irreducible and \(f(\alpha)=0\) for some \(\alpha\in E\setminus F\), \(\deg(f(x))=p\)
+### 35
+Give \(\mathbb{R}\times\mathbb{R}\) the lexicographic order, viz, \((a,b)\le'(c,d)\) if \(a<c\) or if \(a=c\) then \(b\le d\). Now give the ordered topology on \(\mathbb{R}\times\mathbb{R}\), viz, the topology generated by the open intervals in \(\mathbb{R}\times\mathbb{R}\) with respect to the above order \(\le'\). Then \(\mathbb{Q}\times\mathbb{R}\) is
+A: Open but not closed in \(\mathbb{R}\times\mathbb{R}\)
+B: Closed but not open in \(\mathbb{R}\times\mathbb{R}\)
+C: Open and closed in \(\mathbb{R}\times\mathbb{R}\)
+D: Neither open nor closed in \(\mathbb{R}\times\mathbb{R}\)
+### 36
+Let A and B be two non empty disjoint subsets of \(\mathbb{R}^3\) with the standard Euclidean metric. Suppose A is closed but not bounded. Then the distance between A and B is positive
+A: Only if B is finite
+B: If B is any closed subset
+C: If B is closed and bounded
+D: If B is any bounded subset
+### 37
+Let X be a topological space. Consider the following four statements. Which one is NOT equivalent to other three ?
+A: Given any \(x\in X\), the intersection of all open sets containing \(\{x\}\) is equal to \(\{x\}\)
+B: Every non empty subset of X contain a non empty closed subset of X
+C: Every finite subset of X is closed
+D: The diagonal \(\{(x,x)\in X\times X,\ x\in X\}\) is closed with respect to the product topology on \(X\times X\)
+### 38
+Let X be a topological space. Consider the following four statements. Which one is NOT equivalent to other three ?
+A: Given two disjoint closed subsets A and B, there exist disjoint open sets U and V such that \(A\subseteq U\) and \(B\subseteq V\)
+B: Given subsets A and B such that \(\bar A\cap B=\phi=A\cap\bar B\), there exist disjoint open sets U and V such that \(A\subseteq U\) and \(B\subseteq V\)
+C: Given two disjoint closed subsets A and B, there exists a continuous function \(f:X\to[0,1]\) such that \(f(A)=\{0\}\) and \(f(B)=\{1\}\)
+D: Given a closed subset \(F\subseteq X\) and a continuous function \(f:F\to[0,1]\) there exists a continuous function \(g:X\to[0,1]\) such that \(g(x)=f(x)\) for all \(x\in F\)
+### 39
+Let X and Y be topological spaces and let \(X\times Y\) be given the product topology. Which one of the following statement is false ?
+A: X and Y are separable, then \(X\times Y\) is separable
+B: X and Y are regular, then \(X\times Y\) is regular
+C: X and Y are normal, then \(X\times Y\) is normal
+D: X and Y are II-Countable, then \(X\times Y\) is II-Countable
+### 40
+Let X be any set and \(\{\tau_j\}_{j\in J}\) be a family of topologies on X. Consider the following two statements. I. There is a unique maximal topology \(\tau\) on X such that \(\tau\subset\tau_j\) for all \(j\in J\). II. There is a unique minimal topology \(\tau\) on X such that \(\tau_j\subset\tau\ \forall j\) in J.
+A: Both I and II are true
+B: I is true but II is not
+C: II is true but I is not
+D: Neither I nor II is true
+### 41
+The degree of the differential equation \(\sqrt{\frac{dy}{dx}}+y=\frac{5}{\frac{dy}{dx}}\) is
+A: 1
+B: 2
+C: 3
+D: Not defined
+### 42
+The equation \(x\frac{dx}{dy}+y=\alpha\), where \(\alpha\) is constant represents a family of
+A: Circles
+B: Parabolas
+C: Hyperbolas
+D: Exponential curves
+### 43
+For what value of the constant \(\lambda\), the differential equation \((2xe^y+3y^2)dy+(3x^2+\lambda e^y)dx=0\) is exact
+A: 1
+B: \(-1\)
+C: \(\frac12\)
+D: 2
+### 44
+Let \(y(x)\) be a solution of the differential equation \((x^2+y^2)dy=xy\,dx\) with \(y(1)=1\). If \(y(\beta)=e\), then the value of \(\beta\) is
+A: \(\sqrt{\frac12(e^2+1)}\)
+B: \(\sqrt{2(e^2-1)}\)
+C: \(\sqrt2\,e\)
+D: \(\sqrt3\,e\)
+### 45
+If the Wronskian W of two functions \(f(x)\) and \(g(x)\) is \(3e^{4x}\) and if \(f(x)=e^{2x}\), then which of the following represents the function \(g(x)\) : (in the following c is a constant) ?
+A: \((3x+c)e^{-2x}\)
+B: \((3x+c)e^{2x}\)
+C: \((-3x+c)e^{2x}\)
+D: \((3x-c)e^{-2x}\)
+### 46
+The solution of the initial value problem \(\frac{d^2y}{dx^2}+3\frac{dy}{dx}=0\) with \(y(0)=0\) and \(\frac{dy}{dx}(x=0)=1\) is
+A: \(\frac13(1-e^{-3x})\)
+B: \(\frac13(1+e^{-3x})\)
+C: \(-\frac13(-1-3e^{-3x})\)
+D: \(\frac13(e^{3x}-1)\)
+### 47
+Let \(Q(x)\) be the particular solution of the differential equation \(\frac{d^2y}{dx^2}+y=x\sin x\), then the value of \(Q\left(\frac\pi2\right)\) is
+A: \(\frac\pi2\)
+B: \(\frac\pi3\)
+C: \(2\pi\)
+D: \(\frac\pi8\)
+### 48
+Consider the system of linear differential equations \(\frac{dx}{dt}=y(t),\ \frac{dy}{dt}=x(t)\) with initial conditions \(x(0)=0\) and \(y(0)=1\), then the value of \(\ln(x(2)+y(2))\) is
+A: \(\frac12\)
+B: 0
+C: 2
+D: 1
+### 49
+The solution of the Cauchy problem \(x\frac{\partial u}{\partial x}+y\frac{\partial u}{\partial y}=2xy\) with \(u=2\) on \(y=x^2\) is
+A: \(u(x,y)=xy+2+\frac{2y^3}{x^3}\)
+B: \(u(x,y)=xy+2-\frac{y^3}{x^3}\)
+C: \(u(x,y)=2-xy-\frac{y^3}{x^3}\)
+D: \(u(x,y)=2+xy-\frac{y^3}{2x^3}\)
+### 50
+The solution of the partial differential equation \(25\frac{\partial^2u}{\partial t^2}=\frac{\partial^2u}{\partial x^2},\ -\infty<x<\infty,\ t>0\) with \(u(x,0)=3x\) and \(\frac{\partial u}{\partial t}(x,0)=3,\ -\infty<x<\infty\) at \(x=\frac13\) and \(t=1\) is
+A: 2
+B: 4
+C: \(\frac32\)
+D: 1
+### 51
+Suppose that \(f(0.25)=f(0.75)=\alpha\), then find the value of \(\alpha\) if the composite trapezoidal rule with grid size \(h=0.5\) gives the value 2 for \(\int_0^1 f(x)\,dx\), and with \(h=0.25\) gives the value 1.75.
+A: 0.5
+B: 1.5
+C: 1.25
+D: 1.0
+### 52
+The Newton-Raphson method is used to determine the reciprocal of the number \(x=2\). If we start with initial guess 0.1, then after the first iteration the reciprocal is
+A: 0.108
+B: 0.28
+C: 1.8
+D: 0.18
+### 53
+For which choice of the coefficients \(\alpha,\beta,\delta,\rho\) and \(\mu\) in the function \(f(x)=\begin{cases}\alpha+\beta(x-1)+\delta(x-1)^2+\rho(x-1)^3, & 0\le x\le1\\ (x-1)^3+\mu x^2-1, & 1\le x\le2\end{cases}\) So that \(f(x)\) is a natural cubic spline function
+A: \(\alpha=-4,\ \beta=-6,\ \delta=-3,\ \rho=1,\ \mu=3\)
+B: \(\alpha=-4,\ \beta=6,\ \delta=-3,\ \rho=1,\ \mu=-3\)
+C: \(\alpha=4,\ \beta=-6,\ \delta=3,\ \rho=-1,\ \mu=3\)
+D: \(\alpha=-4,\ \beta=-6,\ \delta=-3,\ \rho=-1,\ \mu=-3\)
+### 54
+If you perform two iterations of the explicit one-step Euler method to the differential equation \(\frac{dy}{dx}=x+y\), with \(y(0)=1\), and step size \(h=0.1\), then the solution of y at \(x=0.2\) is
+A: 1.22
+B: 2.202
+C: 1.022
+D: 2.022
+### 55
+Which of the following curve on which the functional \(\int_0^1\left(\left(\frac{dy}{dx}\right)^2+12xy\right)dx\) with \(y(0)=0\) and \(y(1)=1\) is extremum ?
+A: \(y^3=x\)
+B: \(y=\frac13x^{1/3}\)
+C: \(y^{1/3}=x\)
+D: \(y=\frac13x^3\)
+### 56
+The possible values of \(\beta\) for which the variational problem \(I(y(x))=\int_0^1\left(3y^2+2x^3\frac{dy}{dx}\right)dx\) with \(y(\beta)=1\) has extremals are
+A: \(-1,\ 0\)
+B: \(0,\ 1\)
+C: \(1,\ -1\)
+D: \(1,\ -1,\ 0\)
+### 57
+For the initial value problem \(\frac{d^2y}{dx^2}+x\frac{dy}{dx}=1\) with \(y(x=0)=0\), and \(\frac{dy}{dx}(x=0)=0\), the corresponding integral equation is
+A: \(y(x)=\frac{x^2}{2}-\int_0^x(x-t)\,t\,y(t)\,dt\)
+B: \(y(x)=\frac{x^2}{2}-\int_0^x(x-t)\,y(t)\,dt\)
+C: \(y(x)=\frac{x^2}{2}-\int_0^x(t-x)\,t\,y(t)\,dt\)
+D: \(y(x)=1-x\int_0^x(x-t)\,y(t)\,dt\)
+### 58
+The integral equation \(y(x)=x^3+\int_0^x(x-t)^2y(t)\,dt\) is equivalent to the initial value problem
+A: \(y''(x)-2y(x)=6,\ y(0)=0,\ y'(0)=0\)
+B: \(y'''(x)-2y(x)-6=0,\ y(0)=y'(0)=y''(0)=0\)
+C: \(y'''(x)-2y'(x)-6y=0,\ y(0)=y'(0)=y''(0)=0\)
+D: \(y''(x)+2y(x)=0,\ y(0)=y'(0)=0\)
+### 59
+For a simple pendulum of fixed length L and mass M, \(\left(M=\frac12\right)\), the Hamiltonian, describing the motion is
+A: \(H(\theta,P_\theta)=\frac{P_\theta^2}{2L^2}+2gL\theta^2\)
+B: \(H(\theta,P_\theta)=\frac{P_\theta^2}{L^2}+4gL\theta^2\)
+C: \(H(\theta,P_\theta)=\frac{P_\theta^2}{2L^2}+\frac12gL\theta^2\)
+D: \(H(\theta,P_\theta)=\frac{P_\theta^2}{L^2}+\frac14gL\theta^2\)
+### 60
+The Hamiltonian of a particle of unit mass moving in the xy-plane is given to be \(H=xP_x-yP_y-\frac12x^2+\frac12y^2\) in suitable units, the initial values are given to be \(x(0)=1,\ y(0)=1,\ P_x(0)=\frac12,\ P_y(0)=-\frac12\). During the motion, the curves traced out by the particles in the xy – plane and \(P_xP_y\) – plane are
+A: Both straight lines
+B: A straight line and a hyperbola
+C: A hyperbola and an ellipse
+D: Both hyperbolas
+### 61
+Let X be a random variable with probability distribution : \(P[X=k]=P_k,\ k=1,2,\ldots\) Then which of the following is true ?
+A: \(E(X)\le\sum_{k=1}^{\infty}P[X\ge k]\)
+B: \(E(X)=\sum_{k=1}^{\infty}P[X\ge k]\)
+C: \(E(X)\ge\sum_{k=1}^{\infty}P[X\ge k]\)
+D: \(E(X)\) does not exist
+### 62
+Which of the following statements is not true about Poisson probability distribution with parameter \(\lambda\) ?
+A: The mean of the distribution is \(\lambda\)
+B: The variance of the distribution is \(\lambda\)
+C: The coefficient of variation is 1
+D: The parameter \(\lambda\) must be greater than zero
+### 63
+With regard to the Chi-squared test, which of the following is true ?
+A: It is used as an alternative to t-test to determine the difference between two means
+B: The number of degrees of freedom is the number of independent comparisons
+C: The larger the value of Chi-squared test, the less likely it is to be significant
+D: The null hypothesis is not required
+### 64
+Let \(x_1,x_2,\ldots,x_n\) be a random sample from exponential distribution with mean \(\lambda\). Let \(\bar x\) be an estimator of \(\lambda\). Then \(\bar x\) is
+A: Biased and efficient
+B: Unbiased, MLE and efficient
+C: Biased, MLE but not efficient
+D: Unbiased but not efficient
+### 65
+Let \(X\sim N(0,\sigma^2)\), then
+A: X is complete but \(X^2\) is not complete
+B: X is not complete but \(X^2\) is complete
+C: X and \(X^2\) are both complete
+D: X and \(X^2\) are both not complete
+### 66
+If \(\rho=\begin{bmatrix}1&\frac12&\frac12\\\frac12&1&\frac12\\\frac12&\frac12&1\end{bmatrix}\) then \(\rho_{1.23}^2\) is
+A: \(\frac14\)
+B: \(\frac23\)
+C: \(\frac13\)
+D: \(\frac34\)
+### 67
+To test the significance of correlation coefficient, the appropriate test statistic is
+A: \(\frac{r\sqrt{n-3}}{\sqrt{1-r^2}}\)
+B: \(\frac{r\sqrt{n-1}}{\sqrt{1-r^2}}\)
+C: \(\frac{r\sqrt{n-2}}{\sqrt{1-r^2}}\)
+D: \(\frac{r\sqrt{n}}{\sqrt{1-r^2}}\)
+### 68
+The least square regression line is the line
+A: Which is determined by use of a function of the distance between the observed Y's and the predicted Y's
+B: For which the sum of residuals about the line is zero
+C: For which the sum of squares of the residuals about the line is zero
+D: Which has the smallest sum of the squared residuals of any line through the data values
+### 69
+Which of the following is NOT true ?
+A: The ANOVA problem is referred to non-parametric hypothesis testing
+B: The ANOVA refers to a collection of experimental situations and statistical procedures for the analysis of quantitative responses from experimental units
+C: The simplest ANOVA problem is referred to as one-way ANOVA
+D: Single-factor ANOVA focusses on a comparison of more than two populations or treatment means
+### 70
+In a single factor ANOVA problem involving five populations, with a random sample of four observations from each one, it is found that \(SST_r=16\) and \(SSE=45\). Then the value of the test statistic is
+A: \(\frac{16}{45}\)
+B: \(\frac34\)
+C: \(\frac43\)
+D: \(\frac74\)
+### 71
+In a connected design, the diagonal elements of C-matrix are all may be
+A: Negative
+B: Non-negative
+C: Zero
+D: Positive
+### 72
+Consider the following statements : 1. If atleast one element of incidence matrix of a block design is zero, then the design is incomplete block design. 2. If atleast one element of incidence matrix of a block design is zero, then the design is non-orthogonal design. Of these statements
+A: Only 1 is true
+B: Only 2 is true
+C: Both 1 and 2 are true
+D: Neither 1 nor 2 is true
+### 73
+Let \(X=(X_1,X_2,X_3)\) with \(V(X)=\Sigma\). Eigen values of \(\Sigma\) are 0.6, 0.4 and 2. Then the proportion of variance explained by the first principal component is
+A: 0.222
+B: 0.666
+C: 0.500
+D: 0.333
+### 74
+Multiple correlation coefficient can NOT be negative because
+A: It is the maximum among all possible correlation coefficients between the dependent variable and a linear combination of the independent variables
+B: There are enough independent variables having positive correlation with the dependent variable
+C: We take the positive square root
+D: We reject the negative value
+### 75
+Hotelling \(T^2\) statistic is a multivariate generalization of
+A: Chi-square statistic
+B: Student t-test
+C: Snedecor's F test
+D: Mahalanobis \(D^2\)-statistic
+### 76
+Let \(Z_1\) and \(Z_2\) be independent standard normal variables and let \(Y_1=Z_1Z_2^2\) then the correlation between \(Z_1\) and \(Y_1\) equals
+A: \(\frac{\sqrt3}{2}\)
+B: 0
+C: \(5^{-\frac12}\)
+D: \(\frac{1}{\sqrt3}\)
+### 77
+For testing \(H_0:\theta=\theta_0\) against the alternative \(H_1:\theta=2\theta_0\) based on a single random observed value Y from the population having probability density function \(f(x;\theta)=\theta e^{-\theta x},\ x>0,\ \lambda>0\), the critical region is \(y\ge\frac{2}{\theta_0}\). Then probability of type-I error and type-II error respectively will be
+A: \(e^{-2}\) and \(e^{-4}\)
+B: \(e^{-2}\) and \(1-e^{-4}\)
+C: \(e^{-4}\) and \(e^{-2}\)
+D: \(e^{-4}\) and \(e^{-6}\)
+### 78
+If \(R_s(t),\ R_p(t)\) and \(R_k^n(t)\) are the reliabilities of a series, parallel and k-out-of-n systems respectively then for a system having identical components, which of the following is true ?
+A: \(R_s(t)/R_p(t)\ge1,\ R_p(t)-R_s(t)\ge0\)
+B: \(R_k^n(t)/R_p(t)\ge1,\ R_p(t)-R_k^n(t)\ge0\)
+C: \(R_s(t)/R_k^n(t)\ge1,\ R_s(t)-R_p(t)\ge0\)
+D: \(R_p(t)/R_k^n(t)\ge1,\ R_k^n(t)-R_s(t)\ge0\)
+### 79
+Reliability of a series system increases as
+A: Reliability of the strongest component in a system increases
+B: Reliability of one of the component in a system increases
+C: Sum of the reliabilities of the components increases
+D: Reliability of the weakest component in a system increases
+### 80
+The parallel system fails if
+A: Atleast one component fails
+B: All components fail
+C: Atleast two components fail
+D: None of the components fails
+### 81
+Which of the following sampling technique is superior interms of its efficiency ?
+A: Simple Random Sampling
+B: Cluster Sampling
+C: Stratified Sampling
+D: Systematic Sampling
+### 82
+A population of 500 units are divided into '3' stratums with sizes 150, 220 and 130 respectively. A sample of 50 units have to be drawn from all the 3 stratums. What are the sample sizes of \(1^{\text{st}}\), \(2^{\text{nd}}\) and \(3^{\text{rd}}\) stratums respectively ?
+A: 13, 15, 22
+B: 15, 22, 13
+C: 14, 21, 15
+D: 16, 22, 12
+### 83
+Let the population size consists of \(N=50\) units number as \(1,2,3,4,\ldots,50\). If a sample of 10 units have been drawn based on systematic random sampling technique, then the population units that will be appeared in the sample frame are
+A: 4, 8, 12, 18, 24, 28, 34, 38, 44, 48
+B: 3, 9, 12, 18, 22, 28, 32, 38, 42, 48
+C: 5, 8, 12, 19, 22, 28, 33, 36, 42, 48
+D: 3, 8, 13, 18, 23, 28, 33, 38, 43, 48
+### 84
+The ratio between the variances of sample means through stratified random sampling : systematic random sampling : simple random sampling, respectively are equal to
+A: \(\frac1n:1:n\)
+B: \(\frac nN:\frac{n-1}{N}:\frac Nn\)
+C: \(\frac1N:n:\frac nN\)
+D: \(\frac1N:N:\frac Nn\)
+### 85
+What is the need of artificial variable to be introduced while solving LPP by simplex method ?
+A: To have the initial basic feasible solution
+B: To have infeasible solution
+C: To have degenerate solution
+D: To have pseudo optimal solution
+### 86
+Which of the following situations indicates the existence of infeasible solution in an LPP ?
+A: When the finite linearly independent constraints will constitute a bounded convex region
+B: When the finite linearly independent constraints can constitute a non-convex region
+C: When the linear constraints constitute an unbounded convex region
+D: When there exists finite decision variables with non-negative restrictions and finite number of linear constraints
+### 87
+Let '\(\lambda\)' be the rate of arrival and '\(\mu\)' be the rate of departure in a queueing model \((M|M|1):(\infty|FIFO)\). What will be the formulae for (i) Expected number of customers in the waiting line and (ii) Average waiting time of the customer in the system (including service time) ?
+A: \(\frac{\mu^2}{\lambda(\mu-\lambda)}\) and \(\frac{\lambda}{\mu-\lambda}\)
+B: \(\frac{\mu(\mu-\lambda)}{\lambda^2}\) and \(\frac{\mu-\lambda}{\lambda}\)
+C: \(\frac{\mu^2(\mu-\lambda)}{\lambda}\) and \(\frac{\lambda^2}{\mu-\lambda}\)
+D: \(\frac{\lambda^2}{\mu(\mu-\lambda)}\) and \(\frac{1}{\mu-\lambda}\)
+### 88
+What will be the probability distributions associated with the processes of i. The average number of customers arrived/departed ii. The inter arrival time between the arrivals/departures; respectively for the queueing model \((M|M|C):(\infty|FIFO)\) ?
+A: (i) Binomial distribution and (ii) Exponential distribution
+B: (i) Poisson distribution and (ii) Gamma distribution
+C: (i) Poisson distribution and (ii) Exponential distribution
+D: (i) Exponential distribution and (ii) Poisson distribution
+### 89
+What the probabilities for (i) The system is vacant and (ii) The system is busy; when the queue model is \((M|M|1):(\infty|FIFO)\) ?
+A: \(P(x=0)=\frac{\mu-\lambda}{\mu};\ P(x\ge1)=\frac{\lambda}{\mu}\)
+B: \(P(x=0)=\frac{\lambda}{\mu};\ P(x\ge1)=\frac{\mu-\lambda}{\mu}\)
+C: \(P(x=0)=\frac{\lambda^2}{\mu};\ P(x\ge1)=\frac{\lambda(\mu-\lambda)}{\mu}\)
+D: \(P(x=0)=\frac{\mu(\mu-\lambda)}{\lambda};\ P(x\ge1)=\frac{\lambda(\mu-\lambda)}{\mu^2}\)
+### 90
+Which of the following non-parametric test will be considered as the alternative of parametric test for the significance of difference between two means ?
+A: Sign test
+B: Mann-whitney test
+C: Chi-square test
+D: Median test
+### 91
+Which of the following will be non-parametric test ?
+A: Test for significance of difference between two population means
+B: Test for significance of population correlation coefficients
+C: Test for independence of attributes
+D: Test for the significance of difference between two population variances
+### 92
+For Wald-Wolfowitz raw test for testing whether two distinct samples have been drawn from the same population or not, the test statistic Z uses \(E(U)\) and \(V(U)\) are having the values of
+A: \(E(U)=\frac{n+2}{2};\ V(U)=\frac{n(n-2)}{4(n-1)}\)
+B: \(E(U)=\frac{n-1}{2};\ V(U)=\frac{n(n+2)}{4(n+1)}\)
+C: \(E(U)=\frac{n^2-1}{12};\ V(U)=\frac{n(n+1)}{6(n-1)}\)
+D: \(E(U)=\frac{n^2+1}{12};\ V(U)=\frac{n(n-1)}{6(n+1)}\)
+### 93
+For a classical probability definition, the events shall be
+A: Independent, Empirical and Exhaustive
+B: Dependent, Elementary and Conditional
+C: Mutually Exclusive, Equally likely and Exhaustive
+D: Non-disjoint, Non-overlapping and Mutually Independent
+### 94
+Box-A contains 4 Red, 2 White and 6 Black balls and Box-B contains 3 Red and 5 White balls. A fair die is tossed. If 1 or 6 appears, a ball is chosen from Box-A, otherwise a ball is chosen from Box-B. If a Red ball is chosen, what is the chance that a '6' appeared on the die ?
+A: 5/13
+B: 4/13
+C: 3/13
+D: 2/13
+### 95
+If the joint probability mass function of \((X,Y)\) is denoted by \(P(x,y)=\frac{x+2y}{27}\); where x and y are assuming the discrete values 0, 1, 2. Then what are the values of (i) \(P(Y=2\mid X=2)\) and (ii) \(P(Y=1\mid X=1)\) ?
+A: \(\frac14\) and \(\frac15\)
+B: \(\frac12\) and \(\frac13\)
+C: \(\frac18\) and \(\frac19\)
+D: \(\frac16\) and \(\frac17\)
+### 96
+If X and Y are related as \(Y=(X-1)^2\), what is the value of \(E(Y)\) for the distribution of X as follows ? \(\begin{array}{c|cccc} X & 0 & 1 & 2 & 3\\\hline P(X) & \frac13 & \frac12 & \frac1{24} & \frac18\end{array}\)
+A: \(\frac78\)
+B: \(\frac67\)
+C: \(\frac89\)
+D: \(\frac58\)
+### 97
+What is the median, when \(a>b;\ (0<Md<a)\) for the following triangular distributions with p.d.f. ? \(f(x)=\begin{cases}\frac{2(b+x)}{b(b+a)}; & -b\le x<0\\ \frac{2(a-x)}{a(a+b)}; & 0\le x\le a\\ 0; & \text{otherwise}\end{cases}\)
+A: \(Md=a-\sqrt{\frac{a+b}{2}}\)
+B: \(Md=a+\sqrt{\frac{a-b}{2}}\)
+C: \(Md=a-\sqrt{\frac a2+(a+b)}\)
+D: \(Md=a+\sqrt{\frac a2-(a+b)}\)
+### 98
+The transion signals in Markov sequence, indicates that 0, 1 are transmitted. The chance that the transmission getting altered is 'q' and the chance that the signal remain same/unaltered is 'P'. Then the values of \(P_{00}^{(3)}\) and \(P_{01}^{(3)}\) respectively will be equal to
+A: \(P^3+3Pq^2;\ q^3+3P^2q\)
+B: \(q^3+3Pq^2;\ P^3+3Pq^2\)
+C: \(q^3+3P^2q;\ P^3+3Pq^2\)
+D: \(P^3+3P^2q;\ q^3+3Pq^2\)
+### 99
+What will be the value of \(F_{jj}\), when the state 'j' is transient ?
+A: \(>1\)
+B: \(=1\)
+C: \(<1\)
+D: \(=0\)
+### 100
+Poisson process used to consider the following assumptions
+A: Dependence, Homogeneity and Irregularity
+B: Dependence, Heterogeneity and Regularity
+C: Independence, Heterogeneity and Irregularity
+D: Independence, Homogeneity and Regularity

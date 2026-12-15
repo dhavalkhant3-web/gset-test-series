@@ -1,0 +1,301 @@
+# Mathematical Sciences Paper-II, October 2014 (50 questions). Transcribed from official question paper scan.
+### 1
+Let \((a_n)\) and \((b_n)\) be sequences of real numbers such that \(a_n>0\) and \(b_n>0\ \forall n\in\mathbb{N}\). Let \(c_n=\frac{a_n}{b_n}\) for \(n\in\mathbb{N}\). If \((a_n)\) converges to a and \((b_n)\) converges to b, then :
+A: \((c_n)\) is convergent
+B: \((c_n)\) is convergent only if \(b>0\)
+C: \(\limsup_{n\to\infty}c_n=\infty\) if \((c_n)\) is not convergent
+D: \((c_n)\) is always bounded
+### 2
+Let \(a_n=\sqrt{n+1}-\sqrt n\) and \(b_n=\frac{\sqrt{n+1}-\sqrt n}{n}\) for \(n\in\mathbb{N}\). Then :
+A: \(\sum_{n=1}^\infty a_n\) and \(\sum_{n=1}^\infty b_n\) are both convergent
+B: \(\sum_{n=1}^\infty a_n\) and \(\sum_{n=1}^\infty b_n\) are both divergent
+C: \(\sum_{n=1}^\infty a_n\) is convergent but \(\sum_{n=1}^\infty b_n\) is divergent
+D: \(\sum_{n=1}^\infty a_n\) is divergent but \(\sum_{n=1}^\infty b_n\) is convergent
+### 3
+The sequence \(\{f_n\}\), where \(f_n(x)=\frac{1}{nx+1},\ n\ge1\), converges :
+A: Uniformly on [0, 1]
+B: Uniformly on \((0,\infty)\)
+C: Uniformly on \([a,\infty)\) where \(a>0\)
+D: Uniformly on (0, a], where \(a>0\)
+### 4
+Let \(f:\mathbb{R}^2\to\mathbb{R}\) be given by : \[f(x,y)=\begin{cases}\frac{xy}{x^2+y^2} & \text{if }(x,y)\ne(0,0)\\ 0 & \text{if }(x,y)=(0,0)\end{cases}\] Then :
+A: \(f_x(0,0)\) and \(f_y(0,0)\) exist but f is not continuous at (0, 0)
+B: f is differentiable at (0, 0)
+C: f is continuous at (0, 0) but f is not differentiable at (0, 0)
+D: Both the partial derivatives \(f_x\) and \(f_y\) are continuous at (0, 0)
+### 5
+The equation \(e^x=\sin x\) has :
+A: No real solution
+B: Exactly one real solution
+C: Finitely many solutions in \((-\infty,0)\)
+D: Infinitely many real solutions
+### 6
+The value of \[\lim_{n\to\infty}\left\{\frac1n\sum_{k=0}^{n-1}\sin\left(\frac kn\right)\right\}\] is :
+A: 1
+B: 2
+C: 0
+D: \(1-\cos1\)
+### 7
+Let A and B be connected subsets of \(\mathbb{R}^2\) with \(A\cap B\ne\phi\), then :
+A: \(A^\circ,\bar A\) and \(A\cup B\) are connected
+B: \(A^\circ\) and \(A\cap B\) are connected
+C: \(\bar A\) and \(A\cup B\) are connected but \(A\cap B\) and \(A^\circ\) may not be connected
+D: \(\bar A\), \(A\cup B\) and \(A\cap B\) are connected but \(A^\circ\) may not be connected
+### 8
+Let V and W be real vector spaces and \(T:V\to W\) be a linear transformation. Consider the following statements : (i) If \(\{V_1,\ldots,V_n\}\) is a linearly independent subset of V, then \(\{TV_1,\ldots,TV_n\}\) is a linearly independent subset of W. (ii) If \(\{TV_1,\ldots,TV_n\}\) is a linearly independent subset of W, then \(\{V_1,\ldots,V_n\}\) is a linearly independent subset of V. Then :
+A: both (i) and (ii) are true
+B: (i) is true but (ii) is false
+C: (ii) is true but (i) may not be true
+D: both (i) and (ii) are false
+### 9
+Let V be the set of real function \(y=f(x)\) satisfying \[\frac{d^3y}{dx^3}-6\frac{d^2y}{dx^2}+11\frac{dy}{dx}-6y=0.\] Then \(\dim\operatorname{Hom}(V,\mathbb{R})=\)
+A: 3
+B: 4
+C: 2
+D: 5
+### 10
+In the vector space \(C[a,b];\ a,b\in\mathbb{R},\ a<b\), :
+A: \(\{x^3,x^4\}\) is linearly independent but \(\{\sin x,\cos x\}\) is not
+B: \(\{x^3,\sin x\cos x\}\) is linearly independent but \(\{x^3,x,\sin x\}\) is linearly dependent
+C: \(\{x^3,x^4,\sin x\}\) is linearly independent
+D: \(\{x^3,x^4,\sin x,\cos x\}\) is linearly dependent
+### 11
+Which of the following is not a basis for the vector space of all real polynomials of degree \(\le n\) ?
+A: \(1,x,x^2,\ldots,x^n\)
+B: \(1,1-x,(1-x)^2,\ldots,(1-x)^n\)
+C: \(x,x^2,x^3,\ldots,x^n,1+x^n\)
+D: \(x,x^2,x+x^2,x^3,\ldots,x^{n-1},1+x^n\)
+### 12
+Let A be a \(m\times n\) matrix. Then the space of solutions of the linear system \(AX=0\) has dimension at least :
+A: \(m+n\)
+B: \(m\cdot n\)
+C: \(n-m\)
+D: 1
+### 13
+The diagonalization of the matrix \(\begin{bmatrix}2&i\\-i&2\end{bmatrix}\) yields :
+A: \(\begin{bmatrix}1&\\&1\end{bmatrix}\)
+B: \(\begin{bmatrix}1&\\&2\end{bmatrix}\)
+C: \(\begin{bmatrix}3&\\&2\end{bmatrix}\)
+D: \(\begin{bmatrix}3&\\&1\end{bmatrix}\)
+### 14
+Let V be a finite dimensional vector space, S be a subset of V that spans V and L is a linearly independent subset of V. Then :
+A: \(|S|=|L|=\dim V\)
+B: \(|S|=|L|\) if L also spans V
+C: \(|S|=|L|\) if S is also linearly independent
+D: \(|S|\ge\dim V\ge|L|\)
+### 15
+The function \(\log(\sin2\pi z)\) has :
+A: A simple pole at \(\frac12\)
+B: A removable singularity at \(\frac12\)
+C: An essential singularity at \(\frac12\)
+D: A branch point at \(\frac12\)
+### 16
+The function \(\cos z\) maps :
+A: Horizontal lines other than x-axis to parabolas
+B: Horizontal lines other than x-axis to ellipses
+C: Vertical lines other than y-axis to ellipses
+D: Vertical lines other than y-axis to parabolas
+### 17
+Let \(f(z)=z^3+3z=u(x,y)+iv(x,y)\). Then the value of \(\det\begin{pmatrix}u_x&u_y\\v_x&v_y\end{pmatrix}\) at \(z=1\) equals :
+A: 24
+B: 28
+C: 32
+D: 36
+### 18
+If \(f(z)=\frac{(2-e^z-e^{-z})^k}{z^7}\) has a simple pole at the origin, then the value of k is :
+A: 1
+B: 2
+C: 3
+D: 4
+### 19
+The residue of \(\frac{\cos z}{z^4-1}\) at \(z=i\) equals :
+A: \(\frac i4\cosh1\)
+B: \(\frac i4\cos1\)
+C: \(\frac i4\sin1\)
+D: \(\frac i4\sinh1\)
+### 20
+Which of the following polynomials is irreducible ?
+A: \(x^4+1\in\mathbb{Z}_2[x]\)
+B: \(x^4+1\in\mathbb{R}[x]\)
+C: \(x^{10}+x^9+x^8+\cdots+x+1\in\mathbb{Q}[x]\)
+D: \(x^5-2\in\mathbb{C}[x]\)
+### 21
+Let G be a group of order 200. Then :
+A: G has a normal Sylow 5-subgroup
+B: G is simple
+C: G is abelian
+D: G is not solvable
+### 22
+If \(\sigma\in S_n\) has odd order, then :
+A: \(\sigma\) is an odd permutation
+B: \(\sigma\) is an even permutation
+C: \(\sigma\) is a product of an odd number of disjoint cycles
+D: \(\sigma\) is a product of an even number of disjoint cycles
+### 23
+Consider the group \(\mathbb{Z}\) of integers under addition. Then :
+A: \(\operatorname{Aut}\mathbb{Z}\simeq\mathbb{Z}\)
+B: \(\operatorname{Aut}\mathbb{Z}\simeq\mathbb{Z}_2\)
+C: \(\operatorname{Aut}\mathbb{Z}\simeq\mathbb{R}\)
+D: \(\operatorname{Aut}\mathbb{Z}\) is a trivial group
+### 24
+The Galois group of the polynomial \(x^3-2\in\mathbb{Q}[x]\) is :
+A: \(\mathbb{Z}_3\)
+B: \(S_3\)
+C: \(\mathbb{Z}_6\)
+D: Klein's 4-group
+### 25
+Let \(\varphi\) be Euler's function. Then \(\varphi(2n)=\varphi(n)\) if and only if :
+A: n is divisible by 4
+B: n is 1
+C: n is prime
+D: n is odd
+### 26
+\(y_1(x)\) and \(y_2(x)\) are two linearly independent solutions of : \[(1-x^2)y''-xy'+p^2y=0.\] Given that \(y_1(0)=1,\ y_1'(0)=0,\ y_2'(0)=1\), the value of the Wronskian \(W(y_1,y_2)\) at \(x=\frac12\) is :
+A: \(\frac{2}{\sqrt3}\)
+B: \(\frac{\sqrt3}{2}\)
+C: \(\frac12\)
+D: 2
+### 27
+The characteristic curves in (x, t) plane for \(tu_x-xu_t=0\) are :
+A: rays starting from the origin
+B: circles in the (x, t) plane with centre at the origin
+C: family of lines parallel to x-axis
+D: family of lines parallel to t-axis
+### 28
+Which of the following is true ?
+A: Both the wave equation and Laplace's equation are hyperbolic
+B: Both the equations are elliptic
+C: The Laplace's equation is elliptic and the wave equation is hyperbolic
+D: The Laplace's equation is hyperbolic and the wave equation is elliptic
+### 29
+Let \((x(t),y(t))\) be a solution of the coupled system of harmonic oscillators : \[\ddot x+w_1^2x=0,\quad\ddot y+w_2^2y=0.\] It is known that the parametrized curve \((x(t),y(t))\) is an ellipse. Then which of the following is true ?
+A: \(w_1^2=4w_2^2\)
+B: \(7u_1^2=3u_2^2\)
+C: \(w_1^2=2w_2^2\)
+D: \(4u_1^2=3u_2^2\)
+### 30
+Given a \((3\times3)\) matrix A with real entries such that whenever u(x) is a harmonic function of \((x_1,x_2,x_3)\), the function \(v(x)=u(Ax)\) is also harmonic. Then, A can be :
+A: Any \((3\times3)\) non-singular matrix
+B: Any \((3\times3)\) symmetric matrix
+C: Any \((3\times3)\) orthogonal matrix
+D: Any \((3\times3)\) matrix with determinant 1
+### 31
+The Fredholm integral equation \[\phi(x)-\lambda\int_0^1\cosh(x-t)\,\phi(t)\,dt=0\] has :
+A: no eigen values
+B: at least one real eigen value
+C: infinitely many eigen values with a finite limit point
+D: an eigen value \(\lambda_0\) corresponding to which there are infinitely many eigen vectors
+### 32
+Let \(\vec r\) be the position vector of a point moving under the action of a force \(\vec F\). If \(\vec F\) is parallel to the negative z-axis, and \(\vec L=\frac{d\vec r}{dt}\times\vec r\), then :
+A: The z-component of \(\vec L\) is constant
+B: \(|\vec L|\) is constant
+C: All the components of \(\vec L\) are constant
+D: None of the components of \(\vec L\) remain constant
+### 33
+Given distinct real numbers \(x_1,\ldots,x_n\), let \[L_j(x)=\frac{(x-x_1)\cdots(x-x_{j-1})(x-x_{j+1})\cdots(x-x_n)}{(x_j-x_1)\cdots(x_j-x_{j-1})(x_j-x_{j+1})\cdots(x_j-x_n)}\] be the Lagrange polynomial. Let \(Q(x)=x^3+2x+7\). Then \(\sum_{j=1}^nQ(x_j)L_j(3)\) equals :
+A: 40
+B: 39
+C: 30
+D: 29
+### 34
+The initial value problem : \[\frac{dy}{dx}=\sqrt{|x-1|}+\sqrt{\left|\sin\left(\frac{\pi x}{2}\right)\right|};\ y(a)=0\] has :
+A: a unique solution in a neighbourhood of a if \(a=0\)
+B: infinitely many solutions in a neighbourhood of a if \(a=0\)
+C: a unique solution in a neighbourhood of a if \(a=1\)
+D: finitely many solutions in a neighbourhood of a if \(a=1\)
+### 35
+The integral of function \(f(x)=3|x-1|+2|x+2|\) over the interval [−1, 1] is computed using trapezoidal rule with partition points of step size (0.2). The difference between the computed value and actual value is :
+A: 0.2
+B: −0.4
+C: 0
+D: −0.2
+### 36
+The ODE \(y''-y=xe^x\) is solved by the method of undetermined coefficients. The form of the particular integral is :
+A: \(Ae^x+Be^{-x}\)
+B: \(Axe^x+Bxe^{-x}\)
+C: \(Ax^2e^x+Bx^2e^{-x}\)
+D: \(Ax^2e^x+Bx^2e^{-x}+Cxe^x+Dxe^{-x}\)
+### 37
+If the rational numbers a, b, c are such that \(a+b^3\sqrt2+c^2\sqrt3=0\), then :
+A: \(a>b=c=0\)
+B: \(a>b>c=0\)
+C: \(a=b=c=0\)
+D: \(a>b>c>0\)
+### 38
+For children between ages of 18 months and 29 months, there is approximately a linear relationship between "height" and "age". The relationship can be represented by : \[Y=64.93+0.63X\] where Y represents height (in cms) and X represents age (in months). Joseph is 22.5 months old and is 80 cm tall. What is Joseph's residual ?
+A: 79.1
+B: −0.9
+C: 0.9
+D: 56.6
+### 39
+In a single-factor ANOVA problem involving five populations, with a random sample of four observations from each one, it is found that \(SSTr=16.1408\), and \(SSE=37.3801\). Then the value of the test statistic is :
+A: 1.619
+B: 2.316
+C: 0.432
+D: 1.522
+### 40
+Which of the following is not the goal of descriptive statistics ?
+A: Summarizing data
+B: Displaying aspects of the collected data
+C: Reporting numerical findings
+D: Estimating characteristics of the population
+### 41
+The expected number of heads in 300 tosses of a fair coin is :
+A: 300
+B: 250
+C: 200
+D: 150
+### 42
+In testing \(H_0\) against \(H_1\), power function indicates :
+A: P[Rejecting \(H_0/\theta\), where \(\theta\) is a scale parameter)
+B: P[Rejecting \(H_0/H_1\)]
+C: P[Rejecting \(H_0/H_0\)]
+D: 1 − P[Rejecting \(H_0/H_1\)]
+### 43
+Suppose a statistician conducts an experiment to test a hypothesis of interest. If she decides to double the sample size, which of the following will be a consequence of this ?
+A: The size of the test will be doubled
+B: The power of the test will be increased
+C: The probability of type-2 error will be increased
+D: Both size and power will be doubled
+### 44
+A squad of 20 players for a regional team is made up of 8 from club C, 7 from club M and 5 from club L. Seven players are selected at random from these 20. The probability that 3 are from C, 2 from M and 2 from L is :
+A: \(\frac{96}{324}\)
+B: \(\frac{98}{323}\)
+C: \(\frac{49}{158}\)
+D: \(\frac{98}{326}\)
+### 45
+Let \(\{X_n\}_0^\infty\) be a doubly stochastic Markov chain such that : \(P(X_{n+1}=1\mid X_n=1)=p_1=1-P(X_{n+1}=0\mid X_n=1)\), \(P(X_{n+1}=1\mid X_n=0)=p_0=1-P(X_{n+1}=0\mid X_n=0)\), and \(P(X_1=1)=\pi_1=1-P(X_1=0)\). Then :
+A: \(\pi_1=p_1\)
+B: \(\pi_1=p_0\)
+C: \(\pi_1=\frac{p_1-p_0}{2}\)
+D: \(\pi_1=\frac12\)
+### 46
+X is a Poisson random variable with variance equal to 1.5, which of the following statements is false ?
+A: \(E(X^2)=3.75\)
+B: \((CV)^2\) of X is \(\frac23\)
+C: mode = 1
+D: \(\frac{P(X=2)}{P(X=1)}=\frac43\)
+### 47
+Suppose \(X_1\) and \(X_2\) are independent random variables with common distribution function F(x). Let \(U=\min(X_1,X_2)\) and \(V=\max(X_1,X_2)\), then the distribution function of U and V are respectively :
+A: \((1-F(x))^2\) and \((F(x))^2\)
+B: \(1-(1-F(x))^2\) and \((F(x))^2\)
+C: \(2(1-F(x))f(x)\) and \(2F(x)\cdot f(x)\)
+D: \(1-(1-F(x))^2\) and \(1-(F(x))^2\)
+### 48
+Suppose \(X_1\) and \(X_2\) are independent Bernoulli random variables with \(E(X_1)=p_1\) and \(E(X_2)=p_2\), then \(X_1\cdot X_2\) follows :
+A: Bernoulli distribution with mean \(p_1p_2\)
+B: Bernoulli distribution with mean \(1-p_1p_2\)
+C: Binomial distribution with \(n=2\) and \(p=p_1p_2\)
+D: Binomial distribution with \(n=2\) and \(p=1-p_1p_2\)
+### 49
+For testing \(H_0:\mu_1=\mu_2\) against \(H_1:\mu_1\ne\mu_2\) based on two independent random samples of size \(n_1\) and \(n_2\) drawn from \(N(\mu_1,\sigma_1^2)\) and \(N(\mu_2,\sigma_2^2)\) respectively. We use the following test when \(\sigma_1^2\) and \(\sigma_2^2\) are unknown :
+A: Student's t-test
+B: Standard normal deviate test
+C: Chi-square test
+D: Fisher-Behren's test
+### 50
+Match the following lists : List I : (i) If \(X\sim\chi^2_{n_1},\ Y\sim\chi^2_{n_2}\), then \(\frac XY\) follows (ii) If \(X\sim F_{(m,n)}\) then \(\frac1X\) follows (iii) If \(X\sim N(0,1)\) and \(Y\sim\frac{\chi^2}{n}\), then \(\frac{X}{\sqrt Y}\) follows (iv) If \(X\sim\chi^2_{n_1},\ Y\sim\chi^2_{n_2}\), then \(\frac{X}{X+Y}\) follows. List II : (a) Fisher's t-distribution (b) \(B_1\left(\frac{n_1}{2},\frac{n_2}{2}\right)\) (c) \(B_2\left(\frac{n_1}{2},\frac{n_2}{2}\right)\) (d) \(F_{(n,m)}\). The correct match is :
+A: (i)–(b), (ii)–(c), (iii)–(d), (iv)–(a)
+B: (i)–(c), (ii)–(d), (iii)–(a), (iv)–(b)
+C: (i)–(b), (ii)–(d), (iii)–(a), (iv)–(c)
+D: (i)–(c), (ii)–(a), (iii)–(b), (iv)–(d)

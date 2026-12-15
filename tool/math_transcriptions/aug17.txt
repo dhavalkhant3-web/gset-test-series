@@ -1,0 +1,304 @@
+# Mathematical Sciences Paper II, 27 August 2017
+# Source: official question paper and final key aug1701.pdf from gujaratset.ac.in.
+### 1
+Suppose X is an infinite set and P(X) is the set of all subsets of X. Then :
+A: There exists an injective function \(f:X\to P(X)\)
+B: There exists an injective function \(f:P(X)\to X\)
+C: There exists a surjective function \(f:X\to P(X)\)
+D: There exists a bijective function \(f:X\to P(X)\)
+### 2
+Suppose |A| stands for the cardinality of the set A and \(\mathbb{N},\mathbb{Z},\mathbb{Q},\mathbb{R}\) are respectively, the sets of natural numbers, integers, rationals and reals then :
+A: \(|\mathbb{N}|=|\mathbb{Q}|\)
+B: \(|\mathbb{Z}|=|\mathbb{R}|\)
+C: \(|\mathbb{R}|=|\mathbb{Q}|\)
+D: \(|\mathbb{Q}|=|\mathbb{R}\setminus\mathbb{Q}|\)
+### 3
+Suppose \(f:\mathbb{R}\to\mathbb{R}\) is defined as \(f(x)=|x|\), then :
+A: f is differentiable on \(\mathbb{R}\setminus\{0\}\)
+B: f is differentiable only at zero
+C: f is differentiable on \(\mathbb{R}\)
+D: f is not continuous at origin (zero)
+### 4
+Which of the following is *not* a connected subset of \(\mathbb{R}^2\) ?
+A: \(\{(x,y)\in\mathbb{R}^2 / xy=1\}\)
+B: \(\{(x,y)\in\mathbb{R}^2 / xy=0\}\)
+C: \(\{(x,y)\in\mathbb{R}^2 / x^2+y^2=1\}\)
+D: \(\{(x,y)\in\mathbb{R}^2 / 1<x^2+y^2<4\}\)
+### 5
+Which of the following sets is compact ?
+A: \(\{(x,y)\in\mathbb{R}^2 / x^2+y^2>1\}\)
+B: \(\{(x,y)\in\mathbb{R}^2 / x^2+y^2<1\}\)
+C: \(\{(x,y)\in\mathbb{R}^2 / x^2+y^2\le1\}\)
+D: \(\{(x,y)\in\mathbb{R}^2 / x^2+y^2\ge1\}\)
+### 6
+Suppose \(A=\{0,1,2,3\}\). Then the Lebesque measure of set A is :
+A: 4
+B: 3
+C: 0 (zero)
+D: \(\infty\) (infinity)
+### 7
+Which of the following functions \(f:\mathbb{R}\to\mathbb{R}\) is *not* linear ?
+A: \(f(x)=2x\)
+B: \(f(x)=0\) for all x
+C: \(f(x)=-5x\)
+D: \(f(x)=\sin x\)
+### 8
+The eigen values of the matrix \(\begin{bmatrix}1&1\\1&0\end{bmatrix}\) are :
+A: non-real complex numbers
+B: real numbers
+C: 1 and 3
+D: 0 and e
+### 9
+Suppose \(A=\begin{bmatrix}1&3\\4&a\end{bmatrix}\). Then A is *not* invertible for which of the value of a ?
+A: 1
+B: 8
+C: 7
+D: 12
+### 10
+Suppose \(A=\begin{bmatrix}2&1&1\\0&5&2\\0&0&1\end{bmatrix}\). What is the rank of A ?
+A: 0
+B: 3
+C: 8
+D: 10
+### 11
+Which one of the following is an infinite dimensional vector space ?
+A: \(\mathbb{R}\) over \(\mathbb{R}\)
+B: \(\mathbb{R}\) over \(\mathbb{Q}\)
+C: \(\mathbb{C}\) over \(\mathbb{R}\)
+D: \(\mathbb{C}\) over \(\mathbb{C}\)
+### 12
+For given : \[u(x,y)=x^3-3xy^2+3x^2-3y^2+1\] The analytic function \(f(z)\) is :
+A: \(z^3-3z^2+c\)
+B: \(z^3+3z^2+c\)
+C: \(z^2+2z^3+c\)
+D: \(z^2-2z^3+c\)
+### 13
+A path is said to be smooth path, if :
+A: it is continuous function
+B: it is a continuously differentiable function
+C: differentiate function
+D: None of the above
+# The official final key gives D.
+### 14
+If \[f(z)=z^5-3iz^2+2z+i-1\] and c encloses all zeroes of \(f(z)\), then \(\int_c\frac{f'(z)}{f(z)}\,dz\) is :
+A: \(5\pi i\)
+B: 0
+C: \(10\pi i\)
+D: \(15\pi i\)
+### 15
+The set of all bilinear transformation which have fixed points as \(-1\) and 1 is :
+A: \(\left\{T(z)=\frac{az+b}{bz+a};\ a^2-b^2=0\right\}\)
+B: \(\left\{T(z)=\frac{az+b}{bz+a};\ a^2-b^2\ne0\right\}\)
+C: \(\left\{T(z)=\frac{az+b}{bz+a};\ a^2+b^2=0\right\}\)
+D: \(\left\{T(z)=\frac{az+b}{bz+a};\ a^2+b^2\ne0\right\}\)
+### 16
+Numbers between 5000 to 10000 can be formed from the digits 1, 2, 3, 4, 5, 6, 7, 8, 9 each digit not appearing more than once in each number :
+A: 1080
+B: 1680
+C: 336
+D: 1008
+### 17
+Algebraic structure \((G,\cdot)\) is a group, if the binary operation satisfies the following postulates :
+A: Closure property
+B: Associativity
+C: Existence of identity and existence of inverse
+D: All of the above
+### 18
+If R is a commutative ring with unit element, M is maximal ideal of R if and only if :
+A: R/M is a field
+B: M/R is a field
+C: RM is a field
+D: R + M is a field
+### 19
+Which of the following statements is false ?
+A: Every field is an integral domain
+B: Every finite integral domain is a field
+C: Every field is a ring
+D: Every integral domain is a field
+### 20
+Which of the following is *not* an open subset of \(\mathbb{R}\) with usual topology ?
+A: \(\phi\)
+B: \(\mathbb{R}\)
+C: \(\mathbb{Z}\)
+D: \((0,1)\cup(2,3)\)
+### 21
+Which of the following sets is dense in \(\mathbb{R}\) ?
+A: (1, 2)
+B: \((2,\infty)\)
+C: \(\mathbb{Z}\)
+D: \(\mathbb{R}\setminus\mathbb{Z}\)
+### 22
+Which of the following subsets is *not* a closed subset of \(\mathbb{R}\) with usual topology ?
+A: \(\mathbb{Z}\)
+B: \(\mathbb{Q}\)
+C: \(\phi\)
+D: \(\mathbb{R}\)
+### 23
+Consider a right circular cylinder whose axis is the z-axis and radius r. Then the generalized coordinates of a system of a particle lying on the surface of this cylinder (see figure), are : [Figure: a cylinder about the Z axis with X and Y axes through O; a point P on the surface, with angle \(\phi\) at O from the Z axis and angle \(\theta\) in the XY-plane to the foot M.]
+A: 2 and \(\theta\)
+B: z and \(\phi\)
+C: (x, y, z)
+D: \((r,\theta,z)\)
+### 24
+Equation \(\int_0^x\phi(y)\,|(x-y)^{\alpha}|\,dy=f(x),\ 0<\alpha<1\) is :
+A: Fredholm equation
+B: Piccard's equation
+C: Abel's equation
+D: Maxwell equation
+### 25
+Solution of integral equation \[g(x)=\sin x+\lambda\int_0^{\pi/2}\sin x\times\cos t\,g(t)\,dt\] is :
+A: \(g(x)=e^x/[1-\lambda e^x]\)
+B: \(g(x)=e^x/[1+\lambda(e^2-1)]\)
+C: \(g(x)=e^x/[1-\lambda(e^2-1)]\)
+D: \(g(x)=e^{-x}/[1-\lambda(e^2-1)]\)
+# As printed the solution is sin x / (1 - lambda/2), which is not among the options; the official key gives C.
+### 26
+Suppose \(f(x,y)\) is stationary when \(x=a\) and \(y=b\) and \(M=\begin{bmatrix}f_{xx}&f_{xy}\\f_{xy}&f_{yy}\end{bmatrix}\), then \(f(x,y)\) possesses a relative maximum at (a, b) if :
+A: \(\frac{\partial f}{\partial x}=\frac{\partial f}{\partial y}=0\) at (a, b)
+B: M is positive definite at (a, b)
+C: M is negative definite at (a, b)
+D: M is negative semi definite at (a, b)
+### 27
+Consider the problem of determining a continuously differentiable function \(y(x)\) for which the integral : \[I=\int_{x_1}^{x_2}F(x,y,y')\,dx\] takes on a maximum or minimum value. Suppose that \(y(x)\) is *not* specified at \(x_1\) and at \(x_2\), then the natural boundary conditions of the problem are :
+A: \(\left[\frac{\partial F}{\partial y'}\right]_{x=x_1}=0\) and \(\left[\frac{\partial F}{\partial y}\right]_{x=x_2}=0\)
+B: \(\left[\frac{\partial F}{\partial y}\right]_{x=x_1}=0\) and \(\left[\frac{\partial F}{\partial y'}\right]_{x=x_2}=0\)
+C: \(\left[\frac{\partial F}{\partial y}\right]_{x=x_1}=0\) and \(\left[\frac{\partial F}{\partial y}\right]_{x=x_2}=0\)
+D: \(\left[\frac{\partial F}{\partial y'}\right]_{x=x_1}=0\) and \(\left[\frac{\partial F}{\partial y'}\right]_{x=x_2}=0\)
+### 28
+To ensure that the Gauss-Seidel method converges, for the following system of equations : \[\begin{aligned}2x+7y-11z&=6\\x+2y+2z&=5\\7x+5y+2z&=17\end{aligned}\] One can rewrite the above equations as :
+A: \(\begin{bmatrix}2&7&-11\\1&2&2\\7&5&2\end{bmatrix}\begin{bmatrix}x\\y\\z\end{bmatrix}=\begin{bmatrix}6\\5\\17\end{bmatrix}\)
+B: \(\begin{bmatrix}7&5&2\\1&2&2\\2&7&11\end{bmatrix}\begin{bmatrix}x\\y\\z\end{bmatrix}=\begin{bmatrix}17\\5\\6\end{bmatrix}\)
+C: \(\begin{bmatrix}7&5&2\\2&7&-11\\1&2&2\end{bmatrix}\begin{bmatrix}x\\y\\z\end{bmatrix}=\begin{bmatrix}17\\6\\5\end{bmatrix}\)
+D: The equations cannot be rewritten in a term to ensure convergence
+### 29
+The order of convergence of sequence of approximation to the solution of an equation \(f(x)=0\) by iterative method and Newton-Raphson method (under usual condition assuring the convergence) are respectively :
+A: Linear and linear
+B: Linear and quadratic
+C: Quadratic and linear
+D: Quadratic and quadratic
+### 30
+By eliminations of h and k from the equation : \[(x-h)^2+(y-k)^2+z^2=c^2,\] partial differential equation obtained is :
+A: \((p^2+q^2-1)z^2=c^2\)
+B: \((p^2+q^2+1)=c^2\)
+C: \((p^2+1)z^2=c^2\)
+D: \((p^2+q^2+1)z^2=c^2\)
+### 31
+The equation : \[\frac{\partial^2u}{\partial x^2}+\frac{\partial^2u}{\partial y^2}+\frac{\partial^2u}{\partial z^2}=\frac{1}{c^2}\left(\frac{\partial^2u}{\partial t^2}\right)\] is :
+A: Parabolic
+B: Circular
+C: Hyperbolic
+D: Elliptic
+### 32
+Singular solution of the equation : \[\sin\left(x\frac{dy}{dx}\right)\cos y=\cos\left(x\frac{dy}{dx}\right)\sin y+\frac{dy}{dx}\] is :
+A: \(y=\sqrt{x^2-1}-\sin^{-1}\left(\frac{\sqrt{x^2-1}}{x}\right)\)
+B: \(y=\sqrt{x^2-1}-\sin\left(\frac{\sqrt{x^2-1}}{x}\right)\)
+C: \(y=\sqrt{x^2-1}-\cos^{-1}\left(\frac{\sqrt{x^2-1}}{x}\right)\)
+D: \(y=\sqrt{x^2-1}+\sin^{-1}\left(\frac{\sqrt{x^2-1}}{x}\right)\)
+### 33
+Complementary function of the equation : \[x^4y'''+2x^3y''-x^2y'+xy=1\] is :
+A: \((c_1+c_2x)e^x+c_3e^{-x}\)
+B: \((c_1+c_2\log x)x+c_3\)
+C: \((c_1+c_2\log x)x+\frac1xc_3\)
+D: \((c_1+c_2x)\log x+\frac1xc_3\)
+### 34
+A and B are two independent events with \(P(A)<P(B)\). If \(P(A\cap B)=\frac{6}{25}\) and \(P(A|B)+P(B|A)=1\), then P(A) is equal to :
+A: 3/5
+B: 1/5
+C: 1/25
+D: 2/5
+### 35
+A number is selected at random from the interval [0, 1]. Suppose X is the square of the number selected. If F(.) is continuous and differentiable every where except at \(t=0\) and \(t=1\), then the density function of X is :
+A: \(f(x)=\begin{cases}\frac{1}{\sqrt x}, & 0\le x\le1\\0, & \text{otherwise}\end{cases}\)
+B: \(f(x)=\begin{cases}\frac{1}{2\sqrt x}, & 0\le x\le1\\0, & \text{otherwise}\end{cases}\)
+C: \(f(x)=\begin{cases}\frac{2}{\sqrt x}, & 0\le x\le1\\0, & \text{otherwise}\end{cases}\)
+D: \(f(x)=\begin{cases}2\sqrt x, & 0\le x\le1\\0, & \text{otherwise}\end{cases}\)
+### 36
+In a trivariate distribution, we obtain : \[\sigma_1=3,\ \sigma_2=4,\ \sigma_3=5\] \[r_{12}=0.7,\ r_{13}=0.61,\ r_{23}=0.4\] What is the value of \(\sigma_{1.23}\) ?
+A: 0.98
+B: 1.85
+C: 1.99
+D: 2.10
+### 37
+If X has a pdf, \(f(x)=2(1-x),\ 0\le x\le1\). What is the median of the distribution ?
+A: \(\frac{1}{\sqrt2}\)
+B: \(1+\frac{1}{\sqrt2}\)
+C: \(1-\frac{1}{\sqrt2}\)
+D: \(\sqrt2-1\)
+### 38
+In a \(2^3\)-factorial experiment, the treatment contrast \[[(1)-a+b-ab-c+ac-bc+abc]\] belongs to the effect :
+A: AB
+B: BC
+C: AC
+D: ABC
+### 39
+In usual notation \(1-\rho^2_{1.23\ldots p}\), where \(\rho^2_{1.23\ldots p}\) is the multiple correlation of \(X_1\) on \((X_2\ldots X_p)\), is :
+A: \(\sigma_{11}-\sigma^2_{1.23\ldots p}\)
+B: \(\frac{\sigma^2_{1.23\ldots p}}{\sigma_{11}}-1\)
+C: \(\frac{\sigma^2_{1.23\ldots p}}{\sigma_{11}}\)
+D: \(\frac{\sigma^2_{1.23\ldots p}}{1-\sigma_{11}}\)
+### 40
+Consider the following statements about a p-variate normal distribution \((X\sim N_p(\mu,\Sigma),\ \Sigma\) is non-singular) : (1) \(X'\Sigma^{-1}X\sim\chi^2(P,\lambda)\), where \(\lambda=\mu'\Sigma^{-1}\mu\) (2) If B is a \(P\times P\) symmetric matrix, then \(X'BX\) is \(\chi^2(r,\lambda)\), where \(r=\text{rank}(B)\), \(\lambda=\mu'\Sigma\mu\), iff \(B\Sigma\) is idempotent. Which of the following option is correct ?
+A: Only (1) is correct
+B: Only (2) is correct
+C: Both (1) and (2) are correct
+D: Neither (1) nor (2) is correct
+### 41
+Let \(S\sim W(p,n,\Sigma)\) and S and \(\Sigma\) are partitioned as : \[S=\begin{bmatrix}S_{11}&S_{12}\\S_{21}&S_{22}\end{bmatrix},\quad\Sigma=\begin{bmatrix}\Sigma_{11}&\Sigma_{12}\\\Sigma_{21}&\Sigma_{22}\end{bmatrix},\] where \(S_{11}\), \(\Sigma_{11}\) are each \(q\times q\). Suppose \(\Sigma_{12}=0\) then \(S_{11}\) and \(S_{22}\) are independently distributed as :
+A: \(W(p,n,\Sigma_{11}),\ W(p,n-p,\Sigma_{22})\) respectively
+B: \(W(p,n-q,\Sigma_{11}),\ W(q,n,\Sigma_{22})\) respectively
+C: \(W(q,n-p,\Sigma_{11}),\ W(p,n,\Sigma_{22})\) respectively
+D: \(W(q,n,\Sigma_{11}),\ W(p-q,n,\Sigma_{22})\) respectively
+### 42
+Let \(X_1,X_2,\ldots,X_n\) be iid Bernoulli (p) r.v's and let \(S_n=\sum_{i=1}^{n}X_i\). Then a suitable unbiased estimator for \(p^2\) is :
+A: \(\frac{S_n}{n}\)
+B: \(\frac{S_n(S_n-1)}{(n-1)}\)
+C: \(\frac{S_n^2}{n(n-1)}\)
+D: \(\frac{S_n(S_n-1)}{n(n-1)}\)
+### 43
+Let \(X_i\), \(i=1,2,\ldots,n\) be independent r.v's with common p.d.f. \[f(x,\theta)=\frac1\theta e^{-x/\theta},\quad x>0,\ \theta>0.\] If \(S_n=\sum_{i=1}^{n}X_i\), \(Y_1=\frac{S_n}{n}\) and \(Y_2=\frac{S_n}{n-1}\) be two estimators of \(\theta\), then under the loss function \(L(\hat\theta,\theta)=\frac{\hat\theta}{\theta}+\frac{\theta}{\hat\theta}-2\), the risk value is :
+A: \(\frac{n}{n-1}\)
+B: \(\frac{1}{n+1}\)
+C: \(\frac{1}{n-1}\)
+D: \(\frac{n-1}{n}\)
+### 44
+A random sample of size n drawn from a population with three kinds of elements with proportion \(\theta^2,\ 2\theta(1-\theta),\ (1-\theta)^2\) gives the frequencies as \(n_1\), \(n_2\) and \(n_3\) respectively. What is the m.l.e. of \(\theta\) ?
+A: \(\hat\theta=\frac{n_1+n_2}{2n}\)
+B: \(\hat\theta=\frac{2n_1+n_2}{2n}\)
+C: \(\hat\theta=\frac{2(n_1+n_2)}{n}\)
+D: \(\hat\theta=\frac{2(n_1+n_2)}{n^2}\)
+### 45
+Consider the following LPP : Max \(Z=3x_1+2x_2\) Subject to \(x_1+x_2\le4\), \(x_1-x_2\le2\) and \(x_1,x_2\ge0\). What is the maximum value of Z ?
+A: 9
+B: 10
+C: 11
+D: 12
+### 46
+The production department for a company requires 3600 kg of raw materials for manufacturing a particular item per year. It has been estimated that the cost of placing an order is Rs. 36 and the cost of carrying inventory is 25 per cent of the investment in the inventories. The price is Rs. 10 per kg. The purchase manager wishes to determine an ordering policy for raw material. What is the optimal lot size of this inventory ?
+A: 256.39 kg per order
+B: 321.99 kg per order
+C: 433.45 kg per order
+D: 480.94 kg per order
+### 47
+Consider the following statements : (1) If C is a closed irreducible set of states, then all states in C have different period. (2) In an irreducible MC all states are of the same type. (3) If i is a persistent state then the closure of i, C(i) is an irreducible set of states. Which of the above are correct ?
+A: Both (1) and (2) are correct
+B: Both (1) and (3) are correct
+C: Both (2) and (3) are correct
+D: All are correct
+### 48
+The length of the skulls of 10 fossil skeltons of an extinct species of bird has a mean of 5.68 cm and a standard deviation of 0.29 cm. Assuming that such measurements are normally distributed, the 95% confidence interval for mean length of the skulls of this species of bird is :
+A: (5.33, 5.97)
+B: (5.47, 5.89)
+C: (5.56, 5.78)
+D: (4.96, 6.28)
+### 49
+A non-parametric test is carried out using signed-rank test with \(n=8\) observation. What is the large sample variance of this test ?
+A: 36
+B: 48
+C: 51
+D: 65
+### 50
+If x is a value of a random variable having an exponential distribution and \((0,kx)\) is a \((1-\alpha)100\%\) confidence interval for the parameter \(\theta\). What is the value of k ?
+A: \(k=\ln(1-\alpha)\)
+B: \(k=\frac{-1}{\ln(1-\alpha)}\)
+C: \(k=-\ln(1-\alpha)\)
+D: \(k=\frac{-\alpha}{\log(1-\alpha)}\)

@@ -1,0 +1,658 @@
+# Mathematical Sciences Paper II, November 2022 (Code-01)
+# Source: official question paper and final key nov2201.pdf from gujaratset.ac.in.
+### 1
+Consider the following statements : I. The limit points of the sequence \(\langle a_n\rangle\), where \(a_n=(-1)^n\left[1+\frac1n\right]\), \(n\in\mathbb{N}\) are 1 and 2. II. The set \(A=\left\{1,\frac12,\frac13,\ldots,\frac1n\right\}\) is neither closed nor dense in itself. Which one of the following statements is correct ?
+A: Only statement I is correct
+B: Only statement II is correct
+C: Both statements I and II are correct
+D: The statements I and II are not clearly defined
+# As printed the limit points of a_n are -1 and 1; the official final key gives C.
+### 2
+Which one of the following statements is true for the function \(f(x)=\frac{x-|x|}{x}\) ?
+A: For \(x<0\), the function is continuous
+B: For \(x>0\), the function is continuous
+C: For \(x=0\), the function is not defined
+D: All the statements (A), (B) and (C) are true
+### 3
+Consider the following statements : I. The improper integral \(\int_a^b\frac{dx}{(x-a)^n}\) converges for \(n<1\). II. The improper integral \(\int_0^1 e^{-mx}x^n\,dx\) converges only for \(m>0\). Which one of the following is correct ?
+A: The statement I is not correct
+B: The statement II is correct
+C: Both I and II statements are correct
+D: Only statement I is correct
+### 4
+Consider the following statements : I. The sequence \(\langle f_n(x)\rangle=\langle x^n\rangle\), \(x\in[0,k]\) is uniformly convergent for \(k<1\). II. The series \(\sum\frac{x}{n^p+x^2n^q}\) converges uniformly over any finite interval [a, b] for \(p>1,\ q\ge0\) and \(0<p\le1,\ p+q>2\). Which one of the following answer is correct ?
+A: Statement I is wrong
+B: Statements I and II both are wrong
+C: Statement II is wrong
+D: All the statements I and II are correct
+### 5
+The statement that \(\int_a^b f\,dx\) exists implies that
+A: The function 'f' is bounded and integrable over [a, b]
+B: The function 'f' is bounded but not integrable over [a, b]
+C: The function 'f' is not bounded but integrable over [a, b]
+D: The function 'f' is neither bounded nor integrable over [a, b]
+### 6
+Consider the following statements : I. Every continuous function is Riemann integrable. II. Every unbounded function is Riemann integrable. III. A bounded function having finite number of points of discontinuity is integrable in Riemann series. Which one of the following statements is correct ?
+A: Statements I, II and III are correct
+B: Only statements I and III are correct
+C: Only statement I is correct
+D: Only statement III is correct
+### 7
+The total variation function of the function \(f(x)=3x^2-2x^3\) for \(x\in[-2,0]\) is
+A: \(28-3x^2+2x^3\)
+B: \(28+3x^2-2x^3\)
+C: \(28-3x^2-2x^3\)
+D: \(30-3x^2+2x^3\)
+### 8
+The theorem "If \(f_y\) exists in a certain neighbourhood of a point (a, b) of the domain of definition of a function \(f(x,y)\) and \(f_{yx}\) is continuous at (a, b), then \(f_{xy}(a,b)\) exists and is equal to \(f_{yx}(a,b)\)" is given by
+A: Riemann
+B: Cauchy
+C: Young
+D: Schwarz
+### 9
+The series \(\frac{x}{1+x}+\frac{x^2}{1+x^2}+\frac{x^3}{1+x^3}+\cdots\) is
+A: Divergent
+B: Convergent for all values of x
+C: Convergent for \(0<x<1\)
+D: Convergent for \(x>1\)
+### 10
+For the following statements : I. Every interval is not measurable. II. Outer measure is countably additive. III. The Lebesgue measure of the set of rationals (Q) is zero. IV. Every Lebesgue integrable function is Riemann integrable. Which one of the following is correct ?
+A: All the above statements are correct
+B: Statements I and III are correct
+C: Statements II and IV are correct
+D: All the above statements are wrong
+### 11
+Which one of the following statements is correct ?
+A: The real line 'R' is connected.
+B: The Euclidean space \(\mathbb{R}^2\) with metric \(D=\left\{(x,y):x\ne0,\ y=\sin\frac1x\right\}\) is connected.
+C: The continuous image of a connected set is not necessarily connected.
+D: The union of two connected sets having non-empty intersection is disconnected.
+### 12
+The eigenvalues of a matrix \(A=\begin{pmatrix}3&2\\2&3\end{pmatrix}\) are 5 and 1. The eigenvalues of \(A^2\) are
+A: 25 and 1
+B: 0 and 2
+C: 1 and \(\frac15\)
+D: 5 and 1
+### 13
+Let B and C denote the subsets of a vector space V, then which of the following statements is correct ?
+A: If \(B\subseteq C\) and C spans V, then B spans V.
+B: If \(B\subseteq C\) and C is independent, then B is independent.
+C: If \(B\subseteq C\), then span (C) = span (B).
+D: If \(B\subseteq C\) and C is dependent, then B is dependent.
+### 14
+The matrix \(A=\begin{bmatrix}\cos\theta&-\sin\theta\\\sin\theta&\cos\theta\end{bmatrix}\), \(\theta\in\mathbb{R}\) has eigenvalues if and only if
+A: \(\theta=n\pi\) for some integer 'n'
+B: \(\theta=2n\pi+\frac\pi2\) for some integer 'n'
+C: There is no restriction on '\(\theta\)'
+D: \(\theta=2n\pi+\frac\pi4\) for some integer 'n'
+### 15
+The index and signature of the quadratic form \(10x^2+2y^2+5z^3+6yz-10zx-4xy\) are
+A: 3 and 3
+B: 2 and 2
+C: 1 and 2 respectively
+D: 2 and 1 respectively
+# The paper prints 5z^3; read as 5z^2.
+### 16
+Which of the following is not linearly independent subset of the vector space of all real valued functions F(R) ?
+A: \(\{e^x,e^{2x},e^{3x},\ldots,e^{nx}\}\)
+B: \(\{1,\ 1+x,\ 1+x+x^2,\ \ldots,\ 1+x+x^2+\cdots+x^n\}\)
+C: \(\{x^2,\ (x-1)^2,\ x(x-1),\ x-2\}\)
+D: \(\{1,x,x^2,x^3\}\)
+### 17
+Let A be a \(7\times7\) matrix such that \(2A^2-A^4=I\). If A has two distinct eigenvalues having geometric mean 3. Then total number of non-zero entries in Jordan canonical form of A equals to
+A: 8
+B: 7
+C: 9
+D: 6
+### 18
+If \(A=\begin{bmatrix}3&-7\\-4&1\end{bmatrix}\), then the determinant of \(A^3+3A^2+12A\) is
+A: \(-2900\)
+B: \(-29500\)
+C: \(-3000\)
+D: \(-39500\)
+### 19
+The minimal polynomial of the matrix \(\begin{bmatrix}1&0&0&0\\0&1&0&0\\0&0&0&0\\0&0&1&0\end{bmatrix}\) is
+A: \(x^2(x-1)\)
+B: \(x(x-1)\)
+C: \(x^2(x-1)^2\)
+D: \(x(x-1)^2\)
+### 20
+Let \(T:\mathbb{R}^2\to\mathbb{R}^2\) be a linear transformation such that \(T(x,y)=(x+2y,\ 2x+4y)\), then
+A: Rank (T) = 2
+B: Rank (T) = 0
+C: Rank (T) = 1
+D: Rank cannot be determined
+### 21
+If \(z\ne1\) is any complex number, then \(1+z+z^2+\cdots+z^n\) is equal to
+A: \(\frac{1-z^{n-1}}{1-z}\)
+B: \(\frac{1-z^n}{1-z}\)
+C: \(\frac{1-z^{n+1}}{1-z}\)
+D: \(\frac{1-z^2}{1-z}\)
+### 22
+If \(f(z)=u(x,y)+iv(x,y)\) is analytic function, then the Jacobian of u and v with respect to x and y is
+A: \(|f'(z)|^2\)
+B: \(|f'(z)|\)
+C: 0
+D: 1
+### 23
+If \(\sum a_nz^n\) and \(\sum b_nz^n\) have radii of convergence \(R_1\) and \(R_2\) respectively. Then the radius of convergence of \(\sum a_nb_nz^n\) is
+A: \(\frac{R_1}{R_2}\)
+B: \(R_1+R_2\)
+C: at most \(R_1R_2\)
+D: at least \(R_1R_2\)
+### 24
+If \(f(\xi)=\int_C\frac{4z^2+z+5}{z-\xi}\,dz\), where C is the ellipse \(\left(\frac x2\right)^2+\left(\frac y3\right)^2=1\), then \(f(3.5)=\)
+A: \(2\pi i\)
+B: \(2\pi\)
+C: 0
+D: \(\frac{1}{2\pi i}\)
+### 25
+An analytic function comes arbitrarily close to any complex number in every neighborhood
+A: of a pole
+B: of a removable singularity
+C: of a zero
+D: of an essential singularity
+### 26
+Suppose \(f(z)=u+iv\) is an entire function with \(u^2\le v^2,\ \forall z\). If \(f(0)=1\), then \(f(2021)=\)
+A: 0
+B: \(-1\)
+C: 1
+D: 2021
+### 27
+The value of \(\int_{|z|=2}\frac{dz}{\sinh 2z}\) is
+A: \(2\pi i\)
+B: \(\pi i\)
+C: \(-\pi i\)
+D: \(-2\pi i\)
+### 28
+The bilinear transformation which maps \(1,\ i,\ -1\) to \(2,\ 1,\ -2\) respectively is
+A: \(w=\frac{2i-6z}{zi-3}\)
+B: \(w=\frac{zi-3}{zi-6}\)
+C: \(w=\frac{2i+6z}{iz+3}\)
+D: \(w=\frac{2i+6z}{iz-2}\)
+# Official key: question dropped (all candidates get marks).
+### 29
+Let G be a group of order 30. Let H and K be two normal subgroups of orders 2 and 5 respectively. Then the order of quotient group \(\frac{G}{HK}\) is
+A: 4
+B: 2
+C: 3
+D: 5
+### 30
+Let G be a group of order 36 and G has a subgroup H of order 9. Then there must be a normal subgroup N in H of order
+A: 3 or 9
+B: Only 3
+C: Only 9
+D: 1
+### 31
+Let G be a group of order 30. Consider two statements P and Q :
+P : Every 3-Sylow subgroup and every 5-Sylow subgroup must be normal.
+Q : G does not have a normal subgroup of order 15.
+Which of the following is correct ?
+A: P is not correct and Q is not correct
+B: P is correct and Q is not correct
+C: Both P and Q are correct
+D: P is not correct and Q is correct
+### 32
+Consider the following statements P and Q :
+P : A finite integral domain is a field.
+Q : Any field is an integral domain.
+Which of the following is correct ?
+A: P is correct, Q is not correct
+B: P is not correct, Q is correct
+C: Both P and Q are not correct
+D: Both P and Q are correct
+### 33
+The ideal \(A=(x^2+1)\) is (where \(\mathbb{R}\) is the set of real numbers and \(\mathbb{C}\) is the set of complex numbers)
+A: maximal in \(\mathbb{R}[x]\)
+B: not maximal in \(\mathbb{R}[x]\)
+C: maximal in \(\mathbb{C}[x]\)
+D: zero ideal
+### 34
+\(\mathbb{Q}\) is field of rationals, \(f(x)=x^4+x^2+1\in\mathbb{Q}[x]\). Then a splitting field of f(x) is
+A: \(\mathbb{Q}(\omega)\), where \(\omega=\frac{-1+\sqrt3\,i}{2}\)
+B: \(\mathbb{Q}\)
+C: Not there
+D: \(\mathbb{R}\)
+### 35
+If F is a field of characteristic \(p\ne0\), then the polynomial \(x^{p^n}-x\in F[x]\), for \(n\ge1\) has
+A: equal roots
+B: distinct roots
+C: two roots are equal and remaining are distinct
+D: some are distinct and some are equal
+### 36
+Let \((X,T_1)\) and \((Y,T_2)\) be two topological spaces. Then \(f:X\to Y\) is homeomorphism if
+A: f is one-to-one, continuous and is open mapping
+B: f is continuous and is open mapping
+C: f is one-one and onto
+D: f is one-one and is open mapping
+### 37
+Which of the following subspaces of real line is compact ?
+A: \([1,2]\)
+B: \((1,2)\)
+C: \((2,\infty)\)
+D: \((-\infty,1)\)
+### 38
+If X is a compact space and if \(\{f_n\}\) is a monotone sequence of continuous real functions defined on X which converges pointwise to a real function f defined on X. Consider the two following statements :
+P : \(\{f_n\}\) converges uniformly to f.
+Q : f is continuous function.
+Which of the following is correct ?
+A: Both are correct
+B: P is correct and Q is not correct
+C: P is not correct and Q is correct
+D: Neither P nor Q are correct
+### 39
+A subspace of real line \(\mathbb{R}\) is connected if it is
+A: a finite set
+B: an interval
+C: a countable set
+D: only closed interval
+### 40
+If f is continuous mapping of a topological space X into a Hausdorff space Y. Then the graph of f is
+A: \(X\times Y\)
+B: Closed subset of \(X\times Y\)
+C: Open subset of \(X\times Y\)
+D: Always empty set
+### 41
+The particular integral of the differential equation \((D^3+1)y=\cos 2x\) is
+A: \(\frac{1}{65}(\sin 2x-\cos 2x)\)
+B: \(\frac{1}{65}(2\sin x-3\cos x)\)
+C: \(\frac{1}{65}(\cos 2x-8\sin 2x)\)
+D: \(\frac{1}{65}(3\cos 2x+4\sin 2x)\)
+### 42
+The general solution of the differential equation \((D^4+8D^2+16)y=0\) is
+A: \((C_1+C_2x)e^{-x}+(C_3+C_4x)e^{x}\)
+B: \((C_1+C_2x)\sin x+(C_3+C_4x)\cos x\)
+C: \((C_1+C_2x)\cos 2x+(C_3+C_4x)\sin 2x\)
+D: \(C_1e^{x}+C_2e^{-x}+C_3e^{2x}+C_4e^{-2x}\)
+### 43
+The integrating factor of the differential equation \((y^4+2y)\,dx+(xy^3+2y^2-4x)\,dy=0\) is
+A: \(\frac{1}{x^3}\)
+B: \(\frac{1}{y}\)
+C: \(\frac{1}{x}\)
+D: \(\frac{1}{y^3}\)
+### 44
+One particular solution of \(y'''-y''+y=-e^{x}\) is a constant multiple of
+A: \(xe^{x}\)
+B: \(x^2e^{x}\)
+C: \(xe^{-x}\)
+D: \(x^2e^{-x}\)
+### 45
+The Sturm-Liouville problem \(y''+\lambda^2y=0,\ y(0)=0,\ y'(\pi)=0\) has its eigenvectors given by 'y' is equal to
+A: \(\sin hx\)
+B: \(\sin\left(h+\frac12\right)x\)
+C: \(\cos\left(h+\frac12\right)x\)
+D: \(\cos hx\)
+### 46
+Solving by variation of parameter for the equation \(y''+y=\sec x\), the value of Wronskian is
+A: 1
+B: 2
+C: 3
+D: 4
+### 47
+The second order PDE \(u_{yy}-yu_{xx}+x^3u=0\) is
+A: Elliptic for all \(x\in\mathbb{R},\ y\in\mathbb{R}\)
+B: Parabolic for all \(x\in\mathbb{R},\ y\in\mathbb{R}\)
+C: Elliptic for all \(x\in\mathbb{R},\ y<0\)
+D: Hyperbolic for all \(x\in\mathbb{R},\ y<0\)
+### 48
+The particular solution of the partial differential equation \(\frac{\partial^2z}{\partial x^2}+z=0\) when \(x=0,\ z=e^{y}\) and \(\frac{\partial z}{\partial x}=1\) is
+A: \(z=\sin x-e^{x}\cos y\)
+B: \(z=\cos x-e^{y}\sin y\)
+C: \(z=\sin x+e^{y}\cos x\)
+D: \(z=\cos x+e^{x}\sin x\)
+### 49
+The conditions under which the function \(f(xy,\ z-2x)=0\) satisfies the equation \(x\frac{\partial z}{\partial x}-y\frac{\partial z}{\partial y}=2x\) are
+A: The function 'f' is not differentiable and \(f_v\ne0\) for \(v=z-2x\)
+B: The function 'f' is differentiable and \(f_v\ne0\) for \(v=z-2x\)
+C: The function 'f' is differentiable and \(f_v=0\) for \(v=z-2x\)
+D: Both (A) and (B) choices are correct
+### 50
+The root of the equation \(x\sin x+\cos x=0\) is
+A: 2.7906
+B: 2.7913
+C: 2.7956
+D: 2.7984
+### 51
+Consider the following statements :
+I. The error estimate of Simpson's rule for evaluating the expression \(\int_0^1\frac{dx}{1+x^2}\) with n = 8 subintervals is approximately \(4\times10^{-7}\).
+II. The value of sinh (0.3) from sinh(−0.5) = −0.521, sinh(0) = 0, sinh(1) = 1.175 by using quadratic interpolation is 0.238.
+Which of the following is correct ?
+A: Only I is correct
+B: Only II is correct
+C: Both I and II are correct
+D: Neither I nor II are correct
+### 52
+What is the value of \(\int_0^1\frac{1}{1+x}\,dx\) according to Romberg's method ?
+A: 0.6884
+B: 0.6906
+C: 0.6952
+D: 0.6931
+### 53
+The maximum error in evaluating the integral \(\int_0^{\pi/2}\cos x\,dx\) using Trapezoidal rule is
+A: 0.0202
+B: 0.0303
+C: 0.0404
+D: 0.0505
+### 54
+If \(\frac{dy}{dx}=x-y^2\) and y(0) = 0, y(0.2) = 0.02, y(0.4) = 0.0795, y(0.6) = 0.1762. What is the value of y(0.8) ? (Use Milne's method)
+A: 0.1999
+B: 0.2454
+C: 0.3046
+D: 0.3245
+### 55
+The curve along which the functional \(\int_0^1\left(y'^2+12xy\right)dx\) with y(0) = 0, y(1) = 1 attains extremum value
+A: \(y=x^2\)
+B: \(y=x\)
+C: \(y=x^3\)
+D: \(y=\sqrt x\)
+# The paper prints "y(1) attains"; the boundary value y(1) = 1 is implied by the answer.
+### 56
+In order that \(I=\int_{x_1}^{x_2}f(x,y,y',y'')\,dx\) attains extremum value, which of the following equation is to be satisfied ?
+A: \(\frac{\partial f}{\partial y}-\frac{d}{dx}\left(\frac{\partial f}{\partial y'}\right)=0\)
+B: \(\frac{\partial f}{\partial y}-\frac{\partial f}{\partial y'}=0\)
+C: \(\frac{\partial f}{\partial y}-\frac{d}{dx}\left(\frac{\partial f}{\partial y'}\right)+\frac{d^2}{dx^2}\left(\frac{\partial f}{\partial y''}\right)=0\)
+D: \(\frac{\partial f}{\partial y}-\frac{\partial f}{\partial y'}+\frac{d^2}{dx^2}\left(\frac{\partial f}{\partial y''}\right)=0\)
+### 57
+The type and the solution of the equation \(y(x)+\int_0^1e^{x-t}y(t)\,dt=2xe^{x}\) are
+A: Fredholm, \(y(x)=e^{x}\left(2x-\frac23\right)\)
+B: Volterra, \(y(x)=e^{x}\left(2x-\frac23\right)\)
+C: Fredholm, solution does not exist
+D: Neither Fredholm nor Volterra solution does not exist
+### 58
+The integral equation \(y(x)=\int_0^x(x+t)\,y(t)\,dt+1\) is equivalent to the initial value problem
+A: \(y''(x)-2xy'(x)-3y(x)=0,\ y(0)=1,\ y'(0)=0\)
+B: \(y'''(x)-5y''(x)+6y'(x)+7y(x)=0,\ y(0)=1,\ y'(0)=2\)
+C: \(y''(x)+5y'(x)+6y(x)=e^{x},\ y(0)=1,\ y'(0)=0\)
+D: \(y''(x)+7y'(x)+6y(x)=\sin x,\ y(0)=1,\ y'(0)=0\)
+### 59
+The number of degree of freedom in the case of a hoop rolling on an inclined plane without slipping is
+A: 1
+B: 2
+C: 4
+D: 3
+### 60
+A particle of mass 'm' moves along the curve \(x=a(\theta-\sin\theta),\ y=a(1+\cos\theta),\ 0\le\theta\le2\pi\). Then the kinetic energy of that particle is \(\left(\text{where } \dot\theta=\frac{d\theta}{dt}\right)\)
+A: \(\frac12ma^2(1-\cos\theta)\)
+B: \(\frac12ma^2(1-\cos2\theta)\)
+C: \(ma^2(1-\cos2\theta)\theta^2\)
+D: \(\frac12ma^2\dot\theta^2(1-\cos\theta)\)
+# Official key D; the actual kinetic energy is \(ma^2\dot\theta^2(1-\cos\theta)\), so D is off by a factor of 2.
+### 61
+Which of the following Pearson's measures will find the arithmetic mean, standard deviation and a coefficient of skewness respectively ?
+A: 1st origin moment; 2nd central moment and 3rd central moment
+B: 1st central moment; 2nd origin moment and 3rd origin moment
+C: 2nd central moment; 2nd origin moment and 1st central moment
+D: 1st central moment; 2nd origin moment and 3rd central moment
+### 62
+Which of the following data set of measures is more consistent so as it is having more Peakedness ?
+A: \(\mu_4=4;\ \mu_2=4\)
+B: \(\mu_4=16;\ \mu_2=4\)
+C: \(\mu_4=16;\ \mu_2=2\)
+D: \(\mu_4=4;\ \mu_2=2\)
+### 63
+What are the values of \(\mu_0;\ \mu_1;\ \mu_1'\) for the following data : −15, 0, 1, −9, 13, −17, −1, 0, 9, 15, 17, −13
+A: 0, 1, 0
+B: 1, 0, 0
+C: 0, 1, 1
+D: 1, 0, 1
+### 64
+Let X be a random variable of \(\beta_1(a,b)\); let c = a + b and if a > 2; b > 0. Then the values of \(E\left(\frac1X\right)\) and \(\mathrm{Var}\left(\frac1X\right)\) are equal to
+A: \(\frac{c+1}{a+1};\ \frac{b(c+1)}{(a+1)^2(a+2)}\)
+B: \(\frac{c-1}{a-1};\ \frac{b(c-1)}{(a-1)^2(a-2)}\)
+C: \(\frac{b(c-1)^2}{(a-1)^2};\ \frac{b(\sqrt c-1)}{\sqrt{a-1}\,(a-2)^2}\)
+D: \(\frac{(c-1)^2}{a+1};\ \frac{b(c-1)}{(a+1)^2\sqrt{a-2}}\)
+### 65
+As per weak law of large numbers, \(P\left\{\left|\frac{x_1+x_2+\cdots+x_n}{n}-\mu\right|<\varepsilon\right\}\ge1-\eta\ \forall n>0\); it further become \(P\{|\bar x_n-\mu|<\varepsilon\}\to(L)\) as \(n\to\infty\) and \(P\{|\bar x_n-\mu|\ge\varepsilon\}\to(M)\), as \(n\to\infty\) where L and M are respectively
+A: (0, 0)
+B: (1, 0)
+C: (0, 1)
+D: (1, 1)
+### 66
+If the cumulative distribution function is \(F(X=x)=\begin{cases}0; & X<0\\ \frac{x}{8}; & 0\le X\le2\\ \frac{x^2}{16}; & 2<X\le4\\ 1; & X>4\end{cases}\) then the value of \(P(1<X<2)\) is equal to
+A: \(\frac78\)
+B: \(\frac58\)
+C: \(\frac38\)
+D: \(\frac18\)
+### 67
+Which of the following is denoted with Minkowski's inequality ?
+A: \(E(XY)^2\le E(X^2).E(Y^2)\)
+B: \(E^{\frac1r}(|X+Y|)^r\le E^{\frac1r}(|X|^r).E^{\frac1r}(|Y|^r)\)
+C: \(E(XY)^{\frac12}\ge(E(X).E(Y))^{\frac12}\)
+D: \(E(XY)^{\frac1r}\ge(E(X).E(Y))^{\frac1r}\)
+# Official key B; as printed, B has a product on the right where Minkowski's inequality has a sum.
+### 68
+Let X have a probability density function \(f(x)=\frac{1}{2\sqrt3};\ -\sqrt3<x<\sqrt3\); = 0; otherwise. What is the upper bound of \(P\left\{|x|\ge\frac32\right\}\) using Chebyshev's inequality ?
+A: \(1-\left(\frac32\right)^{\frac12}\)
+B: \(\frac{\sqrt3}{2}\)
+C: \(\frac12\)
+D: \(\frac49\)
+### 69
+Given a transition probability matrix \(P=\begin{pmatrix}0.5&0.3&0.2\\0.2&0.5&0.3\\0.2&0.8&0.0\end{pmatrix}\). What is the value of \(f_{11}^{(3)}\) ?
+A: 0.326
+B: 0.234
+C: 0.186
+D: 0.080
+### 70
+Let N(t), \(t\in[0,\infty)\) be a Poisson process with rate \(\lambda=0.5\). What is the probability that there is exactly one arrival in each of the intervals : (0, 1] and (2, 3] ?
+A: 0.09
+B: 0.18
+C: 0.27
+D: 0.34
+### 71
+Consider the following statements :
+I. Let \(\{X_n\}\) and \(\{Y_n\}\) are two related stochastic processes, then \(\{X_n\}\) is Martingale with respect to \(\{Y_n\}\) if \(E[X_n\mid Y_{n-1},Y_{n-2},\ldots,Y_0]=X_{n-1}\).
+II. If i is recurrent, j is transient, then i do not lead to j.
+III. If \(\{Y_n\}\) is a Branching process, then \(X_n=\frac{Y_n}{m^n}\) is a Martingale.
+Which of the following is correct ?
+A: Both I and II are correct
+B: Both I and III are correct
+C: Both II and III are correct
+D: All are correct
+### 72
+Let us consider a random variable X having the density function \(f(x/\theta)=\frac1\theta e^{-\frac x\theta};\ x>0,\ \theta>0\), where \(\theta\) is unknown. Let Y be defined as Y = K; if \(K\le X<K+1\); K = 0, 1, 2, . . . , then the probability distribution of Y is
+A: Normal distribution
+B: Binomial distribution
+C: Poisson distribution
+D: Geometric distribution
+### 73
+Let \(X=(x_1,x_2,x_3,x_4)^T\) be a \(4\times1\) random vector such that \(X\sim N_4(0,\Sigma)\) where \(\Sigma=\begin{pmatrix}1&\rho&\rho&\rho\\\rho&1&\rho&\rho\\\rho&\rho&1&\rho\\\rho&\rho&\rho&1\end{pmatrix}\) is positive definite. Then which of the following statements are true ?
+(i) \(x_1x_2;\ x_2x_3\) and \(x_3x_4\) have identical distribution.
+(ii) \(\frac{(x_1-x_2)^2}{(x_1-x_3)^2}\sim F_{1,1}\).
+(iii) \(\frac{(x_1-x_3)^2+(x_2-x_4)^2}{2(1-\rho)}\sim\chi_2^2\).
+(iv) \(\frac{(x_1-x_2)^2}{(x_3-x_4)^2}\sim F_{1,1}\).
+A: (i) and (ii) are correct and (iii) and (iv) are wrong
+B: (iii) and (iv) are correct and (i) and (ii) are wrong
+C: (ii) and (iii) are correct and (i) and (iv) are wrong
+D: (i) and (iv) are correct and (ii) and (iii) are wrong
+### 74
+Chi-square distribution is the special type of the following distribution
+A: Erlang distribution
+B: Weibull distribution
+C: Rayleigh distribution
+D: Pareto distribution
+### 75
+The mean of non-central distribution with \(n_1\) and \(n_2\) degrees of freedom and non-centrality parameter \(\lambda_1\) is equal to
+A: \(\frac{n_1(n_2-2)}{n_2(n_1+\lambda_1)}\)
+B: \(\frac{n_1(n_2-2)}{n_2(n_2+1)}\)
+C: \(\frac{n_2(n_1+\lambda_1)}{n_1(n_2-2)}\)
+D: \(\frac{n_1+\lambda_1}{n_2-2}\)
+### 76
+Consider the following statements :
+I. A sample of n independent observations is taken from a normal population. If \(T=\frac{1}{2(n-1)}\sum_{i=1}^{n}(X_{i+1}-X_i)^2\) is an unbiased estimator of \(\sigma^2\), then the efficiency of T with respect to the unbiased estimate \(S^2=\frac{1}{n-1}\sum_{i=1}^{n}(X_i-\bar X)^2\) is \(\frac{n-1}{n+2}\).
+II. If 12, 18, 8, 22 and 15 are random samples from \(N(\mu,\sigma^2)\), then the unbiased estimator of \(\sigma^2\) is 29.
+Which of the following are correct ?
+A: Only I is correct
+B: Only II is correct
+C: Both I and II are correct
+D: Neither I nor II are correct
+### 77
+The sample statistics corresponding to two samples of equal sizes 8 is given as follows : \(\bar x=105.125,\ \bar y=97.50,\ S_x^2=106.125,\ S_y^2=84.00\). Suppose it was decided to test the significance of the two population means at 5% significance level. What is the test statistic value ?
+A: 1.48
+B: 1.56
+C: 1.78
+D: 1.96
+### 78
+A small sample has been taken from a population and the sample mean has been found to be 55. The lower limit of a 95% confidence interval for mean is 35.40. What is the sample size if the population variance is 1600 ?
+A: 12
+B: 14
+C: 16
+D: 18
+### 79
+To estimate the proportion of the smokers in a city, three independent surveys were done considering random sample of 100, 400 and 900 persons. The number of smokers observed in each sample is 8, 32 and 72 respectively. What is the standard error of the third sample ?
+A: 0.0278
+B: 0.0232
+C: 0.0136
+D: 0.0090
+### 80
+Which of the following is the most appropriate matching :
+I: (i) Median test, (ii) Sign test, (iii) Run test
+II: (a) Chi-square distribution, (b) Binomial distribution, (c) Normal distribution
+A: (i) – (b); (ii) – (c); (iii) – (a)
+B: (i) – (c); (ii) – (b); (iii) – (a)
+C: (i) – (a); (ii) – (b); (iii) – (c)
+D: (i) – (c); (ii) – (a); (iii) – (b)
+### 81
+The following test statistics are required for testing the significance of
+(i) Difference between several (more than 2) population means.
+(ii) Difference between two population means.
+(iii) Difference between two variances of populations.
+A: (i) F test; (ii) t test; (iii) F test
+B: (i) \(\chi^2\) test; (ii) F test; (iii) t test
+C: (i) t test; (ii) F test; (iii) \(\chi^2\) test
+D: (i) z test; (ii) \(\chi^2\) test; (iii) t test
+### 82
+If in a regression model, one of the explanatory variables includes the lagged value of dependent variable, then the model is referred as
+A: Best Fit Model
+B: Auto-regressive Model
+C: 1st Difference Model
+D: Dynamic Model
+### 83
+The notion of heteroscedasticity means
+A: all the explanatory variables need not be homogeneous
+B: the observed units have no relation
+C: the variance of the error terms is constant
+D: dependent and independent variables are uncorrelated
+# Official key: question dropped (no printed option is correct).
+### 84
+If a model of regression analysis is denoted as \(Y_t=\alpha+\beta X_t+\varepsilon_t\); then (i) The explanatory variable; (ii) Residual variable; (iii) Intercept; (iv) Slope coefficient; and (v) Response variables respectively are denoted by
+A: \(Y,\ \beta,\ \alpha,\ X\) and \(\varepsilon\)
+B: \(\varepsilon,\ X,\ Y,\ \alpha\) and \(\beta\)
+C: \(X,\ \varepsilon,\ \alpha,\ \beta\) and \(Y\)
+D: \(Y,\ \beta,\ \alpha,\ \varepsilon\) and \(X\)
+### 85
+Let the relation between X and Y be \(Y=\beta_0+\beta_1X+\beta_2Z+\beta_3XZ+\varepsilon\) where X is independent variable, Y is dependent variable; and Z is a dummy variable assuming Z = 0 (or) Z = 1. Then
+(i) The regression lines will be coincide when \(\beta_2=\beta_3=0\).
+(ii) The lines are parallel but not coincide when \(\beta_2=0\) but \(\beta_3\ne0\).
+(iii) The lines are not parallel when \(\beta_3\ne0\).
+Which of the following is appropriate ?
+A: (i), (ii) are true but (iii) is false
+B: (i) and (iii) are true but (ii) is false
+C: (ii) and (iii) are true but (i) is false
+D: (i), (ii) and (iii) are true and none is false
+### 86
+The procedures namely Bonferroni Approach; Tukey-Kramer and Scheffe's methods will be used for
+A: Testing the significance of difference between several means in a multivariate analysis
+B: Multiple comparison procedures for fixed effects in one-way analysis of variance
+C: Testing the significance of difference between regression coefficients in two-way analysis of variance
+D: Dual comparison between the regression coefficients among multivariate analysis of variance
+### 87
+The Wishart distribution arises naturally as the sampling distribution of (to a constant)
+A: Sample mean matrices in multivariate gamma populations
+B: Sample variance matrices in multivariate normal populations
+C: Sample median matrices in multivariate Gaussian populations
+D: Sample ordinal matrices in multivariate Poisson populations
+### 88
+Let us suppose that \(E(X_1)=1;\ E(X_2)=0;\ V(X_1)=2;\ V(X_2)=4;\ \mathrm{Cov}(X_1,X_2)=1\); Further, let \(Y_1=X_1+X_2;\ Y_2=X_1+aX_2\) and \(Y_1,Y_2\) are uncorrelated. Then what are the values \(E(Y_1);\ E(Y_2);\ V(Y_1);\ V(Y_2)\); and 'a' ?
+A: \(2;\ 2;\ 8;\ 2+2a+4a^2\) and \(-\frac35\)
+B: \(2;\ 1;\ 2+2a+4a^2;\ 8\) and \(\frac35\)
+C: \(1;\ 1;\ 8;\ 2+2a+4a^2\) and \(-\frac35\)
+D: \(1;\ 2;\ 8;\ 3+5a\) and \(-\frac35\)
+### 89
+Which of the following are the methods for deciding the number of principal components in PCA ?
+(i) The scree plot
+(ii) Log-Eigen diagram
+(iii) Size of variance of principal component
+(iv) Cumulative percentage of total variance
+A: (i) only
+B: (i) and (ii) only
+C: (i); (ii) and (iii) only
+D: (i); (ii); (iii) and (iv)
+### 90
+Which of the following sampling methods will provide the estimator with minimum variance ?
+A: Stratified Random Sampling
+B: Simple Random Sampling With Replacement
+C: Simple Random Sampling Without Replacement
+D: Two Step Systematic Sampling
+### 91
+Variance of an estimator sample mean is influenced by
+(i) Directly with error sum of squares with respect to mean
+(ii) Inversely with sample size
+(iii) Directly with infinite population size
+Choose the correct option :
+A: (i) and (iii) are true but not (ii)
+B: (ii) and (iii) are true but not (i)
+C: (i) and (ii) are true but not (iii)
+D: All (i), (ii) and (iii) are true
+### 92
+If the responses for treatments in a factorial experiment with factors A and B each used at two levels from three replications are (1) = 18, (a) = 17, (b) = 25 and (ab) = 30. Then the sum of squares for the interaction AB is equal to
+A: 3
+B: 4
+C: 5
+D: 6
+### 93
+The relative efficiency of LSD over RBD when rows are taken as blocks is
+A: \(\frac{S_R^2+(t-1)S_E^2}{t\,S_E^2}\)
+B: \(\frac{S_C^2+(t-1)S_E^2}{t\,S_E^2}\)
+C: \(\frac{S_C^2+(t-1)S_R^2}{t\,S_E^2}\)
+D: \(\frac{S_R^2+(t-1)S_C^2}{t\,S_E^2}\)
+### 94
+If C matrix of BIBD with usual parameters \((v,b,r,k,\lambda)=X[I_v-YE_{vv}]\), where \(I_v=v\times v\) identity matrix and \(E_{vv}\) is \(v\times v\) matrix of unities, then X and Y are given by
+A: \(X=\frac{\lambda v}{k}\) and \(Y=v\)
+B: \(X=\frac{\lambda v}{k}\) and \(Y=\frac1v\)
+C: \(X=\frac{\lambda}{k}\) and \(Y=\frac vk\)
+D: \(X=\frac{\lambda v}{k}\) and \(Y=\frac vk\)
+### 95
+Consider the following statements :
+I. An equipment is to operate for 5000 hours. Failure rate is estimated as one in 50,000 hours. Then the probability of survival is 0.90.
+II. If \(\frac{H(t)}{t}\) is non-decreasing for t > 0, then the distribution satisfy increasing failure rate average property.
+Which of the following are correct ?
+A: Only I is correct
+B: Only II is correct
+C: Both I and II are correct
+D: Neither I nor II are correct
+### 96
+Consider the following statements :
+I. Truncation is a design and test procedure to screen-out weak, defective or lower quality items from the proportion.
+II. If the number of failures reported for a system is 15 and if the system is available for use 1000 hours, then the MTBF is 78 hours.
+Which of the following are correct ?
+A: Only I is correct
+B: Only II is correct
+C: Both I and II are correct
+D: Neither I nor II are correct
+### 97
+A solution to an LPP is said to be degenerate if one of the
+A: Basic variables is zero
+B: Non-basic variables is zero
+C: Basic-variables is positive
+D: Non-basic variables is positive
+### 98
+For the statements :
+I. If an LPP has 3 variables and 4 constraints, then its corresponding dual problem has 3 constraints.
+II. R.A. Fisher is known as the father of LPP.
+The following answer is correct :
+A: Only the statement I is correct
+B: Only the statement II is correct
+C: Both the statements I and II are correct
+D: Both the statements I and II are wrong
+### 99
+Customers arrive at a reception centre at an average interval rate of 10 minutes and the receptionist takes an average of 6 minutes for a customer. The average queue length is
+A: \(\frac{9}{10}\)
+B: \(\frac{7}{10}\)
+C: \(\frac{3}{10}\)
+D: \(\frac{11}{10}\)
+### 100
+For \(M|M|1:\infty|\) FCFS queue, the mean arrival rate is equal to 10 per hour and the mean service rate is 15 per hour. The expected queue length is
+A: 1.33
+B: 1.53
+C: 1.75
+D: 3.20
