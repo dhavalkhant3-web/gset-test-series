@@ -1,0 +1,302 @@
+# Mathematical Sciences Paper-II, September 2016 (50 questions). Transcribed from official question paper scan.
+### 1
+Which of the following statements is false ?
+A: There are countably many pairwise disjoint countable subsets of \(\mathbb{R}\)
+B: \(\mathbb{Q}-\{q\in\mathbb{Q}\mid0<q<1\}\) is countable
+C: The set of all sequences of zeros and ones is countable
+D: There exist countably many pairwise disjoint uncountable subsets of \(\mathbb{R}\)
+### 2
+The cubic \(x^3-9x^2+33x-65=0\) has an imaginary root of modulus \(\sqrt{13}\). The real part of this root equals :
+A: 2
+B: −2
+C: 4
+D: −4
+### 3
+On \(\mathbb{R}^2\) consider the metrics : \(d_1((x_1,x_2),(y_1,y_2))=|x_1-y_1|+|x_2-y_2|\) and \(d_2((x_1,x_2),(y_1,y_2))=\sqrt{(x_1-y_1)^2+(x_2-y_2)^2}\). \(B(r,d_1)\) and \(B(r,d_2)\) are balls of radius r centered at (0, 0) in these two metrics. Then :
+A: \(B(1,d_1)\le B\left(\frac{1}{\sqrt2},d_2\right)\)
+B: \(B(1,d_2)\le B(1,d_1)\)
+C: \(B\left(\frac12,d_2\right)\le B(1,d_1)\)
+D: \(B(2,d_1)\le B(1,d_2)\)
+### 4
+Let \(X=C[0,1]\) be equipped with metrics : \(d_1(f,g)=\int_0^1|f(t)-g(t)|\,dt\) and \(d_2(f,g)=\left[\int_0^1(f(t)-g(t))^2\,dt\right]^{1/2}\) then :
+A: \((X,d_1)\) and \((X,d_2)\) are both complete
+B: \((X,d_1)\) is complete but not \((X,d_2)\)
+C: \((X,d_1)\) is not complete but \((X,d_2)\) is complete
+D: Neither \((X,d_1)\) nor \((X,d_2)\) is complete
+### 5
+A system of linear equations is given by \(AX=B\) where : \[A=\begin{bmatrix}1&200&3&4\\5&600&7&8\\9&1000&11&12\\13&1400&15&16\end{bmatrix},\quad X=\begin{bmatrix}x_1\\x_2\\x_3\\x_4\end{bmatrix}\ \text{and}\ B=\begin{bmatrix}201\\605\\1009\\1413\end{bmatrix}.\] This system has :
+A: no solution
+B: exactly one solution
+C: more than one, but a finite number solutions
+D: an infinite number of solutions
+### 6
+Which of the following is an eigen vector for the matrix \(\begin{bmatrix}1&0&1\\0&2&0\\0&0&3\end{bmatrix}\) ?
+A: \(\begin{bmatrix}1\\1\\1\end{bmatrix}\)
+B: \(\begin{bmatrix}1\\0\\0\end{bmatrix}\)
+C: \(\begin{bmatrix}0\\0\\1\end{bmatrix}\)
+D: \(\begin{bmatrix}0\\1\\1\end{bmatrix}\)
+### 7
+If X is an inner product space over \(\mathbb{R}\), then for all \(\bar x,\bar y\in X\),
+A: \(\langle\bar x,\bar x\rangle\langle\bar y,\bar y\rangle=|\langle\bar x,\bar y\rangle|^2\)
+B: \(\langle\bar x,\bar x\rangle\langle\bar y,\bar y\rangle\ge|\langle\bar x,\bar y\rangle|^2\)
+C: \(\langle\bar x,\bar x\rangle\langle\bar y,\bar y\rangle\le|\langle\bar x,\bar y\rangle|^2\)
+D: \(\langle\bar x,\bar x\rangle+\langle\bar y,\bar y\rangle\le|\langle\bar x,\bar y\rangle|^2\)
+### 8
+The quadratic form \(x^2+2xy+y^2\) is :
+A: positive semidefinite
+B: positive definite
+C: negative definite
+D: indefinite
+### 9
+Let A, B, C be three Lebesgue measurable subsets of [0, 1] such that : \(\mu(A)=\frac12,\ \mu(B)=\frac23\) and \(\mu(C)=\frac78\). Then :
+A: \(A\cap B\cap C\) is empty
+B: \(A\cap B\cap C\) is non-empty but has measure zero
+C: \(A\cap B\cap C\) is uncountable but has measure zero
+D: \(A\cap B\cap C\) has positive measure
+### 10
+If V be the vector space of all polynomials over \(\mathbb{R}\) of degree at most 2, then the set :
+A: \(\{1-2x,\ x+x^2,\ 1-x+x^2\}\) is linearly independent in V
+B: \(\{1-x^2,\ x+2x^2,\ 1+3x^2\}\) is linearly independent in V
+C: \(\{1-x,\ 1+x,\ 1-x^2\}\) spans V
+D: \(\{1-2x,\ 2-x^2,\ 4+x^2,\ 1+x+x^2\}\) is linearly independent in V
+### 11
+Under usual notation, what is the value of \(\left(\frac{\Delta}{E}\right)^2\) :
+A: \(E^{-2}+1\)
+B: \(E^{-2}-2E+1\)
+C: \(E^{-2}-2E^{-1}+2\)
+D: \(E^{-2}-2E^{-1}+1\)
+### 12
+The extremal of : \[\int_0^1\left(1+y''^2\right)dx\] with \(y(0)=0,\ y'(0)=y(1)=y'(1)=1\) is given by :
+A: \(x^2+y^2+2x=0\)
+B: \(x^2+y^2-2x=0\)
+C: \(y=x\)
+D: \(y=x^2\)
+### 13
+Let \(f(x)=\begin{cases}x^{2/3}, & x\ge0\\ 0, & x\le0\end{cases}\) and \(g(x)=\begin{cases}x^{3/2}, & x\ge0\\ 0, & x\le0\end{cases}\) Then on [−1, 1] :
+A: both f and g are Lipschitzian
+B: f is Lipschitzian but not g
+C: g is Lipschitzian but not f
+D: neither f nor g is Lipschitzian
+### 14
+If the Fredholm equation : \[y(x)=\lambda\int_a^bK(x,t)\,y(t)\,dt\] where \[K(x,t)=\sum_{i=1}^mf_i(x)\,g_i(t)\] gives rise to a system of linear algebraic equations with the coefficient matrix A, then the relation between the non-zero eigenvalue \(\lambda\) of the above integral equation and the corresponding eigenvalues \(\lambda'\) of the coefficient matrix A is :
+A: \(\lambda=\lambda'\)
+B: \(\lambda\lambda'=1\)
+C: \(|\lambda|=|\lambda'|\)
+D: \(|\lambda|=1-|\lambda'|\)
+### 15
+The PDE \[(1+x^2)u_{xx}+(1-x^2)u_{yy}+2u_{xy}=0\] is :
+A: Elliptic in the region \(\{(x,y)\mid x>0,\ y\in\mathbb{R}\}\)
+B: Hyperbolic in the region \(\{(x,y)\mid x>0,\ y\in\mathbb{R}\}\)
+C: Parabolic in the region \(\{(x,y)\mid x>0,\ y\in\mathbb{R}\}\)
+D: Parabolic in the region \(\{(x,y)\mid x<0,\ y\in\mathbb{R}\}\)
+### 16
+A solid of revolution is moving about a point 'O' of its axis which is fixed. If \(\hat k\) is the unit vector along the axis and \(\bar\Omega\) be the angular velocity of the solid, then : (where n is the constant spin of the solid about its axis.)
+A: \(\bar\Omega+n\hat k=\hat k\times\frac{d\hat k}{dt}\)
+B: \(\bar\Omega-n\hat k=\hat k\times\frac{d\hat k}{dt}\)
+C: \(\bar\Omega-n\hat k=\frac{d\hat k}{dt}\times\hat k\)
+D: \(\bar\Omega+n\hat k=\frac{d\hat k}{dt}\times\hat k\)
+### 17
+The differential equation adjoint to the differential equation : \(xy''+2y'+\alpha^2xy=0,\ x>0\) where \(\alpha\) is a parameter is :
+A: \(2z''+\alpha^2z=0\)
+B: \(2z''-\alpha^2z=0\)
+C: \(z''+\alpha^2z=0\)
+D: \(z''-\alpha^2z=0\)
+### 18
+If the Lagrangian of a dynamical system with generalized coordinates \(q_1,q_2\) is given by : \[L=\frac12\left(\dot q_1^2+\dot q_2^2\right)-q_1q_2\] then the Hamiltonian function for the system is : (where \(p_1,p_2\) are generalized momenta for \(q_1,q_2\) respectively.)
+A: \(H=\frac12\left(p_1^2+p_2^2\right)-q_1q_2\)
+B: \(H=\frac12\left(p_1^2+p_2^2\right)+q_1q_2\)
+C: \(H=\frac12\left(p_1^2+p_2^2\right)-2q_1q_2\)
+D: \(H=\frac12\left(p_1^2+p_2^2\right)+2q_1q_2\)
+### 19
+The solution of the initial value problem : \[\frac{dy}{dx}=x^2+y^2,\quad y(0)=1\] exists :
+A: on \(\mathbb{R}\) and is bounded
+B: on \(\mathbb{R}\) and is unbounded
+C: only on a finite interval \((\alpha,\beta)\) containing origin and is bounded
+D: only on an interval \((\alpha,\beta)\) containing zero such that \(y(x)\to+\infty\) as \(x\to\beta^-\)
+### 20
+A particular solution of : \[\frac{d^2y}{dx^2}+y=\operatorname{cosec}x\] is :
+A: \(\cos x\log(\sin x)-x\sin x\)
+B: \(\sin x\log(\cos x)-x\cos x\)
+C: \(\sin x\log(\sin x)-x\cos x\)
+D: \(\sin x\log(\sin x)+x\cos x\)
+### 21
+If \(f(z)=\frac{\left(2-e^z-e^{-z}\right)^k}{z^7}\) has a simple pole at the origin, then the value of k is :
+A: 3
+B: 1
+C: 2
+D: 4
+### 22
+If C[0, 1] be the space of all continuous functions with metric given by : \[d(f,g)=\sup_{x\in[0,1]}|f(x)-g(x)|\] then \(d(x,x^2)\) is equal to :
+A: \(\frac14\)
+B: \(\frac12\)
+C: 1
+D: 2
+### 23
+The number of rectangles of all sizes on an \(8\times8\) chess board is :
+A: \(\binom92\binom92\)
+B: \(\binom82\binom82\)
+C: 64
+D: \(1^2+2^2+\cdots+8^2\)
+### 24
+The image of the circle \(|z|=4\) under the map \(f(z)=z+\frac1z\) is :
+A: Straight line
+B: Circle
+C: Ellipse
+D: Hyperbola
+### 25
+Let \(X=[0,1]\times[0,1]\times\cdots\), countably many copies of [0, 1]. Then :
+A: X is compact and Hausdorff with respect to box-topology
+B: X is compact but not Hausdorff with respect to box-topology
+C: X is Hausdorff but not compact with respect to box-topology
+D: X is neither compact nor Hausdorff with respect to box-topology
+### 26
+A subgroup H of a group G is called a proper subgroup if \(H\ne\{1\},G\). Which of the following groups has a proper normal subgroup ?
+A: \(A_4\)
+B: \(A_5\)
+C: \(\mathbb{Z}_5\)
+D: \(\mathbb{Z}_{11}\)
+### 27
+Regard the set of all \(3\times3\) matrices with real entries as a subset of \(\mathbb{R}^9\) in a natural way and O be the set of all \((3\times3)\) orthogonal matrices with real entries. Then :
+A: O is compact and connected
+B: O is disconnected and compact
+C: O is connected and non-compact
+D: O is neither connected nor compact
+# Q28: the paper prints Q( ) for Euler's phi function; kept as printed.
+### 28
+If p does not devide n, p prime, then \(Q(pn)=\)
+A: \(p\,Q(n)\)
+B: \((p-1)\,Q(n)\)
+C: \(Q(p-1)\,Q(n)\)
+D: \((p-1)(n-1)\)
+### 29
+Which of the following is not a Euclidean domain ?
+A: \(\mathbb{Z}[i]\)
+B: \(\mathbb{Q}[x]\)
+C: \(\mathbb{Z}[x]\)
+D: \(\mathbb{C}[x]\)
+### 30
+The maximum order that an element of \(A_{10}\), the even permutations on 10 symbols, can have is :
+A: 30
+B: 15
+C: 10
+D: 20
+### 31
+Consider a r.v X with the probability distribution : \(P[X=1]=\frac18=P[X=-1]\) and \(P[X=0]=\frac38=P[X=2]\). What is the value of \(E\left(\frac{X}{X+4}\right)\) ?
+A: \(\frac{23}{120}\)
+B: \(\frac34\)
+C: \(\frac{13}{120}\)
+D: \(\frac14\)
+### 32
+If X has a uniform distribution over the interval (0, 1), then for any real numbers a and b, \(0<a<b<1\), what is \(P\left[a<X<b\,\middle|\,X>\frac{a+b}{2}\right]\) equal to ?
+A: \(\frac{b-a}{2-a-b}\)
+B: \(\frac{2(b-a)}{b+a}\)
+C: \(\frac{2(b-a)}{2-a-b}\)
+D: \(\frac{b-a}{b+a}\)
+### 33
+Let \(G_1\) and \(G_2\) be the geometric means of two series having \(n_1\) and \(n_2\) observations respectively. Then the combined or the pooled geometric mean is :
+A: \(\frac{1}{n_1+n_2}(n_1\log G_1)(n_2\log G_2)\)
+B: \(\frac{1}{n_1+n_2}\left[n_1\log G_1+n_2\log G_2\right]\)
+C: \(\text{Antilog}\left[\frac{n_1n_2}{n_1+n_2}(n_1\log G_1+n_2\log G_2)\right]\)
+D: \(\text{Antilog}\left[\frac{1}{n_1+n_2}(n_1\log G_1+n_2\log G_2)\right]\)
+### 34
+The lifetime of a bulb is exponentially distributed with mean 100 hours. The bulb remains switched on for exactly 4 hours every day and remains switched off the remaining time. What is the probability that the bulb stops working on or before the 25th day ?
+A: \(\frac{1-e^{-1}}{1-e^{-1/25}}\)
+B: \(1-e^{-1/25}\)
+C: \(1-e^{-1}\)
+D: \(e^{-1}\)
+### 35
+Two fair dice are thrown simultaneously. Let X and Y denote the numbers that turn up on the two dice. Then which of the following is correct ?
+A: P(X + Y is even) > P(X + Y is odd)
+B: P(X + Y is even) < P(X + Y is odd)
+C: P(X + Y is even) = P(X + Y is odd)
+D: P(X = Y) = 0
+### 36
+Suppose two states i and j of a Markov chain communicate with each other. Which of the following statements is false ?
+A: i is recurrent \(\Rightarrow\) j is recurrent
+B: i is transient \(\Rightarrow\) j is transient
+C: i is aperiodic \(\Rightarrow\) j is aperiodic
+D: \(p_{ii}^{(n)}>0\Rightarrow p_{jj}^{(n)}>0\)
+### 37
+What is the variance of y if variance of x is 12 and the two lines of regression are \(x+2y-5=0\) and \(2x+3y-8=0\) ?
+A: 1
+B: 2
+C: 4
+D: 5
+### 38
+\(X_1,X_2,\ldots,X_n\) be independent, identically distributed random variables from uniform distribution on \((\theta-1,\theta+1),\ \theta>0\). Which of the following statements is true ?
+A: \(x_{(1)}\) is sufficient for \(\theta\)
+B: \(x_{(n)}\) is sufficient for \(\theta\)
+C: \(x_{(n)}-x_{(1)}\) is sufficient for \(\theta\)
+D: \((x_{(1)},x_{(n)})\) are jointly sufficient for \(\theta\)
+### 39
+\(X_1,X_2,\ldots,X_n\) are iid normal random variables with \(E(X_1)=\theta\) and \(V(X_1)=1\). Consider \(U=\sum_{i=1}^n(X_i-\bar X)^2\) and \(V=\sum_{i=1}^n(X_i-\theta)^2\), where \(\bar X=\frac1n\sum_{i=1}^nX_i\). Then which of the following is true ?
+A: Both U and V are chi-square r.v.s. with \((n-1)\) degrees of freedom
+B: U is chi-square with n degrees of freedom and V is chi-square with \((n-1)\) d.f.
+C: U is chi-square with \((n-1)\) d.f. and V is chi-square with n d.f.
+D: Both U and V are chi-square with n degrees of freedom
+### 40
+In a large sample test of mean, sample of size 100 gave mean 48 and standard deviation 3. Then 95% confidence limits for the population mean is :
+A: (47.412, 48.588)
+B: (48.124, 50.588)
+C: (74.412, 84.588)
+D: (44.741, 45.888)
+### 41
+Suppose \(X_1,X_2,\ldots,X_n\) are iid \(N(\mu,\sigma^2)\) distributed random variables \(-\infty<\mu<\infty,\ \sigma^2>0,\ n\ge2\). Define \(T_1=\frac{X_1-X_2}{S}\), where \(S^2=\sum_1^n(X_i-\bar X)^2/(n-1)\), \(\bar X=\sum_1^nX_i/n\), \(T_2=\frac{X_n-\mu}{\sigma}\), \(T_3=(X_1-X_3+2X_2-2X_4)/S\).
+A: \(T_1\) and \(T_2\) are ancillary statistics for \(\theta=(\mu,\sigma^2)\)
+B: \(T_1\) and \(T_3\) are ancillary statistics for \(\theta=(\mu,\sigma^2)\)
+C: \(T_2\) and \(T_3\) are ancillary statistics for \(\theta=(\mu,\sigma^2)\)
+D: \(T_1\), \(T_2\) and \(T_3\) all are ancillary statistics for \(\theta=(\mu,\sigma^2)\)
+### 42
+Let the problem of interest is to test that observations have uniform U(0, 1) distribution. If observations are 0.82 and 0.31, which of the following is the value of Kolmogorov-Smirnov statistic ?
+A: 0.18
+B: 0.82
+C: 0.19
+D: 0.31
+### 43
+If \(X_i\)'s \((i=1,2,\ldots,n)\) are independent variates with probability distribution \(\begin{array}{|c|c|}\hline e^{-1} & e\\ \hline 0.5 & 0.5\\ \hline\end{array}\), then the asymptotic distribution of \(Y_n=\prod_{i=1}^nX_i\) is :
+A: N(0, n)
+B: LN(0, n)
+C: N(0, 1)
+D: LN(0, 1)
+### 44
+In usual notations the formula for partial correlation coefficient in terms of inverse elements of variance. Covariance matrix \(\Sigma=(\sigma^{ij})\) is :
+A: \(\frac{-\sigma^{12}}{\sqrt{\sigma^{11}\sigma^{22}}}\)
+B: \(\frac{\sigma^{12}}{\sqrt{\sigma^{11}\sigma^{22}}}\)
+C: \(\frac{\sigma^{12}}{\sigma^{11}\sigma^{22}}\)
+D: \(\frac{-\sigma^{12}}{\sigma^{11}\sigma^{22}}\)
+### 45
+Canonical correlation measures association between :
+A: two variables after eliminating the effect of remaining variables
+B: two vector variables
+C: a variable and the residue after eliminating the effect of remaining variables
+D: two variables
+### 46
+Let \(\underline{x}_1,\underline{x}_2,\ldots,\underline{x}_{30}\) be a random sample of size \(n=30\) from \(N_5(\mu,\Sigma)\) population. If \(B=\begin{pmatrix}1&0&1&0&1\\1&0&0&1&1\end{pmatrix}\) then the distribution of \(B^*=BSB'\), where S is the variance-covariance matrix of sample observations is :
+A: \(W_2(B^*,29,B\Sigma B')\)
+B: \(W_5(B^*,30,B\Sigma B')\)
+C: \(W_{30}(B^*,29,B\Sigma B')\)
+D: \(W_{30}(B^*,30,B\Sigma B')\)
+### 47
+For the variance covariance matrix \(\Sigma=\begin{pmatrix}1&\rho\\\rho&1\end{pmatrix}\) if \(\rho>0\) then the first principal component is :
+A: \(\frac12x_1+\frac12x_2\)
+B: \(\frac{1}{\sqrt2}x_1-\frac{1}{\sqrt2}x_2\)
+C: \(\frac{1}{\sqrt2}x_1+\frac{1}{\sqrt2}x_2\)
+D: \(\frac12x_1-\frac12x_2\)
+### 48
+To compare the lifetimes of bulbs produced by two companies, A and B, one bulb of each company was selected at random and their lifetimes were observed. Assume that the bulbs have exponentially distributed lifetimes with mean 1000 days and 800 days for company A and company B, respectively. What is the probability that the bulb from company B fails first ?
+A: \(\frac49\)
+B: \(\frac59\)
+C: \(\frac{25}{81}\)
+D: \(\frac{25}{41}\)
+### 49
+If \[\frac{V_{SYS}}{V_{SRS}}=\frac{N-1}{N-n}\left[1+\rho(n-1)\right]\] where \(V_{SYS}\) and \(V_{SRS}\) denote respectively variances of sample mean in systematic sampling and simple random sampling, for what value of \(\rho\), the two methods are equally precise ?
+A: \(\rho=-\frac{1}{N-1}\)
+B: \(\rho=-\frac{1}{n-1}\)
+C: \(\rho<-\frac{1}{N-1}\)
+D: \(\rho>-\frac{1}{N-1}\)
+### 50
+If Rank \(C=r\) for a block design with v treatments, which of the following represents degrees of freedom for adjusted treatments S.S. and unadjusted treatment S.S. respectively ?
+A: \(v-1,\ v-1\)
+B: \(r-1,\ v-1\)
+C: \(r,\ v-1\)
+D: \(r,\ r\)
