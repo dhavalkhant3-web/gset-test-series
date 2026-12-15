@@ -1,11 +1,8 @@
 name: Restore Mathematical Sciences Archive and Build Debug APK
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - ".github/workflows/restore-math-archive-and-build.yml"
-      - "android/settings.gradle"
+  # Manual only: this job rewrites the Mathematical Sciences bank, so it
+  # must not run automatically on push.
   workflow_dispatch:
 
 permissions:

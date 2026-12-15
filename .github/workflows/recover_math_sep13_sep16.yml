@@ -1,12 +1,9 @@
 name: Recover Mathematical Sciences Sep 2013 and Sep 2016
 
 on:
+  # Manual only: this job rewrites the Mathematical Sciences bank, so it
+  # must not run automatically on push.
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - '.github/workflows/recover_math_sep13_sep16.yml'
-      - 'tool/import_mathematical_targets.py'
 
 permissions:
   contents: write

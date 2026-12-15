@@ -1,14 +1,9 @@
 name: Mathematical Sciences Archive
 
 on:
+  # Manual only: an automatic run on push replaced the source-checked
+  # Mathematical Sciences bank with raw OCR output.
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - '.github/workflows/mathematical_archive.yml'
-      - 'tool/import_mathematical_archive.py'
-      - 'assets/subjects/mathematical_sciences/**'
-      - 'assets/subjects/syllabus_units.json'
 
 permissions:
   contents: write

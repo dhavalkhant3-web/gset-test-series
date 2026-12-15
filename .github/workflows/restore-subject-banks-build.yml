@@ -1,14 +1,8 @@
 name: Restore Subject Banks and Build Debug APK
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - ".github/workflows/restore-subject-banks-build.yml"
-      - "assets/subjects/mathematical_sciences/**"
-      - "assets/subjects/public_administration/**"
-      - "pubspec.yaml"
-      - "lib/main.dart"
+  # Manual only: an automatic run on push overwrote the source-checked
+  # Mathematical Sciences bank with an old archive.
   workflow_dispatch:
 
 permissions:
