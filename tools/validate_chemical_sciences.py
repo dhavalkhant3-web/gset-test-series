@@ -12,6 +12,7 @@ SEP16_PATH = ROOT / "assets/subjects/chemical_sciences/questions_sep16_p2.json"
 SEP16_P3_PATH = ROOT / "assets/subjects/chemical_sciences/questions_sep16_p3.json"
 PAPERS_PATH = ROOT / "assets/subjects/chemical_sciences/papers.json"
 SUBJECTS_PATH = ROOT / "assets/subjects/subjects.json"
+KEYS_PATH = ROOT / "assets/sources/chemical_official_answer_keys.json"
 SEP16_KEY = "AADBCBCAAACBBBABCCCDABBCBBCDCDABCCACCCCABDACBACADB"
 
 def fail(message):
@@ -73,6 +74,19 @@ def main():
                 fail(str(qid) + ": " + field + " must be a list of four non-empty options")
         if q.get("answer") not in ("A", "B", "C", "D", "Z"):
             fail(str(qid) + ": answer must be A-D or Z (official not-evaluated)")
+    keys = read_json(KEYS_PATH)["papers"]
+    if keys["chemical_sep16"]["key"] != SEP16_KEY:
+        fail("September 2016 key in the answer-key file differs from the embedded key")
+    for q in base + p2:
+        qid = q.get("id")
+        paper = keys.get(q.get("paper_id"))
+        if paper is None:
+            fail(str(qid) + ": no official answer key recorded for " + str(q.get("paper_id")))
+        expected = paper["key"][q.get("question_no") - 1]
+        if q.get("answer") != expected:
+            fail(str(qid) + ": answer " + str(q.get("answer")) + " differs from the official GSET key " + expected)
+        if not str(q.get("answer_source", "")).startswith("Official final answer key"):
+            fail(str(qid) + ": answer_source must name the official final answer key")
     all_paper_ii = base + p2
     all_ids = [q.get("id") for q in all_paper_ii]
     if len(all_paper_ii) != 1300 or len(set(all_ids)) != 1300:
@@ -93,6 +107,7 @@ def main():
         fail("subject registry must report 1,300 Paper-II questions while retaining incomplete source-review status")
     print("PASS: 1,250 base questions + 50 September 2016 Paper-II records = 1,300.")
     print("PASS: September 2016 Q1-Q50 all match the official FINAL answer key.")
+    print("PASS: all 1,300 Paper-II answers match the official GSET answer keys for 19 papers.")
     print("PASS: 75 Paper-III questions remain separate; source-review status is not overstated.")
 
 if __name__ == "__main__":
