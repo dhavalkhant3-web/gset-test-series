@@ -65,6 +65,14 @@ def main():
             fail(str(qid) + ": expected four options")
         if q.get("review_flag") and not q.get("review_note"):
             fail(str(qid) + ": unresolved review flag has no review note")
+    for q in base + p2:
+        qid = q.get("id")
+        for field in ("options_en", "options_gu"):
+            opts = q.get(field)
+            if not isinstance(opts, list) or len(opts) != 4 or any(not str(o).strip() for o in opts):
+                fail(str(qid) + ": " + field + " must be a list of four non-empty options")
+        if q.get("answer") not in ("A", "B", "C", "D", "Z"):
+            fail(str(qid) + ": answer must be A-D or Z (official not-evaluated)")
     all_paper_ii = base + p2
     all_ids = [q.get("id") for q in all_paper_ii]
     if len(all_paper_ii) != 1300 or len(set(all_ids)) != 1300:

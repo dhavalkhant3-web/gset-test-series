@@ -41297,10 +41297,20 @@
     "subject_id": "chemical_sciences",
     "subject_code": "03",
     "question_no": 42,
-    "question_en": "For the process 2F(g) → F2(g) the sign of ΔH and ΔS respectively are",
-    "question_gu": "For the process 2F(g) → F2(g) the sign of ΔH and ΔS respectively are",
-    "options_en": "+ , −",
-    "options_gu": "+ , −",
+    "question_en": "For the process 2F(g) → F₂(g), the sign of ΔH and ΔS respectively are",
+    "question_gu": "For the process 2F(g) → F₂(g), the sign of ΔH and ΔS respectively are",
+    "options_en": [
+      "+ , −",
+      "+ , +",
+      "− , −",
+      "− , +"
+    ],
+    "options_gu": [
+      "+ , −",
+      "+ , +",
+      "− , −",
+      "− , +"
+    ],
     "answer": "C",
     "topic": "Chemical Sciences",
     "difficulty": "Medium",
