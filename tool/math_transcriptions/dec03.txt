@@ -1,0 +1,473 @@
+# Mathematical Sciences Paper-II, December 2003 (dec0301.pdf). The paper has 74 questions ("Attempt any fifty");
+# the official key gives answers for Q1-Q50 only.
+### 1
+Let \(a_n=\frac{1}{n+1}+\frac{1}{n+2}+\cdots+\frac{1}{2n}\).
+A: \(\{a_n\}\) is increasing and unbounded
+B: \(\{a_n\}\) is bounded, but not convergent
+C: \(\{a_n\}\) is convergent, but not bounded
+D: \(\{a_n\}\) is increasing and bounded
+### 2
+Let \(f:[0,1]\to[0,1]\) be continuous.
+A: There exists no \(x\in[0,1]\) such that \(f(x)=x\)
+B: For some \(x\in[0,1]\), \(f(x)=x\)
+C: For some \(x\in[0,1]\), \(f(x)=0\)
+D: For some \(x\in[0,1]\), \(f'(x)=1\)
+### 3
+Let \(\alpha=\int_0^\pi\frac{x}{5+3\cos x}\,dx\) and \(\beta=\frac{16\alpha}{\pi^2}\). Which of the following is definitely *true* ?
+A: \(1\le\beta\le4\)
+B: \(0\le\beta\le2\)
+C: \(2\le\beta\le5\)
+D: \(1\le\beta\le3\)
+### 4
+Let \(f_n(x)=x^n\ (0\le x\le1)\).
+A: \(\{f_n\}\) converges uniformly on [0, 1]
+B: \(\{f_n\}\) converges pointwise on [0, 1] and the limit function is continuous on [0, 1]
+C: \(\{f_n\}\) converges pointwise on [0, 1], but the limit function is not continuous on [0, 1]
+D: \(\{f_n\}\) does not converge pointwise on [0, 1]
+### 5
+If P and Q are points on the unit circle corresponding to complex numbers \(\frac12+i\frac{\sqrt3}{2}\) and \(-\frac12+i\frac{\sqrt3}{2}\) respectively, what is the measure of \(\angle POQ\) ?
+A: 30°
+B: 60°
+C: 45°
+D: 90°
+### 6
+The constant term in the Laurent series expansion of \(\frac{1-\sin z}{z^3}\) is :
+A: \(-\frac16\)
+B: \(\frac16\)
+C: 1
+D: −1
+### 7
+The residue of the function \(\frac{z^2-3z+4}{(z-2003)^3}\) at its pole is :
+A: 2003
+B: 0
+C: −1
+D: 1
+### 8
+Let \(P=\begin{bmatrix}3&2\\4&1\end{bmatrix};\ Q=\begin{bmatrix}0&1\\2&3\end{bmatrix};\ R=\begin{bmatrix}3&0&2\\4&0&1\end{bmatrix}\) and \(S=\begin{bmatrix}1&2\\6&5\\-5&10\end{bmatrix}\). Then which one of the following expressions is undefined ?
+A: \(P+RS+Q^TP\)
+B: \((P+Q)^TR+(P-Q)S^T\)
+C: \((RS)^{-1}+P^{-1}Q\)
+D: \(RS^T+PQ^{-1}+P^TQ\)
+### 9
+Consider a vector space V over a field \(\mathbb{Q}\) of rational numbers given by \(V=\{a+b\sqrt3\mid a,b\in\mathbb{Q}\}\). Which of the following is *not* a basis of V ?
+A: \(\{1,\sqrt3\}\)
+B: \(\{5,\sqrt3\}\)
+C: \(\{0,2\sqrt3\}\)
+D: \(\left\{1,\frac{\sqrt3}{2}\right\}\)
+### 10
+Consider the system of equations \(x+y+3z=2,\ x+2y+4z=3,\ 2x+3y+az=b\). Then for what values of a and b the system has infinitely many solutions ?
+A: \(a=7;\ b=5\)
+B: \(a=5;\ b=4\)
+C: \(a=5;\ b=5\)
+D: \(a=7;\ b=4\)
+### 11
+If A and B are two \(n\times n\) matrices and \(A\cdot B=0\), then which one of the following statements is *false* ?
+A: If A is non-singular, then \(B=0\)
+B: If B is non-singular, then \(A=0\)
+C: The given hypothesis implies that either \(A=0\) or \(B=0\)
+D: If \(A\ne0\) and \(B\ne0\), then Rank of \(A<n\) and Rank of \(B<n\)
+### 12
+If A is \(3\times3\) real matrix having eigenvalues 0, 2i and −2i, then matrix A can be :
+A: symmetric
+B: skew-symmetric
+C: orthogonal
+D: unitary
+### 13
+A batch of 16 microchips contains 4 chips which do not work. A quality control procedure randomly selects 3 distinct chips and rejects the batch if none of the three chips works. The probability that the batch will be accepted by the procedure is :
+A: \(\frac{3}{16}\)
+B: \(\frac{139}{140}\)
+C: 0
+D: None of these
+### 14
+Suppose E and F are independent events with positive probability. The probability that exactly one of them occurs is given by :
+A: \(P(E)+P(F)-2P(E)P(F)\)
+B: \(P(E)+P(F)-P(E)P(F)\)
+C: \(P(E)P(F)\)
+D: \(\min\{P(E),P(F)\}\)
+### 15
+A discrete random variable X takes values 0, 1 and 2 with probabilities \(1-3p,\ 2p\) and p respectively, where \(0<p<\frac13\). If \(E(X^2)=\frac32\), then the value of E(X) is equal to :
+A: \(\frac12\)
+B: 0
+C: \(\frac13\)
+D: 1
+### 16
+A box contains 10 white and 15 black marbles. Ten marbles are selected at random without replacement. Hence the probability that x of the 10 marbles are white for \(x=0,1,2,\ldots,10\) is given by :
+A: \(\frac{\binom{10}{x}\binom{15}{10-x}}{\binom{25}{10}}\)
+B: \(\binom{10}{x}\left(\left(\frac25\right)^x\left(\frac35\right)^{10-x}\right)\)
+C: \(\frac{\binom{10}{x}}{\binom{25}{10}}\)
+D: \(\frac{\binom{10}{x}}{\binom{25}{x}}\)
+### 17
+X is a random variable with \(E(X)=\mu\) and \(V(X)=4\). Using Chebyshev's inequality upper bound for \(P(|X-\mu|\ge8)\) is equal to :
+A: \(\frac{1}{16}\)
+B: \(\frac{1}{80}\)
+C: \(\frac14\)
+D: \(\frac{1}{64}\)
+### 18
+\(X_1,X_2\) and \(X_3\) are independent random variables and probability distribution of \(X_i\) for \(i=1,2,3\) is : \[\begin{array}{c|cc}X_i&1&2\\\hline\text{Prob.}&\frac{i}{i+1}&\frac{1}{i+1}\end{array}\] If \(Y=\prod_{i=1}^3X_i\), then E(Y) is equal to :
+A: 1
+B: 2
+C: \(\frac52\)
+D: 5
+### 19
+Consider the L.P.P. Maximize : \(Z=3x_1+9x_2\) Subject to : \(x_1+4x_2\le8,\ x_1+2x_2\le4,\ x_1,x_2\ge0\). Then :
+A: the L.P.P. has no feasible solution
+B: the L.P.P. has an unbounded solution
+C: there is redundancy in the problem
+D: None of the above is true
+### 20
+Consider the L.P.P. Maximize : \(Z=2x_1+x_2\) Subject to : \(x_1+2x_2\le5,\ x_1+x_2\le4,\ x_1,x_2\ge0\). Then the optimal value is :
+A: 7
+B: 8
+C: 2.5
+D: 10
+### 21
+Let \(\mathbf{C}\) be the collection of all bounded subsets of \(\mathbb{R}\) and \(\mathbf{D}\) be the collection of all unbounded subsets of \(\mathbb{R}\).
+A: Both \(\mathbf{C}\) and \(\mathbf{D}\) are countable
+B: \(\mathbf{C}\) is countable, but \(\mathbf{D}\) is not
+C: If \(E\in\mathbf{C}\), then \(E^C\in\mathbf{D}\)
+D: \(\mathbf{C}\) is closed under finite union
+### 22
+Let d be the usual metric on \(\mathbb{R}\).
+A: \((\mathbb{R},d)\) is complete, but \(\mathbb{R}\) has no least upper bound property
+B: \(\mathbb{R}\) has least upper bound property, but \((\mathbb{R},d)\) is not complete
+C: \((\mathbb{R},d)\) is not complete, nor \(\mathbb{R}\) has least upper bound property
+D: \((\mathbb{R},d)\) is complete and \(\mathbb{R}\) has the least upper bound property.
+### 23
+Let \(s_n=-1+(-1)^2+(-1)^3+\cdots+(-1)^n\) and let \(\alpha=\varliminf_{n\to\infty}s_n,\ \beta=\varlimsup_{n\to\infty}s_n\).
+A: \(\alpha=-1,\ \beta=1\)
+B: \(\alpha=-\infty,\ \beta=\infty\)
+C: \(\alpha=1,\ \beta=1\)
+D: \(\alpha=-1,\ \beta=0\)
+### 24
+Let f be a function from [0, 1] to \(\mathbb{R}\). Which of the following is *true* ?
+A: If f has an infinite number of discontinuities in [0, 1], f is not monotonic on [0, 1]
+B: If f has a discontinuity of second kind in [0, 1], f is not monotonic on [0, 1]
+C: If f has no discontinuity in [0, 1], it is monotonic on [0, 1]
+D: If f is monotonic on [0, 1], then f is continuous on [0, 1]
+### 25
+The horizontal strip in the z-plane bounded by the rays \(y=0,\ x\le0\) and \(y=\pi,\ x\le0\) is mapped by \(w=e^z\) in the w-plane into :
+A: a vertical strip
+B: a horizontal strip
+C: an oblique strip
+D: a semi-circular disc
+### 26
+\(f(z)=u+iv\) is an analytic function \(u(x,y)=\sin x\cosh y\) and \(v(0,0)=1\). Then v(x, y) is :
+A: \(\cos x\sinh y\)
+B: \(\cos x\sinh y+1\)
+C: \(-\cos x\sinh y\)
+D: \(-\cos x\sinh y+1\)
+### 27
+A Mobius transformation is completely determined by its effect on how many points ?
+A: Two
+B: Three
+C: Four
+D: Five
+### 28
+The function \(e^z\) fails to be conformal at :
+A: 0
+B: i
+C: \(2\pi i\)
+D: no point in the z-plane
+### 29
+The value of \(\int_C\frac{z^2+3z}{(z-1)^2}\,dz\), where C is \(|z|=2\), is :
+A: \(2\pi i\)
+B: \(10\pi i\)
+C: \(12\pi i\)
+D: 0
+### 30
+Consider the following functions defined for all non-zero complex numbers : \(f_1(z)=z,\ f_2(z)=-z,\ f_3(z)=\frac1z,\ f_4(z)=-\frac1z\). Take the group \(G=\{f_1,f_2,f_3,f_4\}\) under the composition of mappings. Then \(f_2\circ f_3^{-1}\circ f_4^{-1}\) is :
+A: \(f_1\)
+B: \(f_2\)
+C: \(f_3\)
+D: \(f_4\)
+### 31
+G is a finite group. H and K are normal subgroups of G and quotient groups G|H and G|K have orders 6 and 4 respectively. Which of the following cannot be the order of G ?
+A: 12
+B: 18
+C: 24
+D: 36
+### 32
+All non-identity elements of a finite cyclic group have the same order. Which of the following cannot be the order of the group ?
+A: 17
+B: 19
+C: 21
+D: 23
+### 33
+Let \(\mathbb{Z}[x]\) be the ring of polynomials with integral coefficients. Let \(R=\{f(x)\mid f(x)\in\mathbb{Z}[x]\text{ and }f(1)=0=f(2)\}\). Then :
+A: R is not a subring of \(\mathbb{Z}[x]\)
+B: R is a subring but not an ideal of \(\mathbb{Z}[x]\)
+C: R is an ideal but not a maximal ideal of \(\mathbb{Z}[x]\)
+D: R is a maximal ideal of \(\mathbb{Z}[x]\)
+### 34
+Which of the following is/are integral domain/s with respect to the usual addition and multiplication of real numbers ? (1) \(R=\{a\sqrt3\mid a\text{ rational}\}\) (2) \(S=\{a+b\sqrt7\mid a,b\text{ rational}\}\) (3) \(T=\{17a\mid a\text{ integer}\}\)
+A: Only R
+B: Only S and T
+C: Only R and S
+D: Only T and R
+### 35
+Let \(\mathbb{R}^3\) be a vector space of ordered 3-tuples of real numbers and let \(S_1\) and \(S_2\) be as follows : \(S_1=\{(x,y,z)\in\mathbb{R}^3\mid2x+3y+z=0\}\) and \(S_2=\{(x,y,z)\in S_1\mid3x-y+2z=0\}\). Then :
+A: Neither \(S_1\) nor \(S_2\) is a subspace of \(\mathbb{R}^3\)
+B: Both \(S_1\) and \(S_2\) are 2-dimensional subspaces of \(\mathbb{R}^3\)
+C: \(S_1\) is 2-dimensional subspace of \(\mathbb{R}^3\) and \(S_2\) is one-dimensional subspace of \(\mathbb{R}^3\)
+D: \(S_1\) is a subspace of \(\mathbb{R}^3\) but \(S_2\) is not a subspace of \(\mathbb{R}^3\).
+### 36
+Let V and W be two vector spaces over a field K and \(F:V\to W\) be a linear map. Then F is an isomorphism if :
+A: \(\dim V<\dim W\) and F is one-one
+B: \(\dim V>\dim W\) and F is onto
+C: \(\dim V=\dim W\)
+D: \(\dim V=\dim W\) and F is one-one
+### 37
+A linear transformation from \(\mathbb{R}^3\to\mathbb{R}^3\) is represented by a matrix \(A=\begin{bmatrix}1&0&2\\0&2&1\\2&0&3\end{bmatrix}\). Then which one of the following equations is valid ?
+A: \(2A^{-1}=-A^2+6A+7I\)
+B: \(A^3-6A^2-7A+2I=0\)
+C: \(2A^{-1}=-A^2-6A-7I\)
+D: \(A^4-6A^3+7A^2+2A=0\)
+### 38
+Suppose A is an \(n\times n\) diagonalizable matrix and S and D are corresponding diagonalizing matrix and diagonal matrix respectively. Then which one of the following statements is *false* ?
+A: Diagonal elements of D are eigenvalues of A and column vectors of S are corresponding eigenvectors
+B: All eigenvalues of A must be distinct
+C: A has n linearly independent eigenvectors
+D: S also diagonalizes \(A^k\) for any +ve integer k
+### 39
+Which of the following differential equations is linear ?
+A: \(xy''+yy'''+\cos x=0\)
+B: \(e^{xy}y'+2y=\sin x\)
+C: \(x^{10}y''+\frac{(\ln x+\tan x)^2}{x^3+10}y'+y=f(x)\)
+D: \((y')^2+2y=x\)
+### 40
+Which of the following differential equations is *not* exact ?
+A: \(2xy\,dx+(x^2+3y^2)\,dy=0\)
+B: \(3x(xy-2)+(x^3+2y)\,dy=0\)
+C: \(\{xy\sin(xy)+\cos(xy)\}y\,dx+\{xy\sin(xy)-\cos(xy)\}x\,dy=0\)
+D: \(x^2y^3\,dx+x^3y^2\,dy=0\)
+### 41
+The singular solution of the differential equation \(y=x\frac{dy}{dx}+a\left(\frac{dx}{dy}\right)\) is :
+A: \(x^2=2ay\)
+B: \(x^2=4ay\)
+C: \(y^2=4ax\)
+D: \(y^2=2ax\)
+### 42
+If \(D\equiv\frac{d}{dx}\), then \(\frac{1}{(1+D^2)}(x^2-x+2)\) is :
+A: \(x^2+2x\)
+B: \(x^2-x\)
+C: \(x^2+x\)
+D: \(x^2-2x\)
+### 43
+Which of the following is a solution of the partial differential equation \(x\frac{\partial u}{\partial x}+y\frac{\partial u}{\partial y}=u\) ?
+A: \(u=y^2f(x/y)\)
+B: \(u=x^2f(y/x)\)
+C: \(u=yf(y/x)\)
+D: \(u=xf(y^2/x)\)
+### 44
+The differential equation \(x\frac{\partial^2z}{\partial x^2}+3\frac{\partial^2z}{\partial x\partial y}+y\frac{\partial^2z}{\partial y^2}+\frac{\partial z}{\partial y}=0\) is :
+A: elliptic for \(xy<\frac94\) and hyperbolic for \(xy>\frac94\)
+B: elliptic for \(xy\le\frac94\) and hyperbolic for \(xy>\frac94\)
+C: elliptic for \(xy>\frac94\) and hyperbolic for \(xy<\frac94\)
+D: elliptic for \(xy>\frac94\) and hyperbolic for \(xy\le\frac94\)
+### 45
+If in the bivariate normal distribution with parameters \((\mu_x,\mu_y,\sigma_x^2,\sigma_y^2,\rho)\), \(\sigma_x\ne\sigma_y\) and \(\rho=0\) the distribution is :
+A: symmetrical normal
+B: degenerate normal on a line
+C: degenerate normal at a point
+D: not symmetric normal
+### 46
+If \(\rho_{XY}=1\), then :
+A: Y is proportional to X
+B: Y is inversely proportional to X
+C: Y is same as X
+D: X, Y are perfectly linearly related
+### 47
+Let A and B be events in a sample space. Then which of the following statements is *false* ?
+A: A and B are independent if and only if A and B' are independent
+B: A and B' are independent if and only if A' and B are independent
+C: A and A' are independent if A is a null set
+D: A and A' are independent only if A is a null set.
+### 48
+Which of the following *cannot* be obtained as a consequence of central limit theorem ?
+A: Binomial distribution tends to normal
+B: Student's t distribution tends to normal
+C: Chi-square distribution tends to normal
+D: Gamma distribution tends to normal
+### 49
+Let X be a r.v. with \(E(X)=\mu\) and \(V(X)=1\). Then which of the following is *true* ?
+A: \(P[|X-\mu|\le2]\le\frac14\)
+B: \(P[|X-\mu|\le2]\ge\frac34\)
+C: \(P[|X-\mu|\ge2]\ge\frac14\)
+D: \(P[X-\mu\ge2]\le\frac18\)
+### 50
+The joint probability distribution of X and Y is given below : \[\begin{array}{c|ccc}X\backslash Y&-1&0&1\\\hline-2&1/8&1/8&1/8\\0&1/8&0&1/8\\2&1/8&1/8&1/8\end{array}\] Which of the following is *true* ?
+A: X and Y are identically distributed
+B: X and Y are not independent
+C: X is a symmetric r.v. but Y is not
+D: \(E(XY)=0\)
+### 51
+Which of the following is called Markov inequality ?
+A: \((E(X))^2>E(X^2)\)
+B: \((E(XY))^2>E(X^2)E(Y^2)\)
+C: \(P(|X|>C)\le E(|X|)/C,\ C>0\)
+D: \(E(|X+Y|)\le E(|X|)+E(|Y|)\)
+ANS: C
+### 52
+Let \(X_1,X_2,\ldots,X_n\) be i.i.d. exponential random variable. Then \(\min\limits_{1\le i\le n}X_i\) follows :
+A: uniform distribution
+B: exponential distribution
+C: normal distribution
+D: Chi-square distribution
+ANS: B
+### 53
+If X has a uniform distribution over (0, 1), then the joint distribution of X and \(Y=1-X\) is :
+A: degenerate at (1/2, 1/2)
+B: concentrated on a line
+C: uniform over the square \((0,1)\times(0,1)\)
+D: degenerate at (1, 1)
+ANS: B
+### 54
+If \(X_1\) and \(X_2\) are two independent Poisson variates with parameters \(\lambda_1\) and \(\lambda_2\) respectively, then consider the two statements : \(S_1:\ \frac{X_1+X_2}{2}\) is distributed as Poisson with \(\frac{\lambda_1+\lambda_2}{2}\); \(S_2:\ X_1+X_2\) is distributed as Poisson with \((\lambda_1+\lambda_2)\). Choose your answer from the following :
+A: Both \(S_1\) and \(S_2\) are correct
+B: Only \(S_1\) is correct
+C: Only \(S_2\) is correct
+D: Neither \(S_1\) nor \(S_2\) is correct
+ANS: C
+### 55
+The Chi-square distribution is a particular case of :
+A: Gamma distribution
+B: Beta I distribution
+C: Exponential distribution
+D: Beta II distribution
+ANS: A
+### 56
+If \(X_{(1)},X_{(2)},\ldots,X_{(n)}\) is an ordered sample from \(U(\theta,\theta+1)\), then which of the following statements is *not* true ?
+A: \((X_{(1)},X_{(n)})\) is sufficient statistic for \(\theta\)
+B: \((X_{(1)},X_{(n)})\) is complete sufficient statistic for \(\theta\)
+C: \((X_{(1)},X_{(n)})\) is minimal sufficient statistic for \(\theta\)
+D: \((X_{(1)},X_{(n)})\) is minimal sufficient but not complete for \(\theta\)
+ANS: B
+### 57
+While testing the hypothesis \(H_0:\mu=\mu_0\) against \(H_1:\mu\ne\mu_0\) on the basis of a random sample from normal distribution \(N(\mu,\sigma^2)\), the \(H_0\) was rejected at 5% level of significance. The corresponding P value is :
+A: \(>.05\)
+B: \(<.05\)
+C: \(>.025\)
+D: \(.025<P<.05\)
+ANS: B
+### 58
+\(X_1,X_2,\ldots,X_n\) be i.i.d. with p.d.f. \[f(x)=\begin{cases}\dfrac{\theta}{x^{\theta+1}}, & x>1,\ \theta>1\\ 0, & \text{otherwise}\end{cases}\] The moment estimator of \(\theta\) is :
+A: \(\bar x\)
+B: \(\frac{1}{\bar x}\)
+C: \(\frac{\bar x}{\bar x-1}\)
+D: \(\frac{\bar x-1}{\bar x}\)
+ANS: C
+### 59
+\(X_1,X_2,\ldots,X_n\) be i.i.d. \(N(\mu,\sigma^2)\). The most powerful test for testing \(H_0:\sigma^2=\sigma_0^2\) Vs. \(H_1:\sigma^2=\sigma_1^2\) is based on the statistic :
+A: \(\Sigma(X_i-\bar X)^2\)
+B: \(\Sigma X_i^2\)
+C: \(\Sigma(X_i-\mu)^2\)
+D: \(\sqrt{\Sigma X_i^2}\)
+# worked answer treats mu as known (Neyman-Pearson lemma)
+ANS: C
+### 60
+\((X_i,Y_i)\), \(i=1,\ldots,n\) is a random sample of n pairs from the p.d.f. \[f(x,y)=\begin{cases}e^{-\left(\theta x+\frac{y}{\theta}\right)}, & x>0,\ y>0,\ \theta>0\\ 0, & \text{otherwise}\end{cases}\] Which of the following estimators is sufficient for \(\theta\) ?
+A: \(\left(\Sigma\frac{1}{X_i},\ \Sigma Y_i\right)\)
+B: \(\left(\Sigma X_i,\ \Sigma Y_i\right)\)
+C: \(\left(\Sigma X_i,\ \Sigma\frac{1}{Y_i}\right)\)
+D: \(\left(\Sigma\frac{1}{X_i},\ \Sigma\frac{1}{Y_i}\right)\)
+ANS: B
+### 61
+Let r be the correlation coefficient between X and Y. Then the correlation coefficient between \((1+X)\) and \((1-2Y)\) is :
+A: \(1-2r\)
+B: \(-r\)
+C: \(r\)
+D: \(2r\)
+ANS: B
+### 62
+Let \((x_i,y_i)\), \(i=1,\ldots,n\) be a random sample from a bivariate normal distribution with parameters 0, 0, \(\sigma_1\), \(\sigma_2\) and \(\rho\). The hypothesis \(H_0:\sigma_1^2=\sigma_2^2\) can be tested using :
+A: Chi-square test
+B: Student's t-test
+C: z-test
+D: None of these
+ANS: B
+### 63
+Chi-square test of goodness of fit was first proposed by :
+A: R.A. Fisher
+B: A. Wald
+C: K. Pearson
+D: C.R. Rao
+ANS: C
+### 64
+In the two-way classification model \[y_{ij}=\mu+\alpha_i+\beta_j+\gamma_{ij}+e_{ij};\quad i=1,\ldots,r;\ j=1,\ldots,c\] the degrees of freedom for the error are :
+A: \((r-1)(c-1)\)
+B: \(r(c-1)\)
+C: \(c(r-1)\)
+D: None of these
+# one observation per cell with interaction term leaves 0 error d.f.
+ANS: D
+### 65
+Consider the elementary inventory model with deterministic demand, cost of carrying inventory \(C_I\), cost of ordering \(C_0\) and cost of a unit item C. If supply is instantaneous, the optimal order quantity depends on :
+A: all the 3 costs
+B: only \(C_I\) and \(C_0\)
+C: only \(C_I\) and C
+D: only \(C_0\) and C
+ANS: B
+### 66
+Customers arrive at a service station in a Poisson fashion with 4 customers per hour. Then the probability of no arrivals between noon and 12.30 P.M. is :
+A: \(1-e^{-2}\)
+B: \(e^{-2}\)
+C: \(e^{-4}\)
+D: \(1-e^{-4}\)
+ANS: B
+### 67
+In the standard M|M|1 model the waiting time of a customer who waits is :
+A: an exponential r.v.
+B: a gamma r.v.
+C: a mixture of an exponential and a degenerate r.v.
+D: a Poisson r.v.
+ANS: A
+### 68
+Consider the problem of minimising \(-w_1+w_2\) subject to the constraints \(w_1-w_2\ge1,\ w_1\ge0,\ w_2\ge0\). Which of the following statements is *false* ?
+A: The minimising problem has an unbounded solution
+B: The problem has a unique solution
+C: (1, 0) is a feasible solution of the given problem
+D: The convex set of feasible solutions of the problem is unbounded
+ANS: B
+### 69
+Consider a transportation problem with 4 sources of supply of an item and 4 places at which demand for the item exists : Supply : \(a_1=10,\ a_2=4,\ a_3=5,\ a_4=2\); Demand : \(D_1=10,\ D_2=7,\ D_3=5,\ D_4=7\). Then to balance the model we have to introduce :
+A: a dummy demand location with demand 8
+B: a dummy demand location with demand \(-8\)
+C: a dummy source with availability 8
+D: a dummy source with unlimited availability
+ANS: C
+### 70
+Consider the game defined by the payoff matrix \(\begin{bmatrix}2&0\\0&2\end{bmatrix}\). The value of the game is :
+A: 0
+B: 2
+C: 3
+D: 1
+ANS: D
+### 71
+Consider the following two statements : A : The stratified sampling is always more efficient than SRSWOR. R : By stratifying the population we get groups of utmost homogeneity and therefore, within strata variance is minimised. Choose your answer from the following :
+A: Both A and R are true and R is the correct explanation of A
+B: Both A and R are true but R is not the correct explanation of A
+C: A is true but R is false
+D: A is false but R is true
+ANS: D
+### 72
+The two-stage sampling design is used in large scale surveys because : (i) it provides more efficient estimator for population mean per element than one based on unistage design. (ii) it is easier to collect information on second stage units. (iii) the sampling frame of ultimate stage units is not readily available. (iv) the cost of collecting information in two-stage is less as compared to that of unistage design. Choose your answer from the following code :
+A: (i) and (ii) only
+B: (i) and (iii) only
+C: (i) and (iv) only
+D: (ii), (iii) and (iv) only
+ANS: D
+### 73
+The number of replications in an experiment is based on : (i) precision required (ii) availability of experimental material. (iii) heterogeneity of experimental material. Choose your answer from the following code :
+A: (i) and (ii) only
+B: (i) and (iii) only
+C: (ii) and (iii) only
+D: (i), (ii) and (iii)
+ANS: D
+### 74
+According to Prof. R.A. Fisher, if \(s^2\) is the estimate of error based on \(n>3\) degrees of freedom, then the amount of information available from the experimental data is :
+A: \(\frac{n+1}{n-1}\cdot\frac{1}{s^2}\)
+B: \(\frac{n+1}{n-3}\cdot\frac{1}{s^2}\)
+C: \(\frac{n-1}{n-3}\cdot\frac{1}{s^2}\)
+D: \(\frac{n-1}{n+3}\cdot\frac{1}{s^2}\)
+# Fisher's formula is (n+1)/((n+3) s^2), which is not among the printed options
+ANS: X
