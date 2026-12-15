@@ -1,0 +1,602 @@
+# Mathematical Sciences (01) Paper-II, September 2018 — transcribed from official question paper (sept1801.pdf)
+### 1
+Let A and B be subsets of \(\mathbb{R}\) such that \(A\subseteq B\). Then which one of the following is not correct ?
+A: \(A\cup B=B\)
+B: \(A\cap B=A\)
+C: \(B^C\subseteq A^C\), where \(A^C\) is the complement of A in \(\mathbb{R}\)
+D: \(A^C\subseteq B^C\)
+### 2
+Let X and Y be two non-empty sets and \(f:X\to Y\) be a function. For \(B\subseteq Y\), define \(f^{-1}(B)=\{x\in X:f(x)\in B\}\). Now consider \(f:\mathbb{R}\to\mathbb{R}\) defined as \(f(x)=x^2\). Which among the following is not correct ?
+A: \(f^{-1}([-1,1])=[-1,1]\)
+B: \(f^{-1}([4,9])=[2,3]\)
+C: \(f^{-1}([0,1])=[-1,1]\)
+D: \(f^{-1}([-1,0])=\{0\}\)
+### 3
+Let \(X=\{x\in\mathbb{R}:x(x-1)>0\}\) and \(Y=\{x\in\mathbb{R}:x(x-1)<0\}\). Then :
+A: X and Y are bounded in \(\mathbb{R}\)
+B: X is bounded, but Y is not bounded in \(\mathbb{R}\)
+C: Y is bounded, but X is not bounded in \(\mathbb{R}\)
+D: Neither X nor Y is bounded in \(\mathbb{R}\)
+### 4
+Let \(f:\mathbb{R}\to\mathbb{R}\) be a continuous function such that \(f(x+1)=f(x)\) for all \(x\in\mathbb{R}\). Then :
+A: f is bounded above in \(\mathbb{R}\) but not bounded below.
+B: f is bounded below but not bounded above in \(\mathbb{R}\).
+C: f is bounded in \(\mathbb{R}\) but does not attain its bounds.
+D: f is bounded in \(\mathbb{R}\) and attains its bounds.
+### 5
+Let \(f(x)=\begin{cases}x, & x\in[0,1]\cap\mathbb{Q}\\ x^2, & x\in[0,1]\setminus\mathbb{Q}\end{cases}\) Then :
+A: f is Riemann integrable and Lebesgue integrable on [0, 1].
+B: f is Riemann integrable but not Lebesgue integrable on [0, 1].
+C: f is not Riemann integrable but Lebesgue integrable on [0, 1].
+D: f is not neither Riemann integrable nor Lebesgue integrable on [0, 1].
+### 6
+Consider the real sequence \(x_n=(-1)^n+\frac{(-1)^n}{n},\ n\in\mathbb{N}\). Then :
+A: \(\limsup_n x_n=0\) and \(\liminf_n x_n=0\)
+B: \(\limsup_n x_n=1\) and \(\liminf_n x_n=1\)
+C: \(\limsup_n x_n=1\) and \(\liminf_n x_n=-1\)
+D: \(\limsup_n x_n=0\) and \(\liminf_n x_n=-1\)
+### 7
+Let \(f:\mathbb{R}\to\mathbb{R}\) be defined as \(f(x)=x|x|\). Then :
+A: f is differentiable twice at 0
+B: f is differentiable and \(f'\) is continuous at 0, but \(f'\) is not differentiable at 0
+C: f is differentiable, but \(f'\) is not continuous at 0
+D: f is not differentiable at 0
+### 8
+Let \(f,g:[0,1]\to\mathbb{R}\) be differentiable functions such that \(f(0)=0=g(1)\) and \(f(1)=1=g(0)\). Then :
+A: \(f(x)\ne g(x)\) for all \(x\in[0,1]\)
+B: there exists \(x\in(0,1)\) such that \(f(x)=g(x)\)
+C: there exists \(x\in(0,1)\) such that \(f'(x)=g'(x)\)
+D: \(f'(x)\ne g'(x)\) for all \(x\in[0,1]\)
+### 9
+Let \(f:\mathbb{R}\to\mathbb{R}\) be a function and B be a subset of \(\mathbb{R}\). Then :
+A: f(B) is closed in \(\mathbb{R}\) if f is continuous and B is closed in \(\mathbb{R}\)
+B: B is closed in \(\mathbb{R}\) if f is continuous and f(B) is closed in \(\mathbb{R}\)
+C: f(B) is bounded in \(\mathbb{R}\) if f is uniformly continuous and B is bounded in \(\mathbb{R}\)
+D: B is bounded in \(\mathbb{R}\) if f is uniformly continuous and f(B) is bounded in \(\mathbb{R}\)
+### 10
+Let \(s_n=\sum_{k=1}^{n}(k^2+nk)/n^3\). Then the sequence \((s_n)\) :
+A: converges to 2/3
+B: converges to 5/6
+C: converges to 6/5
+D: does not converge
+### 11
+Let \(f,g:[-1,1]\to\mathbb{R}\) be functions defined by \(f(x)=x^2+1\) and \(g(x)=x^3+x\). Then :
+A: f and g are monotonic
+B: f is monotonic and g is not monotonic
+C: g is monotonic and f is not monotonic
+D: neither f nor g is monotonic
+### 12
+Consider a function \(f(x,y,z)=x^2+y^2+z^2-yz\). Then (0, 0, 0) is a :
+A: saddle point of f
+B: local maximum of f
+C: local minimum of f
+D: not a critical point of f
+### 13
+Let (X, d) be a metric space and \(F\subseteq X\). Let \(S=\{x\in X:d(x,F)=0\}\), where \(d(x,F)=\inf\{d(x,a):a\in F\}\). Then :
+A: \(S=F\)
+B: \(S\subseteq F\) and S is closed
+C: \(F\subseteq S\) and S is closed
+D: \(S=X\)
+### 14
+Let C[0, 1] represent the set of real valued continuous functions on [0, 1]. Define \(d(f,g)=\sup\{|f(x)-g(x)|:x\in[0,1]\}\). Suppose \(p(x)=1\) and \(q(x)=x-1\), then \(d(p,q)=\)
+A: 1
+B: 0
+C: 2
+D: 3
+### 15
+Let M be \(5\times4\) a real matrix and \(x\in\mathbb{R}^4\). Then the system of homogeneous equations \(Mx=0\) always has :
+A: a unique solution
+B: a non-zero solution
+C: infinitely many solutions
+D: a non-zero solution only if rank(A) \(\le3\)
+### 16
+Let V, W be vector spaces over \(\mathbb{R}\) and \(T:V\to W\) be a linear map. Then :
+A: T is one-one if T maps linearly independent subset of V to linearly independent subset of W.
+B: T is one-one if ker(T) is a proper subset of V.
+C: T is one-one if \(\dim(V)\le\dim(W)\).
+D: T is one-one and maps a spanning set of V to a spanning set of W.
+### 17
+Let \(\langle,\rangle\) be an inner product on \(\mathbb{R}^4\), v be a non-zero vector in \(\mathbb{R}^4\) and \(T:\mathbb{R}^4\to\mathbb{R}\) be defined as \(T(x)=\langle x,v\rangle\) for all \(x\in\mathbb{R}^4\). Then it is not true that :
+A: T is a linear map
+B: T is a linear map and one-one
+C: T is a linear map and \(\dim(\ker(T))=3\)
+D: T is onto
+### 18
+Let A be a real \(3\times3\) matrix with characteristic polynomial \(x^3-x^2+x+1\). Then :
+A: \(\det(A)=\text{trace}(A)=1\)
+B: \(\det(A)=1\) and \(\text{trace}(A)=-1\)
+C: \(\det(A)=-1\) and \(\text{trace}(A)=-1\)
+D: \(\det(A)=-1\) and \(\text{trace}(A)=1\)
+### 19
+Let V be a real vector space and \(S,T:V\to V\) be linear maps such that \(ST=TS\). Then :
+A: ker(S) is invariant under T
+B: ker(S) = ker(T)
+C: Im(S) = Im(T)
+D: S and T are similar
+### 20
+Let \(\wp_1(\mathbb{R})\) be the vector space of all real polynomials of degree \(\le1\) and \(T:\wp_1(\mathbb{R})\to\mathbb{R}^2\) be the linear map defined by \(T(p(x))=(p(0),p(1))\). Then :
+A: T is one-one but not onto
+B: T is onto but not one-one
+C: T is neither one-one nor onto
+D: T is one-one and onto
+### 21
+\(S=\{(x_1,x_2,x_3,x_4,x_5,x_6)\in\mathbb{R}^6:x_2=x_4=x_6\}\). Then :
+A: S is not linear subspace of \(\mathbb{R}^6\).
+B: S is a linear subspace of \(\mathbb{R}^6\) with dimension 3.
+C: S is a linear subspace of \(\mathbb{R}^6\) with dimension 4.
+D: S is a linear subspace of \(\mathbb{R}^6\) with dimension 5.
+### 22
+Consider the quadratic forms \(f(x,y)=3x^2-2xy+4y^2\) and \(g(x,y)=-4x^2+5xy-7y^2\). Then :
+A: Both f and g are positive definite.
+B: Both f and g are negative positive definite.
+C: f is positive definite and g is negative definite.
+D: f is negative definite and g is positive definite.
+### 23
+The number of homomorphisms from \(\mathbb{Z}_{12}\) to \(\mathbb{Z}_{10}\) is :
+A: 1
+B: 2
+C: 10
+D: 12
+### 24
+The Galois group of \(x^5-1\) is isomorphic to :
+A: \(\mathbb{Z}_5\)
+B: \(\mathbb{Z}_4\)
+C: \(\mathbb{Z}_2\times\mathbb{Z}_2\)
+D: \(\mathbb{Z}_2\)
+### 25
+For integers \(m,n>1\), the ring \(\mathbb{Z}_m\times\mathbb{Z}_n\) is :
+A: a field
+B: a field if m and n are relatively prime numbers
+C: a field if m and n are prime numbers
+D: never a field
+### 26
+The number of units, that is, elements that have a multiplicative inverse in the ring \(\mathbb{Z}_{18}\) is :
+A: 6
+B: 7
+C: 8
+D: 9
+### 27
+Let \(I=\{(x^2+x+1)g(x):g(x)\in\mathbb{Z}_5[x]\}\), \(J=\{(x^2+4)g(x):g(x)\in\mathbb{Z}_5[x]\}\), \(R=\mathbb{Z}_5/I\) and \(S=\mathbb{Z}_5/J\). Then :
+A: R and S are fields and are isomorphic
+B: R and S are fields, but they are not isomorphic
+C: S is a field, but R is not a field
+D: R is a field, but S is not a field
+### 28
+The number of generators of the cyclic group \(\mathbb{Z}_{20}\) is :
+A: 8
+B: 10
+C: 15
+D: 19
+### 29
+Which of the following is a Field ?
+A: \(F=\{a+b\sqrt2:a,b\in\mathbb{Z}\}\)
+B: \(F=\{a+ib:a,b\in\mathbb{Z},\ i^2=-1\}\)
+C: \(F=\{a+ib:a,b\in\mathbb{N},\ i^2=-1\}\)
+D: \(F=\{a+ib:a,b\in\mathbb{Q},\ i^2=-1\}\)
+### 30
+Consider two permutations \(\sigma=\begin{pmatrix}1&2&3&4\\2&1&4&3\end{pmatrix}\) and \(\tau=\begin{pmatrix}1&2&3&4\\3&1&4&2\end{pmatrix}\). Then :
+A: \(\sigma\) and \(\tau\) are odd permutations
+B: \(\sigma\) and \(\tau\) are even permutations
+C: \(\sigma\) is an odd and \(\tau\) is an even permutations
+D: \(\sigma\) is an even and \(\tau\) is an odd permutation
+### 31
+There exists an analytic function f(z) on \(|z|<1\) such that :
+A: \(f\left(\frac1n\right)=\frac{1}{n^2}\) and \(f\left(\frac in\right)=\frac{1}{n^2}\)
+B: \(f\left(\frac1n\right)=\frac{1}{n^2}\) and \(f\left(\frac{-i}{n}\right)=\frac{1}{n^2}\)
+C: \(f\left(\frac in\right)=\frac{1}{n^2}\) and \(f\left(\frac{-i}{n}\right)=\frac{1}{n^2}\)
+D: \(f\left(\frac{-1}{n}\right)=\frac{1}{n^2}\) and \(f\left(\frac{-i}{n}\right)=\frac{1}{n^2}\)
+### 32
+What is value of the integral \(\oint_C\frac{e^{2z}}{(z+1)^3}\,dz\) over the positively oriented circle \(C:|z|=3\) ?
+A: 0
+B: \(\frac43\pi i\,e^{-2}\)
+C: \(4\pi i\,e^{-2}\)
+D: \(\frac83\pi i\,e^{-2}\)
+### 33
+The residue of \(f(z)=\frac{1}{z^4+z^3-2z^2}\) at \(z=0\) is :
+A: 0
+B: 1/4
+C: \(-1/4\)
+D: 1
+### 34
+The function \(\sin z\) as a function from \(\mathbb{C}\) to \(\mathbb{C}\) is :
+A: conformal on entire complex plane
+B: conformal at all z where \(\text{Re}(z)=0\)
+C: conformal at all \(z\ne\frac{(2n+1)\pi}{2},\ n\in\mathbb{Z}\)
+D: conformal at all \(z=\frac{(2n+1)\pi}{2},\ n\in\mathbb{Z}\)
+### 35
+If T is a fractional linear transformation such that \(T(0)=0,\ T(1)=1\) and \(T(\infty)=\infty\), then :
+A: T is a constant map
+B: T must be identity map
+C: no such T exists
+D: there can be infinitely many such T
+### 36
+Let \(f,g:\mathbb{R}\to\mathbb{R}\) be continuous maps and \(X=\{x\in\mathbb{R}:(f(x))^2>g(x)+1\}\). Then X is :
+A: open in \(\mathbb{R}\)
+B: closed in \(\mathbb{R}\)
+C: compact
+D: connected
+### 37
+Let \(\tau_1,\tau_2\) be topologies on a set X such that \(\tau_1\subset\tau_2\). Then \(\tau_1=\tau_2\) if :
+A: X is compact in \(\tau_1\) and \(\tau_2\)
+B: X is compact in \(\tau_1\) and X is Hausdorff in \(\tau_2\)
+C: X is Hausdorff in \(\tau_1\) and X is compact in \(\tau_2\)
+D: X is Hausdorff in \(\tau_1\) and \(\tau_2\)
+### 38
+Let X and Y be compact regular spaces. Then \(X\times Y\) is :
+A: both compact and regular
+B: compact, but not regular
+C: regular, but not compact
+D: neither compact nor regular
+### 39
+Let \(\tau\) be the topology on \(\mathbb{R}\) with a basis \(\{(a,\infty):a\in\mathbb{R}\}\). Then the closure of {0} is :
+A: {0}
+B: \([0,\infty)\)
+C: \((-\infty,0]\)
+D: \(\mathbb{R}\)
+### 40
+The remainder when \(2^{1000}+3^{2000}\) is divided by 7 is :
+A: 2
+B: 3
+C: 4
+D: 5
+### 41
+The boundary value problem \(\frac{d^2y}{dx^2}+y=0,\ y(0)=1,\ y(\pi)=5\) has ______.
+A: a solution \(y=c_1\cos x+c_2\sin x\), where \(c_1,c_2\) are arbitrary constants
+B: no solution
+C: a unique solution \(y=\cos x+5\sin x\)
+D: a solution \(y=c_1e^x+c_2e^{-x}\), where \(c_1,c_2\) are arbitrary constants
+### 42
+The general solution of the differential equation \(4xy\,dx+(x^2+1)\,dy=0\) is :
+A: \((x^2+1)^2y=c\)
+B: \((x^2+1)^2y=1\)
+C: \((x^2+1)^2=cy\)
+D: \((x^2+1)^2=y\)
+### 43
+The general solution of the differential equation \(y''-2y'-3y=2e^x-10\sin x\) is :
+A: \(c_1e^{3x}+c_2e^{-x}-\frac12e^x+2\sin x-\cos x\)
+B: \(-e^{3x}+3e^{-x}-\frac12e^x+2\sin x-\cos x\)
+C: \(c_1e^{3x}+c_2e^{-x}-\frac12e^x-2\sin x+\cos x\)
+D: \(3e^{3x}-e^{-x}-\frac12e^x+2\sin x-\cos x\)
+### 44
+The general solution of the system of equations \(\frac{dx}{dt}+\frac{dy}{dt}-2x-4y=e^t\) and \(\frac{dx}{dt}+\frac{dy}{dt}-y=e^{4t}\) is :
+A: \(x=ce^{-2t}\) and \(y=-\frac23ce^{-2t}+\frac13e^{4t}-\frac13e^t\)
+B: \(x=-\frac23ce^{-2t}+\frac13e^{4t}-\frac13e^t\) and \(y=ce^{-2t}\)
+C: \(x=e^{-2t}\) and \(y=-\frac23e^{-2t}+\frac13e^{4t}-\frac13e^t\)
+D: \(x=ce^{-2t}\) and \(y=-\frac23ce^{-2t}-\frac13e^{4t}+\frac13e^t\)
+### 45
+Which one of the following properties will not be satisfied by the Green's function \(G(x,\xi)=\begin{cases}G_1(x) & \text{when } x<\xi\\ G_2(x) & \text{when } x>\xi\end{cases}\), corresponding to the boundary value problem : \(y''+xy=1,\ y(0)=0,\ y(1)=1\), and for a number \(\xi\) in the interval [0, 1].
+A: \(G_i''(x)+xG_i''(x)=0\) for \(i=1,2\)
+B: \(G_1(0)=0\) and \(G_2(1)=1\)
+C: G is continuous at \(x=\xi\)
+D: Derivative of G is also continuous at \(x=\xi\)
+### 46
+The surface which intersects the surfaces of the system governed by the PDE : \(z(x+y)=c(3z+1)\), orthogonally and which passes through the circle \(x^2+y^2=1,\ z=1\) is : (Where f is an arbitrary function and a, b are arbitrary constants.)
+A: \(x^2+y^2+z^2-2z^3=f(x-y)\)
+B: \(x^2+y^2-z^2-2z^3=b\)
+C: \(x^2+y^2=2z^3+z^2-2\)
+D: \(x-y=a\)
+### 47
+The complete integral of the PDE : \(p\cdot q=1\) is : (Where a, b, c are arbitrary constants.)
+A: \(z=2(ax+y/a+b)\)
+B: \(z=2(ax-y/b+b)\)
+C: \(z=2(ax-y/a+b)\)
+D: \(z=a^2x+y-az=c\)
+### 48
+If \(D=\frac{\partial}{\partial x}\) and \(D'=\frac{\partial}{\partial y}\), then the general solution of the PDE : \((D^2-D'^2+2D'-1)z=x\cdot y\) is : (Where f, g are arbitrary functions and a, b are arbitrary constants.)
+A: \(f(x-y+1)+g(x+y-1)-xy-2x\)
+B: \(f(x-y+1)+g(x+y-1)\)
+C: \(-xy-2x\)
+D: \(a(x-y+1)+b(x+y-1)-xy-2x\)
+### 49
+Consider the one-dimensional heat equation \(\frac{\partial u}{\partial t}=\frac{\partial^2u}{\partial x^2}\) with boundary conditions \(u(0,t)=0,\ u(\pi,t)=0\), for all t and two initial conditions \(u(x,0)=f(x)\) for \(0\le x\le\pi\). Then which one of the following is a solution of this equation satisfying the given boundary conditions ? (Where n is any positive integer and constants \(B_n\) to be determined using initial conditions.)
+A: \(B_n\sin(n\pi x)\,e^{-n^2\pi^2t}\)
+B: \(B_n\cos(n\pi x)\,e^{n^2\pi^2t}\)
+C: \(B_n\sin(nx)\,e^{-n^2t}\)
+D: \(B_n\cos(nx)\,e^{n^2t}\)
+### 50
+If \(\Delta\) is a forward difference operator with interval of differencing \(h=1\), then \(\Delta^4[(1-x)(2+5x)(2x-5)]=\) ______ .
+A: \(-10\times3!\)
+B: 0
+C: \(6\times4!\)
+D: is a polynomial of degree one
+### 51
+Estimate of \(\sqrt7\), obtained after second iteration of Newton-Raphson method, starting with initial guess \(x_0=2\), correct to 2 decimal places is :
+A: 2.65
+B: 2.75
+C: 2.53
+D: 2.81
+### 52
+Basic Gauss elimination method applied to obtain a solution of a system \(A\bar x=\bar b\) where A is a \(n\times n\) non-singular matrix, \(\bar x\) and \(\bar b\) are \(n\times1\) vectors, converts this system in \(C\bar x=\bar d\) where C is :
+A: a diagonal matrix
+B: an upper triangular matrix
+C: a lower triangular matrix
+D: \(A^{-1}\)
+### 53
+The velocities of a car, running on a straight road, at an interval of 2 minutes are given below : \[\begin{array}{l|ccccccc}\text{Time in minutes} & 0 & 2 & 4 & 6 & 8 & 10 & 12\\ \hline \text{Velocity in km/hr} & 0 & 22 & 30 & 27 & 18 & 7 & 0\end{array}\] Then the distance covered by the car, estimated by the Simpson's 1/3rd rule is :
+A: 36 km
+B: 3.556 km
+C: 21.333 km
+D: 10.667 km
+### 54
+Given that \(\frac{dy}{dx}=y-x,\ y(0)=2\). Then value of \(y(0.1)\) estimated by Runge-Kutta second order method is :
+A: 2.2
+B: 2.21
+C: 2.41
+D: 2.205
+### 55
+The stationary functions associated with the integral \(\int_0^1\left(Ty'^2-\rho\omega^2y^2\right)dx\), where T, \(\rho\) and \(\omega\) are positive constants, are ______ where \(\alpha=\sqrt{\rho\omega^2/T}\) and \(c_1,c_2\) are arbitrary constants.
+A: \(y=(c_1x+c_2)e^{\alpha x}\)
+B: \(y=c_1\cos(\alpha^2x)+c_2\sin(\alpha^2x)\)
+C: \(y=c_1e^{\alpha x}+c_2e^{-\alpha x}\)
+D: \(y=c_1\cos(\alpha x)+c_2\sin(\alpha x)\)
+### 56
+The stationary function associated with the integral : \[I=\int_0^1\left(y'^2-2\alpha yy'-2\beta y'\right)dx,\] where \(\alpha,\beta\) are constants, and with \(y(0)=0\) and \(y(1)=1\), must satisfy the differential equation :
+A: \(y'^2-2\alpha yy'-2\beta y'=0\)
+B: \(\alpha y''+y'-\alpha y-\beta=0\)
+C: \(y''=0\)
+D: \(y''-\alpha y-\beta=0\)
+### 57
+Consider a pendulum consisting of a point mass m suspended by an inextensible string of length l, as shown in the following figure. If the damping force is neglected then the kinetic energy T and the potential energy V of the system is given by : [Figure: the string of length l hangs from the origin and makes an angle \(\theta\) with the vertical (negative y-axis); the x-axis is horizontal.]
+A: \(T=\frac12ml^2\dot\theta^2\) and \(V=mgl(1-\cos\theta)+\text{constant}\)
+B: \(T=\frac12m\dot\theta^2\) and \(V=mgl(1+\cos\theta)+\text{constant}\)
+C: \(T=\frac12ml^2\dot\theta^2\) and \(V=mgl(1+\cos\theta)+\text{constant}\)
+D: \(T=\frac12m\dot\theta^2\) and \(V=mgl(1-\cos\theta)+\text{constant}\)
+### 58
+The moment of inertia of a solid sphere of a material whose density is \(\rho\) and of radius a about a diameter is :
+A: \(2\rho a^2/5\)
+B: \(8\pi\rho a^5/15\)
+C: \(4\pi\rho a^3/3\)
+D: \(2\pi\rho a^5/3\)
+### 59
+The Integral equation : \[y(x)=F(x)+\lambda\int_a^xK(x,\xi)\,y(\xi)\,d\xi,\] where F and K are given functions and \(\lambda\) and a are constants is :
+A: Volterra equation of second kind
+B: Volterra equation of first kind
+C: Fredholm equation of second kind
+D: Fredholm equation of first kind
+### 60
+The boundary value problem \(\frac{d^2y}{dx^2}+\lambda y=0,\ y(0)=0,\ y(1)=0\), corresponds to the Integral equation \(y(x)=\lambda\int_0^1K(x,\xi)\,y(\xi)\,d\xi\), where \(K(x,\xi)=\) ______ .
+A: \(\begin{cases}\xi(1-x) & \text{when } \xi<x\\ x(1-\xi) & \text{when } \xi>x\end{cases}\)
+B: \(\begin{cases}\xi(1-x) & \text{when } \xi>x\\ x(1-\xi) & \text{when } \xi<x\end{cases}\)
+C: \(\xi(1-x)\)
+D: \(x(1-\xi)\)
+### 61
+If 'K' toffees are distributed at random among 'n' children, the probability that a child will receive exactly 'r' toffees is :
+A: \(\frac{{}^KC_r\,(n-1)^{n-r}}{n^K}\)
+B: \(\frac{{}^KC_r\,(K-1)^{K-r}}{K^n}\)
+C: \(\frac{{}^KC_r\,(n-1)^r}{n^K}\)
+D: \(\frac{{}^KC_r\,(n-1)^{n-r}}{K^n}\)
+### 62
+A die is thrown twice. Let \(\Omega\) : set of all the elementary events in the sample space and be assigned the same probability. Let 'A' denote the event that first throw shows a number \(\le2\) and 'B' is the event that second throw shows at least 5, then \(P(A\cup B)\) is :
+A: 2/3
+B: 2/36
+C: 1/6
+D: 1/36
+### 63
+Suppose i, j and k are three states of a Markov chain satisfying the following 'leads to' relations \(i\to j,\ k\to j\). Then :
+A: i and k communicate
+B: \(i\to k\) but k does not lead to i
+C: \(k\to i\) but i does not lead to k
+D: Nothing can be said about i and k
+### 64
+Let \(P(A\cup B)=2P(A\cap B)\) and \(P(A)=2P(B)\), then \(P(A|B)\) is equal to :
+A: Zero
+B: 1/2
+C: 1/3
+D: 1
+### 65
+Let X be the number of tosses required to obtain a head in tossing an unbiased coin. What is the probability generating function (p.g.f.) of X ?
+A: \(\frac{1}{2^t},\ |t|<1\)
+B: \(\frac{1}{(2-t)},\ |t|<1\)
+C: \(\frac{1}{(2-t)},\ |t|>0\)
+D: \(\frac{1}{(1-t)},\ |t|>1\)
+### 66
+Let \(X_1,X_2\) be independently and identically distributed random variables with \(P(X_i=\pm1)=1/2,\ i=1,2\) if \(X_3=X_1X_2\), then which of the following options is correct ?
+A: \(X_1,X_2,X_3\) are pairwise dependent and mutually dependent
+B: \(X_1,X_2,X_3\) are pairwise dependent and mutually independent
+C: \(X_1,X_2,X_3\) are pairwise independent and mutually dependent
+D: \(X_1,X_2,X_3\) are pairwise independent and mutually independent
+### 67
+Let (X, Y) have a joint density : \[f(x,y)=\frac14,\quad -1\le x,y\le1\] What is the value of \(P(X+Y\le t),\ 0<t\le1\) ?
+A: \(t^2/2\)
+B: \(2t^2/3\)
+C: \(t^2/4\)
+D: 1/4
+### 68
+Given the joint density : \[f(x,y)=\begin{cases}2, & 0<y<x<1\\ 0, & \text{otherwise}\end{cases}\] the value of \(E(XY^2)\) is :
+A: 1/15
+B: 2/15
+C: 3/15
+D: 4/15
+### 69
+Consider the following statements : (1) State i is called recurrent if \(f_{ii}=1\) (2) A recurrent state i is null if \(\mu_i=\infty\) (3) If the series \(\sum_{n=1}^{\infty}p_{ij}(n)\) diverges, then \(g_{ij}=0\) Which of the above statements are correct ?
+A: Both (1) and (2) are correct
+B: Both (1) and (3) are correct
+C: Both (2) and (3) are correct
+D: All are correct
+### 70
+For the following probability distribution : \[dF(x)=\frac{1}{\Gamma p}(x-\theta)^{p-1}e^{-(x-\theta)}\,dx,\quad x\ge0,\ p>2\] The minimum variance bound estimator for \(\theta\) is :
+A: \(p/n\)
+B: \(\frac{(n-p)}{2}\)
+C: \(\frac{p}{(n-2)}\)
+D: \(\frac{(p-2)}{n}\)
+### 71
+Let \((X_1,X_2,\ldots,X_n)\) be a random sample from a Gamma \((\alpha,\beta)\) distribution. If \(\alpha\) is known, then the statistic \(\sum_{i=1}^nX_i^2/n\alpha(\alpha+1)\) is :
+A: unbiased and consistent for \(\beta\)
+B: unbiased and consistent for \(\beta^2\)
+C: biased and consistent for \(\beta\)
+D: biased and inconsistent for \(\beta^2\)
+### 72
+Let \(X_1,X_2,\ldots,X_n\) be a random sample from \(N(\mu,\theta)\) where \(\mu\) is known but \(\theta\) is unknown \((0<\theta<\infty)\) in order to obtain \((1-\alpha)\,100\%\) confidence interval for \(\theta\) the PIVOTAL quantity is :
+A: \(\Sigma(X_i-\mu)^2\)
+B: \(\Sigma(X_i-\bar X)^2\)
+C: \(\Sigma(X_i-\mu)^2/\theta\)
+D: \(\Sigma(X_i-\mu)^2/\theta^2\)
+### 73
+A hypothesis test for the difference two mean gave a p-value of 0.042. The conclusion to be made from this test is :
+A: This is a statistically significant result reject \(H_0\)
+B: This is not a statistically significant result do not reject \(H_0\)
+C: This is a finding which supports the alternative hypothesis \(H_1\)
+D: This is an insufficient information as specifying the level of significance is a must for testing
+### 74
+Suppose that we wish to test the claim that only very sharp students are admitted to a particular course. Average IQ of the general population is 100. The alternative suitable here is : (\(\mu\) : population mean.)
+A: \(\mu=100\)
+B: \(\mu\ne100\)
+C: \(\mu>100\)
+D: \(\mu<100\)
+### 75
+For the Absolute Error Loss (AEL) function \(l(a,\theta)=|a-\theta|\), given a prior distribution \(\pi(\theta)\) the Bayes Estimator for \(\theta\) will be :
+A: Median of the posterior distribution
+B: Mean of the posterior distribution
+C: Mode of the posterior distribution
+D: Weighted mean of the posterior distribution
+### 76
+Let \(X_1,X_2\) be independent \(N(\mu,\sigma^2)\) random variables with \(\mu\) unknown, \(\sigma^2\) known. Let \(t=(X_1+X_2)\) and \(u=(X_1-X_2)\). Then which of the following is correct ?
+A: t is complete sufficient and u is ancillary for \(\mu\).
+B: t is not sufficient and u is ancillary for \(\mu\).
+C: t is complete sufficient and u is not ancillary for \(\mu\).
+D: t is not sufficient and u is not ancillary for \(\mu\).
+### 77
+In order to test the hypothesis of unbiasedness of a coin, we toss it three times and reject the hypothesis if we get zero or three heads. Then the probability of committing a type-I error is :
+A: 1/8
+B: 1/4
+C: 1/3
+D: 1/2
+### 78
+To construct confidence interval between the difference of two means for normal populations with common but unknown variance based on small samples, we should use :
+A: F-statistic
+B: Z-statistic
+C: Fisher-Behrin's statistic
+D: \(\chi^2\)-statistic
+### 79
+The regression equation of the final exam score (Y) on the mid term examination score (X) who opted for computer programming is : \(Y=50+.744X\) for testing whether the observed value of slope is significant or not, the appropriate statistical test is :
+A: \(\chi^2\)-test for goodness of fit
+B: paired t-test
+C: t-test
+D: F-test
+### 80
+In order to test the hypothesis related to EXTRA sum of squares in the regression model : \(\underline{Y}=X\underline{\beta}+\underline{\epsilon}\), which of the following tests is used ?
+A: t-test
+B: z-test
+C: F-test
+D: \(\chi^2\)-test
+### 81
+For the k-variate general linear model which of the following expressions for variance is correct in usual notations ?
+A: \(\text{var.}(\underline{c}'\hat{\underline\beta})=(X'X)^{-1}\sigma^2\)
+B: \(\text{var.}(\underline{c}'\hat{\underline\beta})=\underline{c}'(X'X)^{-1}\sigma^2\)
+C: \(\text{var.}(\underline{c}'\hat{\underline\beta})=\underline{c}'(X'X)^{-1}\underline{c}\)
+D: \(\text{var.}(\underline{c}'\hat{\underline\beta})=\underline{c}'(X'X)^{-1}\underline{c}\,\sigma^2\)
+# Q82-86: the printed paper shows a broken glyph where \Sigma (covariance matrix) is meant; written as \Sigma.
+### 82
+Let \(\underline{X}_{2\times1}\sim N_2(\underline\mu,\Sigma)\) with \(\underline\mu=\begin{bmatrix}1\\5\end{bmatrix}\) and \(\Sigma=\begin{bmatrix}1&2\\2&5\end{bmatrix}\) then the distribution of \(\underline{c}'\underline{X}\), where \(c=\begin{pmatrix}1\\-1\end{pmatrix}\) is :
+A: N(0, 1)
+B: N(−4, 2)
+C: N(−4, 4)
+D: N(6, 2)
+### 83
+Let the sample variance covariance matrix \(A\sim W_p(n,\Sigma)\) and \(\underline{L}_{p\times1}\) be any non-null vector of constants, then the distribution of \(\underline{L}'A\underline{L}\) will be : (where \(\sigma^2L=\underline{L}'\Sigma\underline{L}\).)
+A: \(\chi^2_n\)
+B: \(\sigma^2L\,\chi^2_n\)
+C: \(\sigma L^2\)
+D: \(\frac{\chi^2_n}{\sigma L^2}\)
+### 84
+If a random vector \(\underline{X}\sim N_5(\underline\mu,\Sigma)\), then the total number of parameters of this distribution will be :
+A: 5
+B: 10
+C: 15
+D: 20
+### 85
+Let \(\underline{X}\sim N_p(\underline\mu,\Sigma)\) both \(\underline\mu\) and \(\Sigma\) are unknown, then :
+A: \(\bar{\underline{X}},\frac{A}{N}\) are unbiased for \(\underline\mu\) and \(\Sigma\)
+B: \(\bar{\underline{X}},\frac{A}{N}\) are unbiased and consistent for \(\underline\mu\) and \(\Sigma\)
+C: \(\bar{\underline{X}},\frac{A}{N}\) are unbiased and jointly sufficient for \(\underline\mu\) and \(\Sigma\)
+D: \(\bar{\underline{X}},\frac{A}{N}\) are jointly sufficient for \(\underline\mu\) and \(\Sigma\)
+### 86
+Let the random vector \(\underline{X}\sim N_p(\underline\mu,\Sigma)\), \(\Sigma\) being a non-singular matrix, then \(\underline{X}'T^{-1}\underline{X}\) is distributed as :
+A: Central \(\chi^2_p\) distribution
+B: Non-central \(\chi^2_p\) distribution
+C: Wishart distribution
+D: Hotellings-\(T^2\) distribution
+### 87
+In order to determine the correlation between the heights of children of family with the heights of their parents, one should calculate :
+A: Partial correlation
+B: Multiple correlation
+C: Cannonical correlation
+D: Concurrent correlation
+### 88
+In a life testing experiment if the failure rate is increasing or decreasing which of the following distributions will be most appropriate as a life testing model ?
+A: Negative exponential distribution
+B: Log-normal distribution
+C: Weibull distribution
+D: Burr-distribution
+### 89
+Arrivals at a service station follow Poisson distribution with 4 arrivals per hour. Then the probability that no customer arrives between 1:00 PM to 1:30 PM is :
+A: \(e^{-4}\)
+B: \(e^{-2}\)
+C: \(e^{-1}\)
+D: \(e^{-3}\)
+### 90
+In a \(2^3\) factorial experiment with 'r' blocks, the error degrees of freedom will be :
+A: \(8(r-1)\)
+B: \((7r-1)\)
+C: \(7(r-1)\)
+D: \(7r\)
+### 91
+Which of the following designs uses two restrictions on randomization ?
+A: C.R.D.
+B: R.B.D.
+C: L.S.D.
+D: One-way classification with more than one observations per cell
+### 92
+In a two-way classified data with 4 levels of factor-A and 3 levels of factor B with one observation per cell, the F-statistic to test equality of means of factor-A are :
+A: (3, 6)
+B: (4, 12)
+C: (4, 6)
+D: (3, 4)
+### 93
+In a two-way classification with one observation per cell the interaction and error are :
+A: Confounded
+B: Each can be calculated
+C: Interaction can be calculated but not the error
+D: Error alone can be calculated
+### 94
+For a given model : \(Y_{ijk}=\mu+\alpha_i+\beta_j+\epsilon_{ij}\) with \(\sum_{i=1}^n\alpha_i=0\) and \(\beta_j\sim N(0,\sigma^2b)\), then it represents a :
+A: Fixed effects model
+B: Random effects model
+C: Mixed effects model
+D: Two-way ANOVA mixed effects model
+### 95
+A population has a mean 200 and standard deviation 50. A simple random of size 100 is taken and the sample \(\bar x\) is used to estimate the population mean. Then the expected value of \(\bar x\) and standard deviation of \(\bar x\) are respectively given by :
+A: 100, 50
+B: 100, 5
+C: 200, 50
+D: 200, 5
+### 96
+From a population of size 500, a simple random sample without replacement of size 6 is : 5, 8, 7, 10, 15, 9. An unbiased estimate of population total is :
+A: 4500
+B: 3180
+C: 2860
+D: 1996
+### 97
+A population of size 5000 is divided into three strata with \(\frac{N_1}{4}=N_2=N_3\) and \(S_1=S_2=\frac{S_3}{3}\). A sample of size 80 is selected using Neyman allocation. The sample size from first strata is :
+A: 20
+B: 24
+C: 40
+D: 50
+### 98
+For stratified random sampling without replacement, the sampling variance of \(\bar y_{st}\) is : (Where symbols have their usual meanings.)
+A: \(\frac{N-n}{N}\Sigma\frac{s_i^2}{n_i}\)
+B: \(\Sigma\left(\frac{1-n_i}{N_i}\right)\frac{s_i^2}{n_i}\)
+C: \(\Sigma\frac{n_i}{N_i}\frac{s_i^2}{N_i}\)
+D: \(\Sigma\left(\frac{N_i}{N}\right)^2\frac{s_i^2}{n_i}\)
+### 99
+If f.p.c. (finite population correction) can be ignored, which of the following is true ?
+A: \(V(\bar y)_{\text{opt.}}\ge\text{Var.}(\bar y)_{\text{prop.}}\ge\text{Var.}(\bar y)_{\text{random}}\)
+B: \(V(\bar y)_{\text{opt.}}\ge\text{Var.}(\bar y)_{\text{prop.}}\le\text{Var.}(\bar y)_{\text{random}}\)
+C: \(V(\bar y)_{\text{opt.}}\le\text{Var.}(\bar y)_{\text{prop.}}\le\text{Var.}(\bar y)_{\text{random}}\)
+D: \(V(\bar y)_{\text{opt.}}\le\text{Var.}(\bar y)_{\text{prop.}}\ge\text{Var.}(\bar y)_{\text{random}}\)
+### 100
+The model (M/M/1) : (\(\infty\)/FCFS) represents which of the following queueing system :
+A: Multiple server, Exponential arrival, Poisson service
+B: Single server, Weibull arrival, Exponential service
+C: Single server, Poisson arrival, Exponential service
+D: Multiple server, Exponential arrival, Weibull service
