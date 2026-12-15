@@ -1071,5 +1071,88 @@
     "GSET-FS27-DEC2024-Q033",
     "GSET-FS27-NOV2025-Q047",
     "GSET-FS27-NOV2025-Q059"
-  ]
+  ],
+  "syllabus_scope_reaudit_2026_12_15": {
+    "date": "2026-12-15",
+    "basis": "Question-level review of the eight existing review-only records in questions_review_pending.json against the official GSET Code 27 syllabus. Question stems/options and official final-key evidence were already recorded as verified in the existing audit; this batch only re-evaluates explicit syllabus coverage.",
+    "official_syllabus_url": "https://gujaratset.ac.in/assets/syllabus/27.pdf",
+    "question_paper_urls": [
+      "https://gujaratset.ac.in/assets/papers/paperII/dec24/dec2427.pdf",
+      "https://gujaratset.ac.in/assets/papers/paperII/nov25/nov2527.pdf"
+    ],
+    "official_final_key_urls": [
+      "https://gujaratset.ac.in/assets/anskey/paperII/dec24/dec2427.pdf",
+      "https://gujaratset.ac.in/assets/anskey/paperII/nov25/nov2527.pdf"
+    ],
+    "audited_question_ids": [
+      "GSET-FS27-DEC2024-Q020",
+      "GSET-FS27-DEC2024-Q021",
+      "GSET-FS27-DEC2024-Q022",
+      "GSET-FS27-DEC2024-Q025",
+      "GSET-FS27-DEC2024-Q026",
+      "GSET-FS27-DEC2024-Q033",
+      "GSET-FS27-NOV2025-Q047",
+      "GSET-FS27-NOV2025-Q059"
+    ],
+    "syllabus_explicit_coverage_found": 0,
+    "promoted_to_active": 0,
+    "retained_review_only": 8,
+    "findings": [
+      {
+        "id": "GSET-FS27-DEC2024-Q020",
+        "topic": "Bacterial RNA polymerase sigma factor",
+        "finding": "Not explicitly listed in Code 27 syllabus; Unit III DNA/RNA profiling does not explicitly cover bacterial transcription machinery."
+      },
+      {
+        "id": "GSET-FS27-DEC2024-Q021",
+        "topic": "Lac operon regulation",
+        "finding": "Not explicitly listed in Code 27 syllabus."
+      },
+      {
+        "id": "GSET-FS27-DEC2024-Q022",
+        "topic": "Purine metabolism",
+        "finding": "Not explicitly listed in Code 27 syllabus."
+      },
+      {
+        "id": "GSET-FS27-DEC2024-Q025",
+        "topic": "Epistasis",
+        "finding": "Not explicitly listed in Code 27 syllabus."
+      },
+      {
+        "id": "GSET-FS27-DEC2024-Q026",
+        "topic": "Protein tertiary structure",
+        "finding": "Not explicitly listed in Code 27 syllabus."
+      },
+      {
+        "id": "GSET-FS27-DEC2024-Q033",
+        "topic": "Disaster Mortuary Operational Response Team (DMORT)",
+        "finding": "Not explicitly named in Code 27 syllabus; Unit I forensic institutions and Unit X medicolegal death topics do not explicitly establish this acronym/operational structure."
+      },
+      {
+        "id": "GSET-FS27-NOV2025-Q047",
+        "topic": "Forensic engineering / finite-element failure reconstruction",
+        "finding": "Not explicitly listed in Code 27 syllabus."
+      },
+      {
+        "id": "GSET-FS27-NOV2025-Q059",
+        "topic": "AAFS, LIMS, BATF and PCR roles",
+        "finding": "The tested BATF regulatory role and abbreviation matching are not explicitly listed in Code 27 syllabus; DNA profiling alone is insufficient to assign a unit."
+      }
+    ],
+    "before": {
+      "canonical_questions": 300,
+      "active_questions": 292,
+      "review_only": 8,
+      "source_verified": 300,
+      "official_final_key_verified": 300
+    },
+    "after": {
+      "canonical_questions": 300,
+      "active_questions": 292,
+      "review_only": 8,
+      "source_verified": 300,
+      "official_final_key_verified": 300
+    },
+    "decision": "All eight remain review-only. No forced syllabus unit, automatic promotion, question text change, option change, or answer change."
+  }
 }
