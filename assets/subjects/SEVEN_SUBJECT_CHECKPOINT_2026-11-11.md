@@ -1782,3 +1782,32 @@ Expected question records across these seven subjects: 3,200. Canonical JSON now
 - Evidence IDs: GSET-ENV26-NOV2025-Q071, GSET-ENV26-NOV2025-Q072, GSET-ENV26-NOV2025-Q073, GSET-ENV26-NOV2025-Q074, GSET-ENV26-NOV2025-Q075. The existing ledger/embedded-marker discrepancy remains; no historical bulk backfill performed.
 - No other subject, Code 01, Code 02, Code 28, Paper-I or app UI changed. PR #22 remains open/unmerged; no CI or Combined Debug APK PASS claimed.
 - Next batch: Environmental Sciences Code 26 November 2025 Q76–Q80, after checking the live second-pass ledger first.
+
+
+## 2026-12-15 — Forensic Science Code 27 syllabus-scope re-audit; Environmental Sciences visual-source blocker
+
+### Repository preflight
+- Live PR #22 is OPEN and UNMERGED; base `integration/combined-subject-banks`; head branch `app/import-updated-subject-banks-2026-11-10`.
+- The live branch head before this run was `d7e7dcb013e557b71d554bb56415e0d0e837a792` (Environmental Sciences Nov 2025 Q71–Q75). An earlier checkpoint line that cited `e04d43e...` as the branch head was stale; live PR metadata and branch ref are authoritative.
+- Checked the canonical subject files and progress ledger before selecting new IDs. No previously completed Forensic Science syllabus audit batch was found.
+
+### Environmental Sciences Code 26 — November 2025 Q76–Q80 BLOCKED, NOT VERIFIED
+- Official question paper URL: https://gujaratset.ac.in/assets/papers/paperII/nov25/nov2526.pdf
+- Official final key URL: https://gujaratset.ac.in/assets/anskey/paperII/nov25/nov2526.pdf
+- Official syllabus URL: https://gujaratset.ac.in/assets/syllabus/26.pdf
+- Live second-pass ledger contains Q71–Q75 but not Q76–Q80. The official PDF text parser returned Q76–Q80 text and the final key gives B, B, B, B, D; however, a visual/page-image retrieval could not be obtained in this run, and extracted text for Q78 is garbled across its options. Therefore no question in this range was counted as visually verified, no marker or source flag was changed, and no second-pass completion was claimed.
+- Blocker: visual inspection of the original official PDF page is required before this batch can be completed. The next batch was moved to a different actionable subject.
+
+### Forensic Science Code 27 — December 2024 Q20–Q22, Q25–Q26, Q33; November 2025 Q47 and Q59
+- Re-audited all eight existing review-only records in `questions_review_pending.json` against the official Code 27 syllabus: https://gujaratset.ac.in/assets/syllabus/27.pdf.
+- Official paper sources: https://gujaratset.ac.in/assets/papers/paperII/dec24/dec2427.pdf and https://gujaratset.ac.in/assets/papers/paperII/nov25/nov2527.pdf.
+- Official final keys: https://gujaratset.ac.in/assets/anskey/paperII/dec24/dec2427.pdf and https://gujaratset.ac.in/assets/anskey/paperII/nov25/nov2527.pdf.
+- Q20 bacterial RNA polymerase sigma factor, Q21 lac operon regulation, Q22 purine metabolism, Q25 epistasis, Q26 protein tertiary structure, Q33 DMORT, Q47 forensic engineering, and Q59 the AAFS/LIMS/BATF/PCR role matching are not explicitly covered by the Code 27 syllabus text. Broad adjacent unit labels are not sufficient evidence for a mapping.
+- Before → after: 300 canonical; 292 active; 8 review-only; 300/300 source-verified; 300/300 official-final-key verified. No change in active/review counts. Zero promotions; all eight retained review-only with existing notes.
+- No question wording, options, stored answers, or syllabus unit assignments changed. Detailed evidence is recorded in `assets/subjects/forensic_science/source_audit.json` under `syllabus_scope_reaudit_2026_12_15`.
+- No other subject, Paper-I, Code 01, Code 02, Code 28, or app UI was changed.
+
+### Commit and next step
+- Source-audit commit: `2c0d6c0bb422d51126da0a94654b4b8d024e7e4e`.
+- Next actionable batch: continue a different subject's official-source work; return to Environmental Sciences Q76–Q80 only after original PDF page imagery is available. Do not count this blocked range as completed.
+- PR #22 remains open/unmerged. No current CI or Combined Debug APK PASS is claimed.
