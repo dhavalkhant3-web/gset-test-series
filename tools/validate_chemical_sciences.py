@@ -103,12 +103,19 @@ def main():
     if not str(paper.get("answer_key_url", "")).endswith("/sept16/sept1603.pdf"):
         fail("September 2016 answer-key URL does not point to official final key")
     subject = next((s for s in registry.get("subjects", []) if s.get("id") == "chemical_sciences"), None)
-    if not subject or subject.get("questions_loaded") != 1300 or subject.get("source_verified") is not False:
-        fail("subject registry must report 1,300 Paper-II questions while retaining incomplete source-review status")
+    unverified = [q.get("id") for q in base + p2 if q.get("source_verified") is not True]
+    if unverified:
+        fail("questions not checked against the official paper: " + ", ".join(map(str, unverified[:10])))
+    for q in base + p2:
+        img = q.get("image_asset")
+        if img and not (ROOT / img).is_file():
+            fail(str(q.get("id")) + ": image_asset missing: " + img)
+    if not subject or subject.get("questions_loaded") != 1300 or subject.get("source_verified") is not True:
+        fail("subject registry must report 1,300 source-verified Paper-II questions")
     print("PASS: 1,250 base questions + 50 September 2016 Paper-II records = 1,300.")
     print("PASS: September 2016 Q1-Q50 all match the official FINAL answer key.")
     print("PASS: all 1,300 Paper-II answers match the official GSET answer keys for 19 papers.")
-    print("PASS: 75 Paper-III questions remain separate; source-review status is not overstated.")
+    print("PASS: 75 Paper-III questions remain separate; all 1,300 Paper-II questions are checked against the official papers.")
 
 if __name__ == "__main__":
     main()
