@@ -1968,7 +1968,7 @@ class _TestPageState extends State<TestPage> {
           if (gu && (q['question_gu'] ?? '').toString().trim().isEmpty && (q['question_en'] ?? '').toString().trim().isNotEmpty)
             Padding(padding: const EdgeInsets.only(top: 10), child: Card(color: const Color(0xFFFFF7E0), child: Padding(padding: const EdgeInsets.all(12), child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: const [
               Icon(Icons.info_outline_rounded, size: 20, color: Color(0xFF8A6100)), SizedBox(width: 8),
-              Expanded(child: Text('આ પ્રશ્નનું official પ્રશ્નપત્ર ફક્ત English માં છે, એટલે પ્રશ્ન અને વિકલ્પો English માં બતાવ્યા છે.', style: TextStyle(height: 1.35, color: Color(0xFF5C4300)))),
+              Expanded(child: Text('આ પ્રશ્નનું ગુજરાતી લખાણ app માં નથી, એટલે પ્રશ્ન અને વિકલ્પો English માં બતાવ્યા છે.', style: TextStyle(height: 1.35, color: Color(0xFF5C4300)))),
             ])))),
           const SizedBox(height: 10), Card(child: Padding(padding: const EdgeInsets.all(16), child: MathAwareText(text: _qText(q, gu, 'question'), style: Theme.of(context).textTheme.titleLarge?.copyWith(fontWeight: FontWeight.w600, height: 1.35)))),
           const SizedBox(height: 12),
