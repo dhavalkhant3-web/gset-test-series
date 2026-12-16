@@ -246,7 +246,7 @@
     ],
     "note": "Q23 remains held for an apparent official-key/content conflict. Q26 has a provisional Unit I (Geomorphology) fit, but the syllabus does not explicitly name geological time periods; expert confirmation required."
   },
-  "last_updated": "2026-11-23",
+  "last_updated": "2026-12-16",
   "dec2024_q1_q10_mapping_batch": {
     "date": "2026-11-22",
     "official_question_paper": "https://gujaratset.ac.in/assets/papers/paperII/dec24/dec2424.pdf",
@@ -523,5 +523,178 @@
     "pr22_merged": false,
     "ci_or_apk_claimed": false,
     "next_batch": "Geography Code 24 December 2024 Q21-Q30"
+  },
+  "dec2024_q21_q30_oceanography_mapping_batch": {
+    "date": "2026-12-16",
+    "official_question_paper": "https://gujaratset.ac.in/assets/papers/paperII/dec24/dec2424.pdf",
+    "official_final_answer_key": "https://gujaratset.ac.in/assets/anskey/paperII/dec24/dec2424.pdf",
+    "official_syllabus": "https://gujaratset.ac.in/assets/syllabus/24.pdf",
+    "printed_pages": [
+      8,
+      9,
+      10,
+      11
+    ],
+    "pdf_page_indexes_zero_based": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "visual_evidence": "Official PDF page images inspected directly: Q21 on PDF page index 7; Q22-Q24 on index 8; Q25-Q27 on index 9; Q28-Q30 on index 10.",
+    "questions": [
+      {
+        "question_no": 21,
+        "official_final_key": "D",
+        "stored_answer": "D",
+        "source_verified": true,
+        "answer_key_verified": true,
+        "syllabus_unit": "Unit III",
+        "syllabus_mapping_status": "verified",
+        "review_flag": true
+      },
+      {
+        "question_no": 22,
+        "official_final_key": "B",
+        "stored_answer": "B",
+        "source_verified": true,
+        "answer_key_verified": true,
+        "syllabus_unit": "Unit III",
+        "syllabus_mapping_status": "verified",
+        "review_flag": true
+      },
+      {
+        "question_no": 23,
+        "official_final_key": "D",
+        "stored_answer": "D",
+        "source_verified": true,
+        "answer_key_verified": true,
+        "syllabus_unit": "Unit III",
+        "syllabus_mapping_status": "verified",
+        "review_flag": true
+      },
+      {
+        "question_no": 24,
+        "official_final_key": "B",
+        "stored_answer": "B",
+        "source_verified": true,
+        "answer_key_verified": true,
+        "syllabus_unit": "Unit III",
+        "syllabus_mapping_status": "verified",
+        "review_flag": true
+      },
+      {
+        "question_no": 25,
+        "official_final_key": "C",
+        "stored_answer": "C",
+        "source_verified": true,
+        "answer_key_verified": true,
+        "syllabus_unit": "Unit III",
+        "syllabus_mapping_status": "verified",
+        "review_flag": true
+      },
+      {
+        "question_no": 26,
+        "official_final_key": "A",
+        "stored_answer": "A",
+        "source_verified": true,
+        "answer_key_verified": true,
+        "syllabus_unit": "Unit III",
+        "syllabus_mapping_status": "verified",
+        "review_flag": true
+      },
+      {
+        "question_no": 27,
+        "official_final_key": "A",
+        "stored_answer": "A",
+        "source_verified": true,
+        "answer_key_verified": true,
+        "syllabus_unit": "Unit III",
+        "syllabus_mapping_status": "verified",
+        "review_flag": true
+      },
+      {
+        "question_no": 28,
+        "official_final_key": "C",
+        "stored_answer": "C",
+        "source_verified": true,
+        "answer_key_verified": true,
+        "syllabus_unit": "Unit III",
+        "syllabus_mapping_status": "verified",
+        "review_flag": true
+      },
+      {
+        "question_no": 29,
+        "official_final_key": "C",
+        "stored_answer": "C",
+        "source_verified": true,
+        "answer_key_verified": true,
+        "syllabus_unit": "Unit III",
+        "syllabus_mapping_status": "verified",
+        "review_flag": true
+      },
+      {
+        "question_no": 30,
+        "official_final_key": "A",
+        "stored_answer": "A",
+        "source_verified": true,
+        "answer_key_verified": true,
+        "syllabus_unit": "Unit III",
+        "syllabus_mapping_status": "verified",
+        "review_flag": true
+      }
+    ],
+    "answer_key_parity": {
+      "checked": 10,
+      "matches": 10,
+      "mismatches": 0
+    },
+    "source_visual_review": {
+      "stems_checked": 10,
+      "options_checked": 40,
+      "figures_or_tables": 0,
+      "visual_pages_inspected": 4
+    },
+    "transcription_corrections": {
+      "Q24": "Restored four option sequences exactly as printed: ii,i,iii / ii,iii,i / iii,i,ii / iii,ii,i.",
+      "Q25": "Corrected OCR corruption 'temperatu1' to printed 'temperature'.",
+      "Q27": "Corrected OCR corruption 'NOT notice' to printed 'NOT noticed'."
+    },
+    "mapping": {
+      "verified": 10,
+      "unit": "Unit III",
+      "rationale": "Every question tests oceanography content explicitly named in official Unit III: currents, seawater temperature/salinity/density, ocean relief and continental margins, tsunami, and seafloor features."
+    },
+    "before": {
+      "canonical_total": 606,
+      "active": 304,
+      "review_only": 302,
+      "source_verified": 604,
+      "answer_key_verified": 606,
+      "syllabus_mapping_verified": 304,
+      "syllabus_mapping_provisional": 15,
+      "syllabus_mapping_pending": 287,
+      "dec2024_mapping_verified": 6,
+      "dec2024_mapping_provisional": 9,
+      "dec2024_mapping_pending": 85
+    },
+    "after": {
+      "canonical_total": 606,
+      "active": 304,
+      "review_only": 302,
+      "source_verified": 604,
+      "answer_key_verified": 606,
+      "syllabus_mapping_verified": 314,
+      "syllabus_mapping_provisional": 15,
+      "syllabus_mapping_pending": 277,
+      "dec2024_mapping_verified": 16,
+      "dec2024_mapping_provisional": 9,
+      "dec2024_mapping_pending": 75
+    },
+    "promotion_gate": "All ten remain review-only (review_flag=true) pending existing human promotion approval; this batch resolves their syllabus mapping only.",
+    "no_other_subjects_changed": true,
+    "pr22_merged": false,
+    "ci_or_apk_claimed": false,
+    "next_batch": "Geography Code 24 December 2024 Q31-Q40, after confirming IDs are not already audited."
   }
 }
