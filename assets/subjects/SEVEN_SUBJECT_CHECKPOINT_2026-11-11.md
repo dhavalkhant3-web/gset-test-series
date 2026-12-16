@@ -1811,3 +1811,14 @@ Expected question records across these seven subjects: 3,200. Canonical JSON now
 - Source-audit commit: `2c0d6c0bb422d51126da0a94654b4b8d024e7e4e`.
 - Next actionable batch: continue a different subject's official-source work; return to Environmental Sciences Q76–Q80 only after original PDF page imagery is available. Do not count this blocked range as completed.
 - PR #22 remains open/unmerged. No current CI or Combined Debug APK PASS is claimed.
+
+
+## 2026-12-16 — Geography Code 24 December 2024 Q21–Q30 official-source and Unit III mapping batch
+- Preflight: live PR #22 OPEN/UNMERGED; branch `app/import-updated-subject-banks-2026-11-10`, head `0dbcd6dee03ef963c66af0fd811044f32482026f`. Inspected PR metadata, branch ref, recent commit history, Geography canonical questions, source audit, paper manifest and seven-subject checkpoint. Q21-Q30 were present but syllabus-mapping pending; no prior completed mapping batch for this range was found.
+- Official sources: question paper https://gujaratset.ac.in/assets/papers/paperII/dec24/dec2424.pdf ; final answer key https://gujaratset.ac.in/assets/anskey/paperII/dec24/dec2424.pdf ; syllabus https://gujaratset.ac.in/assets/syllabus/24.pdf.
+- Directly inspected official PDF page images: zero-based pages 7-10 (printed pages 8-11). Q21-Q30 stems and all 40 English options visually checked. No figures/tables in this range. Q24 option OCR restored to exact sequences; Q25 'temperatu1' corrected to 'temperature'; Q27 'NOT notice' corrected to 'NOT noticed'.
+- Official final-key parity: Q21 D, Q22 B, Q23 D, Q24 B, Q25 C, Q26 A, Q27 A, Q28 C, Q29 C, Q30 A; 10/10 match canonical answers.
+- Official Code 24 Unit III explicitly covers Oceanography: currents/circulation, seawater temperature/salinity/density, ocean relief and margins, tsunami hazard, and ocean-floor features. All ten mapped to Unit III. They remain review-only (review_flag=true) under the existing human promotion gate; no active promotion.
+- Before → after Geography canonical: 606 total, 304 active, 302 review-only, 604 source-verified, 606 final-key verified. Syllabus mapping verified 304→314; provisional 15 unchanged; pending 287→277. December 2024 mapping verified 6→16; provisional 9 unchanged; pending 85→75. Review-only and active counts unchanged.
+- Evidence recorded in Geography questions.json, source_audit.json, papers.json and this checkpoint. No other subject changed. PR #22 remains open/unmerged. No CI or APK PASS claimed.
+- Next batch: Geography Code 24 December 2024 Q31-Q40 after checking the current audit ledger for duplicates.
