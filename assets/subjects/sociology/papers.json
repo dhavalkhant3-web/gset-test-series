@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "subject_id": "sociology",
+  "subject_code": "09",
+  "name_en": "Sociology",
+  "medium": "English & Gujarati",
+  "paper_pattern": {
+    "questions": 100,
+    "marks": 200,
+    "duration_minutes": 120
+  },
+  "papers": [
+    {
+      "paper_id": "sociology_nov25_p2",
+      "exam": "November 2025",
+      "year": "2025",
+      "subject_code": "09",
+      "question_count": 100,
+      "marks": 200,
+      "question_paper_pdf": "nov2509.pdf",
+      "answer_key_pdf": "nov2509.pdf",
+      "questions_loaded": 100,
+      "questions_loaded_count": 100,
+      "answer_key_verified": true,
+      "question_source_verified": true,
+      "source_verified": true,
+      "status": "source_verified_final_key_matched",
+      "source": "100 bilingual questions read from the official booklet on gujaratset.ac.in; official final key matched.",
+      "review_count": 3,
+      "unit_mapping_status": "not_mapped_official_question_to_unit_map"
+    }
+  ]
+}
