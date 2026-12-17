@@ -1,0 +1,22 @@
+{
+ "subjectName": "Earth Sciences",
+ "subjectCode": "20",
+ "status": "OFFICIAL_FINAL_KEY_MATCHED_REVIEW_ITEMS_FLAGGED",
+ "papers_loaded": 6,
+ "questions_loaded": 600,
+ "official_key_matches": 600,
+ "answer_key_mismatches": 0,
+ "review_flagged": 30,
+ "ai_check_counts": {
+  "agrees": 551,
+  "review": 48,
+  "n/a": 1
+ },
+ "non_evaluated_questions": 1,
+ "syllabus_units": 28,
+ "question_source_verified": 0,
+ "tips_source": "Assistant-written study tips in the supplied bank; not official content.",
+ "review_note": "Official final-key answers were checked against supplied key PDFs. The 48 ai_check=review entries and the one official Z item remain flagged; official answers are preserved. Full question text visual review is pending.",
+ "answer_key_disagreements_resolved": 19,
+ "review_summary": "All 600 official answer-key letters were rechecked. Nineteen AI-vs-key disagreement flags were cleared after confirming the official key; 29 ambiguous/low-confidence content questions and the one official Z/non-evaluated question remain flagged."
+}
