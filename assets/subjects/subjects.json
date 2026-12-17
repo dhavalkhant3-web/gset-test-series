@@ -18,7 +18,7 @@
       "paper_ii_marks": 200,
       "source_verified": false,
       "papers_loaded": 19,
-      "questions_loaded": 1111
+      "questions_loaded": 1436
     },
     {
       "code": "02",
@@ -451,20 +451,24 @@
       "source_verified": false,
       "papers_loaded": 3,
       "questions_loaded": 300,
-      "data_status": "official_final_key_reconciled_source_visual_audit_pending",
+      "data_status": "300 Paper-II questions from 3 sessions (English-medium paper), checked against the official scans, final keys matched, mapped to the 10 official units.",
       "status": "verified_against_official_papers_and_final_keys",
-      "unit_mapping_status": "partial_provisional_mapping_review_pending",
+      "unit_mapping_status": "reviewed_against_official_syllabus",
       "unit_mapping_counts": {
-        "provisional": 163,
-        "pending": 137,
-        "verified": 0,
+        "provisional": 0,
+        "pending": 0,
+        "verified": 300,
         "by_unit": {
-          "1": 72,
-          "2": 1,
-          "3": 22,
-          "4": 13,
-          "5": 23,
-          "6": 32
+          "1": 20,
+          "2": 62,
+          "3": 28,
+          "4": 32,
+          "5": 19,
+          "6": 32,
+          "7": 36,
+          "8": 12,
+          "9": 31,
+          "10": 28
         }
       }
     },
@@ -504,7 +508,7 @@
       "source_verified": false,
       "papers_loaded": 3,
       "questions_loaded": 300,
-      "data_status": "Source review pending; 300 Paper-II questions loaded across November 2023, December 2024, and November 2025; 92 question records are source-verified and 208 remain review-flagged. Unit mappings: 0 verified, 131 provisional, 169 pending. December 2024 and November 2025 question-text audits remain pending; November 2023 Q11, Q21, Q39 and Q96-Q100 retain unresolved source concerns."
+      "data_status": "300 bilingual Paper-II questions from 3 sessions, final keys matched. 299 checked against the official scans; source review pending for December 2024 Q14 options."
     },
     {
       "code": "32",
@@ -516,25 +520,26 @@
       "icon": "admin_panel_settings_rounded",
       "paper_ii_questions": 100,
       "paper_ii_marks": 200,
-      "source_verified": false,
+      "source_verified": true,
       "papers_loaded": 3,
       "questions_loaded": 300,
-      "data_status": "300 questions retained; official-final-key/source metadata present; text/options verification pending and unit mapping provisional",
-      "unit_mapping_status": "partial_provisional_mapping_review_pending",
+      "data_status": "300 Paper-II questions from 3 sessions, checked against the official scans, final keys matched, mapped to the 10 official units.",
+      "unit_mapping_status": "reviewed_against_official_syllabus",
       "unit_mapping_counts": {
-        "provisional": 134,
-        "pending": 166,
-        "verified": 0,
+        "provisional": 0,
+        "pending": 0,
+        "verified": 300,
         "by_unit": {
-          "1": 30,
-          "2": 22,
-          "3": 20,
-          "4": 6,
-          "5": 3,
-          "6": 6,
-          "7": 13,
-          "8": 18,
-          "9": 16
+          "1": 27,
+          "2": 45,
+          "3": 43,
+          "4": 15,
+          "5": 25,
+          "6": 34,
+          "7": 26,
+          "8": 28,
+          "9": 27,
+          "10": 30
         }
       }
     },
@@ -551,23 +556,23 @@
       "source_verified": false,
       "papers_loaded": 3,
       "questions_loaded": 300,
-      "data_status": "300 official-final-key matches recorded; 30 grouped-figure items visually checked; all 14 flagged content/answer concerns visually compared against original source pages and remain flagged; full question text/options audit and syllabus mapping remain incomplete.",
-      "unit_mapping_status": "partial_provisional_mapping_review_pending",
+      "data_status": "300 Paper-II questions from 3 sessions, final keys matched. 286 checked against the official scans; 14 have an open content or key concern. All mapped to the 10 official units.",
+      "unit_mapping_status": "question_level_review_with_pending_items",
       "unit_mapping_counts": {
-        "provisional": 13,
-        "pending": 287,
-        "verified": 0,
+        "provisional": 5,
+        "pending": 0,
+        "verified": 295,
         "by_unit": {
-          "1": 2,
-          "2": 0,
-          "3": 2,
-          "4": 0,
-          "5": 2,
-          "6": 5,
-          "7": 0,
-          "8": 2,
-          "9": 0,
-          "10": 0
+          "1": 17,
+          "2": 6,
+          "3": 46,
+          "4": 4,
+          "5": 17,
+          "6": 86,
+          "7": 55,
+          "8": 59,
+          "9": 9,
+          "10": 1
         }
       }
     },

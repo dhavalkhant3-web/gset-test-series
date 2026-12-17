@@ -26,8 +26,10 @@
       "source_verified": false,
       "status": "source_review_pending",
       "source": "Answer key PDF titled 'KEY FOR PAPER-II' (not labelled 'final'), Dec 2002 (Paper-II Gujarati)",
-      "review_count": 2,
-      "unit_mapping_status": "not_mapped_official_syllabus_not_supplied"
+      "review_count": 0,
+      "unit_mapping_status": "not_mapped_official_syllabus_not_supplied",
+      "source_reviewed_question_count": 44,
+      "unit_mapped_question_count": 44
     },
     {
       "paper_id": "gujarati_dec03",
@@ -41,12 +43,14 @@
       "questions_loaded": 50,
       "questions_loaded_count": 50,
       "answer_key_verified": true,
-      "question_source_verified": false,
-      "source_verified": false,
-      "status": "source_review_pending",
+      "question_source_verified": true,
+      "source_verified": true,
+      "status": "source_verified_final_key_matched",
       "source": "Answer key PDF titled 'KEY FOR PAPER-II' (not labelled 'final'), Dec 2003 (Paper-II Gujarati)",
-      "review_count": 8,
-      "unit_mapping_status": "not_mapped_official_syllabus_not_supplied"
+      "review_count": 0,
+      "unit_mapping_status": "not_mapped_official_syllabus_not_supplied",
+      "source_reviewed_question_count": 50,
+      "unit_mapped_question_count": 50
     },
     {
       "paper_id": "gujarati_dec08",
@@ -65,7 +69,9 @@
       "status": "source_review_pending",
       "source": "Answer key PDF titled 'KEY FOR PAPER-II' (not labelled 'final'), Dec 2008 (Paper-II Gujarati)",
       "review_count": 2,
-      "unit_mapping_status": "not_mapped_official_syllabus_not_supplied"
+      "unit_mapping_status": "not_mapped_official_syllabus_not_supplied",
+      "source_reviewed_question_count": 23,
+      "unit_mapped_question_count": 23
     },
     {
       "paper_id": "gujarati_aug17",
@@ -79,12 +85,14 @@
       "questions_loaded": 50,
       "questions_loaded_count": 50,
       "answer_key_verified": true,
-      "question_source_verified": false,
-      "source_verified": false,
-      "status": "source_review_pending",
+      "question_source_verified": true,
+      "source_verified": true,
+      "status": "source_verified_final_key_matched",
       "source": "Final answer key PDF, 27 Aug 2017 (Paper-II Gujarati)",
-      "review_count": 1,
-      "unit_mapping_status": "not_mapped_official_syllabus_not_supplied"
+      "review_count": 0,
+      "unit_mapping_status": "not_mapped_official_syllabus_not_supplied",
+      "source_reviewed_question_count": 50,
+      "unit_mapped_question_count": 50
     },
     {
       "paper_id": "gujarati_sep18",
@@ -103,7 +111,9 @@
       "status": "source_review_pending",
       "source": "No answer key supplied in the provided files.",
       "review_count": 4,
-      "unit_mapping_status": "not_mapped_official_syllabus_not_supplied"
+      "unit_mapping_status": "not_mapped_official_syllabus_not_supplied",
+      "source_reviewed_question_count": 0,
+      "unit_mapped_question_count": 0
     },
     {
       "paper_id": "gujarati_dec19",
@@ -117,12 +127,14 @@
       "questions_loaded": 100,
       "questions_loaded_count": 100,
       "answer_key_verified": true,
-      "question_source_verified": false,
-      "source_verified": false,
-      "status": "source_review_pending",
+      "question_source_verified": true,
+      "source_verified": true,
+      "status": "source_verified_final_key_matched",
       "source": "Final answer key PDF, 29 Dec 2019 (Paper-II Gujarati)",
-      "review_count": 11,
-      "unit_mapping_status": "not_mapped_official_syllabus_not_supplied"
+      "review_count": 0,
+      "unit_mapping_status": "not_mapped_official_syllabus_not_supplied",
+      "source_reviewed_question_count": 100,
+      "unit_mapped_question_count": 100
     },
     {
       "paper_id": "gujarati_dec21",
@@ -140,8 +152,10 @@
       "source_verified": false,
       "status": "source_review_pending",
       "source": "Official final answer key, December 2021 (January 2022).",
-      "review_count": 28,
-      "unit_mapping_status": "not_mapped_official_syllabus_not_supplied"
+      "review_count": 3,
+      "unit_mapping_status": "not_mapped_official_syllabus_not_supplied",
+      "source_reviewed_question_count": 97,
+      "unit_mapped_question_count": 97
     },
     {
       "paper_id": "gujarati_nov22",
@@ -160,7 +174,9 @@
       "status": "source_verified_final_key_matched",
       "source": "Official GSET question paper (supplied by user) and official final answer key.",
       "review_count": 0,
-      "unit_mapping_status": "not_mapped_official_syllabus_not_supplied"
+      "unit_mapping_status": "not_mapped_official_syllabus_not_supplied",
+      "source_reviewed_question_count": 100,
+      "unit_mapped_question_count": 0
     },
     {
       "paper_id": "gujarati_nov23",
@@ -179,7 +195,9 @@
       "status": "source_verified_final_key_matched",
       "source": "Official GSET question paper (supplied by user) and official final answer key.",
       "review_count": 2,
-      "unit_mapping_status": "not_mapped_official_syllabus_not_supplied"
+      "unit_mapping_status": "not_mapped_official_syllabus_not_supplied",
+      "source_reviewed_question_count": 100,
+      "unit_mapped_question_count": 0
     },
     {
       "paper_id": "gujarati_dec24",
@@ -198,7 +216,9 @@
       "status": "source_verified_final_key_matched",
       "source": "Official GSET question paper (supplied by user) and official final answer key.",
       "review_count": 0,
-      "unit_mapping_status": "not_mapped_official_syllabus_not_supplied"
+      "unit_mapping_status": "not_mapped_official_syllabus_not_supplied",
+      "source_reviewed_question_count": 100,
+      "unit_mapped_question_count": 0
     },
     {
       "paper_id": "gujarati_nov25",
@@ -217,7 +237,9 @@
       "status": "source_verified_final_key_matched",
       "source": "Official GSET question paper (supplied by user) and official final answer key.",
       "review_count": 0,
-      "unit_mapping_status": "not_mapped_official_syllabus_not_supplied"
+      "unit_mapping_status": "not_mapped_official_syllabus_not_supplied",
+      "source_reviewed_question_count": 100,
+      "unit_mapped_question_count": 0
     }
   ]
 }

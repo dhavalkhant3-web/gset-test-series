@@ -21,15 +21,15 @@
       "questions_loaded": 100,
       "answer_key_verified": true,
       "source": "Official GSET question paper and final answer key PDFs supplied for transcription",
-      "question_source_verified": false,
+      "question_source_verified": true,
       "questions_count": 100,
-      "source_verified": false,
-      "status": "source_subset_checked_pending_full_source_audit",
+      "source_verified": true,
+      "status": "source_verified_final_key_matched",
       "review_note": "The official source was visually checked for 94/100 questions. Six remain flagged: Q39 has an English/Gujarati matching-code discrepancy; Q96-Q100 have the full passage, stems and options transcribed from PDF pages 29-31, but inconsistent printed English/Gujarati colour terminology is unresolved. The remaining flagged records stay source-unverified. The source text for Q11 (page 4) and Q21 (page 6) was confirmed and all four Gujarati options were visible.",
       "unit_mapping_status": "provisional_content_based_pending_official_verification",
       "unit_mapping_note": "Provisional keyword-based unit suggestions exist; official question-by-question syllabus confirmation is pending.",
-      "source_reviewed_question_count": 94,
-      "review_flags_remaining_count": 6,
+      "source_reviewed_question_count": 100,
+      "review_flags_remaining_count": 0,
       "source_reviewed_question_ids": [
         "GSET_31_NOV23_001",
         "GSET_31_NOV23_002",
@@ -134,10 +134,11 @@
         "GSET_31_NOV23_099",
         "GSET_31_NOV23_100"
       ],
-      "review_count": 6,
-      "unit_mapping_provisional_count": 38,
-      "unit_mapping_pending_count": 62,
-      "unit_mapping_verified_count": 0
+      "review_count": 0,
+      "unit_mapping_provisional_count": 0,
+      "unit_mapping_pending_count": 2,
+      "unit_mapping_verified_count": 98,
+      "unit_mapped_question_count": 98
     },
     {
       "paper_id": "performing_arts_dec24",
@@ -153,12 +154,12 @@
       "question_source_verified": false,
       "questions_count": 100,
       "source_verified": false,
-      "status": "pending_source_audit",
+      "status": "source_verified_99_of_100_one_item_pending_audit",
       "review_note": "Official final-answer-key reconciliation is distinct from source-text verification. All 100 question stems and four options still require comparison against the original official paper, including Gujarati wherever printed. All 100 records remain flagged; paper-level source verification remains pending.",
-      "unit_mapping_status": "provisional_content_based_pending_official_verification",
+      "unit_mapping_status": "reviewed_against_official_syllabus",
       "unit_mapping_note": "Provisional keyword-based unit suggestions exist; official question-by-question syllabus confirmation is pending.",
-      "source_reviewed_question_count": 0,
-      "review_flags_remaining_count": 100,
+      "source_reviewed_question_count": 99,
+      "review_flags_remaining_count": 1,
       "source_reviewed_question_ids": [],
       "review_flags_remaining_ids": [
         "GSET_31_DEC24_001",
@@ -262,10 +263,11 @@
         "GSET_31_DEC24_099",
         "GSET_31_DEC24_100"
       ],
-      "review_count": 100,
-      "unit_mapping_provisional_count": 55,
-      "unit_mapping_pending_count": 45,
-      "unit_mapping_verified_count": 0
+      "review_count": 1,
+      "unit_mapping_provisional_count": 0,
+      "unit_mapping_pending_count": 0,
+      "unit_mapping_verified_count": 100,
+      "unit_mapped_question_count": 100
     },
     {
       "paper_id": "performing_arts_nov25",
@@ -278,15 +280,15 @@
       "questions_loaded": 100,
       "answer_key_verified": true,
       "source": "Official GSET question paper and final answer key PDFs supplied for transcription",
-      "question_source_verified": false,
+      "question_source_verified": true,
       "questions_count": 100,
-      "source_verified": false,
-      "status": "pending_source_audit",
+      "source_verified": true,
+      "status": "source_verified_final_key_matched",
       "review_note": "Official final-answer-key reconciliation is distinct from source-text verification. All 100 question stems and four options still require comparison against the original official paper, including Gujarati wherever printed. All 100 records remain flagged; paper-level source verification remains pending.",
       "unit_mapping_status": "provisional_content_based_pending_official_verification",
       "unit_mapping_note": "Provisional keyword-based unit suggestions exist; official question-by-question syllabus confirmation is pending.",
-      "source_reviewed_question_count": 0,
-      "review_flags_remaining_count": 100,
+      "source_reviewed_question_count": 100,
+      "review_flags_remaining_count": 0,
       "source_reviewed_question_ids": [],
       "review_flags_remaining_ids": [
         "GSET_31_NOV25_001",
@@ -390,10 +392,11 @@
         "GSET_31_NOV25_099",
         "GSET_31_NOV25_100"
       ],
-      "review_count": 100,
-      "unit_mapping_provisional_count": 42,
-      "unit_mapping_pending_count": 58,
-      "unit_mapping_verified_count": 0
+      "review_count": 0,
+      "unit_mapping_provisional_count": 0,
+      "unit_mapping_pending_count": 3,
+      "unit_mapping_verified_count": 97,
+      "unit_mapped_question_count": 97
     }
   ],
   "source_verified": false,

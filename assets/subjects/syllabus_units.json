@@ -90,12 +90,12 @@
         {
           "id": "unit_1",
           "number": 1,
-          "name": "Indian Philosophical Systems - part (a)"
+          "name": "Indian Philosophical Systems – Part (a)"
         },
         {
           "id": "unit_2",
           "number": 2,
-          "name": "Indian Philosophical Systems - part (b)"
+          "name": "Indian Philosophical Systems – Part (b)"
         },
         {
           "id": "unit_3",
@@ -105,17 +105,37 @@
         {
           "id": "unit_4",
           "number": 4,
-          "name": "Mathematics"
+          "name": "Health and Well-being"
         },
         {
           "id": "unit_5",
           "number": 5,
-          "name": "Science and Technology"
+          "name": "Architecture"
         },
         {
           "id": "unit_6",
           "number": 6,
-          "name": "Health, Wellness and Yoga"
+          "name": "Mathematics"
+        },
+        {
+          "id": "unit_7",
+          "number": 7,
+          "name": "Chemistry and Metallurgy"
+        },
+        {
+          "id": "unit_8",
+          "number": 8,
+          "name": "Life Sciences, Agriculture and Ecology"
+        },
+        {
+          "id": "unit_9",
+          "number": 9,
+          "name": "Kala"
+        },
+        {
+          "id": "unit_10",
+          "number": 10,
+          "name": "Ancient India and World"
         }
       ]
     },
@@ -164,25 +184,25 @@
         {
           "id": "unit_7",
           "number": 7,
-          "name": "Indian Classical Dance",
+          "name": "Indian Classical Dance / Modern Indian Theatre",
           "notes": ""
         },
         {
           "id": "unit_8",
           "number": 8,
-          "name": "Indian Classical Dance in Independent India",
+          "name": "Indian Classical Dance in Independent India / Acting and Direction",
           "notes": ""
         },
         {
           "id": "unit_9",
           "number": 9,
-          "name": "Dance Education, Pedagogy and Research",
+          "name": "Dance Education, Pedagogy and Research / Theatre Design and techniques",
           "notes": ""
         },
         {
           "id": "unit_10",
           "number": 10,
-          "name": "International dance and interactions",
+          "name": "International dance and interactions / Theatre Education, Pedagogy and Research",
           "notes": ""
         }
       ]
@@ -196,7 +216,7 @@
         {
           "id": "unit_1",
           "number": 1,
-          "name": "Introduction to Public Administration"
+          "name": "Introduction to Public Administration and Principles of Organization; Personnel Administration"
         },
         {
           "id": "unit_2",
@@ -216,7 +236,7 @@
         {
           "id": "unit_5",
           "number": 5,
-          "name": "Comparative and Development Administration"
+          "name": "Development Administration"
         },
         {
           "id": "unit_6",
@@ -236,6 +256,11 @@
         {
           "id": "unit_9",
           "number": 9,
+          "name": "Governance and Good Governance"
+        },
+        {
+          "id": "unit_10",
+          "number": 10,
           "name": "Research Methodology"
         }
       ]
@@ -985,6 +1010,192 @@
           "id": "unit_10",
           "number": 10,
           "name": "Extension Management and Community Development"
+        }
+      ]
+    },
+    "gujarati": {
+      "code": "06",
+      "name_en": "Gujarati",
+      "units": [
+        {
+          "id": "unit_1",
+          "number": 1,
+          "name": "ગુજરાતી સાહિત્યનો ઇતિહાસ"
+        },
+        {
+          "id": "unit_2",
+          "number": 2,
+          "name": "સાહિત્યસિદ્ધાંત : ભારતીય અને પાશ્ચાત્ય સંદર્ભે"
+        },
+        {
+          "id": "unit_3",
+          "number": 3,
+          "name": "ગુજરાતી વિવેચન"
+        },
+        {
+          "id": "unit_4",
+          "number": 4,
+          "name": "ભાષાવિજ્ઞાન"
+        },
+        {
+          "id": "unit_5",
+          "number": 5,
+          "name": "સાહિત્યિક સંશોધન"
+        },
+        {
+          "id": "unit_6",
+          "number": 6,
+          "name": "સાહિત્યસ્વરૂપો"
+        },
+        {
+          "id": "unit_7",
+          "number": 7,
+          "name": "ભારતીય કૃતિઓ"
+        },
+        {
+          "id": "unit_8",
+          "number": 8,
+          "name": "ગુજરાતી કૃતિઓ"
+        },
+        {
+          "id": "unit_9",
+          "number": 9,
+          "name": "વિશ્વસાહિત્ય : સિદ્ધાંત અને કૃતિઓ"
+        },
+        {
+          "id": "unit_10",
+          "number": 10,
+          "name": "સાહિત્ય અને આંતરવિદ્યાઓ"
+        }
+      ],
+      "status": "official_syllabus_registered_question_mappings_explicit",
+      "source_note": "Official GSET Gujarati Code 06 syllabus PDF. Unit titles are configured here; canonical question records contain explicit syllabus_unit, unit_number and unit_id references. The syllabus validator checks that these references resolve consistently to the official configured units; it does not infer or create mappings.",
+      "official_pdf": "https://gujaratset.ac.in/assets/syllabus/06.pdf"
+    },
+    "sanskrit": {
+      "code": "07",
+      "name_en": "Sanskrit",
+      "official_pdf": "https://gujaratset.ac.in/assets/syllabus/07.pdf",
+      "units": [
+        {
+          "id": "unit_1",
+          "number": 1,
+          "name": "Vedic Literature — General Introduction",
+          "name_gu": "वैदिक-साहित्य का सामान्य परिचय"
+        },
+        {
+          "id": "unit_2",
+          "number": 2,
+          "name": "Vedic Literature — Specific Study",
+          "name_gu": "वैदिक-साहित्य का विशिष्ट अध्ययन"
+        },
+        {
+          "id": "unit_3",
+          "number": 3,
+          "name": "Philosophical Literature — General Introduction",
+          "name_gu": "दर्शन-साहित्य का सामान्य परिचय"
+        },
+        {
+          "id": "unit_4",
+          "number": 4,
+          "name": "Philosophical Literature — Specific Study",
+          "name_gu": "दर्शन-साहित्य का विशिष्ट अध्ययन"
+        },
+        {
+          "id": "unit_5",
+          "number": 5,
+          "name": "Grammar and Linguistics — General Introduction",
+          "name_gu": "व्याकरण एवं भाषाविज्ञान — सामान्य परिचय"
+        },
+        {
+          "id": "unit_6",
+          "number": 6,
+          "name": "Grammar — Specific Study",
+          "name_gu": "व्याकरण का विशिष्ट अध्ययन"
+        },
+        {
+          "id": "unit_7",
+          "number": 7,
+          "name": "Sanskrit Literature, Poetics and Prosody — General Introduction",
+          "name_gu": "संस्कृत-साहित्य, काव्यशास्त्र एवं छन्दपरिचय — सामान्य परिचय"
+        },
+        {
+          "id": "unit_8",
+          "number": 8,
+          "name": "Sanskrit Literature, Poetics and Prosody — Specific Study",
+          "name_gu": "संस्कृत-साहित्य, काव्यशास्त्र एवं छन्दपरिचय — विशिष्ट अध्ययन"
+        },
+        {
+          "id": "unit_9",
+          "number": 9,
+          "name": "Puranic and Epic Literature, Dharmashastra and Epigraphy — General Introduction",
+          "name_gu": "पुराणेतिहास, धर्मशास्त्र एवं अभिलेखशास्त्र — सामान्य परिचय"
+        },
+        {
+          "id": "unit_10",
+          "number": 10,
+          "name": "Specific Study of Prescribed Texts",
+          "name_gu": "निर्धारित ग्रन्थों का विशिष्ट अध्ययन"
+        }
+      ],
+      "status": "official_gset_syllabus_registered",
+      "source_note": "Unit headings transcribed from the official GSET Code 07 Sanskrit syllabus PDF, printed pages 1–6. The PDF separates general and specific study for Vedic literature, philosophy, grammar/linguistics, Sanskrit literature/poetics/prosody, and Puranic/Epic literature, Dharmashastra and epigraphy.",
+      "mapping_policy": "Assign a question only when its tested text/topic is explicitly named or clearly included in the official unit description. Keep uncertain OCR/transcription or broad cross-unit items pending."
+    },
+    "hindi": {
+      "code": "05",
+      "name_en": "Hindi",
+      "official_pdf": "https://gujaratset.ac.in/assets/syllabus/05.pdf",
+      "units": [
+        {
+          "id": "unit_1",
+          "number": 1,
+          "name": "हिन्दी भाषा और उसका विकास"
+        },
+        {
+          "id": "unit_2",
+          "number": 2,
+          "name": "हिन्दी साहित्य का इतिहास; हिन्दी साहित्य की गद्य विधाएं"
+        },
+        {
+          "id": "unit_3",
+          "number": 3,
+          "name": "साहित्यशास्त्र"
+        },
+        {
+          "id": "unit_4",
+          "number": 4,
+          "name": "वैचारिक पृष्ठभूमि"
+        },
+        {
+          "id": "unit_5",
+          "number": 5,
+          "name": "हिन्दी कविता"
+        },
+        {
+          "id": "unit_6",
+          "number": 6,
+          "name": "हिन्दी उपन्यास"
+        },
+        {
+          "id": "unit_7",
+          "number": 7,
+          "name": "हिन्दी कहानी"
+        },
+        {
+          "id": "unit_8",
+          "number": 8,
+          "name": "हिन्दी नाटक"
+        },
+        {
+          "id": "unit_9",
+          "number": 9,
+          "name": "हिन्दी निबंध"
+        },
+        {
+          "id": "unit_10",
+          "number": 10,
+          "name": "आत्मकथा, जीवनी तथा अन्य गद्य विधाएं"
         }
       ]
     }

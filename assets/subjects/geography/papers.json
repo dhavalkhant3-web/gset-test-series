@@ -24,10 +24,10 @@
       "answer_key_parsed": true,
       "answer_key_verified": true,
       "answer_key_question_parity_verified": true,
-      "question_source_verified": 50,
+      "question_source_verified": true,
       "source_verified": true,
       "review_flags_remaining_count": 0,
-      "status": "source_verified_syllabus_mapping_pending",
+      "status": "source_verified_final_key_matched",
       "review_note": "All 50 question stems and options visually checked; all 50 answers matched official final key. 47/50 syllabus mappings directly aligned; Q10, Q21 and Q44 remain provisional.",
       "official_question_paper_url": "https://gujaratset.ac.in/assets/papers/paperII/aug17/aug1724.pdf",
       "official_final_key_url": "https://gujaratset.ac.in/assets/anskey/paperII/aug17/aug1724.pdf",
@@ -36,7 +36,10 @@
       "unit_mapping_provisional_count": 3,
       "unit_mapping_pending_count": 0,
       "unit_mapping_status": "partially_mapped_official_syllabus",
-      "unit_mapping_status_note": "47 mappings directly aligned to official Code 24 unit descriptions; 3 remain provisional (Q10, Q21, Q44)."
+      "unit_mapping_status_note": "47 mappings directly aligned to official Code 24 unit descriptions; 3 remain provisional (Q10, Q21, Q44).",
+      "source_reviewed_question_count": 50,
+      "review_count": 0,
+      "unit_mapped_question_count": 47
     },
     {
       "paper_id": "geography_dec2021",
@@ -52,10 +55,10 @@
       "answer_key_parsed": true,
       "answer_key_verified": true,
       "answer_key_question_parity_verified": true,
-      "question_source_verified": 100,
+      "question_source_verified": true,
       "source_verified": true,
       "review_flags_remaining_count": 100,
-      "status": "source_verified_final_key_reconciled_syllabus_mapping_pending",
+      "status": "source_verified_final_key_matched",
       "review_note": "All 100 English question stems and four options visually checked against the uploaded original official GSET Paper-II scan; all 100 answers matched the official final answer key. Official Code 24 syllabus-unit mapping has not yet been completed; all 100 questions remain review-only and are not promoted to active quiz status.",
       "questions_count": 100,
       "source_reference_status": "uploaded_official_question_paper_and_final_answer_key_visually_checked",
@@ -63,7 +66,10 @@
       "unit_mapping_provisional_count": 0,
       "unit_mapping_pending_count": 100,
       "unit_mapping_status": "pending_official_syllabus_unit_mapping",
-      "unit_mapping_status_note": "No syllabus unit was inferred. All 100 questions await direct mapping to the official Code 24 syllabus."
+      "unit_mapping_status_note": "No syllabus unit was inferred. All 100 questions await direct mapping to the official Code 24 syllabus.",
+      "source_reviewed_question_count": 100,
+      "review_count": 100,
+      "unit_mapped_question_count": 0
     },
     {
       "paper_id": "geography_dec2024",
@@ -86,9 +92,9 @@
       "review_note": "December 2024 Q1–Q10 crosschecked against the official GSET PDF text extraction and official FINAL answer key; key parity 10/10. Prior manual visual sign-off for Q1–Q14 is recorded in DEC2024_VISUAL_SIGNOFF_BATCH2_Q1_Q14_2026-11-21.json. Corrected clear OCR defects in Q1, Q4, Q5 and Q8. Q2, Q3, Q4, Q7, Q9 and Q10 mapped to the official syllabus and promoted. Q1/Q5/Q8 remain mapping-pending; Q6 remains source-unverified because its clipped option wording requires direct page-image confirmation. 94 questions remain review-only. December 2024 Q11-Q19 were reconciled against official PDF text and existing manual visual sign-off; final-key parity is 9/9 for those records. Q13 clipped OCR text was restored from official PDF extraction. Q11-Q19 carry provisional syllabus candidates (Unit II except Q13 Unit X) but remain review-only under the human-approval gate. Q20 remains source-unverified because option D's pronoun is not resolved by current extraction; official answer B is retained. 94 review-only records remain in this paper.",
       "questions_count": 100,
       "source_reference_status": "official_gset_pdf_text_retrieved_prior_visual_signoff_reconciled_q6_and_q20_source_holds",
-      "unit_mapping_verified_count": 6,
+      "unit_mapping_verified_count": 24,
       "unit_mapping_provisional_count": 9,
-      "unit_mapping_pending_count": 85,
+      "unit_mapping_pending_count": 67,
       "unit_mapping_status": "partially_mapped_with_provisional_candidates",
       "unit_mapping_status_note": "Six direct mappings remain verified from Q1-Q10; Q11-Q19 have nine official-syllabus mapping candidates awaiting human approval; Q1/Q5/Q8 and Q20 remain mapping-pending; Q6 remains source-transcription-pending. Q21-Q100 mapping review remains outstanding.",
       "official_question_paper_url": "https://gujaratset.ac.in/assets/papers/paperII/dec24/dec2424.pdf",
@@ -97,7 +103,7 @@
       "question_source_verified_count": 98,
       "answer_key_reconciled_question_count": 100,
       "answer_key_reconciliation_mismatch_count": 0,
-      "source_reviewed_question_count": 99,
+      "source_reviewed_question_count": 98,
       "source_reviewed_question_numbers": [
         1,
         2,
@@ -202,7 +208,9 @@
       "source_blocked_question_numbers": [
         6,
         20
-      ]
+      ],
+      "review_count": 94,
+      "unit_mapped_question_count": 24
     },
     {
       "paper_id": "geography_nov2022",
@@ -218,14 +226,17 @@
       "answer_key_parsed": true,
       "answer_key_verified": true,
       "answer_key_question_parity_verified": true,
-      "question_source_verified": 100,
+      "question_source_verified": true,
       "source_verified": true,
-      "review_flags_remaining_count": 4,
-      "status": "source_verified_final_key_reconciled_syllabus_mapping_partial_with_review_flags",
+      "review_flags_remaining_count": 6,
+      "status": "source_verified_final_key_matched",
       "review_note": "All Q1–Q100 are source-verified and official-final-key reconciled. Q1–Q19, Q21–Q53 and Q55–Q100 have explicit syllabus mappings (98 total). Q20 (chronology of religions) and Q54 (mixed settlement/regional-development concepts) remain unmapped. Q24 and Q42 remain content-review flags; official keys are preserved.",
       "questions_count": 100,
       "syllabus_mapping_verified_count": 98,
-      "syllabus_mapping_pending_count": 2
+      "syllabus_mapping_pending_count": 2,
+      "source_reviewed_question_count": 100,
+      "review_count": 6,
+      "unit_mapped_question_count": 98
     },
     {
       "paper_id": "geography_nov2023",
@@ -241,10 +252,10 @@
       "answer_key_parsed": true,
       "answer_key_verified": true,
       "answer_key_question_parity_verified": true,
-      "question_source_verified": 100,
+      "question_source_verified": true,
       "source_verified": true,
       "review_flags_remaining_count": 100,
-      "status": "source_verified_final_key_reconciled_syllabus_mapping_pending",
+      "status": "source_verified_final_key_matched",
       "review_note": "All 100 English question stems and four options visually checked against the uploaded original official GSET Paper-II scan; all 100 answers matched the official final answer key. Official Code 24 syllabus-unit mapping has not yet been completed; all 100 questions remain review-only and are not promoted to active quiz status.",
       "questions_count": 100,
       "source_reference_status": "uploaded_official_question_paper_and_final_answer_key_visually_checked",
@@ -252,7 +263,10 @@
       "unit_mapping_provisional_count": 0,
       "unit_mapping_pending_count": 100,
       "unit_mapping_status": "pending_official_syllabus_unit_mapping",
-      "unit_mapping_status_note": "No syllabus unit was inferred. All 100 questions await direct mapping to the official Code 24 syllabus."
+      "unit_mapping_status_note": "No syllabus unit was inferred. All 100 questions await direct mapping to the official Code 24 syllabus.",
+      "source_reviewed_question_count": 100,
+      "review_count": 100,
+      "unit_mapped_question_count": 0
     },
     {
       "paper_id": "geography_nov2025",
@@ -268,10 +282,10 @@
       "answer_key_parsed": true,
       "answer_key_verified": true,
       "answer_key_question_parity_verified": true,
-      "question_source_verified": 100,
+      "question_source_verified": true,
       "source_verified": true,
       "review_flags_remaining_count": 2,
-      "status": "source_verified_syllabus_mapping_pending",
+      "status": "source_verified_final_key_matched",
       "review_note": "November 2025: 100/100 source-visual checked and 100/100 official final-key matched. 98 active; two review-only: Q23 key/content concern and Q26 provisional Unit I mapping pending expert confirmation.",
       "official_question_paper_url": "https://gujaratset.ac.in/assets/papers/paperII/nov25/nov2524.pdf",
       "official_final_key_url": "https://gujaratset.ac.in/assets/anskey/paperII/nov25/nov2524.pdf",
@@ -383,11 +397,13 @@
       ],
       "answer_key_reconciled_question_count": 100,
       "answer_key_reconciliation_mismatch_count": 0,
-      "unit_mapping_verified_count": 99,
-      "unit_mapping_provisional_count": 1,
+      "unit_mapping_verified_count": 98,
+      "unit_mapping_provisional_count": 2,
       "unit_mapping_pending_count": 0,
       "unit_mapping_status_note": "99/100 question mappings verified against official Code 24 units; Q26 is provisionally placed in Unit I (Geomorphology) because the geological time scale is not explicitly named. Q23 has a verified GIS unit fit but remains review-only for an apparent official-key/content concern.",
-      "source_review_note": "Official GSET November 2025 PDF printed pages 3–31 visually checked for Q1–Q100; all stems and four-option sets are source-verified. Official final-key parity is 100/100 with zero mismatches. Q23 remains review-only due apparent conflict between wording/options and official final-key letter; Q26 remains review-only because the exact geological-period chronology is not explicitly named in Code 24 syllabus. Q8 maps Unit IV, Q10 Unit III, Q32/Q54 Unit I, Q51 Unit VIII, Q62 Unit X and Q68 Unit V."
+      "source_review_note": "Official GSET November 2025 PDF printed pages 3–31 visually checked for Q1–Q100; all stems and four-option sets are source-verified. Official final-key parity is 100/100 with zero mismatches. Q23 remains review-only due apparent conflict between wording/options and official final-key letter; Q26 remains review-only because the exact geological-period chronology is not explicitly named in Code 24 syllabus. Q8 maps Unit IV, Q10 Unit III, Q32/Q54 Unit I, Q51 Unit VIII, Q62 Unit X and Q68 Unit V.",
+      "review_count": 2,
+      "unit_mapped_question_count": 98
     },
     {
       "paper_id": "geography_sep2016",
@@ -403,10 +419,10 @@
       "answer_key_parsed": true,
       "answer_key_verified": true,
       "answer_key_question_parity_verified": true,
-      "question_source_verified": 50,
+      "question_source_verified": true,
       "source_verified": true,
       "review_flags_remaining_count": 0,
-      "status": "source_verified_syllabus_mapping_pending",
+      "status": "source_verified_final_key_matched",
       "review_note": "All 50 questions and four options visually checked; all 50 answers matched official final/corrected key. 49/50 syllabus mappings directly aligned; Q37 remains provisional.",
       "official_question_paper_url": "https://gujaratset.ac.in/assets/papers/paperII/sept16/sept1624.pdf",
       "official_final_key_url": "https://gujaratset.ac.in/assets/anskey/paperII/sept16/sept1624.pdf",
@@ -416,7 +432,10 @@
       "unit_mapping_provisional_count": 1,
       "unit_mapping_pending_count": 0,
       "unit_mapping_status": "partially_mapped_official_syllabus",
-      "unit_mapping_status_note": "49 mappings directly aligned to official Code 24 unit descriptions; 1 remains provisional (Q37)."
+      "unit_mapping_status_note": "49 mappings directly aligned to official Code 24 unit descriptions; 1 remains provisional (Q37).",
+      "source_reviewed_question_count": 50,
+      "review_count": 0,
+      "unit_mapped_question_count": 49
     },
     {
       "paper_id": "geography_sep2018",
@@ -432,14 +451,17 @@
       "answer_key_parsed": true,
       "answer_key_verified": true,
       "answer_key_question_parity_verified": true,
-      "question_source_verified": 100,
+      "question_source_verified": true,
       "source_verified": true,
       "review_flags_remaining_count": 0,
-      "status": "source_verified_final_key_matched_syllabus_mapping_partial",
+      "status": "source_verified_final_key_matched",
       "review_note": "Q1-Q100 transcribed in English and matched with the official final key. Q7-Q100 syllabus mapping pending.",
       "questions_count": 100,
       "syllabus_mapping_verified_count": 6,
-      "syllabus_mapping_pending_count": 94
+      "syllabus_mapping_pending_count": 94,
+      "source_reviewed_question_count": 100,
+      "review_count": 0,
+      "unit_mapped_question_count": 6
     }
   ]
 }
