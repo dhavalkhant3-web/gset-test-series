@@ -873,6 +873,63 @@
           "name": "Areas of Social Work Practice II"
         }
       ]
+    },
+    "sociology": {
+      "code": "09",
+      "name_en": "Sociology",
+      "official_pdf": "https://gujaratset.ac.in/assets/syllabus/09.pdf",
+      "units": [
+        {
+          "id": "unit_1",
+          "number": 1,
+          "name": "Sociological Theory"
+        },
+        {
+          "id": "unit_2",
+          "number": 2,
+          "name": "Research Methodology and Methods"
+        },
+        {
+          "id": "unit_3",
+          "number": 3,
+          "name": "Basic Concepts and Institutions"
+        },
+        {
+          "id": "unit_4",
+          "number": 4,
+          "name": "Rural and Urban Transformations"
+        },
+        {
+          "id": "unit_5",
+          "number": 5,
+          "name": "State, Politics and Development"
+        },
+        {
+          "id": "unit_6",
+          "number": 6,
+          "name": "Economy and Society"
+        },
+        {
+          "id": "unit_7",
+          "number": 7,
+          "name": "Environment and Society"
+        },
+        {
+          "id": "unit_8",
+          "number": 8,
+          "name": "Family, Marriage and Kinship"
+        },
+        {
+          "id": "unit_9",
+          "number": 9,
+          "name": "Science, Technology and Society"
+        },
+        {
+          "id": "unit_10",
+          "number": 10,
+          "name": "Culture and Symbolic Transformations"
+        }
+      ]
     }
   }
 }
