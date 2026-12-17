@@ -930,6 +930,63 @@
           "name": "Culture and Symbolic Transformations"
         }
       ]
+    },
+    "home_science": {
+      "code": "23",
+      "name_en": "Home Science",
+      "official_pdf": "https://gujaratset.ac.in/assets/syllabus/23.pdf",
+      "units": [
+        {
+          "id": "unit_1",
+          "number": 1,
+          "name": "Food Science and Food Service Management"
+        },
+        {
+          "id": "unit_2",
+          "number": 2,
+          "name": "Nutrition and Dietetics"
+        },
+        {
+          "id": "unit_3",
+          "number": 3,
+          "name": "Textiles"
+        },
+        {
+          "id": "unit_4",
+          "number": 4,
+          "name": "Apparel Designing"
+        },
+        {
+          "id": "unit_5",
+          "number": 5,
+          "name": "Resource Management and Consumer Issues"
+        },
+        {
+          "id": "unit_6",
+          "number": 6,
+          "name": "Housing and Interior Design"
+        },
+        {
+          "id": "unit_7",
+          "number": 7,
+          "name": "Child/Human Development"
+        },
+        {
+          "id": "unit_8",
+          "number": 8,
+          "name": "Family Studies"
+        },
+        {
+          "id": "unit_9",
+          "number": 9,
+          "name": "Communication for Development"
+        },
+        {
+          "id": "unit_10",
+          "number": 10,
+          "name": "Extension Management and Community Development"
+        }
+      ]
     }
   }
 }
