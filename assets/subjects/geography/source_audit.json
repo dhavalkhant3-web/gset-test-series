@@ -246,7 +246,7 @@
     ],
     "note": "Q23 remains held for an apparent official-key/content conflict. Q26 has a provisional Unit I (Geomorphology) fit, but the syllabus does not explicitly name geological time periods; expert confirmation required."
   },
-  "last_updated": "2026-12-16",
+  "last_updated": "2026-12-17",
   "dec2024_q1_q10_mapping_batch": {
     "date": "2026-11-22",
     "official_question_paper": "https://gujaratset.ac.in/assets/papers/paperII/dec24/dec2424.pdf",
@@ -696,5 +696,196 @@
     "pr22_merged": false,
     "ci_or_apk_claimed": false,
     "next_batch": "Geography Code 24 December 2024 Q31-Q40, after confirming IDs are not already audited."
+  },
+  "dec2024_q31_q40_environmental_mapping_batch": {
+    "date": "2026-12-17",
+    "official_question_paper": "https://gujaratset.ac.in/assets/papers/paperII/dec24/dec2424.pdf",
+    "official_final_answer_key": "https://gujaratset.ac.in/assets/anskey/paperII/dec24/dec2424.pdf",
+    "official_syllabus": "https://gujaratset.ac.in/assets/syllabus/24.pdf",
+    "printed_pages": [
+      12,
+      13,
+      14
+    ],
+    "pdf_page_indexes_zero_based": [
+      11,
+      12,
+      13
+    ],
+    "visual_evidence": "Official PDF page images directly inspected: index 11 contains Q31-Q33; index 12 contains Q34-Q38; index 13 contains Q39-Q40. Stems and all 40 English options checked. No figures or tables in this range.",
+    "questions": [
+      {
+        "question_no": 31,
+        "official_final_key": "C",
+        "stored_answer": "C",
+        "source_verified": true,
+        "answer_key_verified": true,
+        "syllabus_unit": "Unit IV",
+        "syllabus_mapping_status": "verified",
+        "review_flag": true
+      },
+      {
+        "question_no": 32,
+        "official_final_key": "D",
+        "stored_answer": "D",
+        "source_verified": true,
+        "answer_key_verified": true,
+        "syllabus_unit": "Unit IV",
+        "syllabus_mapping_status": "verified",
+        "review_flag": true
+      },
+      {
+        "question_no": 33,
+        "official_final_key": "C",
+        "stored_answer": "C",
+        "source_verified": true,
+        "answer_key_verified": true,
+        "syllabus_unit": null,
+        "syllabus_mapping_status": "pending",
+        "review_flag": true
+      },
+      {
+        "question_no": 34,
+        "official_final_key": "C",
+        "stored_answer": "C",
+        "source_verified": true,
+        "answer_key_verified": true,
+        "syllabus_unit": "Unit IV",
+        "syllabus_mapping_status": "verified",
+        "review_flag": true
+      },
+      {
+        "question_no": 35,
+        "official_final_key": "C",
+        "stored_answer": "C",
+        "source_verified": true,
+        "answer_key_verified": true,
+        "syllabus_unit": "Unit II",
+        "syllabus_mapping_status": "verified",
+        "review_flag": true
+      },
+      {
+        "question_no": 36,
+        "official_final_key": "A",
+        "stored_answer": "A",
+        "source_verified": true,
+        "answer_key_verified": true,
+        "syllabus_unit": null,
+        "syllabus_mapping_status": "pending",
+        "review_flag": true
+      },
+      {
+        "question_no": 37,
+        "official_final_key": "C",
+        "stored_answer": "C",
+        "source_verified": true,
+        "answer_key_verified": true,
+        "syllabus_unit": "Unit X",
+        "syllabus_mapping_status": "verified",
+        "review_flag": true
+      },
+      {
+        "question_no": 38,
+        "official_final_key": "D",
+        "stored_answer": "D",
+        "source_verified": true,
+        "answer_key_verified": true,
+        "syllabus_unit": "Unit IV",
+        "syllabus_mapping_status": "verified",
+        "review_flag": true
+      },
+      {
+        "question_no": 39,
+        "official_final_key": "D",
+        "stored_answer": "D",
+        "source_verified": true,
+        "answer_key_verified": true,
+        "syllabus_unit": "Unit IV",
+        "syllabus_mapping_status": "verified",
+        "review_flag": true
+      },
+      {
+        "question_no": 40,
+        "official_final_key": "B",
+        "stored_answer": "B",
+        "source_verified": true,
+        "answer_key_verified": true,
+        "syllabus_unit": "Unit II",
+        "syllabus_mapping_status": "verified",
+        "review_flag": true
+      }
+    ],
+    "answer_key_parity": {
+      "checked": 10,
+      "matches": 10,
+      "mismatches": 0
+    },
+    "source_visual_review": {
+      "stems_checked": 10,
+      "options_checked": 40,
+      "figures_or_tables": 0,
+      "visual_pages_inspected": 3
+    },
+    "transcription_corrections": {
+      "Q31": "Restored full stem and five ecosystem sequence options from the official page image.",
+      "Q33": "Restored full option B/C text from the official page image.",
+      "Q34": "Restored all four option strings as printed, including source spelling 'Maeckel' and 'Transley'.",
+      "Q35": "Restored full IPCC stem and temperature-range options.",
+      "Q36": "Restored exact ordinal dates in all four options.",
+      "Q37": "Restored complete groundwater-recharge stem and four plain-name options.",
+      "Q38": "Restored complete stem and all four organism options.",
+      "Q39": "Restored printed wording 'Photoclinal smog' and its three statements/four combination options.",
+      "Q40": "Restored full ozone-altitude stem and four ranges."
+    },
+    "mapping": {
+      "verified": 8,
+      "pending": 2,
+      "verified_question_numbers": [
+        31,
+        32,
+        34,
+        35,
+        37,
+        38,
+        39,
+        40
+      ],
+      "pending_question_numbers": [
+        33,
+        36
+      ],
+      "rationale": "Units II, IV and X are assigned only where the official unit descriptions explicitly cover climate-change projections/atmospheric structure, ecosystem components/functions and pollution, or India's water resources. Q33 soil-classification matching and Q36 Ozone Day observance are not explicitly aligned; both remain pending."
+    },
+    "before": {
+      "canonical_total": 606,
+      "active": 304,
+      "review_only": 302,
+      "source_verified": 604,
+      "answer_key_verified": 606,
+      "syllabus_mapping_verified": 314,
+      "syllabus_mapping_provisional": 15,
+      "syllabus_mapping_pending": 277,
+      "dec2024_mapping_verified": 16,
+      "dec2024_mapping_provisional": 9,
+      "dec2024_mapping_pending": 75
+    },
+    "after": {
+      "canonical_total": 606,
+      "active": 304,
+      "review_only": 302,
+      "source_verified": 604,
+      "answer_key_verified": 606,
+      "syllabus_mapping_verified": 322,
+      "syllabus_mapping_provisional": 15,
+      "syllabus_mapping_pending": 269,
+      "dec2024_mapping_verified": 24,
+      "dec2024_mapping_provisional": 9,
+      "dec2024_mapping_pending": 67
+    },
+    "promotion_gate": "All ten remain review-only; eight have verified syllabus units but no active promotion without human approval. Q33 and Q36 remain mapping-pending.",
+    "no_other_subjects_changed": true,
+    "pr22_merged": false,
+    "ci_or_apk_claimed": false,
+    "next_batch": "Geography Code 24 December 2024 Q41-Q50, after checking IDs and existing mapping audit."
   }
 }
