@@ -1573,6 +1573,63 @@
           "name": "Types of Libraries"
         }
       ]
+    },
+    "economics": {
+      "code": "10",
+      "name_en": "Economics",
+      "official_pdf": "https://gujaratset.ac.in/assets/syllabus/10.pdf",
+      "units": [
+        {
+          "id": "unit_1",
+          "number": 1,
+          "name": "Micro Economics"
+        },
+        {
+          "id": "unit_2",
+          "number": 2,
+          "name": "Macro Economics"
+        },
+        {
+          "id": "unit_3",
+          "number": 3,
+          "name": "Statistics and Econometrics"
+        },
+        {
+          "id": "unit_4",
+          "number": 4,
+          "name": "Mathematical Economics"
+        },
+        {
+          "id": "unit_5",
+          "number": 5,
+          "name": "International Economics"
+        },
+        {
+          "id": "unit_6",
+          "number": 6,
+          "name": "Public Economics"
+        },
+        {
+          "id": "unit_7",
+          "number": 7,
+          "name": "Money and Banking"
+        },
+        {
+          "id": "unit_8",
+          "number": 8,
+          "name": "Growth and Development Economics"
+        },
+        {
+          "id": "unit_9",
+          "number": 9,
+          "name": "Environmental Economics and Demography"
+        },
+        {
+          "id": "unit_10",
+          "number": 10,
+          "name": "Indian Economy"
+        }
+      ]
     }
   }
 }
