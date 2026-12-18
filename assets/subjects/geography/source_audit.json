@@ -70,7 +70,7 @@
     "Q41 option D: 'Datumn plane' corrected to 'Datum plane'."
   ],
   "syllabus_mapping_status": "partially_verified_official_syllabus_mapping",
-  "remaining_subject_work": "Live canonical Geography state (2026-12-18): 606 records; 304 active and 302 review-only. 604/606 source-verified; 606/606 official-key letters reconciled; 334 verified syllabus mappings, 15 provisional, 257 pending. December 2024: 36 verified, 9 provisional, 55 pending. Q6 and Q20 remain source holds. Q31-Q40 were corrected from wrong-subject Environmental Sciences text to actual official Geography content; Q31, Q33, Q34 and Q35 remain expert-review flagged.",
+  "remaining_subject_work": "Live canonical Geography state (2026-12-18 safety correction): 606 records; 304 active, 302 review-only; 584/606 source-verified; 586/606 question-level final-key verified; 314 verified syllabus mappings, 15 provisional, 277 pending. December 2024: 16 verified, 9 provisional, 75 pending. Q6, Q20 and Q31-Q50 remain source/key/mapping holds; Q31-Q50 attempted audits were invalid because the inspected page images belonged to November 2025, not December 2024.",
   "syllabus_mapping": {
     "official_syllabus_url": "https://gujaratset.ac.in/assets/syllabus/24.pdf",
     "verified": 49,
@@ -889,7 +889,7 @@
     "next_batch": "Geography Code 24 December 2024 Q41-Q50, after checking IDs and existing mapping audit.",
     "superseded": true,
     "superseded_by": "dec2024_q31_q40_corrective_source_reaudit_2026_12_18",
-    "supersession_note": "Superseded: the stored question text/options were Environmental Sciences content and did not match official Geography Code 24 December 2024. Do not count this earlier batch's eight mappings as valid."
+    "supersession_note": "Superseded: the question content came from Environmental Sciences, not Geography; no mapping or verification from this batch is valid."
   },
   "dec2024_q41_q50_visual_mapping_batch": {
     "date": "2026-12-18",
@@ -1100,7 +1100,9 @@
     "no_other_subjects_changed": true,
     "pr22_merged": false,
     "ci_or_apk_claimed": false,
-    "next_batch": "Geography Code 24 December 2024 Q51-Q60 after duplicate-ID and existing source/mapping ledger preflight."
+    "next_batch": "Geography Code 24 December 2024 Q51-Q60 after duplicate-ID and existing source/mapping ledger preflight.",
+    "superseded": true,
+    "supersession_note": "Superseded: page images actually inspected were from the November 2025 Geography PDF, not the December 2024 PDF named in the audit. Do not count these records as December 2024 verification."
   },
   "dec2024_q31_q40_corrective_source_reaudit_2026_12_18": {
     "date": "2026-12-18",
@@ -1314,6 +1316,71 @@
     "no_other_subjects_changed": true,
     "pr22_merged": false,
     "ci_or_apk_claimed": false,
-    "next_batch": "Geography Code 24 December 2024 Q51-Q60 after duplicate-ID and source/mapping ledger preflight."
+    "next_batch": "Geography Code 24 December 2024 Q51-Q60 after duplicate-ID and source/mapping ledger preflight.",
+    "superseded": true,
+    "supersession_note": "Superseded: page images actually inspected were from the November 2025 Geography PDF, not the December 2024 PDF named in the audit. Do not count these records as December 2024 verification."
+  },
+  "dec2024_q31_q50_source_retrieval_blocker_2026_12_18": {
+    "date": "2026-12-18",
+    "required_official_question_paper": "https://gujaratset.ac.in/assets/papers/paperII/dec24/dec2424.pdf",
+    "retrieval_attempts": [
+      "web.open on gujaratset.ac.in URL returned Internal Error / inaccessible",
+      "web.open on www.gujaratset.ac.in URL returned Internal Error / inaccessible",
+      "direct file download attempts failed"
+    ],
+    "available_sources": {
+      "official_final_key": "https://gujaratset.ac.in/assets/anskey/paperII/dec24/dec2424.pdf",
+      "official_syllabus": "https://gujaratset.ac.in/assets/syllabus/24.pdf"
+    },
+    "blocked_question_numbers": [
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50
+    ],
+    "consequence": "Both prior attempted Q31-Q40 and Q41-Q50 re-audits used page images from the November 2025 Geography PDF. The November 2025 pages are not evidence for December 2024. All 20 December 2024 records are now source-unverified, answer-key-unverified at question level, mapping-pending, and review-only. Their previous mappings are not counted.",
+    "before": {
+      "canonical_total": 606,
+      "active": 304,
+      "review_only": 302,
+      "source_verified": 604,
+      "answer_key_verified": 606,
+      "syllabus_mapping_verified": 334,
+      "syllabus_mapping_provisional": 15,
+      "syllabus_mapping_pending": 257,
+      "dec2024_mapping_verified": 36,
+      "dec2024_mapping_provisional": 9,
+      "dec2024_mapping_pending": 55
+    },
+    "after": {
+      "canonical_total": 606,
+      "active": 304,
+      "review_only": 302,
+      "source_verified": 584,
+      "answer_key_verified": 586,
+      "syllabus_mapping_verified": 314,
+      "syllabus_mapping_provisional": 15,
+      "syllabus_mapping_pending": 277,
+      "dec2024_mapping_verified": 16,
+      "dec2024_mapping_provisional": 9,
+      "dec2024_mapping_pending": 75
+    },
+    "next_action": "Do not process more December 2024 Geography questions until the correct official PDF is retrievable. Continue with a different subject/session only when its official PDF is directly accessible and inspectable."
   }
 }
