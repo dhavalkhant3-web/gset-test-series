@@ -1845,3 +1845,13 @@ Expected question records across these seven subjects: 3,200. Canonical JSON now
 - Evidence recorded in Geography questions.json, source_audit.json, papers.json and this checkpoint. No other subject, Paper-I, Code 01, Code 02, Code 28 or app UI changed.
 - PR #22 remains open/unmerged. No CI or Combined Debug APK PASS claimed.
 - Next batch: Geography Code 24 December 2024 Q51-Q60 after duplicate-ID and source/mapping ledger preflight.
+
+
+## 2026-12-18 — Corrective Geography Code 24 December 2024 Q31–Q40 source re-audit
+- During the Q41-Q50 re-audit, a cross-subject contamination was discovered: canonical Geography Q31-Q40 contained Environmental Sciences question stems/options. The earlier `dec2024_q31_q40_environmental_mapping_batch` is marked superseded in `geography/source_audit.json`; its eight prior mappings must not be counted.
+- Official Geography source: https://gujaratset.ac.in/assets/papers/paperII/dec24/dec2424.pdf ; official final key: https://gujaratset.ac.in/assets/anskey/paperII/dec24/dec2424.pdf ; official Code 24 syllabus: https://gujaratset.ac.in/assets/syllabus/24.pdf.
+- Directly inspected PDF page images: printed pages 11-14 (zero-based indexes 10-13). All ten actual Geography stems and 40 options were transcribed from the official scan. Q36 matching-code layout inspected. Final-key letters C,D,C,C,C,A,C,D,D,B match 10/10 at letter level.
+- Corrected canonical Q31-Q40 to actual Geography content. Mappings: Q31 Unit X; Q32 Unit I; Q33-Q34 Unit V; Q35 Unit VI; Q36 Unit VII; Q37 Unit VI; Q38 Unit V; Q39 Unit X; Q40 Unit IV. Q31, Q33, Q34 and Q35 remain review-flagged because their official key letters appear inconsistent with the visible option content; official key letters were not changed. All ten remain review-only.
+- Before → after Geography: 606 total; 304 active; 302 review-only; 604 source-verified; 606 official-key letters reconciled. Verified mappings 332→334 (net +2 after removing eight invalid mappings from superseded batch and applying ten actual Geography mappings); provisional 15 unchanged; pending 259→257. December 2024 verified 34→36; provisional 9 unchanged; pending 57→55.
+- No other subject, Paper-I, Code 01, Code 02, Code 28 or app UI changed. PR #22 remains open/unmerged; no CI/APK PASS claimed.
+- Next: Geography Code 24 December 2024 Q51-Q60 after fresh duplicate/source ledger preflight.
