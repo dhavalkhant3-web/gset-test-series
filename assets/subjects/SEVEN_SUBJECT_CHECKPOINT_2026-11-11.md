@@ -1833,3 +1833,15 @@ Expected question records across these seven subjects: 3,200. Canonical JSON now
 - Updated `geography/questions.json`, `geography/source_audit.json`, `geography/papers.json`, and this checkpoint. No other subject, Paper-I, Code 01, Code 02, Code 28 or app UI changed.
 - PR #22 remains open/unmerged. No CI or Combined Debug APK PASS claimed.
 - Next batch: Geography Code 24 December 2024 Q41-Q50, after duplicate/ledger preflight.
+
+
+## 2026-12-18 — Geography Code 24 December 2024 Q41–Q50 visual re-audit and syllabus mapping
+- Preflight: live PR #22 OPEN/UNMERGED; base `integration/combined-subject-banks`; working branch `app/import-updated-subject-banks-2026-11-10`; live head before this batch `3f11ba842a53e16d75158dcd0469c77f9b79b45b`. Inspected PR #22 metadata/body, branch ref, repository commit history, canonical Geography questions, source-audit ledger, paper manifest and this checkpoint. Q41-Q50 existed with source/key flags set but mapping pending; no prior Q41-Q50 mapping batch existed.
+- Official sources: question paper https://gujaratset.ac.in/assets/papers/paperII/dec24/dec2424.pdf ; final answer key https://gujaratset.ac.in/assets/anskey/paperII/dec24/dec2424.pdf ; syllabus https://gujaratset.ac.in/assets/syllabus/24.pdf.
+- Directly inspected official PDF page images: printed pages 14-17 (zero-based PDF indexes 13-16). All ten English stems and 40 options checked. Q45 and Q48 assertion/reason structures and Q49 matching list/code table checked; no separate figures. Corrected canonical Q41-Q50 text/options to match the actual Geography paper; the prior stored Q41-Q50 stems/options did not match the inspected official Geography pages and were replaced with source-grounded text.
+- Official final-key letters B, B, D, B, A, D, D, A, C, B match the stored official letters 10/10. However Q41, Q42, Q43, Q44, Q48 and Q49 show apparent semantic/content conflicts between the official key letter and the visible option content. The official key remains authoritative: no answer letter was changed; all six remain review-flagged for expert review.
+- Official Code 24 mappings: Q41 Unit VII; Q42 Unit IV; Q43-Q45 Unit VII; Q46 Unit II; Q47 Unit VIII; Q48 Unit II; Q49 Unit VIII; Q50 Unit II. All ten mapped from explicit syllabus descriptions. No automatic promotion; all ten remain review-only.
+- Before → after Geography: 606 total; 304 active; 302 review-only; 604 source-verified; 606 final-key matched. Verified syllabus mappings 322→332; provisional 15 unchanged; pending 269→259. December 2024 mapping verified 24→34; provisional 9 unchanged; pending 67→57. Active/review/source/key totals unchanged.
+- Evidence recorded in Geography questions.json, source_audit.json, papers.json and this checkpoint. No other subject, Paper-I, Code 01, Code 02, Code 28 or app UI changed.
+- PR #22 remains open/unmerged. No CI or Combined Debug APK PASS claimed.
+- Next batch: Geography Code 24 December 2024 Q51-Q60 after duplicate-ID and source/mapping ledger preflight.

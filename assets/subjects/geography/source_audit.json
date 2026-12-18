@@ -70,7 +70,7 @@
     "Q41 option D: 'Datumn plane' corrected to 'Datum plane'."
   ],
   "syllabus_mapping_status": "partially_verified_official_syllabus_mapping",
-  "remaining_subject_work": "Live canonical Geography state (2026-11-23): 606 records; 304 active and 302 review-only. 604/606 source-verified; 606/606 official final-key matched; 304 verified mappings, 15 provisional candidates awaiting human approval, 287 pending mappings. Remaining: 94 untranscribed questions in September 2018 Q7-Q100; source holds December 2024 Q6 and Q20; nine December 2024 Q11-Q19 mapping candidates await human approval.",
+  "remaining_subject_work": "Live canonical Geography state (2026-12-18): 606 records; 304 active and 302 review-only. 604/606 source-verified; 606/606 official final-key matched; 332 verified syllabus mappings, 15 provisional candidates, 259 pending mappings. December 2024: 34 verified, 9 provisional, 57 pending. Q6 and Q20 remain source holds. Q41-Q50 have been visually rechecked against the official PDF; six official-key/content concerns remain review-only for expert review.",
   "syllabus_mapping": {
     "official_syllabus_url": "https://gujaratset.ac.in/assets/syllabus/24.pdf",
     "verified": 49,
@@ -246,7 +246,7 @@
     ],
     "note": "Q23 remains held for an apparent official-key/content conflict. Q26 has a provisional Unit I (Geomorphology) fit, but the syllabus does not explicitly name geological time periods; expert confirmation required."
   },
-  "last_updated": "2026-12-17",
+  "last_updated": "2026-12-18",
   "dec2024_q1_q10_mapping_batch": {
     "date": "2026-11-22",
     "official_question_paper": "https://gujaratset.ac.in/assets/papers/paperII/dec24/dec2424.pdf",
@@ -887,5 +887,216 @@
     "pr22_merged": false,
     "ci_or_apk_claimed": false,
     "next_batch": "Geography Code 24 December 2024 Q41-Q50, after checking IDs and existing mapping audit."
+  },
+  "dec2024_q41_q50_visual_mapping_batch": {
+    "date": "2026-12-18",
+    "official_question_paper": "https://gujaratset.ac.in/assets/papers/paperII/dec24/dec2424.pdf",
+    "official_final_answer_key": "https://gujaratset.ac.in/assets/anskey/paperII/dec24/dec2424.pdf",
+    "official_syllabus": "https://gujaratset.ac.in/assets/syllabus/24.pdf",
+    "printed_pages": [
+      14,
+      15,
+      16,
+      17
+    ],
+    "pdf_page_indexes_zero_based": [
+      13,
+      14,
+      15,
+      16
+    ],
+    "visual_evidence": "Official page images directly inspected. Q41 on printed page 14; Q42-Q45 on page 15; Q46-Q48 on page 16; Q49-Q50 on page 17. All ten English stems and all 40 options checked. Q49 matching lists/codes inspected. No separate diagrams or figures; Q45, Q48 assertion-reason layouts and Q49 matching table checked.",
+    "questions": [
+      {
+        "question_no": 41,
+        "official_final_key": "B",
+        "stored_answer": "B",
+        "source_verified": true,
+        "answer_key_verified": true,
+        "syllabus_unit": "Unit VII",
+        "syllabus_mapping_status": "verified",
+        "review_flag": true,
+        "expert_review_required": true
+      },
+      {
+        "question_no": 42,
+        "official_final_key": "B",
+        "stored_answer": "B",
+        "source_verified": true,
+        "answer_key_verified": true,
+        "syllabus_unit": "Unit IV",
+        "syllabus_mapping_status": "verified",
+        "review_flag": true,
+        "expert_review_required": true
+      },
+      {
+        "question_no": 43,
+        "official_final_key": "D",
+        "stored_answer": "D",
+        "source_verified": true,
+        "answer_key_verified": true,
+        "syllabus_unit": "Unit VII",
+        "syllabus_mapping_status": "verified",
+        "review_flag": true,
+        "expert_review_required": true
+      },
+      {
+        "question_no": 44,
+        "official_final_key": "B",
+        "stored_answer": "B",
+        "source_verified": true,
+        "answer_key_verified": true,
+        "syllabus_unit": "Unit VII",
+        "syllabus_mapping_status": "verified",
+        "review_flag": true,
+        "expert_review_required": true
+      },
+      {
+        "question_no": 45,
+        "official_final_key": "A",
+        "stored_answer": "A",
+        "source_verified": true,
+        "answer_key_verified": true,
+        "syllabus_unit": "Unit VII",
+        "syllabus_mapping_status": "verified",
+        "review_flag": true,
+        "expert_review_required": false
+      },
+      {
+        "question_no": 46,
+        "official_final_key": "D",
+        "stored_answer": "D",
+        "source_verified": true,
+        "answer_key_verified": true,
+        "syllabus_unit": "Unit II",
+        "syllabus_mapping_status": "verified",
+        "review_flag": true,
+        "expert_review_required": false
+      },
+      {
+        "question_no": 47,
+        "official_final_key": "D",
+        "stored_answer": "D",
+        "source_verified": true,
+        "answer_key_verified": true,
+        "syllabus_unit": "Unit VIII",
+        "syllabus_mapping_status": "verified",
+        "review_flag": true,
+        "expert_review_required": false
+      },
+      {
+        "question_no": 48,
+        "official_final_key": "A",
+        "stored_answer": "A",
+        "source_verified": true,
+        "answer_key_verified": true,
+        "syllabus_unit": "Unit II",
+        "syllabus_mapping_status": "verified",
+        "review_flag": true,
+        "expert_review_required": true
+      },
+      {
+        "question_no": 49,
+        "official_final_key": "C",
+        "stored_answer": "C",
+        "source_verified": true,
+        "answer_key_verified": true,
+        "syllabus_unit": "Unit VIII",
+        "syllabus_mapping_status": "verified",
+        "review_flag": true,
+        "expert_review_required": true
+      },
+      {
+        "question_no": 50,
+        "official_final_key": "B",
+        "stored_answer": "B",
+        "source_verified": true,
+        "answer_key_verified": true,
+        "syllabus_unit": "Unit II",
+        "syllabus_mapping_status": "verified",
+        "review_flag": true,
+        "expert_review_required": false
+      }
+    ],
+    "answer_key_parity": {
+      "checked": 10,
+      "matches": 10,
+      "mismatches": 0,
+      "letters": [
+        "B",
+        "B",
+        "D",
+        "B",
+        "A",
+        "D",
+        "D",
+        "A",
+        "C",
+        "B"
+      ]
+    },
+    "suspected_official_key_content_conflicts": [
+      41,
+      42,
+      43,
+      44,
+      48,
+      49
+    ],
+    "mapping": {
+      "verified": 10,
+      "pending": 0,
+      "units": {
+        "Unit II": [
+          46,
+          48,
+          50
+        ],
+        "Unit IV": [
+          42
+        ],
+        "Unit VII": [
+          41,
+          43,
+          44,
+          45
+        ],
+        "Unit VIII": [
+          47,
+          49
+        ]
+      }
+    },
+    "before": {
+      "canonical_total": 606,
+      "active": 304,
+      "review_only": 302,
+      "source_verified": 604,
+      "answer_key_verified": 606,
+      "syllabus_mapping_verified": 332,
+      "syllabus_mapping_provisional": 15,
+      "syllabus_mapping_pending": 259,
+      "dec2024_mapping_verified": 24,
+      "dec2024_mapping_provisional": 9,
+      "dec2024_mapping_pending": 67
+    },
+    "after": {
+      "canonical_total": 606,
+      "active": 304,
+      "review_only": 302,
+      "source_verified": 604,
+      "answer_key_verified": 606,
+      "syllabus_mapping_verified": 342,
+      "syllabus_mapping_provisional": 15,
+      "syllabus_mapping_pending": 249,
+      "dec2024_mapping_verified": 34,
+      "dec2024_mapping_provisional": 9,
+      "dec2024_mapping_pending": 57
+    },
+    "promotion_gate": "All ten remain review-only. Six question/key content conflicts or semantic concerns are explicitly flagged for expert review; the official final-key letters are retained without substitution.",
+    "no_other_subjects_changed": true,
+    "pr22_merged": false,
+    "ci_or_apk_claimed": false,
+    "next_batch": "Geography Code 24 December 2024 Q51-Q60 after duplicate-ID and existing source/mapping ledger preflight."
   }
 }
