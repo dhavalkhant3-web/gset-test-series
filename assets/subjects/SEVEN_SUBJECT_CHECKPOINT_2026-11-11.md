@@ -1875,3 +1875,13 @@ Expected question records across these seven subjects: 3,200. Canonical JSON now
 - Before → after: canonical 300; active 295; review-only 5; source verified 300/300; final-key verified 300/300; syllabus mappings 297/300 (3 pending); independent second-pass ledger 275/300→280/300; remaining 25→20; embedded per-question markers 180→185. Existing ledger/embedded discrepancy remains 95; no historical bulk backfill.
 - No other subject, Paper-I, Code 01, Code 02, Code 28 or app UI changed. PR #22 remains open/unmerged. No CI or Combined Debug APK PASS claimed.
 - Next batch: Environmental Sciences Code 26 November 2025 Q81-Q85 after fresh duplicate-ID preflight.
+
+
+## 2026-12-19 — Environmental Sciences Code 26 November 2025 Q81–Q85 independent second-pass visual verification
+- Preflight: PR #22 is OPEN/UNMERGED; working branch `app/import-updated-subject-banks-2026-11-10`; live branch head matched PR #22 head. Inspected recent commit history, canonical questions, source-audit ledger, paper manifest and checkpoint. Q81-Q85 were present in canonical data but absent from the unique second-pass ID ledger; no duplicate batch.
+- Official sources: question paper https://gujaratset.ac.in/assets/papers/paperII/nov25/nov2526.pdf ; final answer key https://gujaratset.ac.in/assets/anskey/paperII/nov25/nov2526.pdf ; Code 26 syllabus https://gujaratset.ac.in/assets/syllabus/26.pdf.
+- Directly inspected official PDF page image: printed page 17 (zero-based index 16). All five stems and all 20 options visually match canonical records. Q85 matching table and answer-code rows inspected; no figures.
+- Official final-key letters B,C,D,A,C match stored answers 5/5. All five questions map explicitly to Unit IX. Corrected Q85's previous Unit VI mapping to Unit IX because the official Unit IX covers statistical approaches and measures of central tendency. No answer, question text, options, source flag, final-key flag, review flag or active status changed.
+- Before → after: canonical 300; active 295; review-only 5; source verified 300/300; final-key verified 300/300; syllabus mappings 297/300 (3 pending); independent second-pass ledger 280/300→285/300; remaining 20→15; embedded per-question second-pass markers 185→190. Pre-existing ledger/embedded-marker discrepancy remains 95; no historical bulk backfill.
+- No other subject, Paper-I, Code 01, Code 02, Code 28 or app UI changed. PR #22 remains open/unmerged. No CI or Combined Debug APK PASS claimed.
+- Next batch: Environmental Sciences Code 26 November 2025 Q86-Q90 after fresh duplicate-ID and source preflight.
