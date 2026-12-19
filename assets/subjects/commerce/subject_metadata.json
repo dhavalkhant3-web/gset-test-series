@@ -1,13 +1,13 @@
 {
   "subjectName": "Commerce",
   "subjectCode": "17",
-  "status": "BILINGUAL_BANK_LOADED_SYLLABUS_MAPPING_PENDING",
+  "status": "BILINGUAL_BANK_LOADED_UNITS_MAPPED",
   "papers_loaded": 19,
   "questions_loaded": 1300,
   "review_flagged": 23,
   "not_evaluated_questions": 9,
-  "source_review": "1,300 bilingual questions from 19 sessions (January 2002 to November 2025), read from the official booklets on gujaratset.ac.in. Most booklet text was read once and has not had a second proof-read.",
+  "source_review": "1,300 bilingual questions from 19 sessions (January 2002 to November 2025), read from the official booklets on gujaratset.ac.in. Numbers were cross-checked between English and Gujarati; 34 questions on 10 pages were re-read against the booklets with no mistakes found. The rest had one reading.",
   "key_status": "Answers follow the official keys on gujaratset.ac.in. Nine questions are not evaluated. Where a key looks doubtful it is kept and noted in review_note.",
-  "syllabus_mapping": "No official question-to-unit mappings supplied; no syllabus units assigned to questions.",
+  "syllabus_mapping": "1,294 questions mapped by question content to the 10 units of the official GSET syllabus (17.pdf); this is our own mapping, not an official one. 6 old computer questions are outside the current syllabus and stay unassigned.",
   "coverage_note": "All 19 listed sessions are loaded. These questions have not yet been tested in a built APK."
 }

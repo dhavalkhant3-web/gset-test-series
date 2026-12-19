@@ -1630,6 +1630,63 @@
           "name": "Indian Economy"
         }
       ]
+    },
+    "commerce": {
+      "code": "17",
+      "name_en": "Commerce",
+      "official_pdf": "https://gujaratset.ac.in/assets/syllabus/17.pdf",
+      "units": [
+        {
+          "id": "unit_1",
+          "number": 1,
+          "name": "Business Environment and International Business"
+        },
+        {
+          "id": "unit_2",
+          "number": 2,
+          "name": "Accounting and Auditing"
+        },
+        {
+          "id": "unit_3",
+          "number": 3,
+          "name": "Business Economics"
+        },
+        {
+          "id": "unit_4",
+          "number": 4,
+          "name": "Business Finance"
+        },
+        {
+          "id": "unit_5",
+          "number": 5,
+          "name": "Business Statistics and Research Methods"
+        },
+        {
+          "id": "unit_6",
+          "number": 6,
+          "name": "Business Management and Human Resource Management"
+        },
+        {
+          "id": "unit_7",
+          "number": 7,
+          "name": "Banking and Financial Institutions"
+        },
+        {
+          "id": "unit_8",
+          "number": 8,
+          "name": "Marketing Management"
+        },
+        {
+          "id": "unit_9",
+          "number": 9,
+          "name": "Legal Aspects of Business"
+        },
+        {
+          "id": "unit_10",
+          "number": 10,
+          "name": "Income-tax and Corporate Tax Planning"
+        }
+      ]
     }
   }
 }
