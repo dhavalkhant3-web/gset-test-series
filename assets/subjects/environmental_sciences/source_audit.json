@@ -22,11 +22,11 @@
       "Unit IV": 30,
       "Unit II": 42,
       "Unit III": 30,
-      "Unit VI": 34,
+      "Unit VI": 33,
       "Unit V": 33,
       "Unit VII": 26,
       "Unit VIII": 26,
-      "Unit IX": 28
+      "Unit IX": 29
     },
     "note": "298 question-level syllabus mappings remain verified; Nov 2023 Q8/Q9 pending. Q88 December 2024 moved to Unit III (population ecology). Independent second-pass verified 195 unique IDs, 105 pending."
   },
@@ -126,18 +126,16 @@
     "note": "291 is an independent second-pass proofreading backlog, not 291 review_queue records. All 300 are currently active in questions.json and questions_review_pending.json is an empty array. Keep subject-level source_verified=false until the independent second pass is completed."
   },
   "last_second_pass_visual_review": {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "paper_id": "environmental_sciences_nov2025",
-    "question_range": "Q76-Q80",
+    "question_range": "Q81-Q85",
     "official_question_paper_url": "https://gujaratset.ac.in/assets/papers/paperII/nov25/nov2526.pdf",
     "official_final_key_url": "https://gujaratset.ac.in/assets/anskey/paperII/nov25/nov2526.pdf",
     "official_syllabus_url": "https://gujaratset.ac.in/assets/syllabus/26.pdf",
     "pdf_page_indexes_zero_based": [
-      15,
       16
     ],
     "printed_pages": [
-      16,
       17
     ],
     "visual_verified": 5,
@@ -145,25 +143,25 @@
     "official_final_key_matches": 5,
     "final_key_letters": [
       "B",
-      "B",
-      "B",
-      "B",
-      "D"
+      "C",
+      "D",
+      "A",
+      "C"
     ],
     "figures": 0,
     "tables": [
-      "Q76 ISO 14000-series matching table and answer-code rows"
+      "Q85 matching table and answer-code rows"
     ],
     "mapping_verified": 5,
     "mapping_pending": 0,
     "question_ids": [
-      "GSET-ENV26-NOV2025-Q076",
-      "GSET-ENV26-NOV2025-Q077",
-      "GSET-ENV26-NOV2025-Q078",
-      "GSET-ENV26-NOV2025-Q079",
-      "GSET-ENV26-NOV2025-Q080"
+      "GSET-ENV26-NOV2025-Q081",
+      "GSET-ENV26-NOV2025-Q082",
+      "GSET-ENV26-NOV2025-Q083",
+      "GSET-ENV26-NOV2025-Q084",
+      "GSET-ENV26-NOV2025-Q085"
     ],
-    "note": "Q76-Q78 inspected on printed page 16 and Q79-Q80 on printed page 17. All five stems and all four options visually match the official scan. Final-key parity 5/5; existing Unit VIII, X and VII mappings retained. No canonical text, answer, mapping, source flag, review flag or active count changed."
+    "note": "Direct visual comparison with official printed page 17. Final-key letters B,C,D,A,C match the canonical answer letters 5/5. Q85 matching table and all four code rows checked. All five items directly map to official Code 26 Unit IX (statistical methods, population interaction models, distributions, sampling, ANOVA and measures of central tendency). No figures; Q85 matching table inspected."
   },
   "second_pass_visual_verified_question_ids": [
     "GSET-ENV26-DEC2024-Q001",
@@ -445,9 +443,14 @@
     "GSET-ENV26-NOV2025-Q077",
     "GSET-ENV26-NOV2025-Q078",
     "GSET-ENV26-NOV2025-Q079",
-    "GSET-ENV26-NOV2025-Q080"
+    "GSET-ENV26-NOV2025-Q080",
+    "GSET-ENV26-NOV2025-Q081",
+    "GSET-ENV26-NOV2025-Q082",
+    "GSET-ENV26-NOV2025-Q083",
+    "GSET-ENV26-NOV2025-Q084",
+    "GSET-ENV26-NOV2025-Q085"
   ],
-  "second_pass_visual_verified_count": 280,
+  "second_pass_visual_verified_count": 285,
   "live_reconciliation_2026_11_19": {
     "basis": "Direct parse of the PR #22 branch canonical Environmental Sciences questions.json, cross-checked with the supplied v3 staging register and official GSET PDFs.",
     "canonical_questions": 300,
@@ -1212,5 +1215,51 @@
     "mapping_verified": 5,
     "mapping_pending": 0,
     "note": "November 2025 Q76-Q80 independently second-pass visually verified. Existing source/key flags and syllabus mappings retained; no text, answer, review flag or active count changed. The pre-existing 95-record aggregate-ledger/embedded-marker discrepancy remains; no historical bulk backfill."
+  },
+  "live_reconciliation_2026_12_19": {
+    "basis": "Inspected current PR #22 head, canonical Environmental Sciences questions and unique second-pass ID ledger before work; compared official November 2025 GSET paper page image, official final key and official Code 26 syllabus.",
+    "canonical_questions": 300,
+    "active_questions": 295,
+    "review_only": 5,
+    "source_verified": 300,
+    "answer_key_verified": 300,
+    "syllabus_mapping_verified": 297,
+    "syllabus_mapping_pending": 3,
+    "independent_second_pass_ledger_before": 280,
+    "independent_second_pass_ledger_after": 285,
+    "independent_second_pass_pending_after": 15,
+    "canonical_embedded_independent_second_pass_before": 185,
+    "canonical_embedded_independent_second_pass_after": 190,
+    "ledger_vs_embedded_marker_discrepancy": 95,
+    "new_question_ids": [
+      "GSET-ENV26-NOV2025-Q081",
+      "GSET-ENV26-NOV2025-Q082",
+      "GSET-ENV26-NOV2025-Q083",
+      "GSET-ENV26-NOV2025-Q084",
+      "GSET-ENV26-NOV2025-Q085"
+    ],
+    "official_final_key_letters": [
+      "B",
+      "C",
+      "D",
+      "A",
+      "C"
+    ],
+    "official_final_key_matches": 5,
+    "printed_pages": [
+      17
+    ],
+    "pdf_page_indexes_zero_based": [
+      16
+    ],
+    "visual_stems_and_options_verified": 5,
+    "all_four_options_verified": 5,
+    "figures": 0,
+    "tables": [
+      "Q85 matching table and code rows"
+    ],
+    "mapping_verified": 5,
+    "mapping_pending": 0,
+    "note": "Q81-Q85 were absent from the existing unique second-pass ledger and were visually checked on official printed page 17. All stems and 20 options match; final-key parity 5/5. All map to Unit IX. Q85's erroneous Unit VI mapping was corrected to Unit IX based on the official syllabus. No review/active/source/key status changed. Pre-existing 95-record aggregate-ledger vs embedded-marker difference remains; no historical backfill."
   }
 }
