@@ -1,8 +1,7 @@
 # Hindi subject data
 
-- Paper-II is connected to the app subject hub: 800 questions across 14 sessions.
-- Paper-III is preserved separately in `questions_paper_iii_archive.json`: 300 questions across four sessions. The current subject hub is Paper-II focused, so that archive is not mixed into Paper-II practice.
-- 66 Paper-II questions carry review flags. Question-level review notes and source page references are retained.
-- Syllabus mappings are provisional; the app does not treat them as verified unit assignments.
-- Source package records and validation/audit files are retained alongside the app-compatible files.
-- The app uses subject code 05, matching the current subject catalogue/booklet code.
+- Paper-II is connected to the app subject hub: 1300 questions across 19 sessions (2002-2025), all compared with the official scans and answer keys.
+- Paper-III is preserved separately in `questions_paper_iii_archive.json`: 300 questions across four sessions, not mixed into Paper-II practice.
+- 11 Paper-II questions carry a note (print error, doubtful key, or official Z). Official answers are never changed.
+- Questions are placed in the 10 official syllabus units by content.
+- The older audit files (`validation_report.json`, `question_mappings.json`, `visual_review.json`) describe the 2002-2019 package only.
