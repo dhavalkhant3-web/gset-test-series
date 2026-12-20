@@ -110,10 +110,11 @@
       "icon": "auto_stories_rounded",
       "paper_ii_questions": 100,
       "paper_ii_marks": 200,
-      "source_verified": false,
+      "source_verified": true,
       "papers_loaded": 11,
       "questions_loaded": 850,
-      "data_status": "Paper-II: 850 questions across 11 sessions from the consolidated staging bank. All transcriptions require human proofreading; 33 questions retain review flags. Two official Z answers are not scored. Dec 2002, 2003 and 2008 keys are not labelled final; no official syllabus mapping was supplied. Separate key-only sessions without question text are not included."
+      "data_status": "850 Paper-II questions across 11 sessions, compared with the official papers and keys and placed in the 10 official syllabus units by content. 18 carry a note about a doubtful key, a print error or an official Z.",
+      "questions_pending_review": 18
     },
     {
       "code": "08",
