@@ -45,7 +45,7 @@
       "source_verified": true,
       "status": "source_review_pending",
       "source": "scanned key read by eye twice",
-      "review_count": 1,
+      "review_count": 0,
       "unit_mapping_status": "provisional_mapping_review_pending"
     },
     {
@@ -83,7 +83,7 @@
       "source_verified": true,
       "status": "source_review_pending",
       "source": "scanned key read by eye; confirmed by OCR of answer column",
-      "review_count": 3,
+      "review_count": 0,
       "unit_mapping_status": "provisional_mapping_review_pending"
     },
     {
@@ -102,7 +102,7 @@
       "source_verified": true,
       "status": "source_review_pending",
       "source": "scanned key read by eye twice",
-      "review_count": 4,
+      "review_count": 1,
       "unit_mapping_status": "provisional_mapping_review_pending"
     },
     {
@@ -121,7 +121,7 @@
       "source_verified": true,
       "status": "source_review_pending",
       "source": "text layer parsed + compared with stored key",
-      "review_count": 1,
+      "review_count": 0,
       "unit_mapping_status": "provisional_mapping_review_pending"
     },
     {
@@ -140,7 +140,7 @@
       "source_verified": true,
       "status": "source_review_pending",
       "source": "text layer parsed from key PDF",
-      "review_count": 7,
+      "review_count": 0,
       "unit_mapping_status": "provisional_mapping_review_pending"
     },
     {
@@ -159,7 +159,7 @@
       "source_verified": true,
       "status": "source_review_pending",
       "source": "text layer parsed from key PDF",
-      "review_count": 10,
+      "review_count": 0,
       "unit_mapping_status": "provisional_mapping_review_pending"
     },
     {
@@ -178,7 +178,7 @@
       "source_verified": true,
       "status": "source_review_pending",
       "source": "text layer parsed from key PDF",
-      "review_count": 8,
+      "review_count": 0,
       "unit_mapping_status": "provisional_mapping_review_pending"
     },
     {
@@ -197,7 +197,7 @@
       "source_verified": true,
       "status": "source_review_pending",
       "source": "scanned key read by eye; confirmed by OCR of answer column",
-      "review_count": 5,
+      "review_count": 2,
       "unit_mapping_status": "provisional_mapping_review_pending"
     },
     {
@@ -216,7 +216,7 @@
       "source_verified": true,
       "status": "source_review_pending",
       "source": "scanned key read by eye; partly cross-checked by OCR",
-      "review_count": 7,
+      "review_count": 3,
       "unit_mapping_status": "provisional_mapping_review_pending"
     },
     {
@@ -235,7 +235,7 @@
       "source_verified": true,
       "status": "source_review_pending",
       "source": "scanned key read by eye; partly cross-checked by OCR",
-      "review_count": 22,
+      "review_count": 4,
       "unit_mapping_status": "provisional_mapping_review_pending"
     },
     {
@@ -254,7 +254,7 @@
       "source_verified": true,
       "status": "source_review_pending",
       "source": "scanned key: SINGLE eye read; OCR cross-check disagreed at Q16 and Q45 because of scan speckle, eye reading kept - re-check recommended",
-      "review_count": 3,
+      "review_count": 2,
       "unit_mapping_status": "provisional_mapping_review_pending"
     },
     {
@@ -273,7 +273,7 @@
       "source_verified": true,
       "status": "source_review_pending",
       "source": "scanned key: SINGLE eye read; OCR missed one character, eye reading kept - re-check recommended",
-      "review_count": 6,
+      "review_count": 2,
       "unit_mapping_status": "provisional_mapping_review_pending"
     },
     {
@@ -292,7 +292,7 @@
       "source_verified": true,
       "status": "source_review_pending",
       "source": "key read from supplied key PDF (text/eye), 50 answers",
-      "review_count": 9,
+      "review_count": 1,
       "unit_mapping_status": "provisional_mapping_review_pending"
     },
     {
@@ -311,7 +311,7 @@
       "source_verified": true,
       "status": "source_review_pending",
       "source": "key read from supplied key PDF, 100 answers",
-      "review_count": 18,
+      "review_count": 2,
       "unit_mapping_status": "provisional_mapping_review_pending"
     },
     {
@@ -330,7 +330,7 @@
       "source_verified": true,
       "status": "source_review_pending",
       "source": "key read from supplied key PDF, 100 answers",
-      "review_count": 15,
+      "review_count": 1,
       "unit_mapping_status": "provisional_mapping_review_pending"
     },
     {
@@ -349,7 +349,7 @@
       "source_verified": true,
       "status": "source_review_pending",
       "source": "key read from supplied key PDF, 100 answers",
-      "review_count": 14,
+      "review_count": 1,
       "unit_mapping_status": "provisional_mapping_review_pending"
     },
     {
@@ -368,7 +368,7 @@
       "source_verified": true,
       "status": "source_review_pending",
       "source": "key read from supplied key PDF, 100 answers (nov2514_1.pdf upload was an identical duplicate of the paper)",
-      "review_count": 14,
+      "review_count": 2,
       "unit_mapping_status": "provisional_mapping_review_pending"
     }
   ]

@@ -1,15 +1,15 @@
 {
   "subjectName": "Psychology",
   "subjectCode": "14",
-  "status": "INCOMPLETE_PENDING_REVIEW",
+  "status": "SOURCE_CHECKED_WITH_NOTES",
   "papers_loaded": 19,
   "questions_loaded": 1300,
-  "review_flagged": 147,
-  "gujarati_translation_human_check": 72,
+  "review_flagged": 21,
+  "gujarati_translation_human_check": 0,
   "not_evaluated_questions": 0,
   "figure_questions": 15,
-  "source_review": "English text received two eye-check passes against the scanned papers; Gujarati was transcribed from official bilingual papers and compared once. 72 Gujarati records still need human checking; 147 records carry review notes. All 1300 records have supplied official answer keys.",
+  "source_review": "English text received two eye-check passes against the scanned papers; Gujarati was transcribed from the official bilingual papers and compared once. All 72 Gujarati notes were settled on 2026-12-20: 19 records keep a note because the printed Gujarati differs from the English in a way that can mislead. 2 more keep a note about a doubtful official key. All 1300 records have official answer keys.",
   "key_status": "Official answer key attached to all 19 Paper-II sessions; validation reports 1300/1300 answer-key parity and no dropped/Z answers. Some scanned key readings carry source notes in papers.json.",
-  "syllabus_mapping": "All 1300 mappings are provisional, not verified against an official question-to-unit map; 81 are marked low confidence.",
+  "syllabus_mapping": "All 1300 questions are placed in the 10 official units by content. The low-confidence placements were reviewed against the official syllabus on 2026-12-20 (21 moved; 22 whose topic the syllabus does not name are in the closest unit). The other placements have not had a second check.",
   "coverage_note": "Paper-II only: 1300 questions across 19 sessions. The source package contains no Paper-III question papers. Fifteen figure-related questions are preserved with their supplied text/options; no separate image assets were supplied."
 }
