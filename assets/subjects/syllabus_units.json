@@ -497,6 +497,144 @@
         }
       ],
       "source": "official syllabus PDF, read by the GSET Workbench"
+    },
+    "law": {
+      "code": "16",
+      "name_en": "Law",
+      "official_pdf": "https://gujaratset.ac.in/assets/syllabus/16.pdf",
+      "source": "Official GSET syllabus",
+      "mapping_status": "provisional",
+      "units": [
+        {
+          "id": "LAW-U01",
+          "number": "I",
+          "name": "Jurisprudence",
+          "name_gu": "Jurisprudence"
+        },
+        {
+          "id": "LAW-U02",
+          "number": "II",
+          "name": "Constitutional and Administrative Law",
+          "name_gu": "Constitutional and Administrative Law"
+        },
+        {
+          "id": "LAW-U03",
+          "number": "III",
+          "name": "Public International Law and IHL",
+          "name_gu": "Public International Law and IHL"
+        },
+        {
+          "id": "LAW-U04",
+          "number": "IV",
+          "name": "Law of Crimes",
+          "name_gu": "Law of Crimes"
+        },
+        {
+          "id": "LAW-U05",
+          "number": "V",
+          "name": "Law of Torts and Consumer Protection",
+          "name_gu": "Law of Torts and Consumer Protection"
+        },
+        {
+          "id": "LAW-U06",
+          "number": "VI",
+          "name": "Commercial Law",
+          "name_gu": "Commercial Law"
+        },
+        {
+          "id": "LAW-U07",
+          "number": "VII",
+          "name": "Family Law",
+          "name_gu": "Family Law"
+        },
+        {
+          "id": "LAW-U08",
+          "number": "VIII",
+          "name": "Environment and Human Rights Law",
+          "name_gu": "Environment and Human Rights Law"
+        },
+        {
+          "id": "LAW-U09",
+          "number": "IX",
+          "name": "Intellectual Property Rights and Information Technology Law",
+          "name_gu": "Intellectual Property Rights and Information Technology Law"
+        },
+        {
+          "id": "LAW-U10",
+          "number": "X",
+          "name": "Comparative Public Law and Systems of Governance",
+          "name_gu": "Comparative Public Law and Systems of Governance"
+        }
+      ]
+    },
+    "physical_education": {
+      "code": "21",
+      "name_en": "Physical Education",
+      "official_pdf": "https://gujaratset.ac.in/assets/syllabus/21.pdf",
+      "source": "Official GSET syllabus",
+      "mapping_status": "provisional",
+      "units": [
+        {
+          "id": "PE-U01",
+          "number": "I",
+          "name": "Foundations of physical education, recreation, wellness, teaching aptitude, social aspects of sports, Olympics and sports bodies",
+          "name_gu": "Foundations of physical education, recreation, wellness, teaching aptitude, social aspects of sports, Olympics and sports bodies"
+        },
+        {
+          "id": "PE-U02",
+          "number": "II",
+          "name": "Exercise physiology",
+          "name_gu": "Exercise physiology"
+        },
+        {
+          "id": "PE-U03",
+          "number": "III",
+          "name": "Kinesiology and biomechanics",
+          "name_gu": "Kinesiology and biomechanics"
+        },
+        {
+          "id": "PE-U04",
+          "number": "IV",
+          "name": "Sports psychology",
+          "name_gu": "Sports psychology"
+        },
+        {
+          "id": "PE-U05",
+          "number": "V",
+          "name": "Professional preparation, teacher education and curriculum",
+          "name_gu": "Professional preparation, teacher education and curriculum"
+        },
+        {
+          "id": "PE-U06",
+          "number": "VI",
+          "name": "Health, first aid, nutrition and hygiene",
+          "name_gu": "Health, first aid, nutrition and hygiene"
+        },
+        {
+          "id": "PE-U07",
+          "number": "VII",
+          "name": "Sports training",
+          "name_gu": "Sports training"
+        },
+        {
+          "id": "PE-U08",
+          "number": "VIII",
+          "name": "Research in physical education and statistics",
+          "name_gu": "Research in physical education and statistics"
+        },
+        {
+          "id": "PE-U09",
+          "number": "IX",
+          "name": "Test, measurement and evaluation",
+          "name_gu": "Test, measurement and evaluation"
+        },
+        {
+          "id": "PE-U10",
+          "number": "X",
+          "name": "Management in physical education and sports",
+          "name_gu": "Management in physical education and sports"
+        }
+      ]
     }
   }
 }
