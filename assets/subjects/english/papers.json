@@ -22,12 +22,14 @@
       "questions_loaded": 50,
       "questions_loaded_count": 50,
       "answer_key_verified": true,
-      "question_source_verified": false,
-      "source_verified": false,
-      "status": "source_review_pending",
+      "question_source_verified": true,
+      "source_verified": true,
+      "status": "source_verified_final_key_matched",
       "source": "Official GSET key for Paper-II, English, 20 January 2002",
       "review_count": 2,
-      "unit_mapping_status": "partial_provisional_mapping_review_pending"
+      "unit_mapping_status": "mapped_to_official_syllabus_units",
+      "source_reviewed_question_count": 50,
+      "unit_mapped_question_count": 50
     },
     {
       "paper_id": "english_dec02",
@@ -43,10 +45,12 @@
       "answer_key_verified": true,
       "question_source_verified": false,
       "source_verified": false,
-      "status": "source_review_pending",
+      "status": "official_key_matched_text_proofread_pending",
       "source": "Official GSET key for Paper-II, English, 1 December 2002",
       "review_count": 2,
-      "unit_mapping_status": "partial_provisional_mapping_review_pending"
+      "unit_mapping_status": "mapped_to_official_syllabus_units",
+      "source_reviewed_question_count": 0,
+      "unit_mapped_question_count": 50
     },
     {
       "paper_id": "english_dec03",
@@ -62,10 +66,12 @@
       "answer_key_verified": true,
       "question_source_verified": false,
       "source_verified": false,
-      "status": "source_review_pending",
+      "status": "official_key_matched_text_proofread_pending",
       "source": "Official GSET key for Paper-II, English, 7 December 2003",
       "review_count": 4,
-      "unit_mapping_status": "partial_provisional_mapping_review_pending"
+      "unit_mapping_status": "mapped_to_official_syllabus_units",
+      "source_reviewed_question_count": 0,
+      "unit_mapped_question_count": 50
     },
     {
       "paper_id": "english_jul04",
@@ -81,10 +87,12 @@
       "answer_key_verified": true,
       "question_source_verified": false,
       "source_verified": false,
-      "status": "source_review_pending",
+      "status": "official_key_matched_text_proofread_pending",
       "source": "Scanned final key; ~25 entries cross-checked; Q49 flagged.",
       "review_count": 1,
-      "unit_mapping_status": "partial_provisional_mapping_review_pending"
+      "unit_mapping_status": "mapped_to_official_syllabus_units",
+      "source_reviewed_question_count": 0,
+      "unit_mapped_question_count": 50
     },
     {
       "paper_id": "english_jul06",
@@ -100,10 +108,12 @@
       "answer_key_verified": true,
       "question_source_verified": false,
       "source_verified": false,
-      "status": "source_review_pending",
+      "status": "official_key_matched_text_proofread_pending",
       "source": "Scanned final key; Q1-18 visually checked, ~25 entries cross-checked; Q2 flagged.",
       "review_count": 1,
-      "unit_mapping_status": "partial_provisional_mapping_review_pending"
+      "unit_mapping_status": "mapped_to_official_syllabus_units",
+      "source_reviewed_question_count": 0,
+      "unit_mapped_question_count": 50
     },
     {
       "paper_id": "english_dec08",
@@ -119,10 +129,12 @@
       "answer_key_verified": true,
       "question_source_verified": false,
       "source_verified": false,
-      "status": "source_review_pending",
+      "status": "official_key_matched_text_proofread_pending",
       "source": "Scanned final key; ~25 entries cross-checked; Q3 is Z.",
       "review_count": 2,
-      "unit_mapping_status": "partial_provisional_mapping_review_pending"
+      "unit_mapping_status": "mapped_to_official_syllabus_units",
+      "source_reviewed_question_count": 0,
+      "unit_mapped_question_count": 50
     },
     {
       "paper_id": "english_oct10",
@@ -138,10 +150,12 @@
       "answer_key_verified": true,
       "question_source_verified": false,
       "source_verified": false,
-      "status": "source_review_pending",
+      "status": "official_key_matched_text_proofread_pending",
       "source": "Official GSET key for Paper-II, English, 24 October 2010",
       "review_count": 3,
-      "unit_mapping_status": "partial_provisional_mapping_review_pending"
+      "unit_mapping_status": "mapped_to_official_syllabus_units",
+      "source_reviewed_question_count": 0,
+      "unit_mapped_question_count": 50
     },
     {
       "paper_id": "english_oct11",
@@ -157,10 +171,12 @@
       "answer_key_verified": true,
       "question_source_verified": false,
       "source_verified": false,
-      "status": "source_review_pending",
+      "status": "official_key_matched_text_proofread_pending",
       "source": "Scanned final key; ~20 entries cross-checked; Q44 flagged for key/content review.",
       "review_count": 1,
-      "unit_mapping_status": "partial_provisional_mapping_review_pending"
+      "unit_mapping_status": "mapped_to_official_syllabus_units",
+      "source_reviewed_question_count": 0,
+      "unit_mapped_question_count": 50
     },
     {
       "paper_id": "english_sep13",
@@ -176,10 +192,12 @@
       "answer_key_verified": true,
       "question_source_verified": false,
       "source_verified": false,
-      "status": "source_review_pending",
+      "status": "official_key_matched_text_proofread_pending",
       "source": "Scanned final key read by eye; Q24, Q31 and Q35 are X and not evaluated.",
       "review_count": 3,
-      "unit_mapping_status": "partial_provisional_mapping_review_pending"
+      "unit_mapping_status": "mapped_to_official_syllabus_units",
+      "source_reviewed_question_count": 0,
+      "unit_mapped_question_count": 50
     },
     {
       "paper_id": "english_oct14",
@@ -195,10 +213,12 @@
       "answer_key_verified": true,
       "question_source_verified": false,
       "source_verified": false,
-      "status": "source_review_pending",
+      "status": "official_key_matched_text_proofread_pending",
       "source": "Scanned final key read by eye; 16 entries cross-checked.",
       "review_count": 1,
-      "unit_mapping_status": "partial_provisional_mapping_review_pending"
+      "unit_mapping_status": "mapped_to_official_syllabus_units",
+      "source_reviewed_question_count": 0,
+      "unit_mapped_question_count": 50
     },
     {
       "paper_id": "english_sep16",
@@ -214,10 +234,12 @@
       "answer_key_verified": true,
       "question_source_verified": false,
       "source_verified": false,
-      "status": "source_review_pending",
+      "status": "official_key_matched_text_proofread_pending",
       "source": "Official final key; Q5 is Z and not evaluated.",
       "review_count": 1,
-      "unit_mapping_status": "partial_provisional_mapping_review_pending"
+      "unit_mapping_status": "mapped_to_official_syllabus_units",
+      "source_reviewed_question_count": 0,
+      "unit_mapped_question_count": 50
     },
     {
       "paper_id": "english_aug17",
@@ -233,10 +255,12 @@
       "answer_key_verified": true,
       "question_source_verified": false,
       "source_verified": false,
-      "status": "source_review_pending",
+      "status": "official_key_matched_text_proofread_pending",
       "source": "Official final key; no dropped questions.",
       "review_count": 0,
-      "unit_mapping_status": "partial_provisional_mapping_review_pending"
+      "unit_mapping_status": "mapped_to_official_syllabus_units",
+      "source_reviewed_question_count": 0,
+      "unit_mapped_question_count": 50
     },
     {
       "paper_id": "english_sep18",
@@ -252,10 +276,34 @@
       "answer_key_verified": true,
       "question_source_verified": false,
       "source_verified": false,
-      "status": "source_review_pending",
+      "status": "official_key_matched_text_proofread_pending",
       "source": "Official final key; Q35 and Q91 are Z and not evaluated.",
       "review_count": 2,
-      "unit_mapping_status": "partial_provisional_mapping_review_pending"
+      "unit_mapping_status": "mapped_to_official_syllabus_units",
+      "source_reviewed_question_count": 0,
+      "unit_mapped_question_count": 100
+    },
+    {
+      "paper_id": "english_dec19",
+      "exam": "December 2019",
+      "year": "2019",
+      "exam_date": "2019-12-29",
+      "subject_code": "12",
+      "question_count": 100,
+      "marks": 200,
+      "question_paper_pdf": "dec1912.pdf",
+      "answer_key_pdf": "dec1912.pdf",
+      "questions_loaded": 100,
+      "questions_loaded_count": 100,
+      "answer_key_verified": true,
+      "source": "Official GSET question paper and final answer key (gujaratset.ac.in)",
+      "source_reviewed_question_count": 100,
+      "unit_mapped_question_count": 100,
+      "review_count": 3,
+      "unit_mapping_status": "mapped_to_official_syllabus_units",
+      "question_source_verified": true,
+      "source_verified": true,
+      "status": "source_verified_final_key_matched"
     },
     {
       "paper_id": "english_dec21",
@@ -271,10 +319,12 @@
       "answer_key_verified": true,
       "question_source_verified": false,
       "source_verified": false,
-      "status": "source_review_pending",
+      "status": "official_key_matched_text_proofread_pending",
       "source": "Answers copied from parsed official final key; parity by construction, not independent.",
       "review_count": 0,
-      "unit_mapping_status": "partial_provisional_mapping_review_pending"
+      "unit_mapping_status": "mapped_to_official_syllabus_units",
+      "source_reviewed_question_count": 0,
+      "unit_mapped_question_count": 100
     },
     {
       "paper_id": "english_nov22",
@@ -290,10 +340,12 @@
       "answer_key_verified": true,
       "question_source_verified": false,
       "source_verified": false,
-      "status": "source_review_pending",
+      "status": "official_key_matched_text_proofread_pending",
       "source": "Official final key; Q8 is Z and not evaluated.",
       "review_count": 17,
-      "unit_mapping_status": "partial_provisional_mapping_review_pending"
+      "unit_mapping_status": "mapped_to_official_syllabus_units",
+      "source_reviewed_question_count": 0,
+      "unit_mapped_question_count": 100
     },
     {
       "paper_id": "english_nov23",
@@ -309,10 +361,12 @@
       "answer_key_verified": true,
       "question_source_verified": false,
       "source_verified": false,
-      "status": "source_review_pending",
+      "status": "official_key_matched_text_proofread_pending",
       "source": "Official final key; no dropped questions.",
       "review_count": 1,
-      "unit_mapping_status": "partial_provisional_mapping_review_pending"
+      "unit_mapping_status": "mapped_to_official_syllabus_units",
+      "source_reviewed_question_count": 0,
+      "unit_mapped_question_count": 100
     },
     {
       "paper_id": "english_dec24",
@@ -328,10 +382,12 @@
       "answer_key_verified": true,
       "question_source_verified": false,
       "source_verified": false,
-      "status": "source_review_pending",
+      "status": "official_key_matched_text_proofread_pending",
       "source": "Official final key; Q10 is Z and not evaluated.",
       "review_count": 1,
-      "unit_mapping_status": "partial_provisional_mapping_review_pending"
+      "unit_mapping_status": "mapped_to_official_syllabus_units",
+      "source_reviewed_question_count": 0,
+      "unit_mapped_question_count": 100
     },
     {
       "paper_id": "english_nov25",
@@ -345,12 +401,14 @@
       "questions_loaded": 100,
       "questions_loaded_count": 100,
       "answer_key_verified": true,
-      "question_source_verified": false,
-      "source_verified": false,
-      "status": "source_review_pending",
+      "question_source_verified": true,
+      "source_verified": true,
+      "status": "source_verified_final_key_matched",
       "source": "Official final key; Q23, Q49 and Q85 are Z and not evaluated.",
-      "review_count": 4,
-      "unit_mapping_status": "partial_provisional_mapping_review_pending"
+      "review_count": 3,
+      "unit_mapping_status": "mapped_to_official_syllabus_units",
+      "source_reviewed_question_count": 100,
+      "unit_mapped_question_count": 100
     }
   ]
 }

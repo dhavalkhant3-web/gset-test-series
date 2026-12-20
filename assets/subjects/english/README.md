@@ -1,2 +1,8 @@
-English (12) Paper-II: 1200 questions across 18 sessions. The 1000-question package has 35 review flags and 12 official Z/X non-evaluated answers. Four added older sessions (Jan 2002, Dec 2002, Dec 2003, Oct 2010; 200 questions) are held unscored because their official keys are not reconciled. Source proofreading is pending; 700 syllabus mappings are provisional and 500 are unmapped. English text is mirrored into the Gujarati display fields. Paper-III keys for Sep 2016 and Aug 2017 are archived separately; no question text was supplied, so they cannot be played as MCQs.
+English (12) Paper-II: 1300 questions across 19 sessions (January 2002 to November 2025).
 
+- Keys: every answer follows the official GSET key. 12 official Z/X answers are not evaluated.
+- Text: January 2002, December 2019 and November 2025 (250 questions) were compared page by page with the official scans. The other 1050 still await the same check.
+- Syllabus: all questions are placed in the 10 official units by content. Prosody and figures of speech are placed under Poetry.
+- 48 questions carry a review note (Z/X items, misprints, clipped scan lines or doubtful keys). Official answers are retained.
+- English text is mirrored into the Gujarati display fields.
+- Paper-III keys for September 2016 and August 2017 are archived separately; no question text was supplied, so they cannot be played as MCQs.
