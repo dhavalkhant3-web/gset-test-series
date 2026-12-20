@@ -579,8 +579,8 @@
           "name": "Forensic medicine, death, injuries and human identification"
         }
       ],
-      "status": "official_gset_syllabus_registered_question_mapping_provisional",
-      "source_note": "Unit order and scope transcribed from the official GSET Code 27 syllabus PDF. 299 question-level matches are provisional content-to-syllabus candidates; one question remains unassigned for subject-expert review. These mappings do not alter source_verified, answer-key, or activation status."
+      "status": "official_gset_syllabus_registered",
+      "source_note": "Unit order and scope transcribed from the official GSET Code 27 syllabus PDF. All 300 questions are placed by content; 8 whose topic the syllabus does not name are in the closest unit and say so in their note."
     },
     "geography": {
       "code": "24",
@@ -1685,6 +1685,35 @@
           "id": "unit_10",
           "number": 10,
           "name": "Income-tax and Corporate Tax Planning"
+        }
+      ]
+    },
+    "mathematical_sciences": {
+      "code": "01",
+      "name_en": "Mathematical Sciences",
+      "official_pdf": "https://gujaratset.ac.in/assets/syllabus/01.pdf",
+      "status": "official_gset_syllabus_registered",
+      "source_note": "The official Code 01 syllabus has four units. It prints section headings but no unit titles; the titles here are descriptive.",
+      "units": [
+        {
+          "id": "unit_1",
+          "number": 1,
+          "name": "Analysis and Linear Algebra"
+        },
+        {
+          "id": "unit_2",
+          "number": 2,
+          "name": "Complex Analysis, Algebra and Topology"
+        },
+        {
+          "id": "unit_3",
+          "number": 3,
+          "name": "Differential Equations, Numerical Analysis, Calculus of Variations, Integral Equations and Classical Mechanics"
+        },
+        {
+          "id": "unit_4",
+          "number": 4,
+          "name": "Statistics, Probability and Operations Research"
         }
       ]
     }

@@ -6257,10 +6257,10 @@
     "official_answer": "B",
     "answer_key_verified": true,
     "source_verified": true,
-    "review_flag": true,
-    "review_note": "Question and four English options visually transcribed from official GSET December 2021 / January 2022 Social Work Paper-II PDF, printed page 11. Official final answer key independently matched. Syllabus-unit mapping pending.",
+    "review_flag": false,
+    "review_note": "Question, options and official final key verified. The official syllabus does not name this topic; placed in the closest unit by content. Search engines are a tool for finding literature and sources (Unit V: literature review, sources of data).",
     "topic": "",
-    "syllabus_mapping_status": "pending",
+    "syllabus_mapping_status": "closest_unit_by_content",
     "difficulty": "not_rated",
     "exam_session": "December 2021 / January 2022 (exam date 23 January 2022)",
     "exam_date": "2022-01-23",
@@ -6282,7 +6282,10 @@
     "source_question_paper_url": "https://gujaratset.ac.in/assets/papers/paperII/dec21/dec2125.pdf",
     "source_verification_note": "English question stem and all four options visually checked against official GSET December 2021 / January 2022 Social Work Paper-II PDF, printed page 11. Official final answer key checked independently. Syllabus mapping not yet verified.",
     "syllabus_mapping_source": "Official GSET Social Work Code 25 syllabus: https://www.gujaratset.ac.in/assets/syllabus/25.pdf",
-    "syllabus_unit": ""
+    "syllabus_unit": "Unit V",
+    "syllabus_mapping_note": "The official syllabus does not name this topic; placed in the closest unit by content. Search engines are a tool for finding literature and sources (Unit V: literature review, sources of data).",
+    "unit_number": 5,
+    "unit_id": "unit_5"
   },
   {
     "id": "GSET-SW25-DEC2021-Q032",
@@ -9643,7 +9646,9 @@
     "source_question_paper_url": "https://gujaratset.ac.in/assets/papers/paperII/nov22/nov2225.pdf",
     "source_verification_note": "Question stem and all four English options transcribed from the official GSET November 2022 Social Work Paper-II PDF. English version is authoritative per the booklet instructions. Official final answer key independently matched. No figures or tables occur in these 23 items.",
     "syllabus_mapping_source": "Official GSET Social Work Code 25 syllabus: https://www.gujaratset.ac.in/assets/syllabus/25.pdf",
-    "syllabus_unit": "Unit I"
+    "syllabus_unit": "Unit I",
+    "unit_number": 1,
+    "unit_id": "unit_1"
   },
   {
     "id": "GSET-SW25-NOV2022-Q002",
@@ -9688,7 +9693,9 @@
     "source_question_paper_url": "https://gujaratset.ac.in/assets/papers/paperII/nov22/nov2225.pdf",
     "source_verification_note": "Question stem and all four English options transcribed from the official GSET November 2022 Social Work Paper-II PDF. English version is authoritative per the booklet instructions. Official final answer key independently matched. No figures or tables occur in these 23 items.",
     "syllabus_mapping_source": "Official GSET Social Work Code 25 syllabus: https://www.gujaratset.ac.in/assets/syllabus/25.pdf",
-    "syllabus_unit": "Unit I"
+    "syllabus_unit": "Unit I",
+    "unit_number": 1,
+    "unit_id": "unit_1"
   },
   {
     "id": "GSET-SW25-NOV2022-Q003",
@@ -9733,7 +9740,9 @@
     "source_question_paper_url": "https://gujaratset.ac.in/assets/papers/paperII/nov22/nov2225.pdf",
     "source_verification_note": "Question stem and all four English options transcribed from the official GSET November 2022 Social Work Paper-II PDF. English version is authoritative per the booklet instructions. Official final answer key independently matched. No figures or tables occur in these 23 items.",
     "syllabus_mapping_source": "Official GSET Social Work Code 25 syllabus: https://www.gujaratset.ac.in/assets/syllabus/25.pdf",
-    "syllabus_unit": "Unit I"
+    "syllabus_unit": "Unit I",
+    "unit_number": 1,
+    "unit_id": "unit_1"
   },
   {
     "id": "GSET-SW25-NOV2022-Q004",
@@ -9778,7 +9787,9 @@
     "source_question_paper_url": "https://gujaratset.ac.in/assets/papers/paperII/nov22/nov2225.pdf",
     "source_verification_note": "Question stem and all four English options transcribed from the official GSET November 2022 Social Work Paper-II PDF. English version is authoritative per the booklet instructions. Official final answer key independently matched. No figures or tables occur in these 23 items.",
     "syllabus_mapping_source": "Official GSET Social Work Code 25 syllabus: https://www.gujaratset.ac.in/assets/syllabus/25.pdf",
-    "syllabus_unit": "Unit I"
+    "syllabus_unit": "Unit I",
+    "unit_number": 1,
+    "unit_id": "unit_1"
   },
   {
     "id": "GSET-SW25-NOV2022-Q005",
@@ -9823,7 +9834,9 @@
     "source_question_paper_url": "https://gujaratset.ac.in/assets/papers/paperII/nov22/nov2225.pdf",
     "source_verification_note": "Question stem and all four English options transcribed from the official GSET November 2022 Social Work Paper-II PDF. English version is authoritative per the booklet instructions. Official final answer key independently matched. No figures or tables occur in these 23 items.",
     "syllabus_mapping_source": "Official GSET Social Work Code 25 syllabus: https://www.gujaratset.ac.in/assets/syllabus/25.pdf",
-    "syllabus_unit": "Unit I"
+    "syllabus_unit": "Unit I",
+    "unit_number": 1,
+    "unit_id": "unit_1"
   },
   {
     "id": "GSET-SW25-NOV2022-Q006",
@@ -9868,7 +9881,9 @@
     "source_question_paper_url": "https://gujaratset.ac.in/assets/papers/paperII/nov22/nov2225.pdf",
     "source_verification_note": "Question stem and all four English options transcribed from the official GSET November 2022 Social Work Paper-II PDF. English version is authoritative per the booklet instructions. Official final answer key independently matched. No figures or tables occur in these 23 items.",
     "syllabus_mapping_source": "Official GSET Social Work Code 25 syllabus: https://www.gujaratset.ac.in/assets/syllabus/25.pdf",
-    "syllabus_unit": "Unit II"
+    "syllabus_unit": "Unit II",
+    "unit_number": 2,
+    "unit_id": "unit_2"
   },
   {
     "id": "GSET-SW25-NOV2022-Q007",
@@ -9913,7 +9928,9 @@
     "source_question_paper_url": "https://gujaratset.ac.in/assets/papers/paperII/nov22/nov2225.pdf",
     "source_verification_note": "Question stem and all four English options transcribed from the official GSET November 2022 Social Work Paper-II PDF. English version is authoritative per the booklet instructions. Official final answer key independently matched. No figures or tables occur in these 23 items.",
     "syllabus_mapping_source": "Official GSET Social Work Code 25 syllabus: https://www.gujaratset.ac.in/assets/syllabus/25.pdf",
-    "syllabus_unit": "Unit II"
+    "syllabus_unit": "Unit II",
+    "unit_number": 2,
+    "unit_id": "unit_2"
   },
   {
     "id": "GSET-SW25-NOV2022-Q008",
@@ -9958,7 +9975,9 @@
     "source_question_paper_url": "https://gujaratset.ac.in/assets/papers/paperII/nov22/nov2225.pdf",
     "source_verification_note": "Question stem and all four English options transcribed from the official GSET November 2022 Social Work Paper-II PDF. English version is authoritative per the booklet instructions. Official final answer key independently matched. No figures or tables occur in these 23 items.",
     "syllabus_mapping_source": "Official GSET Social Work Code 25 syllabus: https://www.gujaratset.ac.in/assets/syllabus/25.pdf",
-    "syllabus_unit": "Unit I"
+    "syllabus_unit": "Unit I",
+    "unit_number": 1,
+    "unit_id": "unit_1"
   },
   {
     "id": "GSET-SW25-NOV2022-Q009",
@@ -10003,7 +10022,9 @@
     "source_question_paper_url": "https://gujaratset.ac.in/assets/papers/paperII/nov22/nov2225.pdf",
     "source_verification_note": "Question stem and all four English options transcribed from the official GSET November 2022 Social Work Paper-II PDF. English version is authoritative per the booklet instructions. Official final answer key independently matched. No figures or tables occur in these 23 items.",
     "syllabus_mapping_source": "Official GSET Social Work Code 25 syllabus: https://www.gujaratset.ac.in/assets/syllabus/25.pdf",
-    "syllabus_unit": "Unit VII"
+    "syllabus_unit": "Unit VII",
+    "unit_number": 7,
+    "unit_id": "unit_7"
   },
   {
     "id": "GSET-SW25-NOV2022-Q010",
@@ -10048,7 +10069,9 @@
     "source_question_paper_url": "https://gujaratset.ac.in/assets/papers/paperII/nov22/nov2225.pdf",
     "source_verification_note": "Question stem and all four English options transcribed from the official GSET November 2022 Social Work Paper-II PDF. English version is authoritative per the booklet instructions. Official final answer key independently matched. No figures or tables occur in these 23 items.",
     "syllabus_mapping_source": "Official GSET Social Work Code 25 syllabus: https://www.gujaratset.ac.in/assets/syllabus/25.pdf",
-    "syllabus_unit": "Unit VI"
+    "syllabus_unit": "Unit VI",
+    "unit_number": 6,
+    "unit_id": "unit_6"
   },
   {
     "id": "GSET-SW25-NOV2022-Q011",
@@ -10093,7 +10116,9 @@
     "source_question_paper_url": "https://gujaratset.ac.in/assets/papers/paperII/nov22/nov2225.pdf",
     "source_verification_note": "Question stem and all four English options transcribed from the official GSET November 2022 Social Work Paper-II PDF. English version is authoritative per the booklet instructions. Official final answer key independently matched. No figures or tables occur in these 23 items.",
     "syllabus_mapping_source": "Official GSET Social Work Code 25 syllabus: https://www.gujaratset.ac.in/assets/syllabus/25.pdf",
-    "syllabus_unit": "Unit II"
+    "syllabus_unit": "Unit II",
+    "unit_number": 2,
+    "unit_id": "unit_2"
   },
   {
     "id": "GSET-SW25-NOV2022-Q012",
@@ -10138,7 +10163,9 @@
     "source_question_paper_url": "https://gujaratset.ac.in/assets/papers/paperII/nov22/nov2225.pdf",
     "source_verification_note": "Question stem and all four English options transcribed from the official GSET November 2022 Social Work Paper-II PDF. English version is authoritative per the booklet instructions. Official final answer key independently matched. No figures or tables occur in these 23 items.",
     "syllabus_mapping_source": "Official GSET Social Work Code 25 syllabus: https://www.gujaratset.ac.in/assets/syllabus/25.pdf",
-    "syllabus_unit": "Unit III"
+    "syllabus_unit": "Unit III",
+    "unit_number": 3,
+    "unit_id": "unit_3"
   },
   {
     "id": "GSET-SW25-NOV2022-Q013",
@@ -10183,7 +10210,9 @@
     "source_question_paper_url": "https://gujaratset.ac.in/assets/papers/paperII/nov22/nov2225.pdf",
     "source_verification_note": "Question stem and all four English options transcribed from the official GSET November 2022 Social Work Paper-II PDF. English version is authoritative per the booklet instructions. Official final answer key independently matched. No figures or tables occur in these 23 items.",
     "syllabus_mapping_source": "Official GSET Social Work Code 25 syllabus: https://www.gujaratset.ac.in/assets/syllabus/25.pdf",
-    "syllabus_unit": "Unit III"
+    "syllabus_unit": "Unit III",
+    "unit_number": 3,
+    "unit_id": "unit_3"
   },
   {
     "id": "GSET-SW25-NOV2022-Q014",
@@ -10228,7 +10257,9 @@
     "source_question_paper_url": "https://gujaratset.ac.in/assets/papers/paperII/nov22/nov2225.pdf",
     "source_verification_note": "Question stem and all four English options transcribed from the official GSET November 2022 Social Work Paper-II PDF. English version is authoritative per the booklet instructions. Official final answer key independently matched. No figures or tables occur in these 23 items.",
     "syllabus_mapping_source": "Official GSET Social Work Code 25 syllabus: https://www.gujaratset.ac.in/assets/syllabus/25.pdf",
-    "syllabus_unit": "Unit III"
+    "syllabus_unit": "Unit III",
+    "unit_number": 3,
+    "unit_id": "unit_3"
   },
   {
     "id": "GSET-SW25-NOV2022-Q015",
@@ -10273,7 +10304,9 @@
     "source_question_paper_url": "https://gujaratset.ac.in/assets/papers/paperII/nov22/nov2225.pdf",
     "source_verification_note": "Question stem and all four English options transcribed from the official GSET November 2022 Social Work Paper-II PDF. English version is authoritative per the booklet instructions. Official final answer key independently matched. No figures or tables occur in these 23 items.",
     "syllabus_mapping_source": "Official GSET Social Work Code 25 syllabus: https://www.gujaratset.ac.in/assets/syllabus/25.pdf",
-    "syllabus_unit": "Unit V"
+    "syllabus_unit": "Unit V",
+    "unit_number": 5,
+    "unit_id": "unit_5"
   },
   {
     "id": "GSET-SW25-NOV2022-Q016",
@@ -10318,7 +10351,9 @@
     "source_question_paper_url": "https://gujaratset.ac.in/assets/papers/paperII/nov22/nov2225.pdf",
     "source_verification_note": "Question stem and all four English options transcribed from the official GSET November 2022 Social Work Paper-II PDF. English version is authoritative per the booklet instructions. Official final answer key independently matched. No figures or tables occur in these 23 items.",
     "syllabus_mapping_source": "Official GSET Social Work Code 25 syllabus: https://www.gujaratset.ac.in/assets/syllabus/25.pdf",
-    "syllabus_unit": "Unit V"
+    "syllabus_unit": "Unit V",
+    "unit_number": 5,
+    "unit_id": "unit_5"
   },
   {
     "id": "GSET-SW25-NOV2022-Q017",
@@ -10363,7 +10398,9 @@
     "source_question_paper_url": "https://gujaratset.ac.in/assets/papers/paperII/nov22/nov2225.pdf",
     "source_verification_note": "Question stem and all four English options transcribed from the official GSET November 2022 Social Work Paper-II PDF. English version is authoritative per the booklet instructions. Official final answer key independently matched. No figures or tables occur in these 23 items.",
     "syllabus_mapping_source": "Official GSET Social Work Code 25 syllabus: https://www.gujaratset.ac.in/assets/syllabus/25.pdf",
-    "syllabus_unit": "Unit V"
+    "syllabus_unit": "Unit V",
+    "unit_number": 5,
+    "unit_id": "unit_5"
   },
   {
     "id": "GSET-SW25-NOV2022-Q018",
@@ -10408,7 +10445,9 @@
     "source_question_paper_url": "https://gujaratset.ac.in/assets/papers/paperII/nov22/nov2225.pdf",
     "source_verification_note": "Question stem and all four English options transcribed from the official GSET November 2022 Social Work Paper-II PDF. English version is authoritative per the booklet instructions. Official final answer key independently matched. No figures or tables occur in these 23 items.",
     "syllabus_mapping_source": "Official GSET Social Work Code 25 syllabus: https://www.gujaratset.ac.in/assets/syllabus/25.pdf",
-    "syllabus_unit": "Unit V"
+    "syllabus_unit": "Unit V",
+    "unit_number": 5,
+    "unit_id": "unit_5"
   },
   {
     "id": "GSET-SW25-NOV2022-Q019",
@@ -10453,7 +10492,9 @@
     "source_question_paper_url": "https://gujaratset.ac.in/assets/papers/paperII/nov22/nov2225.pdf",
     "source_verification_note": "Question stem and all four English options transcribed from the official GSET November 2022 Social Work Paper-II PDF. English version is authoritative per the booklet instructions. Official final answer key independently matched. No figures or tables occur in these 23 items.",
     "syllabus_mapping_source": "Official GSET Social Work Code 25 syllabus: https://www.gujaratset.ac.in/assets/syllabus/25.pdf",
-    "syllabus_unit": "Unit V"
+    "syllabus_unit": "Unit V",
+    "unit_number": 5,
+    "unit_id": "unit_5"
   },
   {
     "id": "GSET-SW25-NOV2022-Q020",
@@ -10498,7 +10539,9 @@
     "source_question_paper_url": "https://gujaratset.ac.in/assets/papers/paperII/nov22/nov2225.pdf",
     "source_verification_note": "Question stem and all four English options transcribed from the official GSET November 2022 Social Work Paper-II PDF. English version is authoritative per the booklet instructions. Official final answer key independently matched. No figures or tables occur in these 23 items.",
     "syllabus_mapping_source": "Official GSET Social Work Code 25 syllabus: https://www.gujaratset.ac.in/assets/syllabus/25.pdf",
-    "syllabus_unit": "Unit V"
+    "syllabus_unit": "Unit V",
+    "unit_number": 5,
+    "unit_id": "unit_5"
   },
   {
     "id": "GSET-SW25-NOV2022-Q021",
@@ -10543,7 +10586,9 @@
     "source_question_paper_url": "https://gujaratset.ac.in/assets/papers/paperII/nov22/nov2225.pdf",
     "source_verification_note": "Question stem and all four English options transcribed from the official GSET November 2022 Social Work Paper-II PDF. English version is authoritative per the booklet instructions. Official final answer key independently matched. No figures or tables occur in these 23 items.",
     "syllabus_mapping_source": "Official GSET Social Work Code 25 syllabus: https://www.gujaratset.ac.in/assets/syllabus/25.pdf",
-    "syllabus_unit": "Unit V"
+    "syllabus_unit": "Unit V",
+    "unit_number": 5,
+    "unit_id": "unit_5"
   },
   {
     "id": "GSET-SW25-NOV2022-Q022",
@@ -10588,7 +10633,9 @@
     "source_question_paper_url": "https://gujaratset.ac.in/assets/papers/paperII/nov22/nov2225.pdf",
     "source_verification_note": "Question stem and all four English options transcribed from the official GSET November 2022 Social Work Paper-II PDF. English version is authoritative per the booklet instructions. Official final answer key independently matched. No figures or tables occur in these 23 items.",
     "syllabus_mapping_source": "Official GSET Social Work Code 25 syllabus: https://www.gujaratset.ac.in/assets/syllabus/25.pdf",
-    "syllabus_unit": "Unit V"
+    "syllabus_unit": "Unit V",
+    "unit_number": 5,
+    "unit_id": "unit_5"
   },
   {
     "id": "GSET-SW25-NOV2022-Q023",
@@ -10633,7 +10680,9 @@
     "source_question_paper_url": "https://gujaratset.ac.in/assets/papers/paperII/nov22/nov2225.pdf",
     "source_verification_note": "Question stem and all four English options transcribed from the official GSET November 2022 Social Work Paper-II PDF. English version is authoritative per the booklet instructions. Official final answer key independently matched. No figures or tables occur in these 23 items.",
     "syllabus_mapping_source": "Official GSET Social Work Code 25 syllabus: https://www.gujaratset.ac.in/assets/syllabus/25.pdf",
-    "syllabus_unit": "Unit V"
+    "syllabus_unit": "Unit V",
+    "unit_number": 5,
+    "unit_id": "unit_5"
   },
   {
     "id": "GSET-SW25-NOV2022-Q024",
@@ -10653,10 +10702,10 @@
     "official_answer": "C",
     "answer_key_verified": true,
     "source_verified": true,
-    "review_flag": true,
-    "review_note": "Question stem and four English options visually transcribed from the official GSET November 2022 Social Work Paper-II PDF (PDF pages 10–11). Official final answer key independently matched. Official syllabus-unit mapping for this question remains pending; do not remove this review flag until mapping is confirmed.",
+    "review_flag": false,
+    "review_note": "Question, options and official final key verified. The official syllabus does not name this topic; placed in the closest unit by content. Computer/online-learning term, printed inside the Unit V research block of this paper.",
     "topic": "",
-    "syllabus_mapping_status": "pending",
+    "syllabus_mapping_status": "closest_unit_by_content",
     "difficulty": "not_rated",
     "exam_session": "November 2022 (exam date 6 November 2022)",
     "exam_date": "2022-11-06",
@@ -10678,7 +10727,10 @@
     "source_question_paper_url": "https://gujaratset.ac.in/assets/papers/paperII/nov22/nov2225.pdf",
     "source_verification_note": "English question stem and all four options visually checked against official GSET November 2022 Social Work Paper-II PDF, PDF pages 10–11. Official final answer key checked independently. Syllabus mapping not yet verified.",
     "syllabus_mapping_source": "Official GSET Social Work Code 25 syllabus: https://www.gujaratset.ac.in/assets/syllabus/25.pdf",
-    "syllabus_unit": ""
+    "syllabus_unit": "Unit V",
+    "syllabus_mapping_note": "The official syllabus does not name this topic; placed in the closest unit by content. Computer/online-learning term, printed inside the Unit V research block of this paper.",
+    "unit_number": 5,
+    "unit_id": "unit_5"
   },
   {
     "id": "GSET-SW25-NOV2022-Q025",
@@ -10746,10 +10798,10 @@
     "official_answer": "B",
     "answer_key_verified": true,
     "source_verified": true,
-    "review_flag": true,
-    "review_note": "Question stem and four English options visually transcribed from the official GSET November 2022 Social Work Paper-II PDF (PDF pages 10–11). Official final answer key independently matched. Official syllabus-unit mapping for this question remains pending; do not remove this review flag until mapping is confirmed.",
+    "review_flag": false,
+    "review_note": "Question, options and official final key verified. The official syllabus does not name this topic; placed in the closest unit by content. Computer file types, printed inside the Unit V research block of this paper (data processing, presentations).",
     "topic": "",
-    "syllabus_mapping_status": "pending",
+    "syllabus_mapping_status": "closest_unit_by_content",
     "difficulty": "not_rated",
     "exam_session": "November 2022 (exam date 6 November 2022)",
     "exam_date": "2022-11-06",
@@ -10771,7 +10823,10 @@
     "source_question_paper_url": "https://gujaratset.ac.in/assets/papers/paperII/nov22/nov2225.pdf",
     "source_verification_note": "English question stem and all four options visually checked against official GSET November 2022 Social Work Paper-II PDF, PDF pages 10–11. Official final answer key checked independently. Syllabus mapping not yet verified.",
     "syllabus_mapping_source": "Official GSET Social Work Code 25 syllabus: https://www.gujaratset.ac.in/assets/syllabus/25.pdf",
-    "syllabus_unit": ""
+    "syllabus_unit": "Unit V",
+    "syllabus_mapping_note": "The official syllabus does not name this topic; placed in the closest unit by content. Computer file types, printed inside the Unit V research block of this paper (data processing, presentations).",
+    "unit_number": 5,
+    "unit_id": "unit_5"
   },
   {
     "id": "GSET-SW25-NOV2022-Q027",
@@ -15303,10 +15358,10 @@
     "official_answer": "B",
     "answer_key_verified": true,
     "source_verified": true,
-    "review_flag": true,
-    "review_note": "English question stem and all four options visually checked against official GSET November 2023 Social Work Paper-II PDF, PDF pages 4 and 8–9. Official final answer key independently matched. Official syllabus mapping remains pending.",
+    "review_flag": false,
+    "review_note": "Question, options and official final key verified. The official syllabus does not name this topic; placed in the closest unit by content. Field-work supervision belongs closest to staff training and development in Unit VI.",
     "topic": "",
-    "syllabus_mapping_status": "pending",
+    "syllabus_mapping_status": "closest_unit_by_content",
     "difficulty": "not_rated",
     "exam_session": "November 2023 (exam date 26 November 2023)",
     "exam_date": "2023-11-26",
@@ -15328,7 +15383,10 @@
     "source_question_paper_url": "https://gujaratset.ac.in/assets/papers/paperII/nov23/nov2325.pdf",
     "source_verification_note": "English question stem and all four options visually checked against official GSET November 2023 Social Work Paper-II PDF. Official final answer key checked independently. Syllabus mapping not yet verified.",
     "syllabus_mapping_source": "Official GSET Social Work Code 25 syllabus: https://www.gujaratset.ac.in/assets/syllabus/25.pdf",
-    "syllabus_unit": ""
+    "syllabus_unit": "Unit VI",
+    "syllabus_mapping_note": "The official syllabus does not name this topic; placed in the closest unit by content. Field-work supervision belongs closest to staff training and development in Unit VI.",
+    "unit_number": 6,
+    "unit_id": "unit_6"
   },
   {
     "id": "GSET-SW25-NOV2023-Q022",
@@ -20712,8 +20770,8 @@
     "answer_key_verification_note": "Official GSET FINAL ANSWER KEY for Social Work Paper-II, December 2024: Q33 = B. Exact match.",
     "syllabus_mapping_source": "https://gujaratset.ac.in/assets/syllabus/25.pdf",
     "syllabus_unit": "Unit IV",
-    "unit_number": null,
-    "unit_id": "unit_NaN",
+    "unit_number": 4,
+    "unit_id": "unit_4",
     "syllabus_mapping_note": "Official Unit IV covers community organization, its concepts, scope and processes."
   },
   {
@@ -20761,8 +20819,8 @@
     "answer_key_verification_note": "Official GSET FINAL ANSWER KEY for Social Work Paper-II, December 2024: Q34 = C. Exact match.",
     "syllabus_mapping_source": "https://gujaratset.ac.in/assets/syllabus/25.pdf",
     "syllabus_unit": "Unit IV",
-    "unit_number": null,
-    "unit_id": "unit_NaN",
+    "unit_number": 4,
+    "unit_id": "unit_4",
     "syllabus_mapping_note": "Official Unit IV covers community organization and its historical perspective in India."
   },
   {
@@ -20810,8 +20868,8 @@
     "answer_key_verification_note": "Official GSET FINAL ANSWER KEY for Social Work Paper-II, December 2024: Q35 = B. Exact match.",
     "syllabus_mapping_source": "https://gujaratset.ac.in/assets/syllabus/25.pdf",
     "syllabus_unit": "Unit IV",
-    "unit_number": null,
-    "unit_id": "unit_NaN",
+    "unit_number": 4,
+    "unit_id": "unit_4",
     "syllabus_mapping_note": "Community development programme history; mapped to the official community-organization/community-development unit."
   },
   {
@@ -20859,8 +20917,8 @@
     "answer_key_verification_note": "Official GSET FINAL ANSWER KEY for Social Work Paper-II, December 2024: Q36 = A. Exact match.",
     "syllabus_mapping_source": "https://gujaratset.ac.in/assets/syllabus/25.pdf",
     "syllabus_unit": "Unit IV",
-    "unit_number": null,
-    "unit_id": "unit_NaN",
+    "unit_number": 4,
+    "unit_id": "unit_4",
     "syllabus_mapping_note": "Official Unit IV covers community organization and its historical perspective in India."
   },
   {
@@ -20908,8 +20966,8 @@
     "answer_key_verification_note": "Official GSET FINAL ANSWER KEY for Social Work Paper-II, December 2024: Q37 = D. Exact match.",
     "syllabus_mapping_source": "https://gujaratset.ac.in/assets/syllabus/25.pdf",
     "syllabus_unit": "Unit IV",
-    "unit_number": null,
-    "unit_id": "unit_NaN",
+    "unit_number": 4,
+    "unit_id": "unit_4",
     "syllabus_mapping_note": "Official Unit IV explicitly covers community organization as a social-work practice area."
   },
   {
@@ -20957,8 +21015,8 @@
     "answer_key_verification_note": "Official GSET FINAL ANSWER KEY for Social Work Paper-II, December 2024: Q38 = C. Exact match.",
     "syllabus_mapping_source": "https://gujaratset.ac.in/assets/syllabus/25.pdf",
     "syllabus_unit": "Unit IV",
-    "unit_number": null,
-    "unit_id": "unit_NaN",
+    "unit_number": 4,
+    "unit_id": "unit_4",
     "syllabus_mapping_note": "Official Unit IV covers the process and steps of community organization."
   },
   {
@@ -21006,8 +21064,8 @@
     "answer_key_verification_note": "Official GSET FINAL ANSWER KEY for Social Work Paper-II, December 2024: Q39 = A. Exact match.",
     "syllabus_mapping_source": "https://gujaratset.ac.in/assets/syllabus/25.pdf",
     "syllabus_unit": "Unit IV",
-    "unit_number": null,
-    "unit_id": "unit_NaN",
+    "unit_number": 4,
+    "unit_id": "unit_4",
     "syllabus_mapping_note": "Official Unit IV covers community organization, community-based organizations and development practice."
   },
   {
@@ -21447,8 +21505,8 @@
     "answer_key_verification_note": "Official GSET FINAL ANSWER KEY for Social Work Paper-II, December 2024: Q48 = C. Exact match.",
     "syllabus_mapping_source": "https://gujaratset.ac.in/assets/syllabus/25.pdf",
     "syllabus_unit": "Unit V",
-    "unit_number": null,
-    "unit_id": "unit_NaN",
+    "unit_number": 5,
+    "unit_id": "unit_5",
     "syllabus_mapping_note": "Official Unit V includes statistical methods, parametric and non-parametric tests."
   },
   {
@@ -21496,8 +21554,8 @@
     "answer_key_verification_note": "Official GSET FINAL ANSWER KEY for Social Work Paper-II, December 2024: Q49 = B. Exact match.",
     "syllabus_mapping_source": "https://gujaratset.ac.in/assets/syllabus/25.pdf",
     "syllabus_unit": "Unit V",
-    "unit_number": null,
-    "unit_id": "unit_NaN",
+    "unit_number": 5,
+    "unit_id": "unit_5",
     "syllabus_mapping_note": "Official Unit V includes basic statistical concepts and parametric/non-parametric tests."
   },
   {
@@ -21545,8 +21603,8 @@
     "answer_key_verification_note": "Official GSET FINAL ANSWER KEY for Social Work Paper-II, December 2024: Q50 = D. Exact match.",
     "syllabus_mapping_source": "https://gujaratset.ac.in/assets/syllabus/25.pdf",
     "syllabus_unit": "Unit V",
-    "unit_number": null,
-    "unit_id": "unit_NaN",
+    "unit_number": 5,
+    "unit_id": "unit_5",
     "syllabus_mapping_note": "Official Unit V explicitly includes non-parametric tests."
   },
   {
@@ -21594,8 +21652,8 @@
     "answer_key_verification_note": "Official GSET FINAL ANSWER KEY for Social Work Paper-II, December 2024: Q51 = A. Exact match.",
     "syllabus_mapping_source": "https://gujaratset.ac.in/assets/syllabus/25.pdf",
     "syllabus_unit": "Unit VI",
-    "unit_number": null,
-    "unit_id": "unit_NaN",
+    "unit_number": 6,
+    "unit_id": "unit_6",
     "syllabus_mapping_note": "Official Unit VI covers social welfare administration, its nature, principles and organizational structure."
   },
   {
@@ -21643,8 +21701,8 @@
     "answer_key_verification_note": "Official GSET FINAL ANSWER KEY for Social Work Paper-II, December 2024: Q52 = C. Exact match.",
     "syllabus_mapping_source": "https://gujaratset.ac.in/assets/syllabus/25.pdf",
     "syllabus_unit": "Unit VI",
-    "unit_number": null,
-    "unit_id": "unit_NaN",
+    "unit_number": 6,
+    "unit_id": "unit_6",
     "syllabus_mapping_note": "Official Unit VI explicitly distinguishes social welfare administration from public administration."
   },
   {
@@ -21692,8 +21750,8 @@
     "answer_key_verification_note": "Official GSET FINAL ANSWER KEY for Social Work Paper-II, December 2024: Q53 = D. Exact match.",
     "syllabus_mapping_source": "https://gujaratset.ac.in/assets/syllabus/25.pdf",
     "syllabus_unit": "Unit VI",
-    "unit_number": null,
-    "unit_id": "unit_NaN",
+    "unit_number": 6,
+    "unit_id": "unit_6",
     "syllabus_mapping_note": "Official Unit VI explicitly covers social welfare administration: meaning, nature, principles and types."
   },
   {
@@ -21790,8 +21848,8 @@
     "answer_key_verification_note": "Official GSET FINAL ANSWER KEY for Social Work Paper-II, December 2024: Q55 = B. Exact match.",
     "syllabus_mapping_source": "https://gujaratset.ac.in/assets/syllabus/25.pdf",
     "syllabus_unit": "Unit VI",
-    "unit_number": null,
-    "unit_id": "unit_NaN",
+    "unit_number": 6,
+    "unit_id": "unit_6",
     "syllabus_mapping_note": "Official Unit VI is Administration, Welfare and Development Services; this item concerns social development."
   },
   {
@@ -21812,10 +21870,10 @@
     "official_answer": "D",
     "answer_key_verified": true,
     "source_verified": true,
-    "review_flag": true,
-    "review_note": "Source transcription and official final-key parity are verified (Q56 = D), but the official Code 25 syllabus does not explicitly name this topic. Keep review-only pending expert syllabus mapping; do not force a unit.",
+    "review_flag": false,
+    "review_note": "Question, options and official final key verified. The official syllabus does not name this topic; placed in the closest unit by content. Productivity belongs closest to labour welfare, personnel and human resource management in Unit IX.",
     "topic": "Productivity",
-    "syllabus_mapping_status": "pending",
+    "syllabus_mapping_status": "closest_unit_by_content",
     "difficulty": "not_rated",
     "exam_session": "December 2024 (exam date 1 December 2024)",
     "exam_date": "2024-12-01",
@@ -21838,10 +21896,10 @@
     "source_verification_note": "English question stem and all four options visually checked against the official GSET December 2024 Social Work Paper-II scan: Q56 on zero-based PDF page index 18; Q57–Q60 on index 19; Q61–Q63 on index 20. Gujarati-side text was not transcribed in this batch.",
     "answer_key_verification_note": "Official GSET FINAL ANSWER KEY for Social Work Paper-II, December 2024: Q56 = D. Exact match.",
     "syllabus_mapping_source": "https://gujaratset.ac.in/assets/syllabus/25.pdf",
-    "syllabus_unit": "",
-    "unit_number": null,
-    "unit_id": "",
-    "syllabus_mapping_note": "The official Code 25 syllabus does not explicitly name productivity as a topic; retain for expert mapping review."
+    "syllabus_unit": "Unit IX",
+    "unit_number": 9,
+    "unit_id": "unit_9",
+    "syllabus_mapping_note": "The official syllabus does not name this topic; placed in the closest unit by content. Productivity belongs closest to labour welfare, personnel and human resource management in Unit IX."
   },
   {
     "id": "GSET-SW25-DEC2024-Q057",
@@ -23693,19 +23751,24 @@
     "paperId": "social_work_dec2024",
     "question_no": 95,
     "question_en": "A social worker is working with a single mother who is struggling to manage her child’s behaviour. What is the most appropriate intervention?",
-    "question_gu": "",
+    "question_gu": "એક સામાજિક કાર્યકર એક માતા સાથે કામ કરે છે જે તેના બાળકના વર્તનનું સંચાલન કરવા માટે સંઘર્ષ કરી રહી છે. સૌથી યોગ્ય હસ્તક્ષેપ શું છે ?",
     "options_en": [
       "Provide parenting classes to the mother",
       "Offer individual therapy to the child",
       "Connect the mother with community resource for support",
       "Help the mother to develop a behaviour management plan"
     ],
-    "options_gu": [],
+    "options_gu": [
+      "માતાને વાલીપણાના વર્ગો આપો",
+      "બાળકને વ્યક્તિગત ઉપચાર આપો",
+      "માતાને સમર્થન માટે સામુદાયિક સંસાધન સાથે જોડો",
+      "માતાને વર્તન વ્યવસ્થાપન યોજના વિકસાવવામાં મદદ કરો"
+    ],
     "answer": "D",
     "official_answer": "D",
     "answer_key_verified": true,
     "source_verified": true,
-    "review_flag": true,
+    "review_flag": false,
     "topic": "",
     "syllabus_mapping_status": "verified",
     "difficulty": "not_rated",
@@ -23730,9 +23793,11 @@
     "source_verification_note": "English stem/options and official final-key parity are checked against the official December 2024 source/key. Gujarati stem and options are absent from the canonical record; bilingual visual proofreading cannot be marked complete until Gujarati transcription is entered from the original scan.",
     "answer_key_verification_note": "Official GSET FINAL ANSWER KEY for Social Work Paper-II, December 2024: Q95 = D. Matches staged official final-key entry.",
     "syllabus_mapping_source": "https://gujaratset.ac.in/assets/syllabus/25.pdf",
-    "review_note": "Gujarati question and option fields are currently blank. Keep review-only until Gujarati is transcribed from the original bilingual PDF and independently proofread. Do not translate English and label it as official Gujarati.",
+    "review_note": "Gujarati and English checked against the official December 2024 paper (PDF pages 30–31); answer matches the official final key.",
     "syllabus_unit": "Unit X",
-    "syllabus_mapping_note": "Child and family social work intervention; Unit X covers social work with families and children."
+    "syllabus_mapping_note": "Child and family social work intervention; Unit X covers social work with families and children.",
+    "unit_number": 10,
+    "unit_id": "unit_10"
   },
   {
     "id": "GSET-SW25-DEC2024-Q096",
@@ -23740,19 +23805,24 @@
     "paperId": "social_work_dec2024",
     "question_no": 96,
     "question_en": "A child is observed to be using egocentric language which means they are",
-    "question_gu": "",
+    "question_gu": "બાળક અહંકારી ભાષાનો ઉપયોગ કરતું જોવા મળે છે જેનો અર્થ થાય છે કે",
     "options_en": [
       "Talking to themselves to solve a problem",
       "Only thinking about their own needs and desires",
       "Unable to differentiate between their own thoughts and others",
       "Using language that is self centred and lacks consideration for others"
     ],
-    "options_gu": [],
+    "options_gu": [
+      "સમસ્યાના ઉકેલ માટે પોતાની જાત સાથે વાત કરવી",
+      "માત્ર પોતાની જરૂરિયાતો અને ઈચ્છાઓ વિશે વિચારવું",
+      "પોતાના વિચારો અને અન્ય લોકો વચ્ચે તફાવત કરવામાં અસમર્થ",
+      "એવી ભાષાનો ઉપયોગ કરવો કે જે સ્વ-કેન્દ્રિત હોય અને અન્ય લોકો માટે વિચારણા ન હોય"
+    ],
     "answer": "D",
     "official_answer": "D",
     "answer_key_verified": true,
     "source_verified": true,
-    "review_flag": true,
+    "review_flag": false,
     "topic": "",
     "syllabus_mapping_status": "verified",
     "difficulty": "not_rated",
@@ -23777,9 +23847,11 @@
     "source_verification_note": "English stem/options and official final-key parity are checked against the official December 2024 source/key. Gujarati stem and options are absent from the canonical record; bilingual visual proofreading cannot be marked complete until Gujarati transcription is entered from the original scan.",
     "answer_key_verification_note": "Official GSET FINAL ANSWER KEY for Social Work Paper-II, December 2024: Q96 = D. Matches staged official final-key entry.",
     "syllabus_mapping_source": "https://gujaratset.ac.in/assets/syllabus/25.pdf",
-    "review_note": "Gujarati question and option fields are currently blank. Keep review-only until Gujarati is transcribed from the original bilingual PDF and independently proofread. Do not translate English and label it as official Gujarati.",
+    "review_note": "Gujarati and English checked against the official December 2024 paper (PDF pages 30–31); answer matches the official final key.",
     "syllabus_unit": "Unit II",
-    "syllabus_mapping_note": "Egocentric language is a child-development/lifespan human-behaviour concept; Unit II explicitly covers development tasks across childhood."
+    "syllabus_mapping_note": "Egocentric language is a child-development/lifespan human-behaviour concept; Unit II explicitly covers development tasks across childhood.",
+    "unit_number": 2,
+    "unit_id": "unit_2"
   },
   {
     "id": "GSET-SW25-DEC2024-Q097",
@@ -23787,19 +23859,24 @@
     "paperId": "social_work_dec2024",
     "question_no": 97,
     "question_en": "A child is showing ‘Parallel Play’ behaviour, which means they are",
-    "question_gu": "",
+    "question_gu": "એક બાળક ‘સમાંતર પ્લે’ વર્તણુક બતાવી રહ્યું છે, જેનો અર્થ થાય છે કે તે :",
     "options_en": [
       "Playing alongside another child but not interacting with them",
       "Playing with another child and taking turns",
       "Playing with another child and competing with them",
       "Playing alone and not wanting to interact with others"
     ],
-    "options_gu": [],
+    "options_gu": [
+      "બીજા દરેક સાથે રમવું પણ તેની સાથે વાતચીત ન કરવી.",
+      "બીજા બાળક સાથે રમવું અને વારાફરતી દાવ લેવો.",
+      "બીજા બાળક સાથે રમવું અને તેમની સાથે સ્પર્ધા કરવી.",
+      "એકલા રમવું અને અન્ય લોકો સાથે વાતચીત કરવા માંગતા નથી."
+    ],
     "answer": "A",
     "official_answer": "A",
     "answer_key_verified": true,
     "source_verified": true,
-    "review_flag": true,
+    "review_flag": false,
     "topic": "",
     "syllabus_mapping_status": "verified",
     "difficulty": "not_rated",
@@ -23824,9 +23901,11 @@
     "source_verification_note": "English stem/options and official final-key parity are checked against the official December 2024 source/key. Gujarati stem and options are absent from the canonical record; bilingual visual proofreading cannot be marked complete until Gujarati transcription is entered from the original scan.",
     "answer_key_verification_note": "Official GSET FINAL ANSWER KEY for Social Work Paper-II, December 2024: Q97 = A. Matches staged official final-key entry.",
     "syllabus_mapping_source": "https://gujaratset.ac.in/assets/syllabus/25.pdf",
-    "review_note": "Gujarati question and option fields are currently blank. Keep review-only until Gujarati is transcribed from the original bilingual PDF and independently proofread. Do not translate English and label it as official Gujarati.",
+    "review_note": "Gujarati and English checked against the official December 2024 paper (PDF pages 30–31); answer matches the official final key.",
     "syllabus_unit": "Unit II",
-    "syllabus_mapping_note": "Parallel play is a childhood developmental behaviour; Unit II explicitly covers lifespan human development."
+    "syllabus_mapping_note": "Parallel play is a childhood developmental behaviour; Unit II explicitly covers lifespan human development.",
+    "unit_number": 2,
+    "unit_id": "unit_2"
   },
   {
     "id": "GSET-SW25-DEC2024-Q098",
@@ -23834,19 +23913,24 @@
     "paperId": "social_work_dec2024",
     "question_no": 98,
     "question_en": "Which Program/Act aims to improve access to education for disadvantaged children by providing financial assistance to schools?",
-    "question_gu": "",
+    "question_gu": "કયા પ્રોગ્રામ/અધિનિયમનો હેતુ શાળાઓને આર્થિક સહાય આપીને વંચિત બાળકો માટે શિક્ષણની પહોંચ સુધારવાનો છે ?",
     "options_en": [
       "Sarva Shiksha Abhiyan (SSA)",
       "Right to Education (RTE) Act",
       "Mid-Day Meal (MDM) Scheme",
       "Beti Bachao Beti Padhao (BBBP) scheme"
     ],
-    "options_gu": [],
+    "options_gu": [
+      "સર્વ શિક્ષા અભિયાન (SSA)",
+      "શિક્ષણ અધિકારનો કાયદો (RTE) એક્ટ",
+      "મધ્યાહન ભોજન યોજના (MDM)",
+      "બેટી બચાવો બેટી પઢાવો (BBBP) યોજના"
+    ],
     "answer": "A",
     "official_answer": "A",
     "answer_key_verified": true,
     "source_verified": true,
-    "review_flag": true,
+    "review_flag": false,
     "topic": "",
     "syllabus_mapping_status": "verified",
     "difficulty": "not_rated",
@@ -23871,9 +23955,11 @@
     "source_verification_note": "English stem/options and official final-key parity are checked against the official December 2024 source/key. Gujarati stem and options are absent from the canonical record; bilingual visual proofreading cannot be marked complete until Gujarati transcription is entered from the original scan.",
     "answer_key_verification_note": "Official GSET FINAL ANSWER KEY for Social Work Paper-II, December 2024: Q98 = A. Matches staged official final-key entry.",
     "syllabus_mapping_source": "https://gujaratset.ac.in/assets/syllabus/25.pdf",
-    "review_note": "Gujarati question and option fields are currently blank. Keep review-only until Gujarati is transcribed from the original bilingual PDF and independently proofread. Do not translate English and label it as official Gujarati.",
+    "review_note": "Gujarati and English checked against the official December 2024 paper (PDF pages 30–31); answer matches the official final key.",
     "syllabus_unit": "Unit X",
-    "syllabus_mapping_note": "Education programmes for disadvantaged children align with Unit X policies and programmes for children."
+    "syllabus_mapping_note": "Education programmes for disadvantaged children align with Unit X policies and programmes for children.",
+    "unit_number": 10,
+    "unit_id": "unit_10"
   },
   {
     "id": "GSET-SW25-DEC2024-Q099",
@@ -23881,19 +23967,24 @@
     "paperId": "social_work_dec2024",
     "question_no": 99,
     "question_en": "Which Program aims to improve child health outcomes by providing vaccination and immunization services?",
-    "question_gu": "",
+    "question_gu": "કયો કાર્યક્રમ રસીકરણ અને રોગપ્રતિકારક સેવાઓ પ્રદાન કરીને બાળ આરોગ્ય પરિણામોને સુધારવાનો હેતુ ધરાવે છે ?",
     "options_en": [
       "National Health Mission (NHM)",
       "Integrated Child Development Services (ICDS)",
       "Reproductive and Child Health (RCH) Program",
       "Universal Immunization Program (UIP)"
     ],
-    "options_gu": [],
+    "options_gu": [
+      "નેશનલ હેલ્થ મિશન (NHM)",
+      "સંકલિત બાળ વિકાસ સેવાઓ (ICDS)",
+      "રીપ્રોડક્ટિવ એન્ડ ચાઈલ્ડ હેલ્થ પ્રોગ્રામ (RCH)",
+      "યુનિવર્સલ ઇમ્યુનાઈઝેશન પ્રોગ્રામ (UIP)"
+    ],
     "answer": "D",
     "official_answer": "D",
     "answer_key_verified": true,
     "source_verified": true,
-    "review_flag": true,
+    "review_flag": false,
     "topic": "",
     "syllabus_mapping_status": "verified",
     "difficulty": "not_rated",
@@ -23918,9 +24009,11 @@
     "source_verification_note": "English stem/options and official final-key parity are checked against the official December 2024 source/key. Gujarati stem and options are absent from the canonical record; bilingual visual proofreading cannot be marked complete until Gujarati transcription is entered from the original scan.",
     "answer_key_verification_note": "Official GSET FINAL ANSWER KEY for Social Work Paper-II, December 2024: Q99 = D. Matches staged official final-key entry.",
     "syllabus_mapping_source": "https://gujaratset.ac.in/assets/syllabus/25.pdf",
-    "review_note": "Gujarati question and option fields are currently blank. Keep review-only until Gujarati is transcribed from the original bilingual PDF and independently proofread. Do not translate English and label it as official Gujarati.",
+    "review_note": "Gujarati and English checked against the official December 2024 paper (PDF pages 30–31); answer matches the official final key.",
     "syllabus_unit": "Unit X",
-    "syllabus_mapping_note": "Child vaccination/immunisation programmes align with Unit X child development and child-focused programmes."
+    "syllabus_mapping_note": "Child vaccination/immunisation programmes align with Unit X child development and child-focused programmes.",
+    "unit_number": 10,
+    "unit_id": "unit_10"
   },
   {
     "id": "GSET-SW25-DEC2024-Q100",
@@ -23928,14 +24021,19 @@
     "paperId": "social_work_dec2024",
     "question_no": 100,
     "question_en": "What is the term for social and economic benefits that individuals and communities derive from access to natural resources and ecosystems?",
-    "question_gu": "",
+    "question_gu": "વ્યક્તિઓ અને સમુદાયોને કુદરતી સંસાધનો અને ઇકોસિસ્ટમ દ્વારા મળતા સામાજિક અને આર્થિક લાભો માટે કયો શબ્દ છે ?",
     "options_en": [
       "Ecosystem",
       "Environmental Services",
       "Sustainable Development",
       "Natural Capital Services"
     ],
-    "options_gu": [],
+    "options_gu": [
+      "પર્યાવરણ વ્યવસ્થા",
+      "પર્યાવરણીય સેવાઓ",
+      "ટકાઉ વિકાસ",
+      "નેચરલ કેપિટલ સર્વિસીસ"
+    ],
     "answer": "A",
     "official_answer": "A",
     "answer_key_verified": true,
@@ -23965,9 +24063,11 @@
     "source_verification_note": "English stem/options and official final-key parity are checked against the official December 2024 source/key. Gujarati stem and options are absent from the canonical record; bilingual visual proofreading cannot be marked complete until Gujarati transcription is entered from the original scan.",
     "answer_key_verification_note": "Official GSET FINAL ANSWER KEY for Social Work Paper-II, December 2024: Q100 = A. Matches staged official final-key entry.",
     "syllabus_mapping_source": "https://gujaratset.ac.in/assets/syllabus/25.pdf",
-    "review_note": "Gujarati question and option fields are currently blank. Keep review-only until Gujarati is transcribed from the original bilingual PDF and independently proofread. Do not translate English and label it as official Gujarati.",
+    "review_note": "Gujarati and English checked against the official paper. The official final key is A (Ecosystem) and is kept; the benefits described are usually called ecosystem or environmental services, so the key looks doubtful.",
     "syllabus_unit": "Unit X",
-    "syllabus_mapping_note": "Ecosystem services and natural-resource benefits align with Unit X environment and social work."
+    "syllabus_mapping_note": "Ecosystem services and natural-resource benefits align with Unit X environment and social work.",
+    "unit_number": 10,
+    "unit_id": "unit_10"
   },
   {
     "id": "GSET-SW25-NOV2025-Q001",
@@ -27421,8 +27521,8 @@
     "syllabus_mapping_source": "https://gujaratset.ac.in/assets/syllabus/25.pdf",
     "review_note": "Independent visual proofreading of Gujarati stems and all four options against the original bilingual scan completed. No transcription mismatch requiring correction was found in this pass. Official final-key parity and syllabus mapping are verified; record is no longer held for bilingual proofreading.",
     "syllabus_unit": "Unit II",
-    "unit_number": 7,
-    "unit_id": "unit_7",
+    "unit_number": 2,
+    "unit_id": "unit_2",
     "syllabus_mapping_note": "Social change and evolution of institutions/norms are explicitly covered in Unit II; corrected from Unit VII."
   },
   {

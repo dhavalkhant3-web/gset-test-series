@@ -18,7 +18,8 @@
       "paper_ii_marks": 200,
       "source_verified": false,
       "papers_loaded": 19,
-      "questions_loaded": 1436
+      "questions_loaded": 1436,
+      "data_status": "1436 Paper-II questions from 19 sessions, mapped to the 4 official syllabus units. In the six papers from 2002 to 2008 the official key covers only Q1-Q50."
     },
     {
       "code": "02",
@@ -230,9 +231,9 @@
       "paper_ii_questions": 100,
       "paper_ii_marks": 200,
       "source_verified": true,
-      "papers_loaded": 18,
-      "questions_loaded": 1250,
-      "data_status": "1250 bilingual Paper-II questions from 18 sessions, January 2002 to November 2025, matched with the official keys and mapped to the 10 official syllabus units."
+      "papers_loaded": 19,
+      "questions_loaded": 1300,
+      "data_status": "1300 bilingual Paper-II questions from all 19 sessions, January 2002 to November 2025, matched with the official keys and mapped to the 10 official syllabus units."
     },
     {
       "code": "16",
@@ -348,7 +349,7 @@
       "source_verified": true,
       "papers_loaded": 17,
       "questions_loaded": 1200,
-      "data_status": "1200 bilingual Paper-II questions from 17 sessions, December 2003 to November 2025, matched with the official keys and mapped to the 10 official syllabus units."
+      "data_status": "1200 bilingual Paper-II questions from all 17 sessions published on the GSET website (December 2003 to November 2025), matched with the official keys and mapped to the 10 official syllabus units."
     },
     {
       "code": "24",
@@ -379,8 +380,8 @@
       "source_verified": false,
       "papers_loaded": 6,
       "questions_loaded": 600,
-      "questions_pending_review": 13,
-      "data_status": "600 Paper-II questions across 6 sessions, matched with the official final keys. November 2025 is bilingual; other sessions are English only in the app."
+      "questions_pending_review": 3,
+      "data_status": "600 Paper-II questions across 6 sessions, matched with the official final keys and all mapped to the 10 official units. 3 keep a note about a doubtful official key. November 2025 is bilingual; the other sessions are English only, except December 2024 Q95-Q100."
     },
     {
       "code": "26",
@@ -395,13 +396,13 @@
       "source_verified": false,
       "papers_loaded": 3,
       "questions_loaded": 300,
-      "questions_pending_review": 5,
-      "data_status": "Live reconciliation 2026-12-05: 300 canonical questions; 295 active and 5 review-only (Nov 2023 Q8/Q9 mapping holds, Dec 2024 Q88 official-key/math conflict, Nov 2025 Q24 syllabus mapping hold, Nov 2025 Q26 matching-code ambiguity). All 300 source-verified and official-final-key matched. Verified Code 26 syllabus mappings: 297; pending: 3. Independent second-pass proofreading: 231/300 complete, 69 pending.",
-      "unit_mapping_status": "297/300 question-level mappings verified against official GSET Code 26 syllabus",
+      "questions_pending_review": 2,
+      "data_status": "300 Paper-II questions across 3 sessions, matched with the official final keys and all mapped to the 10 official units. 2 keep a note about a doubtful official key (Dec 2024 Q88, Nov 2025 Q26). Independent second-pass proofreading: 231/300.",
+      "unit_mapping_status": "297 verified, 3 placed in the closest unit by content, 0 pending",
       "unit_mapping_counts": {
         "verified": 297,
-        "provisional": 0,
-        "pending": 3
+        "provisional": 3,
+        "pending": 0
       },
       "proofread_second_pass_pending": 69,
       "proofread_second_pass_verified": 231
@@ -419,13 +420,13 @@
       "source_verified": true,
       "papers_loaded": 3,
       "questions_loaded": 300,
-      "questions_pending_review": 8,
-      "data_status": "300 Paper-II questions across 3 sessions, all source-verified and matched with the official final key; 8 carry a syllabus-unit review note.",
-      "unit_mapping_status": "205 verified, 94 provisional, 1 pending",
+      "questions_pending_review": 0,
+      "data_status": "300 Paper-II questions across 3 sessions, all source-verified, matched with the official final key and mapped to the 10 official units. 8 whose topic the syllabus does not name are in the closest unit.",
+      "unit_mapping_status": "205 verified, 95 provisional (by content), 0 pending",
       "unit_mapping_counts": {
         "verified": 205,
-        "provisional": 94,
-        "pending": 1
+        "provisional": 95,
+        "pending": 0
       }
     },
     {
