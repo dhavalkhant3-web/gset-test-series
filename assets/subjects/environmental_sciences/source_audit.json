@@ -126,40 +126,36 @@
     "note": "291 is an independent second-pass proofreading backlog, not 291 review_queue records. All 300 are currently active in questions.json and questions_review_pending.json is an empty array. Keep subject-level source_verified=false until the independent second pass is completed."
   },
   "last_second_pass_visual_review": {
-    "date": "2026-12-21",
-    "paper_id": "environmental_sciences_nov2025",
-    "question_range": "Q91-Q95",
-    "official_question_paper_url": "https://gujaratset.ac.in/assets/papers/paperII/nov25/nov2526.pdf",
-    "official_final_key_url": "https://gujaratset.ac.in/assets/anskey/paperII/nov25/nov2526.pdf",
-    "official_syllabus_url": "https://gujaratset.ac.in/assets/syllabus/26.pdf",
-    "pdf_page_indexes_zero_based": [
-      17
-    ],
+    "date": "2026-12-22",
+    "question_range": "Q96-Q100",
     "printed_pages": [
+      19
+    ],
+    "pdf_page_indexes_zero_based": [
       18
     ],
-    "visual_verified": 5,
+    "visual_stems_and_options_verified": 5,
     "all_four_options_verified": 5,
     "official_final_key_matches": 5,
-    "final_key_letters": [
-      "C",
-      "C",
+    "official_final_key_letters": [
+      "A",
       "D",
-      "C",
-      "D"
+      "B",
+      "A",
+      "A"
     ],
-    "mapping_verified": 5,
-    "mapping_pending": 0,
     "figures": 0,
     "tables": [],
+    "mapping_verified": 5,
+    "mapping_pending": 0,
     "question_ids": [
-      "GSET-ENV26-NOV2025-Q091",
-      "GSET-ENV26-NOV2025-Q092",
-      "GSET-ENV26-NOV2025-Q093",
-      "GSET-ENV26-NOV2025-Q094",
-      "GSET-ENV26-NOV2025-Q095"
+      "GSET-ENV26-NOV2025-Q096",
+      "GSET-ENV26-NOV2025-Q097",
+      "GSET-ENV26-NOV2025-Q098",
+      "GSET-ENV26-NOV2025-Q099",
+      "GSET-ENV26-NOV2025-Q100"
     ],
-    "note": "Official PDF page image (printed page 18) visually inspected. Q91-Q95 stems and all 20 options match canonical records. Final-key parity 5/5. Existing Unit X mappings for Q91-Q94 and Unit III mapping for Q95 retained against official Code 26 syllabus. No wording, options, answers, mappings, source flags, review flags or active status changed."
+    "note": "Official page 19 visually inspected. All five stems and 20 options match; final-key parity 5/5. Q96 corrected Unit III→VI (marine pollution); Q100 corrected Unit V→X (National Solar Mission). Q97 Unit X, Q98 Unit V and Q99 Unit X retained."
   },
   "second_pass_visual_verified_question_ids": [
     "GSET-ENV26-DEC2024-Q001",
@@ -456,9 +452,14 @@
     "GSET-ENV26-NOV2025-Q092",
     "GSET-ENV26-NOV2025-Q093",
     "GSET-ENV26-NOV2025-Q094",
-    "GSET-ENV26-NOV2025-Q095"
+    "GSET-ENV26-NOV2025-Q095",
+    "GSET-ENV26-NOV2025-Q096",
+    "GSET-ENV26-NOV2025-Q097",
+    "GSET-ENV26-NOV2025-Q098",
+    "GSET-ENV26-NOV2025-Q099",
+    "GSET-ENV26-NOV2025-Q100"
   ],
-  "second_pass_visual_verified_count": 295,
+  "second_pass_visual_verified_count": 300,
   "live_reconciliation_2026_11_19": {
     "basis": "Direct parse of the PR #22 branch canonical Environmental Sciences questions.json, cross-checked with the supplied v3 staging register and official GSET PDFs.",
     "canonical_questions": 300,
@@ -1357,5 +1358,53 @@
     "mapping_verified": 5,
     "mapping_pending": 0,
     "note": "November 2025 Q91-Q95 independently second-pass visually verified on official printed page 18. All stems and 20 options match; final-key parity 5/5. Q91-Q94 retain Unit X; Q95 retains Unit III. No answer/text/mapping/review/source status changed. Pre-existing 95-record aggregate-ledger/embedded-marker discrepancy remains; no historical bulk backfill."
+  },
+  "live_reconciliation_2026_12_22": {
+    "basis": "Fresh PR #22 branch preflight; official November 2025 GSET Environmental Sciences PDF page image (printed page 19), official final answer key and Code 26 syllabus; deduplicated second-pass ledger.",
+    "canonical_questions": 300,
+    "active_questions": 295,
+    "review_only": 5,
+    "source_verified": 300,
+    "answer_key_verified": 300,
+    "syllabus_mapping_verified": 297,
+    "syllabus_mapping_pending": 3,
+    "independent_second_pass_ledger_before": 295,
+    "independent_second_pass_ledger_after": 300,
+    "independent_second_pass_pending_after": 0,
+    "canonical_embedded_independent_second_pass_before": 200,
+    "canonical_embedded_independent_second_pass_after": 205,
+    "ledger_vs_embedded_marker_discrepancy": 95,
+    "new_question_ids": [
+      "GSET-ENV26-NOV2025-Q096",
+      "GSET-ENV26-NOV2025-Q097",
+      "GSET-ENV26-NOV2025-Q098",
+      "GSET-ENV26-NOV2025-Q099",
+      "GSET-ENV26-NOV2025-Q100"
+    ],
+    "official_final_key_letters": [
+      "A",
+      "D",
+      "B",
+      "A",
+      "A"
+    ],
+    "official_final_key_matches": 5,
+    "printed_pages": [
+      19
+    ],
+    "pdf_page_indexes_zero_based": [
+      18
+    ],
+    "visual_stems_and_options_verified": 5,
+    "all_four_options_verified": 5,
+    "figures": 0,
+    "tables": [],
+    "mapping_verified": 5,
+    "mapping_pending": 0,
+    "mapping_corrections": [
+      "Q96 Unit III→Unit VI: marine pollution explicitly appears in Unit VI.",
+      "Q100 Unit V→Unit X: National Solar Mission explicitly appears in Unit X."
+    ],
+    "note": "November 2025 Q96-Q100 independently second-pass visually verified. All stems and 20 options match; final-key parity 5/5. All five mapped to explicit official syllabus units. Existing 95-record aggregate-ledger/embedded-marker discrepancy remains; no historical bulk backfill."
   }
 }
