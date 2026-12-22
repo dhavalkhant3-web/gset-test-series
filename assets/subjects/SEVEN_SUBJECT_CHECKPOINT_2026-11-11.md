@@ -1905,3 +1905,14 @@ Expected question records across these seven subjects: 3,200. Canonical JSON now
 - Before → after: canonical 300; active 295; review-only 5; source verified 300/300; final-key verified 300/300; syllabus mapping verified 297/300 (3 pending); independent second-pass ledger 290/300→295/300; remaining 10→5; embedded independent second-pass markers 195→200. Pre-existing ledger/embedded-marker discrepancy remains 95; no historical bulk backfill.
 - No question text, options, answers, mappings, review flags, active status or source flags changed. No other subject, Paper-I, Code 01, Code 02, Code 28 or app UI changed. PR #22 remains open/unmerged. No CI or Combined Debug APK PASS claimed.
 - Next batch: Environmental Sciences Code 26 November 2025 Q96-Q100 after fresh duplicate-ID and source preflight.
+
+
+## 2026-12-22 — Environmental Sciences Code 26 November 2025 Q96–Q100 independent second-pass visual verification
+- Preflight: PR #22 OPEN/UNMERGED; base `integration/combined-subject-banks`; working branch `app/import-updated-subject-banks-2026-11-10`; live PR head `9526169d52d5cf6317489e0c7c8675326ab1a831`. Inspected PR metadata, branch, recent repository commits, canonical questions, source-audit ledger, paper manifest and checkpoint. Q96–Q100 were present in canonical JSON but absent from the 295-ID second-pass ledger; no duplicates.
+- Official sources: https://gujaratset.ac.in/assets/papers/paperII/nov25/nov2526.pdf ; https://gujaratset.ac.in/assets/anskey/paperII/nov25/nov2526.pdf ; https://gujaratset.ac.in/assets/syllabus/26.pdf.
+- Directly inspected official PDF page image: printed page 19 (zero-based PDF index 18). All five stems and all 20 options match canonical records. No figures or tables.
+- Official final-key letters A,D,B,A,A match stored answers 5/5.
+- Syllabus re-audit: Q96 corrected Unit III→Unit VI because Unit VI explicitly covers marine pollution; Q100 corrected Unit V→Unit X because Unit X explicitly lists the National Solar Mission. Q97 Unit X, Q98 Unit V and Q99 Unit X retained. All five mappings are now aligned with explicit official syllabus coverage.
+- Before → after: canonical 300; active 295; review-only 5; source verified 300/300; final-key verified 300/300; syllabus mapping verified 297/300 (3 pending); independent second-pass ledger 295/300→300/300; remaining 5→0; embedded independent second-pass markers 200→205. The existing aggregate-ledger/embedded-marker discrepancy remains 95; no historical bulk backfill.
+- No question text, options, answers, review flags, active status or unrelated subject files changed. PR #22 remains open/unmerged. No CI or Combined Debug APK PASS claimed.
+- Next actionable batch: re-audit unresolved official-syllabus mappings in Environmental Sciences (identify the three pending IDs from canonical JSON/source audit) or continue the next subject's uncompleted official-source batch after fresh branch/duplicate preflight.
