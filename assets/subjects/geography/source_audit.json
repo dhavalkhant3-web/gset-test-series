@@ -1456,8 +1456,8 @@
     },
     "note": "Fresh official December 2024 Geography PDF retrieval succeeded. This batch supersedes the source blocker for Q31-Q35 only. Earlier November 2025 page misuse is not treated as evidence. All five records remain review-only under the human-promotion gate."
   },
-  "question_source_verified_count": 83,
-  "source_reviewed_question_count": 83,
+  "question_source_verified_count": 88,
+  "source_reviewed_question_count": 88,
   "source_reviewed_question_numbers": [
     1,
     2,
@@ -1492,6 +1492,11 @@
     33,
     34,
     35,
+    36,
+    37,
+    38,
+    39,
+    40,
     51,
     52,
     53,
@@ -1543,10 +1548,79 @@
     99,
     100
   ],
-  "answer_key_reconciled_question_count": 85,
+  "answer_key_reconciled_question_count": 90,
   "answer_key_reconciliation_mismatch_count": 0,
   "source_blocked_question_numbers": [
     6,
     20
-  ]
+  ],
+  "dec2024_q36_q40_official_source_reaudit_2026_12_23": {
+    "date": "2026-12-23",
+    "official_question_paper_url": "https://gujaratset.ac.in/assets/papers/paperII/dec24/dec2424.pdf",
+    "official_final_key_url": "https://gujaratset.ac.in/assets/anskey/paperII/dec24/dec2424.pdf",
+    "official_syllabus_url": "https://gujaratset.ac.in/assets/syllabus/24.pdf",
+    "question_numbers": [
+      36,
+      37,
+      38,
+      39,
+      40
+    ],
+    "question_ids": [
+      "GSET-GE24-DEC2024-Q036",
+      "GSET-GE24-DEC2024-Q037",
+      "GSET-GE24-DEC2024-Q038",
+      "GSET-GE24-DEC2024-Q039",
+      "GSET-GE24-DEC2024-Q040"
+    ],
+    "printed_pages": [
+      13,
+      14
+    ],
+    "pdf_zero_based_pages": [
+      12,
+      13
+    ],
+    "visual_evidence": "Directly inspected official PDF page images. Q36-Q38 on printed page 13; Q39-Q40 on printed page 14. All five English stems and all 20 options visually checked. No figures or tables in this range.",
+    "official_final_key_letters": [
+      "A",
+      "C",
+      "D",
+      "D",
+      "B"
+    ],
+    "official_final_key_matches": 5,
+    "syllabus_mapping_verified": 4,
+    "syllabus_mapping_pending": 1,
+    "mapping_decisions": {
+      "Q36": "Pending — Ozone Day observance is not explicitly named in the official syllabus; no unit inferred.",
+      "Q37": "Unit X — Indian water resources.",
+      "Q38": "Unit IV — ecosystem functions, trophic levels and energy flow.",
+      "Q39": "Unit IV — atmospheric pollution.",
+      "Q40": "Unit II — composition and structure of the atmosphere."
+    },
+    "before": {
+      "total": 606,
+      "source": 589,
+      "key": 591,
+      "mapped": 318,
+      "pending": 273,
+      "active": 304,
+      "review": 302
+    },
+    "after": {
+      "total": 606,
+      "source": 594,
+      "key": 596,
+      "mapped": 322,
+      "pending": 269,
+      "active": 304,
+      "review": 302
+    },
+    "active_before": 304,
+    "active_after": 304,
+    "review_only_before": 302,
+    "review_only_after": 302,
+    "note": "All five remain review-only under the human-promotion gate. The five existing records had unrelated/question-mismatched stems; replaced only from directly inspected official December 2024 PDF pages. Official key letters match all five."
+  }
 }
