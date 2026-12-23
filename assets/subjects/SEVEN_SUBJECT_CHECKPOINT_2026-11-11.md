@@ -1926,3 +1926,14 @@ Expected question records across these seven subjects: 3,200. Canonical JSON now
 - Earlier source retrieval blocker is superseded for Q31–Q35 only. Q36–Q50 remain unverified and require direct official December 2024 page-image inspection. Q6 and Q20 remain separate source holds.
 - No unrelated subject, Paper-I, Code 01, Code 02, Code 28 or app UI changed. PR #22 remains open/unmerged. No CI or Combined Debug APK PASS claimed.
 - Next batch: Geography Code 24 December 2024 Q36–Q40, after duplicate-ID/source preflight and direct official PDF page inspection.
+
+
+## 2026-12-23 — Geography Code 24 December 2024 Q36–Q40 official-source re-audit
+- Preflight: PR #22 remains OPEN/UNMERGED; confirmed working branch exists; fetched PR #22 scope/status and current Geography questions, source audit, paper manifest and checkpoint. Q36-Q40 were present but carried blocked/invalid question text; no duplicate IDs.
+- Official question paper: https://gujaratset.ac.in/assets/papers/paperII/dec24/dec2424.pdf. Directly inspected PDF page images at zero-based indexes 12–13 (printed pages 13–14). All five English stems and all 20 options checked; no figures or tables.
+- Official final answer key: https://gujaratset.ac.in/assets/anskey/paperII/dec24/dec2424.pdf. Letters Q36 A, Q37 C, Q38 D, Q39 D, Q40 B; exact parity 5/5.
+- Official syllabus: https://gujaratset.ac.in/assets/syllabus/24.pdf. Q37 Unit X (Indian water resources); Q38 Unit IV (ecosystem functions/trophic levels/energy flow); Q39 Unit IV (atmospheric pollution); Q40 Unit II (atmospheric structure). Q36 remains pending because Ozone Day observance is not explicitly named; no unit inferred.
+- Replaced the five mismatched/blocked canonical stems and options with text visually checked from the correct December 2024 PDF. Source verified 5/5; answer-key parity 5/5; syllabus mappings 4/5. All five remain review-only; no promotion.
+- Geography bank before → after: {"total":606,"source":589,"key":591,"mapped":318,"pending":273,"active":304,"review":302} → {"total":606,"source":594,"key":596,"mapped":322,"pending":269,"active":304,"review":302}. December 2024 paper source-verified 83→88; final-key reconciled 85→90; syllabus verified 20→24; provisional 9 unchanged; pending 71→67. Overall Geography source-verified 589→594; final-key verified 591→596; verified syllabus mappings 318→322; pending mappings 273→269. Active/review-only unchanged.
+- No unrelated subject, Paper-I, Code 01, Code 02, Code 28 or app UI changed. PR #22 remains open/unmerged; no CI or Combined Debug APK PASS claimed.
+- Next batch: Geography Code 24 December 2024 Q41–Q45 after duplicate-ID and source-ledger preflight.
