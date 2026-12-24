@@ -70,7 +70,7 @@
     "Q41 option D: 'Datumn plane' corrected to 'Datum plane'."
   ],
   "syllabus_mapping_status": "partially_verified_official_syllabus_mapping",
-  "remaining_subject_work": "Live canonical Geography state (2026-12-18 safety correction): 606 records; 304 active, 302 review-only; 584/606 source-verified; 586/606 question-level final-key verified; 314 verified syllabus mappings, 15 provisional, 277 pending. December 2024: 16 verified, 9 provisional, 75 pending. Q6, Q20 and Q31-Q50 remain source/key/mapping holds; Q31-Q50 attempted audits were invalid because the inspected page images belonged to November 2025, not December 2024.",
+  "remaining_subject_work": "Geography live canonical bank after 2026-12-24 corrective audit: 606 records; 304 active, 302 review-only; 599/606 source-verified; 601/606 question-level final-key verified; 327 verified syllabus mappings, 15 provisional, 264 pending. December 2024: 93 source-verified, 95 final-key reconciled, 29 verified mappings, 9 provisional, 62 pending. Q6 and Q20 remain separate source holds. Q31-Q45 have now been visually checked against the correct December 2024 official paper; all remain review-only under the human-promotion gate.",
   "syllabus_mapping": {
     "official_syllabus_url": "https://gujaratset.ac.in/assets/syllabus/24.pdf",
     "verified": 49,
@@ -246,7 +246,7 @@
     ],
     "note": "Q23 remains held for an apparent official-key/content conflict. Q26 has a provisional Unit I (Geomorphology) fit, but the syllabus does not explicitly name geological time periods; expert confirmation required."
   },
-  "last_updated": "2026-12-22",
+  "last_updated": "2026-12-24",
   "dec2024_q1_q10_mapping_batch": {
     "date": "2026-11-22",
     "official_question_paper": "https://gujaratset.ac.in/assets/papers/paperII/dec24/dec2424.pdf",
@@ -1622,5 +1622,60 @@
     "review_only_before": 302,
     "review_only_after": 302,
     "note": "All five remain review-only under the human-promotion gate. The five existing records had unrelated/question-mismatched stems; replaced only from directly inspected official December 2024 PDF pages. Official key letters match all five."
+  },
+  "dec2024_q41_q45_corrective_source_reaudit_2026_12_24": {
+    "date": "2026-12-24",
+    "official_question_paper": "https://gujaratset.ac.in/assets/papers/paperII/dec24/dec2424.pdf",
+    "official_final_answer_key": "https://gujaratset.ac.in/assets/anskey/paperII/dec24/dec2424.pdf",
+    "official_syllabus": "https://gujaratset.ac.in/assets/syllabus/24.pdf",
+    "visual_checked_question_numbers": [
+      41,
+      42,
+      43,
+      44,
+      45
+    ],
+    "printed_pages": [
+      14,
+      15
+    ],
+    "pdf_page_indexes_zero_based": [
+      13,
+      14
+    ],
+    "final_key_letters": [
+      "B",
+      "B",
+      "D",
+      "B",
+      "A"
+    ],
+    "final_key_matches": 5,
+    "answer_key_mismatches": 0,
+    "syllabus_mapping_verified_question_numbers": [
+      41,
+      42,
+      43,
+      44,
+      45
+    ],
+    "syllabus_units": {
+      "41": "Unit II",
+      "42": "Unit V",
+      "43": "Unit V",
+      "44": "Unit V",
+      "45": "Unit V"
+    },
+    "figures": 0,
+    "tables": 0,
+    "active_promotions": 0,
+    "review_only_retained": [
+      41,
+      42,
+      43,
+      44,
+      45
+    ],
+    "note": "Corrective re-audit: the previous canonical Q41-Q45 stems/options were mismatched with the official December 2024 Geography paper. Directly inspected the official scan: Q41 on PDF index 13 (printed page 14), Q42-Q45 on PDF index 14 (printed page 15). Replaced all five stems and 20 options with the visible official English text. Final-key letters B,B,D,B,A match 5/5. Explicit syllabus mappings: Q41 Unit II (Climatology/humidity); Q42 Unit V (Christaller central-place theory); Q43 Unit V (fertility determinants); Q44 Unit V (birth rate/natality); Q45 Unit V (population data/census). All five remain review-only under the human-promotion gate."
   }
 }
