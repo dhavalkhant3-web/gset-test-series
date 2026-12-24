@@ -1937,3 +1937,15 @@ Expected question records across these seven subjects: 3,200. Canonical JSON now
 - Geography bank before → after: {"total":606,"source":589,"key":591,"mapped":318,"pending":273,"active":304,"review":302} → {"total":606,"source":594,"key":596,"mapped":322,"pending":269,"active":304,"review":302}. December 2024 paper source-verified 83→88; final-key reconciled 85→90; syllabus verified 20→24; provisional 9 unchanged; pending 71→67. Overall Geography source-verified 589→594; final-key verified 591→596; verified syllabus mappings 318→322; pending mappings 273→269. Active/review-only unchanged.
 - No unrelated subject, Paper-I, Code 01, Code 02, Code 28 or app UI changed. PR #22 remains open/unmerged; no CI or Combined Debug APK PASS claimed.
 - Next batch: Geography Code 24 December 2024 Q41–Q45 after duplicate-ID and source-ledger preflight.
+
+
+## 2026-12-24 — Geography Code 24 December 2024 Q41–Q45 corrective official-source re-audit
+- Preflight: confirmed working branch exists; inspected current branch files, prior checkpoint and commit history. Latest known branch checkpoint was the 2026-12-23 Q36–Q40 audit. Canonical Q41–Q45 were present but their stems/options were mismatched to the official December 2024 Geography paper; all five were source/key false and review-only. No duplicate IDs.
+- Official question paper: https://gujaratset.ac.in/assets/papers/paperII/dec24/dec2424.pdf. Directly inspected PDF page indexes 13–14 (printed pages 14–15): Q41 on index 13; Q42–Q45 on index 14. Replaced all five stems and all 20 options with the visible official English text. No figures or tables.
+- Official final answer key: https://gujaratset.ac.in/assets/anskey/paperII/dec24/dec2424.pdf. Letters Q41 B, Q42 B, Q43 D, Q44 B, Q45 A; exact parity 5/5.
+- Official syllabus: https://gujaratset.ac.in/assets/syllabus/24.pdf. Mappings verified: Q41 Unit II (Climatology: humidity); Q42 Unit V (Christaller central-place theory); Q43 Unit V (fertility determinants); Q44 Unit V (birth rate/natality); Q45 Unit V (population data/census). No inferred mappings.
+- Before → after, five records: source-verified 0→5; final-key verified 0→5; syllabus verified 0→5; pending mappings 5→0; active 0→0; review-only 5→5 (all remain under human-promotion gate).
+- Geography full bank before → after: 606 total; source-verified 594→599; final-key verified 596→601; verified syllabus mappings 322→327; provisional 15 unchanged; pending mappings 269→264; active 304 unchanged; review-only 302 unchanged.
+- Geography December 2024 paper before → after: source-verified 88→93; final-key reconciled 90→95; verified mappings 24→29; provisional 9 unchanged; pending mappings 67→62; review-only 94 unchanged. Q6/Q20 remain separate source holds. Q31–Q45 have now been inspected against the correct December 2024 PDF.
+- No other subject, Paper-I, Code 01, Code 02, Code 28 or app UI changed. PR #22 was not merged. No CI or Combined Debug APK PASS claimed.
+- Next batch: Geography Code 24 December 2024 Q46–Q50, after fresh duplicate-ID and source-ledger preflight; inspect assertion/reason and matching/table content on the official page images before editing.
