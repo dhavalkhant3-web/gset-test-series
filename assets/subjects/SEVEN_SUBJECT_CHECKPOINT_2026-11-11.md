@@ -1949,3 +1949,13 @@ Expected question records across these seven subjects: 3,200. Canonical JSON now
 - Geography December 2024 paper before → after: source-verified 88→93; final-key reconciled 90→95; verified mappings 24→29; provisional 9 unchanged; pending mappings 67→62; review-only 94 unchanged. Q6/Q20 remain separate source holds. Q31–Q45 have now been inspected against the correct December 2024 PDF.
 - No other subject, Paper-I, Code 01, Code 02, Code 28 or app UI changed. PR #22 was not merged. No CI or Combined Debug APK PASS claimed.
 - Next batch: Geography Code 24 December 2024 Q46–Q50, after fresh duplicate-ID and source-ledger preflight; inspect assertion/reason and matching/table content on the official page images before editing.
+
+
+## 2026-12-25 — Geography Code 24 December 2024 Q46–Q50 official-source re-audit
+- Preflight: PR #22 is OPEN/UNMERGED; working branch `app/import-updated-subject-banks-2026-11-10`; fetched live PR head, commit diff/history, canonical Geography questions, source audit, paper manifest and seven-subject checkpoint. Q46-Q50 existed as review-only with source/key flags false and no verified syllabus mapping; unique IDs, no duplicate records.
+- Official question paper: https://gujaratset.ac.in/assets/papers/paperII/dec24/dec2424.pdf. Fresh retrieval succeeded; the official PDF reports 32 pages. Directly inspected PDF indexes 14-15 (printed pages 15-16): Q46 on index 14; Q47-Q50 on index 15. All five stems and 20 English options visually checked. No figures or tables.
+- Official final answer key: https://gujaratset.ac.in/assets/anskey/paperII/dec24/dec2424.pdf. Letters Q46 D, Q47 D, Q48 A, Q49 C, Q50 B; exact parity 5/5.
+- Official syllabus: https://gujaratset.ac.in/assets/syllabus/24.pdf. All five map directly to Unit V — Population and Settlement Geography: Q46 urban hierarchy; Q47 primate-city law/urban systems; Q48 satellite settlements/changing urban forms; Q49 fertility measures; Q50 migration.
+- Before → after Geography bank: 606 total; source verified 599→604; final-key verified 601→606; verified syllabus mappings 327→332; provisional 15 unchanged; pending mappings 264→259; active 304 unchanged; review-only 302 unchanged. December 2024: source verified 93→98; final-key reconciled 95→100; verified mappings 29→34; provisional 9 unchanged; pending 62→57. All five remain review-only under the human-promotion gate.
+- Earlier December 18 source blocker is superseded for Q46-Q50 only. Q6 and Q20 remain separate source holds. No unrelated subject, Paper-I, Code 01, Code 02, Code 28 or app UI changed. PR #22 was not merged. No CI or Combined Debug APK PASS claimed.
+- Next: Geography Code 24 December 2024 Q51–Q60 after fresh duplicate-ID and source-ledger preflight.

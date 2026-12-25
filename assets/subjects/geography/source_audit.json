@@ -70,7 +70,7 @@
     "Q41 option D: 'Datumn plane' corrected to 'Datum plane'."
   ],
   "syllabus_mapping_status": "partially_verified_official_syllabus_mapping",
-  "remaining_subject_work": "Geography live canonical bank after 2026-12-24 corrective audit: 606 records; 304 active, 302 review-only; 599/606 source-verified; 601/606 question-level final-key verified; 327 verified syllabus mappings, 15 provisional, 264 pending. December 2024: 93 source-verified, 95 final-key reconciled, 29 verified mappings, 9 provisional, 62 pending. Q6 and Q20 remain separate source holds. Q31-Q45 have now been visually checked against the correct December 2024 official paper; all remain review-only under the human-promotion gate.",
+  "remaining_subject_work": "Geography live canonical bank after 2026-12-25 corrective audit: 606 records; 304 active, 302 review-only; 604/606 source-verified; 606/606 question-level final-key verified; 332 verified syllabus mappings, 15 provisional, 259 pending. December 2024: 98 source-verified, 100 final-key reconciled, 34 verified mappings, 9 provisional, 57 pending. Q6 and Q20 remain source holds.",
   "syllabus_mapping": {
     "official_syllabus_url": "https://gujaratset.ac.in/assets/syllabus/24.pdf",
     "verified": 49,
@@ -1456,8 +1456,8 @@
     },
     "note": "Fresh official December 2024 Geography PDF retrieval succeeded. This batch supersedes the source blocker for Q31-Q35 only. Earlier November 2025 page misuse is not treated as evidence. All five records remain review-only under the human-promotion gate."
   },
-  "question_source_verified_count": 88,
-  "source_reviewed_question_count": 88,
+  "question_source_verified_count": 98,
+  "source_reviewed_question_count": 98,
   "source_reviewed_question_numbers": [
     1,
     2,
@@ -1497,6 +1497,11 @@
     38,
     39,
     40,
+    46,
+    47,
+    48,
+    49,
+    50,
     51,
     52,
     53,
@@ -1548,7 +1553,7 @@
     99,
     100
   ],
-  "answer_key_reconciled_question_count": 90,
+  "answer_key_reconciled_question_count": 100,
   "answer_key_reconciliation_mismatch_count": 0,
   "source_blocked_question_numbers": [
     6,
@@ -1677,5 +1682,97 @@
       45
     ],
     "note": "Corrective re-audit: the previous canonical Q41-Q45 stems/options were mismatched with the official December 2024 Geography paper. Directly inspected the official scan: Q41 on PDF index 13 (printed page 14), Q42-Q45 on PDF index 14 (printed page 15). Replaced all five stems and 20 options with the visible official English text. Final-key letters B,B,D,B,A match 5/5. Explicit syllabus mappings: Q41 Unit II (Climatology/humidity); Q42 Unit V (Christaller central-place theory); Q43 Unit V (fertility determinants); Q44 Unit V (birth rate/natality); Q45 Unit V (population data/census). All five remain review-only under the human-promotion gate."
+  },
+  "source_review_note": "\n2026-12-25 corrective Q46-Q50 audit: retrieved and directly inspected the correct official December 2024 Geography PDF (32 pages). Q46 on PDF index 14 / printed page 15; Q47-Q50 on PDF index 15 / printed page 16. All five stems and 20 options checked; no figures/tables. Final-key letters D,D,A,C,B match 5/5. All five map to explicit Code 24 Unit V topics (urban hierarchy, primate city/urban systems, satellite settlements/changing urban forms, fertility measures and migration). All remain review-only under the human-promotion gate. The earlier December 18 source blocker is superseded for Q46-Q50 only.",
+  "dec2024_q46_q50_official_source_reaudit_2026_12_25": {
+    "date": "2026-12-25",
+    "official_question_paper_url": "https://gujaratset.ac.in/assets/papers/paperII/dec24/dec2424.pdf",
+    "official_final_key_url": "https://gujaratset.ac.in/assets/anskey/paperII/dec24/dec2424.pdf",
+    "official_syllabus_url": "https://gujaratset.ac.in/assets/syllabus/24.pdf",
+    "question_numbers": [
+      46,
+      47,
+      48,
+      49,
+      50
+    ],
+    "question_ids": [
+      "GSET-GE24-DEC2024-Q046",
+      "GSET-GE24-DEC2024-Q047",
+      "GSET-GE24-DEC2024-Q048",
+      "GSET-GE24-DEC2024-Q049",
+      "GSET-GE24-DEC2024-Q050"
+    ],
+    "pdf_zero_based_pages": [
+      14,
+      15
+    ],
+    "printed_pages": [
+      15,
+      16
+    ],
+    "visual_evidence": "Direct page-image inspection of the official 32-page December 2024 Geography Paper-II PDF. Q46 on PDF index 14 / printed page 15; Q47-Q50 on PDF index 15 / printed page 16. All five English stems and 20 options checked; no figures or tables.",
+    "final_key_letters": [
+      "D",
+      "D",
+      "A",
+      "C",
+      "B"
+    ],
+    "final_key_matches": 5,
+    "answer_key_mismatches": 0,
+    "syllabus_mapping_verified_question_numbers": [
+      46,
+      47,
+      48,
+      49,
+      50
+    ],
+    "syllabus_units": {
+      "46": "Unit V",
+      "47": "Unit V",
+      "48": "Unit V",
+      "49": "Unit V",
+      "50": "Unit V"
+    },
+    "active_promotions": 0,
+    "review_only_retained": [
+      46,
+      47,
+      48,
+      49,
+      50
+    ],
+    "before": {
+      "total": 606,
+      "source": 599,
+      "key": 601,
+      "mapped": 327,
+      "provisional": 15,
+      "pending": 264,
+      "active": 304,
+      "review": 302,
+      "dec2024_source": 93,
+      "dec2024_key": 95,
+      "dec2024_mapped": 29,
+      "dec2024_provisional": 9,
+      "dec2024_pending": 62
+    },
+    "after": {
+      "total": 606,
+      "source": 604,
+      "key": 606,
+      "mapped": 332,
+      "provisional": 15,
+      "pending": 259,
+      "active": 304,
+      "review": 302,
+      "dec2024_source": 98,
+      "dec2024_key": 100,
+      "dec2024_mapped": 34,
+      "dec2024_provisional": 9,
+      "dec2024_pending": 57
+    },
+    "note": "Fresh official PDF retrieval succeeded on 2026-12-25. The old source blocker is superseded for Q46-Q50 only; Q6/Q20 remain separate source holds. All five records remain review-only pending human promotion."
   }
 }
