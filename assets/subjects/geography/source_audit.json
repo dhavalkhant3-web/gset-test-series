@@ -1683,7 +1683,7 @@
     ],
     "note": "Corrective re-audit: the previous canonical Q41-Q45 stems/options were mismatched with the official December 2024 Geography paper. Directly inspected the official scan: Q41 on PDF index 13 (printed page 14), Q42-Q45 on PDF index 14 (printed page 15). Replaced all five stems and 20 options with the visible official English text. Final-key letters B,B,D,B,A match 5/5. Explicit syllabus mappings: Q41 Unit II (Climatology/humidity); Q42 Unit V (Christaller central-place theory); Q43 Unit V (fertility determinants); Q44 Unit V (birth rate/natality); Q45 Unit V (population data/census). All five remain review-only under the human-promotion gate."
   },
-  "source_review_note": "\n2026-12-25 corrective Q46-Q50 audit: retrieved and directly inspected the correct official December 2024 Geography PDF (32 pages). Q46 on PDF index 14 / printed page 15; Q47-Q50 on PDF index 15 / printed page 16. All five stems and 20 options checked; no figures/tables. Final-key letters D,D,A,C,B match 5/5. All five map to explicit Code 24 Unit V topics (urban hierarchy, primate city/urban systems, satellite settlements/changing urban forms, fertility measures and migration). All remain review-only under the human-promotion gate. The earlier December 18 source blocker is superseded for Q46-Q50 only.",
+  "source_review_note": "\n2026-12-25 corrective Q46-Q50 audit: retrieved and directly inspected the correct official December 2024 Geography PDF (32 pages). Q46 on PDF index 14 / printed page 15; Q47-Q50 on PDF index 15 / printed page 16. All five stems and 20 options checked; no figures/tables. Final-key letters D,D,A,C,B match 5/5. All five map to explicit Code 24 Unit V topics (urban hierarchy, primate city/urban systems, satellite settlements/changing urban forms, fertility measures and migration). All remain review-only under the human-promotion gate. The earlier December 18 source blocker is superseded for Q46-Q50 only.\n2026-12-26 corrective Q51-Q60 audit: official December 2024 Geography PDF page images directly inspected at zero-based indexes 16-19 (printed pages 17-20). Corrected OCR-damaged English stems/options, including Q51 option C wording, Q52 'Whittlesey', Q53-Q55 text and Q58 'Zipf'. All ten official final-key letters C,D,C,C,D,C,A,A,B,B match. Mapped Q51-Q55 and Q57/Q60 to Unit VI, Q56/Q58 to Unit V, Q59 to Unit II. Q51 remains review-flagged for expert content/key semantic review. All ten remain review-only; no promotion. No figures/tables.",
   "dec2024_q46_q50_official_source_reaudit_2026_12_25": {
     "date": "2026-12-25",
     "official_question_paper_url": "https://gujaratset.ac.in/assets/papers/paperII/dec24/dec2424.pdf",
@@ -1774,5 +1774,122 @@
       "dec2024_pending": 57
     },
     "note": "Fresh official PDF retrieval succeeded on 2026-12-25. The old source blocker is superseded for Q46-Q50 only; Q6/Q20 remain separate source holds. All five records remain review-only pending human promotion."
-  }
+  },
+  "dec2024_q51_q60_corrective_official_source_reaudit_2026_12_26": {
+    "date": "2026-12-26",
+    "official_question_paper_url": "https://gujaratset.ac.in/assets/papers/paperII/dec24/dec2424.pdf",
+    "official_final_key_url": "https://gujaratset.ac.in/assets/anskey/paperII/dec24/dec2424.pdf",
+    "official_syllabus_url": "https://gujaratset.ac.in/assets/syllabus/24.pdf",
+    "question_numbers": [
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60
+    ],
+    "pdf_zero_based_pages": [
+      16,
+      17,
+      18,
+      19
+    ],
+    "printed_pages": [
+      17,
+      18,
+      19,
+      20
+    ],
+    "visual_evidence": "Direct page-image inspection of official 32-page December 2024 Geography Paper-II PDF. Q51-Q52 on index 16/printed page 17; Q53-Q55 on index 17/printed page 18; Q56-Q59 on index 18/printed page 19; Q60 on index 19/printed page 20. All ten English stems and 40 options checked. No figures or tables.",
+    "final_key_letters": [
+      "C",
+      "D",
+      "C",
+      "C",
+      "D",
+      "C",
+      "A",
+      "A",
+      "B",
+      "B"
+    ],
+    "final_key_matches": 10,
+    "answer_key_mismatches": 0,
+    "syllabus_mapping_verified_question_numbers": [
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60
+    ],
+    "syllabus_units": {
+      "51": "Unit VI",
+      "52": "Unit VI",
+      "53": "Unit VI",
+      "54": "Unit VI",
+      "55": "Unit VI",
+      "56": "Unit V",
+      "57": "Unit VI",
+      "58": "Unit V",
+      "59": "Unit II",
+      "60": "Unit VI"
+    },
+    "figures": 0,
+    "tables": 0,
+    "active_promotions": 0,
+    "review_only_retained": [
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60
+    ],
+    "before": {
+      "total": 606,
+      "source": 604,
+      "key": 606,
+      "mapped": 332,
+      "provisional": 15,
+      "pending": 259,
+      "active": 304,
+      "review": 302,
+      "dec2024_source": 98,
+      "dec2024_key": 100,
+      "dec2024_mapped": 34,
+      "dec2024_provisional": 9,
+      "dec2024_pending": 57
+    },
+    "after": {
+      "total": 606,
+      "source": 604,
+      "key": 606,
+      "mapped": 342,
+      "provisional": 15,
+      "pending": 249,
+      "active": 304,
+      "review": 302,
+      "dec2024_source": 98,
+      "dec2024_key": 100,
+      "dec2024_mapped": 44,
+      "dec2024_provisional": 9,
+      "dec2024_pending": 47
+    },
+    "note": "Q51 option C wording corrected from duplicated 'Statement I' to printed 'Statement II'. Q52 author spelling restored as printed 'Whittlesey'; Q53-Q55 damaged OCR restored; Q58 option B corrected to printed 'Zipf'. Q51 remains review-flagged for expert review of apparent statement/key semantics; official key C retained. All ten remain review-only under human-promotion gate. Existing source/key verification totals were already recorded; this is a corrective transcription and syllabus-mapping audit, not an additional source-count increase."
+  },
+  "syllabus_mapping_verified_count": 342,
+  "syllabus_mapping_pending_count": 249
 }
