@@ -4,11 +4,6 @@ name: Crop official figures
 # the branch it runs on. Never runs on main.
 on:
   workflow_dispatch:
-  push:
-    branches:
-      - 'integration/final-31-subject-release'
-    paths:
-      - 'tool/render_disputed_keys.py'
 
 permissions:
   contents: write
