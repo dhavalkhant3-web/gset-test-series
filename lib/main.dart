@@ -1844,24 +1844,6 @@ class _TestPageState extends State<TestPage> {
   }
 
   Future<void> _recordTopicStat(String topic, bool correct) async {
-    if (widget.mock) {
-      score = 0;
-      m = {...m};
-      for (var n = 0; n < widget.data.length; n++) {
-        final item = widget.data[n];
-        final correct = (item['answer'] ?? 'Z').toString();
-        final selectedAnswer = answers[n];
-        if (!{'Z', 'X'}.contains(correct) && selectedAnswer != null) {
-          final isRight = selectedAnswer == correct;
-          if (isRight) score++; else m.add(item['id'].toString());
-          final topic = (item['topic'] ?? 'General').toString();
-          await _recordTopicStat(topic, isRight);
-        }
-      }
-      answered = answers.length;
-      await widget.onStateChanged(b, m);
-    }
-    await AppAnalytics.event('test_complete', parameters: {'mode': widget.mock ? 'mock' : (widget.practice ? 'practice' : 'paper'), 'question_count': widget.data.length, 'score': score, 'attempted': answered});
     final prefs = await SharedPreferences.getInstance();
     final attempts = Map<String, dynamic>.from(jsonDecode(prefs.getString('gset_topic_attempts') ?? '{}'));
     final rights = Map<String, dynamic>.from(jsonDecode(prefs.getString('gset_topic_correct') ?? '{}'));
@@ -1904,6 +1886,25 @@ class _TestPageState extends State<TestPage> {
     if (finishing) return;
     finishing = true;
     timer?.cancel();
+    // A mock test is scored once, when it is finished.
+    if (widget.mock) {
+      score = 0;
+      m = {...m};
+      for (var n = 0; n < widget.data.length; n++) {
+        final item = widget.data[n];
+        final correct = (item['answer'] ?? 'Z').toString();
+        final selectedAnswer = answers[n];
+        if (!{'Z', 'X'}.contains(correct) && selectedAnswer != null) {
+          final isRight = selectedAnswer == correct;
+          if (isRight) score++; else m.add(item['id'].toString());
+          final topic = (item['topic'] ?? 'General').toString();
+          await _recordTopicStat(topic, isRight);
+        }
+      }
+      answered = answers.length;
+      await widget.onStateChanged(b, m);
+    }
+    await AppAnalytics.event('test_complete', parameters: {'mode': widget.mock ? 'mock' : (widget.practice ? 'practice' : 'paper'), 'question_count': widget.data.length, 'score': score, 'attempted': answered});
     final evaluated = widget.data.where((e) => !{'Z', 'X'}.contains((e['answer'] ?? 'Z').toString())).length;
     final prefs = await SharedPreferences.getInstance();
     final today = DateTime.now().toIso8601String().substring(0, 10);
@@ -1931,7 +1932,7 @@ class _TestPageState extends State<TestPage> {
     await prefs.setInt('gset_total_correct', totalCorrect);
     await FirebaseSync.pushLocal(prefs);
     if (!mounted) return;
-    Navigator.pushReplacement(context, MaterialPageRoute(builder: (_) => ResultPage(title: widget.title, score: score, total: evaluated, attempted: answered, gu: gu, questions: widget.data, answers: answers, bookmarks: b, mistakes: m, onStateChanged: widget.onStateChanged, practice: widget.practice)));
+    Navigator.pushReplacement(context, MaterialPageRoute(builder: (_) => ResultPage(title: widget.title, score: score, total: evaluated, attempted: answered, gu: gu, questions: widget.data, answers: answers, bookmarks: b, mistakes: m, onStateChanged: widget.onStateChanged, practice: widget.practice, mock: widget.mock)));
   }
 
   Future<void> _confirmExit() async { final leave = await showDialog<bool>(context: context, builder: (_) => AlertDialog(title: Text(gu ? 'ટેસ્ટ છોડવી છે?' : 'Leave test?'), content: Text(gu ? 'હાલની ટેસ્ટની પ્રગતિ સાચવવામાં નહીં આવે. શું તમે બહાર નીકળવા માંગો છો?' : 'Current test progress will not be saved. Do you want to leave?'), actions: [TextButton(onPressed: () => Navigator.pop(context, false), child: Text(gu ? 'રહો' : 'Stay')), FilledButton(onPressed: () => Navigator.pop(context, true), child: Text(gu ? 'બહાર નીકળો' : 'Leave'))])); if (leave == true && mounted) Navigator.pop(context); }

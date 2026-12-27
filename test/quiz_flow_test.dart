@@ -87,6 +87,22 @@ void main() {
     await close(tester);
   });
 
+  testWidgets('a mock test counts right, wrong, skipped and unscored answers', (tester) async {
+    await open(tester, [question('q1', 'A'), question('q2', 'B'), question('q3', 'C'), question('q4', 'Z')], mock: true);
+    for (final choice in ['A. first', 'A. first', null, 'D. fourth']) {
+      if (choice != null) {
+        await tester.tap(rich(choice).first);
+        await tester.pump();
+      }
+      final next = find.text('Next');
+      await tester.tap(next.evaluate().isNotEmpty ? next : find.text('Submit Mock Test'));
+      await settle(tester);
+    }
+    expect(find.text('1 / 3'), findsOneWidget);
+    expect(find.text('Attempted: 3 / 4'), findsOneWidget);
+    await close(tester);
+  });
+
   testWidgets('a figure does not stay on screen after jumping to another question', (tester) async {
     await open(tester, [question('q1', 'A', image: 'assets/images/chemical_aug17_q34.png'), question('q2', 'B')]);
     await settle(tester);
