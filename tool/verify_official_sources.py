@@ -8,7 +8,8 @@ paper and answer key of every loaded Paper-II session from gujaratset.ac.in
 
 What a result means
   key   text      : answers read from the key PDF's text layer (exact)
-        ocr       : answers read by OCR; a difference needs a human look
+        letters   : scanned key read letter by letter; a difference needs a human look
+        ocr       : answers read by whole-page OCR; a difference needs a human look
         unreadable: the key could not be read completely
   text  matched   : stem and all four options were found in the paper
         partial   : something differs or OCR could not read it; human look
@@ -16,7 +17,7 @@ A machine text match is evidence for a reviewer. It is not a human proofread,
 so this tool does not set source_verified.
 
 Usage: python3 tool/verify_official_sources.py CODE [CODE ...] [--out DIR]
-Needs: poppler-utils, tesseract-ocr, pip install rapidfuzz
+Needs: poppler-utils, tesseract-ocr, pip install rapidfuzz opencv-python-headless numpy
 """
 from __future__ import annotations
 import argparse, concurrent.futures as cf, json, os, re, subprocess, sys, tempfile, time, unicodedata, urllib.error, urllib.request
@@ -192,7 +193,23 @@ def excerpt(raw, index, at, method):
     return re.sub(r"\s+", " ", raw[index[at]: index[at] + 420])
 
 
-def check(code: str, out: Path):
+def read_letters(pdf: Path, work: Path, expected: int):
+    """Answers of a scanned key read letter by letter (see read_scanned_key.py)."""
+    import cv2
+    from read_scanned_key import read
+    merged = {}
+    for dpi in (300, 400):
+        prefix = work / f"{pdf.stem}_letters{dpi}"
+        subprocess.run(["pdftoppm", "-r", str(dpi), "-gray", "-png", "-f", "1", "-l", "1", str(pdf), str(prefix)], capture_output=True)
+        for page in sorted(work.glob(prefix.name + "*.png")):
+            for n, a in enumerate(read(cv2.imread(str(page), 0), expected) or [], 1):
+                if a:
+                    merged.setdefault(n, set()).add(a)
+            page.unlink()
+    return {n: next(iter(v)) for n, v in merged.items() if len(v) == 1}
+
+
+def check(code: str, out: Path, keys_only: bool = False):
     registry = json.loads((SUBJECTS / "subjects.json").read_text(encoding="utf-8"))["subjects"]
     subject = next(s for s in registry if s["code"] == code)
     papers: dict[str, list] = {}
@@ -230,6 +247,12 @@ def check(code: str, out: Path):
                         best = max(set(seen), key=seen.count) if seen else None
                         if best and seen.count(best) >= 2 and seen.count(best) >= 0.75 * len(seen):
                             answers[n] = best
+                    by_letter = read_letters(key_pdf, work, expected)
+                    if by_letter:
+                        method = "letters"
+                        clash = [n for n, a in by_letter.items() if answers.get(n, a) != a]
+                        answers = {**answers, **by_letter}
+                        entry["ocr_clash"] = clash
                     if len(answers) < expected * 0.5:
                         method = "unreadable"
                 diff, same, missing = [], 0, []
@@ -242,7 +265,7 @@ def check(code: str, out: Path):
                         diff.append({"id": q["id"], "no": n, "stored": q.get("answer"), "official": answers[n]})
                 head = re.sub(r"\s+", " ", text)[:240]
                 entry["key"] = {"method": method, "same": same, "different": diff, "not_read": missing, "is_final": "FINAL" in text.upper() or None, "head": head}
-            if code in KEY_ONLY:
+            if keys_only or code in KEY_ONLY:
                 continue
             paper_url = f"{HOST}/papers/paperII/{tag}/{tag}{code}.pdf"
             pdf = work / f"paper_{tag}{code}.pdf"
@@ -280,7 +303,7 @@ def check(code: str, out: Path):
             time.sleep(1)
     out.mkdir(parents=True, exist_ok=True)
     (out / f"official_check_{code}.json").write_text(json.dumps(report, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    if code in KEY_ONLY:
+    if keys_only or code in KEY_ONLY:
         for entry in report["papers"]:
             print("REPORT", json.dumps({**report, "papers": [entry]}, ensure_ascii=False, separators=(",", ":")))
     for p in report["papers"]:
@@ -292,6 +315,7 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("codes", nargs="+")
     ap.add_argument("--out", default="official_check")
+    ap.add_argument("--keys-only", action="store_true", help="compare answers only, not question text")
     a = ap.parse_args()
     for c in a.codes:
-        check(c, Path(a.out))
+        check(c, Path(a.out), a.keys_only)

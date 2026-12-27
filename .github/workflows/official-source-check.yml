@@ -4,11 +4,17 @@ name: Official source check
 # PDFs. It never edits or commits question data.
 on:
   workflow_dispatch:
+    inputs:
+      full_text:
+        description: 'Also compare question text (slow)'
+        type: boolean
+        default: true
   push:
     branches:
       - 'integration/final-31-subject-release'
     paths:
       - 'tool/verify_official_sources.py'
+      - 'tool/read_scanned_key.py'
       - '.github/workflows/official-source-check.yml'
 
 permissions:
@@ -36,9 +42,9 @@ jobs:
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq poppler-utils tesseract-ocr tesseract-ocr-guj
-          pip install --quiet rapidfuzz
+          pip install --quiet rapidfuzz opencv-python-headless numpy
       - name: Compare with official PDFs
-        run: python tool/verify_official_sources.py ${{ matrix.code }} --out official_check
+        run: python tool/verify_official_sources.py ${{ matrix.code }} --out official_check ${{ (github.event_name == 'push' || !inputs.full_text) && '--keys-only' || '' }}
       - uses: actions/upload-artifact@v4
         with:
           name: official-check-${{ matrix.code }}
