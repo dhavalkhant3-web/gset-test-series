@@ -16,6 +16,8 @@ QUESTION_FILES = {
     "31": "performing_art_dance_drama_theatre/questions.json",
     "32": "public_administration/questions.json",
     "33": "visual_art/questions.json",
+    "16": "law/questions.json",
+    "21": "physical_education/questions.json",
 }
 UNIT_FIELDS = ("syllabus_unit", "unit_number", "unit")
 UNIT_ID_FIELDS = ("unit_id", "unitId")

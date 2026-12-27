@@ -17,3 +17,7 @@ English: 1200 Paper-II questions across 18 sessions. The supplied Paper-III mate
 Psychology: 1300 bilingual Paper-II questions across 19 sessions. All supplied answer keys are attached; 147 questions retain review notes and 72 Gujarati entries need human checking. The 10 unit mappings are provisional (81 low confidence). No Paper-III question text was supplied.
 
 Commerce: 50 bilingual October 2011 Paper-II questions loaded. Q44 has a conflicting Gujarati option transcription and is flagged; the other 1,250 master entries lack complete bilingual text. No official question-to-unit mapping is supplied.
+
+Law: 1300 Paper-II questions across 19 sessions (Jan 2002 to Nov 2025), with official answer keys. Three official Z answers are unscored; 79 questions carry review notes where the key looks debatable or wrong. English text only (the supplied Gujarati OCR is unproofread and is not shown). Unit mapping is provisional; 69 questions are unmapped.
+
+Physical Education: 1300 Paper-II questions across 19 sessions (Jan 2002 to Nov 2025), with official answer keys. One official X answer is unscored. English text only. All questions carry a provisional unit from the official syllabus.
