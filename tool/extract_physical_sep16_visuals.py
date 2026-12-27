@@ -16,7 +16,7 @@ def main():
         subprocess.run([
             "curl", "-L", "--fail", "--retry", "5",
             "--retry-delay", "5", "--connect-timeout", "30",
-            "--max-time", "300", "--insecure",
+            "--max-time", "300", 
             "-o", args.source, SOURCE_URL
         ], check=True)
 

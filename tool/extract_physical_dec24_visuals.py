@@ -17,7 +17,7 @@ subprocess.run(
         "curl", "-L", "--fail", "--retry", "8", "--retry-all-errors",
         "--retry-delay", "5", "--retry-max-time", "900",
         "--connect-timeout", "30", "--max-time", "300",
-        "--insecure", "-o", str(pdf), URL,
+        "-o", str(pdf), URL,
     ],
     check=True,
 )

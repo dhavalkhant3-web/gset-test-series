@@ -42,7 +42,7 @@ download_ok = False
 for attempt in range(3):
     try:
         run(["curl","-L","--fail","--retry","8","--retry-all-errors","--retry-delay","5",
-             "--connect-timeout","60","--max-time","360","--insecure","-o",str(PDF),URL])
+             "--connect-timeout","60","--max-time","360","-o",str(PDF),URL])
         download_ok = PDF.exists() and PDF.stat().st_size > 1000
         if download_ok:
             break

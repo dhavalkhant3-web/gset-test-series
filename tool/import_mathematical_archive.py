@@ -76,7 +76,7 @@ def download(url,p):
     if "/sep18/sept1801.pdf" in url: candidates.append(url.replace("/sept1801.pdf","/sep1801.pdf"))
     for candidate in dict.fromkeys(candidates):
         cmd=["curl","-L","--fail","--retry","2","--retry-all-errors","--retry-delay","2",
-             "--connect-timeout","30","--max-time","180","--insecure","-o",str(p),candidate]
+             "--connect-timeout","30","--max-time","180","-o",str(p),candidate]
         try:
             run(cmd)
             if p.exists() and p.stat().st_size>5000:
