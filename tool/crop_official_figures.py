@@ -4,7 +4,7 @@
 The crop is the printed question itself; nothing is redrawn. Look at every crop
 before linking it from a question. Needs poppler-utils, tesseract-ocr, Pillow.
 """
-import re, subprocess, sys, tempfile, urllib.request
+import re, subprocess, sys, tempfile, time, urllib.request
 from pathlib import Path
 from PIL import Image
 
@@ -14,10 +14,10 @@ DPI = 200
 # output name: (session, subject code, question number, page or None)
 FIGURES = {
     "chemical_aug17_q21": ("aug17", "03", 21, 9),
-    "chemical_aug17_q32": ("aug17", "03", 32, None),
-    "chemical_aug17_q33": ("aug17", "03", 33, None),
-    "chemical_aug17_q37": ("aug17", "03", 37, None),
-    "chemical_aug17_q45": ("aug17", "03", 45, None),
+    "chemical_aug17_q32": ("aug17", "03", 32, 11),
+    "chemical_aug17_q33": ("aug17", "03", 33, 12),
+    "chemical_aug17_q37": ("aug17", "03", 37, 14),
+    "chemical_aug17_q45": ("aug17", "03", 45, 16),
     "chemical_nov25_q38": ("nov25", "03", 38, 12),
     "psychology_oct11_q30": ("oct11", "14", 30, None),
 }
@@ -48,19 +48,28 @@ def main():
             key = tag + code
             if key not in cache:
                 pdf = Path(tmp) / f"{key}.pdf"
-                pdf.write_bytes(urllib.request.urlopen(f"{HOST}/{tag}/{key}.pdf", timeout=120).read())
+                for attempt in range(5):
+                    try:
+                        pdf.write_bytes(urllib.request.urlopen(f"{HOST}/{tag}/{key}.pdf", timeout=120).read())
+                        break
+                    except OSError as exc:
+                        print("retry", key, exc)
+                        time.sleep(10 * (attempt + 1))
                 subprocess.run(["pdftoppm", "-r", str(DPI), "-png", str(pdf), str(Path(tmp) / key)], check=True)
                 pages = sorted(Path(tmp).glob(f"{key}-*.png"))
                 cache[key] = [(p, question_tops(p)) for p in pages]
-            hits = [(n, p, tops) for n, (p, tops) in enumerate(cache[key], 1) if number in tops and (page is None or abs(n - page) <= 1)]
-            # Prefer the page that also shows a neighbouring question number.
-            hits.sort(key=lambda h: -sum(k in h[2] for k in (number - 2, number - 1, number + 1, number + 2)))
+            around = (number - 2, number - 1, number + 1, number + 2)
+            hits = [(n, p, tops) for n, (p, tops) in enumerate(cache[key], 1)
+                    if n > 2 and (page is None or abs(n - page) <= 1) and (number in tops or number - 1 in tops or number + 1 in tops)]
+            hits.sort(key=lambda h: (-(number in h[2]), -sum(k in h[2] for k in around)))
             if not hits:
                 missing.append(name)
                 print("NOT FOUND", name, [(n, sorted(t)) for n, (_, t) in enumerate(cache[key], 1)])
                 continue
             n, png, tops = hits[0]
             image = Image.open(png).convert("RGB")
+            if number not in tops:  # number unreadable: keep everything between its neighbours
+                tops[number] = tops.get(number - 1, int(image.height * 0.05))
             top = tops[number]
             below = [y for k, y in tops.items() if k > number and y > top]
             bottom = min(below) if below else int(image.height * 0.93)

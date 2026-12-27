@@ -107,6 +107,25 @@ def ocr(pdf: Path, work: Path, dpi: int, psm: int, lang="eng", first=None, last=
     return texts
 
 
+def ocr_columns(pdf: Path, work: Path, dpi: int):
+    """OCR of the left and right half of each page, for papers printed in two columns."""
+    m = re.search(r"Page size:\s+([\d.]+) x ([\d.]+)", run("pdfinfo", str(pdf)))
+    if not m:
+        return []
+    width, height = (int(float(v) / 72 * dpi) for v in m.groups())
+    texts = []
+    for side, x in (("L", 0), ("R", int(width * 0.48))):
+        prefix = work / f"{pdf.stem}_{side}"
+        subprocess.run(["pdftoppm", "-r", str(dpi), "-gray", "-png", "-x", str(x), "-y", "0", "-W", str(int(width * 0.52)),
+                        "-H", str(height), str(pdf), str(prefix)], capture_output=True)
+        pages = sorted(work.glob(prefix.name + "*.png"))
+        with cf.ThreadPoolExecutor(4) as ex:
+            texts.append("\n".join(ex.map(lambda p: run("tesseract", str(p), "-", "-l", "eng", "--psm", "4"), pages)))
+        for p in pages:
+            p.unlink()
+    return texts
+
+
 def parse_key(text: str, expected: int):
     pairs: dict[int, set] = {}
     for n, a in re.findall(r"(?<![\d.])(\d{1,3})\s*[.):|\-]?\s+\(?([ABCDXZ])\)?(?![A-Za-z])", text):
@@ -118,7 +137,8 @@ def parse_key(text: str, expected: int):
 
 
 def norm(text) -> str:
-    text = unicodedata.normalize("NFKC", str(text or "")).lower()
+    # NFKD splits accented letters, so "Vyākaraṇa" compares equal to "Vyakarana".
+    text = unicodedata.normalize("NFKD", str(text or "")).lower()
     return re.sub(r"[^a-z0-9]+", "", text)
 
 
@@ -126,7 +146,7 @@ def norm_map(raw: str):
     """Normalised text plus, for each character, its position in the raw text."""
     chars, index = [], []
     for i, c in enumerate(raw):
-        for d in unicodedata.normalize("NFKC", c).lower():
+        for d in unicodedata.normalize("NFKD", c).lower():
             if "a" <= d <= "z" or "0" <= d <= "9":
                 chars.append(d)
                 index.append(i)
@@ -153,6 +173,15 @@ def compare_text(q, doc: str):
             scores.append(round(fuzz.partial_ratio(o, window)))
     s = round(hit.score) if hit else 0
     good = s >= 92 and all(x is not None and x >= 88 for x in scores)
+    if not good and all(options):
+        # Second way: the whole printed question, "stem (A) .. (B) .. (C) .. (D) ..", as one piece.
+        whole = stem + "".join(letter + o for letter, o in zip("abcd", options))
+        if len(whole) >= 40:
+            h = fuzz.partial_ratio_alignment(whole, doc)
+            piece = doc[h.dest_start - 20 if h and h.dest_start > 20 else 0: (h.dest_end if h else 0) + 40]
+            parts = [round(fuzz.partial_ratio(o, piece)) for o in options]
+            if h and h.score >= 93 and all(x >= 85 for x in parts):
+                return {"status": "matched", "stem": round(h.score), "options": parts, "at": h.dest_start}
     return {"status": "matched" if good else "partial", "stem": s, "options": scores, "at": start}
 
 
@@ -233,6 +262,14 @@ def check(code: str, out: Path):
             details = {q["id"]: compare_text(q, doc) for q in rows}
             sample = "".join(ocr(pdf, work, 200, 3, "eng+guj", min(4, pages), min(6, pages)))
             guj, lat = len(re.findall(r"[\u0A80-\u0AFF]", sample)), len(re.findall(r"[A-Za-z]", sample))
+            if guj > 300 or sum(d["status"] == "matched" for d in details.values()) < 0.9 * len(rows):
+                for side in ocr_columns(pdf, work, 240):
+                    side_doc, side_index = norm_map(side)
+                    for q in rows:
+                        if details[q["id"]]["status"] != "matched":
+                            new = compare_text(q, side_doc)
+                            if new["status"] == "matched":
+                                details[q["id"]] = new
             entry["text"] = {"method": method, "pages": pages,
                              "matched": sum(d["status"] == "matched" for d in details.values()),
                              "partial": {k: [d["stem"], d["options"], excerpt(raw, index, d.get("at"), method)] for k, d in details.items() if d["status"] != "matched"},
