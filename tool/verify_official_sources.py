@@ -25,18 +25,26 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 SUBJECTS = ROOT / "assets/subjects"
 HOST = "https://gujaratset.ac.in/assets"
-TAGS = ["jan02", "dec02", "dec03", "jy04", "jy06", "dec08", "oct10", "oct11", "sept13", "oct14", "sept16",
+TAGS = ["jan02", "dec02", "dec03", "jy04", "jy06", "dec08", "oct10", "oct11", "sept13", "dec13", "oct14", "sept16",
         "aug17", "sept18", "dec19", "dec21", "nov22", "nov23", "dec24", "nov25"]
 # Symbol-heavy or non-English papers: only the answer key is compared.
 KEY_ONLY = {"01", "02", "03", "05", "06", "07"}
 
 
 def tag_of(paper_id: str):
-    m = re.search(r"(?:^|_)(jan|dec|jul|jy|oct|sept|sep|aug|nov)(\d\d)", paper_id)
-    if not m:
-        return None
-    month = {"jul": "jy", "sep": "sept"}.get(m[1], m[1])
-    tag = month + m[2]
+    months = r"(jan|dec|jul|jy|oct|sept|sep|aug|nov)"
+    m = re.search(r"(?:^|[_-])" + months + r"[a-z]*[_-]?(?:20)?(\d\d)", paper_id)
+    if m:
+        month, year = m[1], m[2]
+    else:
+        m = re.search(r"20(\d\d)[_-]" + months, paper_id)
+        if m:
+            month, year = m[2], m[1]
+        elif "2017" in paper_id:
+            month, year = "aug", "17"
+        else:
+            return None
+    tag = {"jul": "jy", "sep": "sept"}.get(month, month) + year
     return tag if tag in TAGS else None
 
 
@@ -110,6 +118,17 @@ def norm(text) -> str:
     return re.sub(r"[^a-z0-9]+", "", text)
 
 
+def norm_map(raw: str):
+    """Normalised text plus, for each character, its position in the raw text."""
+    chars, index = [], []
+    for i, c in enumerate(raw):
+        for d in unicodedata.normalize("NFKC", c).lower():
+            if "a" <= d <= "z" or "0" <= d <= "9":
+                chars.append(d)
+                index.append(i)
+    return "".join(chars), index
+
+
 def compare_text(q, doc: str):
     from rapidfuzz import fuzz
     stem = norm(q.get("question_en"))
@@ -130,7 +149,14 @@ def compare_text(q, doc: str):
             scores.append(round(fuzz.partial_ratio(o, window)))
     s = round(hit.score) if hit else 0
     good = s >= 92 and all(x is not None and x >= 88 for x in scores)
-    return {"status": "matched" if good else "partial", "stem": s, "options": scores}
+    return {"status": "matched" if good else "partial", "stem": s, "options": scores, "at": start}
+
+
+def excerpt(raw, index, at, method):
+    """Short piece of the paper at the best match, so a reviewer can compare it."""
+    if at is None or at >= len(index):
+        return ""
+    return re.sub(r"\s+", " ", raw[index[at]: index[at] + 420])
 
 
 def check(code: str, out: Path):
@@ -198,19 +224,20 @@ def check(code: str, out: Path):
             if latin < 300 * max(pages, 1):
                 method = "ocr"
                 raw = "\n".join(ocr(pdf, work, 250, 4))
-            doc = norm(raw)
+            doc, index = norm_map(raw)
             details = {q["id"]: compare_text(q, doc) for q in rows}
             sample = "".join(ocr(pdf, work, 200, 3, "eng+guj", min(4, pages), min(6, pages)))
             guj, lat = len(re.findall(r"[\u0A80-\u0AFF]", sample)), len(re.findall(r"[A-Za-z]", sample))
             entry["text"] = {"method": method, "pages": pages,
                              "matched": sum(d["status"] == "matched" for d in details.values()),
-                             "partial": {k: [d["stem"], d["options"]] for k, d in details.items() if d["status"] != "matched"},
+                             "partial": {k: [d["stem"], d["options"], excerpt(raw, index, d.get("at"), method)] for k, d in details.items() if d["status"] != "matched"},
                              "script_sample": {"gujarati_chars": guj, "latin_chars": lat}}
             print(code, pid, "key", entry["key"].get("method"), entry["key"].get("same"), "diff", len(entry["key"].get("different", [])),
                   "| text", method, entry["text"]["matched"], "/", len(rows), "| gu/lat", guj, lat, flush=True)
             time.sleep(1)
     out.mkdir(parents=True, exist_ok=True)
     (out / f"official_check_{code}.json").write_text(json.dumps(report, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print("REPORT", json.dumps(report, ensure_ascii=False, separators=(",", ":")))
     for p in report["papers"]:
         k = p.get("key", {})
         print("KEY", code, p["paper_id"], k.get("method"), "same", k.get("same"), "diff", k.get("different"), "unread", len(k.get("not_read", [])), k.get("error", ""))
