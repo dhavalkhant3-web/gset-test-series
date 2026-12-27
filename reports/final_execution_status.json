@@ -705,5 +705,93 @@
    "status": "BLOCKED: official papers and keys needed",
    "total": 0
   }
- ]
+ ],
+ "updated": "2026-12-27",
+ "branch": "integration/final-31-subject-release",
+ "pull_request": "https://github.com/dhavalkhant3-web/gset-test-series/pull/33",
+ "main_sha": "5de284a864f331905104b4544b52c593b74fc466",
+ "main_changed": false,
+ "phases": [
+  {
+   "phase": "Backup and baseline",
+   "status": "DONE",
+   "evidence": "Branch started from 44d36876, which contains all of main (5de284a8)"
+  },
+  {
+   "phase": "Integrate PR #32",
+   "status": "DONE",
+   "evidence": "2 conflicts resolved keeping both sides; 26,486 + 2,600 = 29,086, no ID lost or repeated"
+  },
+  {
+   "phase": "Registry and bank reconciliation",
+   "status": "DONE",
+   "evidence": "tool/validate_all_banks.py passes for 31 banks"
+  },
+  {
+   "phase": "Confirmed defects",
+   "status": "DONE",
+   "evidence": "See Fixed below"
+  },
+  {
+   "phase": "Answers against official keys",
+   "status": "DONE",
+   "evidence": "28,950 of 28,950; reports/official_source_check.json"
+  },
+  {
+   "phase": "Question text against official papers",
+   "status": "REVIEW_REQUIRED",
+   "evidence": "19,868 of 21,600 compared questions matched by machine; 1,732 need a person"
+  },
+  {
+   "phase": "Syllabus mapping",
+   "status": "REVIEW_REQUIRED",
+   "evidence": "6,335 provisional, 16 pending"
+  },
+  {
+   "phase": "Review flags",
+   "status": "REVIEW_REQUIRED",
+   "evidence": "1,242 kept; none cleared without evidence"
+  },
+  {
+   "phase": "Gujarati text of bilingual papers",
+   "status": "BLOCKED",
+   "evidence": "Official papers must be readable by eye"
+  },
+  {
+   "phase": "Five subjects without banks",
+   "status": "BLOCKED",
+   "evidence": "No official papers supplied"
+  },
+  {
+   "phase": "CI and automated tests",
+   "status": "DONE",
+   "evidence": "14 app tests and 10 validators pass"
+  },
+  {
+   "phase": "Combined debug APK",
+   "status": "DONE",
+   "evidence": "https://github.com/dhavalkhant3-web/gset-test-series/actions/runs/52069481499"
+  },
+  {
+   "phase": "Real phone test",
+   "status": "BLOCKED",
+   "evidence": "WAITING FOR OWNER DEVICE TEST"
+  },
+  {
+   "phase": "Signed APK/AAB",
+   "status": "BLOCKED",
+   "evidence": "Needs phone test, your approval and 4 signing secrets"
+  }
+ ],
+ "debug_apk": {
+  "commit": "1af296f7b220af3501e3438a317385139c5a1957",
+  "run": "https://github.com/dhavalkhant3-web/gset-test-series/actions/runs/52069481499",
+  "artifact_id": 17960117679,
+  "artifact_url": "https://github.com/dhavalkhant3-web/gset-test-series/actions/runs/52069481499/artifacts/17960117679",
+  "download_bytes": 126341437,
+  "apk_bytes": 204383340,
+  "apk_sha256": "e66117c275d6f78e9c3b5bbea0e9db1fbf90506158708f820de70d35beda06a0",
+  "version": "1.59.0+59",
+  "expires": "2027-01-26T06:38:32Z"
+ }
 }
