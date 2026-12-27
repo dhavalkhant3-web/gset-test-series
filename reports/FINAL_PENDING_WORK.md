@@ -6,7 +6,7 @@
 | --- | --- |
 | Phone test | `PHONE_TESTING_CHECKLIST.md` |
 | Gujarati text, 3,794 questions, and 200 Hindu Studies questions to confirm | Official PDFs, listed in `GUJARATI_CONTENT_COMPLETION_REPORT.md` |
-| 14 unclear Law questions | Law PDFs: July 2004, September 2018, December 2021, November 2022, November 2023, December 2024, November 2025 |
+| 14 unclear Law questions | Confirm the readings in `evidence/law_unclear/READINGS.md`; 9 need a text correction |
 | Five hidden subjects | Official papers, final keys and syllabus |
 | Signed build | Four secrets, see `ANDROID_RELEASE_GUIDE.md` |
 | Updates of PR #22 | Turn them off in the tool that pushes them |

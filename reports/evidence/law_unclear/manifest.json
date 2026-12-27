@@ -9,11 +9,6 @@
      "file": "law_jy04_q42.png",
      "question": 42,
      "pdf_page": 13
-    },
-    {
-     "file": "law_jy04_q42_part2.png",
-     "question": 42,
-     "pdf_page": 14
     }
    ]
   },
@@ -52,11 +47,6 @@
      "pdf_page": 6
     },
     {
-     "file": "law_nov22_q9_part2.png",
-     "question": 9,
-     "pdf_page": 7
-    },
-    {
      "file": "law_nov22_q12.png",
      "question": 12,
      "pdf_page": 8
@@ -72,19 +62,9 @@
      "pdf_page": 10
     },
     {
-     "file": "law_nov22_q17_part2.png",
-     "question": 17,
-     "pdf_page": 11
-    },
-    {
      "file": "law_nov22_q34.png",
      "question": 34,
      "pdf_page": 18
-    },
-    {
-     "file": "law_nov22_q34_part2.png",
-     "question": 34,
-     "pdf_page": 19
     },
     {
      "file": "law_nov22_q62.png",
@@ -95,11 +75,6 @@
      "file": "law_nov22_q71.png",
      "question": 71,
      "pdf_page": 35
-    },
-    {
-     "file": "law_nov22_q71_part2.png",
-     "question": 71,
-     "pdf_page": 36
     }
    ]
   },
@@ -138,11 +113,6 @@
      "pdf_page": 20
     },
     {
-     "file": "law_nov25_q48_part2.png",
-     "question": 48,
-     "pdf_page": 21
-    },
-    {
      "file": "law_nov25_q52.png",
      "question": 52,
      "pdf_page": 22
@@ -150,5 +120,6 @@
    ]
   }
  ],
- "failed": []
+ "failed": [],
+ "note": "The PDFs were used in the job and not saved. Follow-on images that held only blank page tops were removed, and the December 2024 image was trimmed to Q84."
 }
