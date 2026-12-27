@@ -4,6 +4,11 @@ name: Crop official figures
 # the branch it runs on. Never runs on main.
 on:
   workflow_dispatch:
+  push:
+    branches:
+      - 'integration/final-31-subject-release'
+    paths:
+      - 'tool/render_disputed_keys.py'
 
 permissions:
   contents: write
@@ -17,12 +22,12 @@ jobs:
       - run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq poppler-utils tesseract-ocr python3-pil
-          python3 tool/crop_official_figures.py
+          python3 tool/render_disputed_keys.py
       - name: Commit the crops
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/images
+          git add reports/evidence
           git diff --cached --quiet && exit 0
           git commit -m "Crop official question figures"
           git pull --rebase origin "$GITHUB_REF_NAME"
