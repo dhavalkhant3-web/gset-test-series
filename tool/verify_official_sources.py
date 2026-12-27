@@ -19,7 +19,7 @@ Usage: python3 tool/verify_official_sources.py CODE [CODE ...] [--out DIR]
 Needs: poppler-utils, tesseract-ocr, pip install rapidfuzz
 """
 from __future__ import annotations
-import argparse, concurrent.futures as cf, json, re, subprocess, sys, tempfile, time, unicodedata, urllib.error, urllib.request
+import argparse, concurrent.futures as cf, json, os, re, subprocess, sys, tempfile, time, unicodedata, urllib.error, urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -82,8 +82,12 @@ def download(url: str, dest: Path):
     return last
 
 
+# One thread per tesseract process; pages are read in parallel instead.
+ENV = dict(os.environ, OMP_THREAD_LIMIT="1")
+
+
 def run(*args):
-    return subprocess.run(args, capture_output=True, text=True, errors="replace").stdout
+    return subprocess.run(args, capture_output=True, text=True, errors="replace", env=ENV).stdout
 
 
 def page_count(pdf: Path):
@@ -190,12 +194,13 @@ def check(code: str, out: Path):
                 method = "text"
                 if not complete:
                     method = "ocr"
-                    votes = [parse_key("\n".join(ocr(key_pdf, work, d, p)), expected)[0] for d, p in ((300, 6), (400, 6), (300, 4))]
+                    votes = [parse_key("\n".join(ocr(key_pdf, work, d, p)), expected)[0] for d, p in ((200, 6), (300, 6), (400, 6), (300, 4), (300, 11))]
                     answers = {}
                     for n in range(1, expected + 1):
                         seen = [v[n] for v in votes if n in v]
-                        if len(seen) >= 2 and len(set(seen)) == 1:
-                            answers[n] = seen[0]
+                        best = max(set(seen), key=seen.count) if seen else None
+                        if best and seen.count(best) >= 2 and seen.count(best) >= 0.75 * len(seen):
+                            answers[n] = best
                     if len(answers) < expected * 0.5:
                         method = "unreadable"
                 diff, same, missing = [], 0, []
@@ -223,7 +228,7 @@ def check(code: str, out: Path):
             latin = len(re.findall(r"[A-Za-z]", raw))
             if latin < 300 * max(pages, 1):
                 method = "ocr"
-                raw = "\n".join(ocr(pdf, work, 250, 4))
+                raw = "\n".join(ocr(pdf, work, 220, 4))
             doc, index = norm_map(raw)
             details = {q["id"]: compare_text(q, doc) for q in rows}
             sample = "".join(ocr(pdf, work, 200, 3, "eng+guj", min(4, pages), min(6, pages)))
@@ -234,10 +239,13 @@ def check(code: str, out: Path):
                              "script_sample": {"gujarati_chars": guj, "latin_chars": lat}}
             print(code, pid, "key", entry["key"].get("method"), entry["key"].get("same"), "diff", len(entry["key"].get("different", [])),
                   "| text", method, entry["text"]["matched"], "/", len(rows), "| gu/lat", guj, lat, flush=True)
+            print("REPORT", json.dumps({**report, "papers": [entry]}, ensure_ascii=False, separators=(",", ":")), flush=True)
             time.sleep(1)
     out.mkdir(parents=True, exist_ok=True)
     (out / f"official_check_{code}.json").write_text(json.dumps(report, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    print("REPORT", json.dumps(report, ensure_ascii=False, separators=(",", ":")))
+    if code in KEY_ONLY:
+        for entry in report["papers"]:
+            print("REPORT", json.dumps({**report, "papers": [entry]}, ensure_ascii=False, separators=(",", ":")))
     for p in report["papers"]:
         k = p.get("key", {})
         print("KEY", code, p["paper_id"], k.get("method"), "same", k.get("same"), "diff", k.get("different"), "unread", len(k.get("not_read", [])), k.get("error", ""))
