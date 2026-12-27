@@ -60,7 +60,10 @@ class GsetApp extends StatelessWidget {
 }
 
 class FirebaseSync {
-  static User? get user => FirebaseAuth.instance.currentUser;
+  static User? get user {
+    // "Firebase not ready" is treated like signed-out: results stay on the phone.
+    try { return FirebaseAuth.instance.currentUser; } catch (_) { return null; }
+  }
 
   static Future<void> pullAndMerge(SharedPreferences prefs) async {
     final u = user;
@@ -1784,9 +1787,13 @@ class _TestPageState extends State<TestPage> {
   @override void dispose() { timer?.cancel(); super.dispose(); }
 
   Future<void> _resolveVisualAsset() async {
+    final shown = i;
+    void show(String? asset) {
+      if (mounted && i == shown) setState(() => _visualAsset = asset);
+    }
     final explicit = (q['image_asset'] ?? '').toString().trim();
     if (explicit.isNotEmpty) {
-      if (mounted) setState(() => _visualAsset = explicit);
+      show(explicit);
       return;
     }
     final id = (q['id'] ?? '').toString();
@@ -1794,9 +1801,9 @@ class _TestPageState extends State<TestPage> {
     final candidate = 'assets/images/$id.png';
     try {
       await rootBundle.load(candidate);
-      if (mounted) setState(() => _visualAsset = candidate);
+      show(candidate);
     } catch (_) {
-      if (mounted) setState(() => _visualAsset = null);
+      show(null);
     }
   }
 
@@ -1864,6 +1871,18 @@ class _TestPageState extends State<TestPage> {
     await prefs.setString('gset_topic_correct', jsonEncode(rights));
   }
 
+  /// Opens question [n]. The figure is cleared and looked up again, so a figure
+  /// never stays on screen for a question it does not belong to.
+  void _goTo(int n) {
+    setState(() {
+      i = n;
+      selected = answers[n];
+      submitted = !widget.mock && answers.containsKey(n);
+      _visualAsset = null;
+    });
+    _resolveVisualAsset();
+  }
+
   void next() {
     if (widget.mock) {
       if (i < widget.data.length - 1) {
@@ -1918,7 +1937,7 @@ class _TestPageState extends State<TestPage> {
   Future<void> _confirmExit() async { final leave = await showDialog<bool>(context: context, builder: (_) => AlertDialog(title: Text(gu ? 'ટેસ્ટ છોડવી છે?' : 'Leave test?'), content: Text(gu ? 'હાલની ટેસ્ટની પ્રગતિ સાચવવામાં નહીં આવે. શું તમે બહાર નીકળવા માંગો છો?' : 'Current test progress will not be saved. Do you want to leave?'), actions: [TextButton(onPressed: () => Navigator.pop(context, false), child: Text(gu ? 'રહો' : 'Stay')), FilledButton(onPressed: () => Navigator.pop(context, true), child: Text(gu ? 'બહાર નીકળો' : 'Leave'))])); if (leave == true && mounted) Navigator.pop(context); }
 
   @override Widget build(BuildContext context) {
-    final rawOptions = _qOptions(q, gu); final opts = rawOptions is List ? rawOptions.map((e) => e?.toString() ?? '').toList() : <String>[]; final correct = (q['answer'] ?? 'Z').toString(); final notEval = {'Z', 'X'}.contains(correct); final isCorrect = !notEval && selected == correct; final passage = ((gu ? q['passage_gu'] : q['passage_en']) ?? '').toString();
+    final rawOptions = _qOptions(q, gu); final opts = rawOptions is List ? rawOptions.map((e) => e?.toString() ?? '').toList() : <String>[]; final correct = (q['answer'] ?? 'Z').toString(); final notEval = {'Z', 'X'}.contains(correct); final isCorrect = !notEval && selected == correct; final passage = _qText(q, gu, 'passage');
     return PopScope(canPop: false, onPopInvokedWithResult: (didPop, result) { if (!didPop) _confirmExit(); }, child: Scaffold(appBar: AppBar(title: Text('${widget.title} • ${i + 1}/${widget.data.length}'), actions: [IconButton(onPressed: () { setState(() { b.contains(q['id'].toString()) ? b.remove(q['id'].toString()) : b.add(q['id'].toString()); }); widget.onStateChanged(b, m); }, icon: Icon(b.contains(q['id'].toString()) ? Icons.bookmark : Icons.bookmark_border)), IconButton(tooltip: gu ? 'પ્રશ્ન Report કરો' : 'Report Question', onPressed: () => Navigator.push(context, MaterialPageRoute(builder: (_) => FeedbackPage(gu: gu, paper: widget.title, questionId: q['id']?.toString()))), icon: const Icon(Icons.flag_outlined)),
         IconButton(tooltip: gu ? 'English' : 'ગુજરાતી', onPressed: () => setState(() => gu = !gu), icon: const Icon(Icons.translate)), Padding(padding: const EdgeInsets.only(right: 12), child: Center(child: Text(remaining, style: const TextStyle(fontWeight: FontWeight.bold))))]),
       body: Column(children: [
@@ -1938,11 +1957,7 @@ class _TestPageState extends State<TestPage> {
                   label: Text('${n + 1}'),
                   selected: i == n,
                   avatar: attemptedHere ? const Icon(Icons.check, size: 16) : null,
-                  onSelected: (_) => setState(() {
-                    i = n;
-                    selected = answers[n];
-                    submitted = !widget.mock && answers.containsKey(n);
-                  }),
+                  onSelected: (_) => _goTo(n),
                 );
               },
             ),
@@ -1981,7 +1996,7 @@ class _TestPageState extends State<TestPage> {
           const SizedBox(height: 8),
           if (widget.mock)
             Row(children: [
-              if (i > 0) Expanded(child: OutlinedButton(onPressed: () => setState(() { i--; selected = answers[i]; }), child: Text(gu ? 'પાછળ' : 'Previous'))),
+              if (i > 0) Expanded(child: OutlinedButton(onPressed: () => _goTo(i - 1), child: Text(gu ? 'પાછળ' : 'Previous'))),
               if (i > 0) const SizedBox(width: 8),
               Expanded(child: FilledButton(onPressed: i < widget.data.length - 1 ? next : _finish, child: Text(i == widget.data.length - 1 ? (gu ? 'મોક ટેસ્ટ Submit કરો' : 'Submit Mock Test') : (gu ? 'આગળ' : 'Next')))),
             ])

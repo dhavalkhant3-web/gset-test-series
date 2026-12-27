@@ -2,9 +2,9 @@
 """Validate GSET Performing Arts (subject code 31) against official final keys.
 
 Official key sources:
-- https://www.gujaratset.ac.in/assets/anskey/paperII/nov23/nov2331.pdf
-- https://www.gujaratset.ac.in/assets/anskey/paperII/dec24/dec2431.pdf
-- https://www.gujaratset.ac.in/assets/anskey/paperII/nov25/nov2531.pdf
+- https://gujaratset.ac.in/assets/anskey/paperII/nov23/nov2331.pdf
+- https://gujaratset.ac.in/assets/anskey/paperII/dec24/dec2431.pdf
+- https://gujaratset.ac.in/assets/anskey/paperII/nov25/nov2531.pdf
 
 The expected key sequences below were transcribed from the official Final Answer Key
 PDFs. Source-question visual review is tracked separately by review_flag.

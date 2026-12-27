@@ -3,7 +3,7 @@ from pathlib import Path
 import subprocess
 import fitz
 
-URL = "https://www.gujaratset.ac.in/assets/papers/paperII/dec24/dec2402.pdf"
+URL = "https://gujaratset.ac.in/assets/papers/paperII/dec24/dec2402.pdf"
 OUT = Path("assets/images")
 OUT.mkdir(parents=True, exist_ok=True)
 pdf = Path("/tmp/dec2402_official.pdf")

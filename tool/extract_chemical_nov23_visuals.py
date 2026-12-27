@@ -3,7 +3,7 @@
 from pathlib import Path
 import re, subprocess, fitz
 
-URL="https://www.gujaratset.ac.in/assets/papers/paperII/nov23/nov2303.pdf"
+URL="https://gujaratset.ac.in/assets/papers/paperII/nov23/nov2303.pdf"
 PDF=Path("build/chemical_nov23/nov2303.pdf")
 OUT=Path("assets/images")
 SOURCE_PAGES={13:9,16:10,31:13,58:18,59:18,64:19,69:20,72:21,76:22,77:22,82:23,84:24,85:24,91:27,93:27,96:28,97:29,98:29,99:30}

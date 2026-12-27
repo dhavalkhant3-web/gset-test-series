@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - integration/combined-subject-banks
+      - integration/final-31-subject-release
     paths:
       - 'assets/subjects/**'
       - 'tool/audit_combined_subject_banks.py'

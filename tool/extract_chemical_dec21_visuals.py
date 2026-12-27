@@ -9,7 +9,7 @@ from pathlib import Path
 import subprocess
 import fitz
 
-URL = "https://www.gujaratset.ac.in/assets/papers/paperII/dec21/dec2103.pdf"
+URL = "https://gujaratset.ac.in/assets/papers/paperII/dec21/dec2103.pdf"
 OUT = Path("assets/images")
 PDF = Path("build/chemical_dec21/dec2103.pdf")
 OUT.mkdir(parents=True, exist_ok=True)

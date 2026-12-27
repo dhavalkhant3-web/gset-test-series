@@ -1,11 +1,8 @@
 name: Build verified Aug 2017 Chemical Sciences visual assets
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - "tool/extract_chemical_aug17_visuals.py"
-      - ".github/workflows/chemical_aug17_visuals.yml"
+  # Manual only: this job commits generated images, so a merge to main must not
+  # trigger it. The images it makes are already checked in.
   workflow_dispatch:
 
 permissions:

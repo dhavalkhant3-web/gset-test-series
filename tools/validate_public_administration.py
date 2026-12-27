@@ -116,9 +116,9 @@ def main():
             fail(f"{pid}: paper source verification status must reflect the 100-question source audit count (found {verified_by_paper.get(pid, 0)}/100)")
         if p.get("source_reviewed_question_count") != verified_by_paper.get(pid, 0):
             fail(f"{pid}: source_reviewed_question_count does not match question-level source_verified records")
-        if not str(p.get("question_paper_url", "")).startswith("https://www.gujaratset.ac.in/"):
+        if not str(p.get("question_paper_url", "")).startswith(("https://gujaratset.ac.in/", "https://www.gujaratset.ac.in/")):
             fail(f"{pid}: question paper URL is not official GSET domain")
-        if not str(p.get("answer_key_url", "")).startswith("https://www.gujaratset.ac.in/"):
+        if not str(p.get("answer_key_url", "")).startswith(("https://gujaratset.ac.in/", "https://www.gujaratset.ac.in/")):
             fail(f"{pid}: answer key URL is not official GSET domain")
     print(f"PASS: {len(bank)} questions; {len(papers['papers'])} sessions; {flags} review-flagged records; 300 official final-key comparisons; source text verified {sum(verified_by_paper.values())}/300.")
     print("NOTE: Validator checks stored key parity and manifest synchronization; it does not independently inspect source PDF bytes. Review flags remain active for mapping/content review.")

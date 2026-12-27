@@ -1,13 +1,24 @@
 name: Flutter app validation
 
 on:
+  workflow_dispatch:
   push:
     branches:
       - main
-      - integrate/public-administration-subject
+      - 'integration/final-31-subject-release'
+    paths-ignore:
+      - 'reports/**'
+      - '**.md'
   pull_request:
     branches:
       - main
+
+permissions:
+  contents: read
+
+concurrency:
+  group: flutter-validation-${{ github.event_name }}-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   flutter-validation:
@@ -25,16 +36,28 @@ jobs:
         with:
           flutter-version: '3.38.10'
           cache: true
-      - name: Flutter version
-        run: flutter --version
+      - name: Validate every question bank
+        run: bash tool/run_all_validators.sh
       - name: Resolve dependencies
         run: flutter pub get
+      - name: Analyze project
+        run: flutter analyze --no-fatal-infos --no-fatal-warnings
+      - name: Run app tests
+        run: flutter test
       - name: Build debug APK
         run: flutter build apk --debug
+      - name: Verify APK
+        run: |
+          set -euo pipefail
+          APK=build/app/outputs/flutter-apk/app-debug.apk
+          test -s "$APK"
+          APKSIGNER=$(find "${ANDROID_HOME}/build-tools" -type f -name apksigner | sort -V | tail -n 1)
+          "$APKSIGNER" verify "$APK"
+          echo "APK commit=${GITHUB_SHA} bytes=$(stat -c %s "$APK") sha256=$(sha256sum "$APK" | cut -d' ' -f1)" | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Upload Debug APK artifact
         uses: actions/upload-artifact@v4
         with:
           name: gset-test-series-debug-apk
           path: build/app/outputs/flutter-apk/app-debug.apk
           if-no-files-found: error
-          retention-days: 14
+          retention-days: 30

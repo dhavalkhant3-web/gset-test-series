@@ -4,7 +4,7 @@ import hashlib, urllib.request, time, socket
 import fitz
 from PIL import Image
 
-URL = "https://www.gujaratset.ac.in/assets/papers/paperII/dec24/dec2403.pdf"
+URL = "https://gujaratset.ac.in/assets/papers/paperII/dec24/dec2403.pdf"
 EXPECTED_SHA256 = "3ec71d0edd24a716fb33f99378b5f5e3deac6a458ea9dff9823d80016c31c537"
 PDF = Path("/tmp/chemical_dec24_p2.pdf")
 OUT = Path("assets/images")

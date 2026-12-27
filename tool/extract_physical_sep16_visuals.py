@@ -1,7 +1,7 @@
 import argparse, hashlib, os, subprocess
 import fitz
 
-SOURCE_URL = "https://www.gujaratset.ac.in/assets/papers/paperII/sept16/sept1602.pdf"
+SOURCE_URL = "https://gujaratset.ac.in/assets/papers/paperII/sept16/sept1602.pdf"
 EXPECTED_SHA256 = "bb1423a696f4aeeffe9a7e4162e1d53eecd2cfc480b63171cb31f5411664ac66"
 OUT = "assets/images/physical_sep16_q29.png"
 

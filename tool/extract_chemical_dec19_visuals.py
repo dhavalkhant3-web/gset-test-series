@@ -3,7 +3,7 @@ from pathlib import Path
 import hashlib, urllib.request, time, socket
 import fitz
 
-URL = "https://www.gujaratset.ac.in/assets/papers/paperII/dec19/dec1903.pdf"
+URL = "https://gujaratset.ac.in/assets/papers/paperII/dec19/dec1903.pdf"
 EXPECTED_SHA256 = "c45c247d28a2aeef82ab05633cbc0d3bc9ed64bd7965fb2db18ed3e9077baafb"
 PDF = Path("/tmp/chemical_dec19_p2.pdf")
 OUT = Path("assets/images")

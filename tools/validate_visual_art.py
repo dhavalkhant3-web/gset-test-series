@@ -150,7 +150,7 @@ def main():
         if sorted(p.get("review_flags_remaining", [])) != sorted([qid for qid in EXPECTED_REVIEW_FLAGS if qid.startswith(paper_id)]):
             fail(paper_id + ": paper review flag metadata is inconsistent")
         for field in ("question_paper_url", "answer_key_url"):
-            if not str(p.get(field, "")).startswith("https://www.gujaratset.ac.in/"):
+            if not str(p.get(field, "")).startswith(("https://gujaratset.ac.in/", "https://www.gujaratset.ac.in/")):
                 fail(paper_id + ": " + field + " must use official GSET URL")
     print("PASS: 300 questions; 300 official final-key matches; 300 bilingual explanation/tip pairs.")
     print("PASS: all 30 grouped figure questions have source image mappings; 14 content concerns remain flagged.")
