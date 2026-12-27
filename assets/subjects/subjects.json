@@ -19,7 +19,7 @@
       "source_verified": false,
       "papers_loaded": 19,
       "questions_loaded": 1436,
-      "data_status": "1436 Paper-II questions from 19 sessions, mapped to the 4 official syllabus units. In the six papers from 2002 to 2008 the official key covers only Q1-Q50."
+      "data_status": "1436 Paper-II questions from 19 sessions, mapped to the 4 official syllabus units. In the six papers from 2002 to 2008 the official key covers only Q1-Q50. The other 136 answers are worked out, not official, and are flagged."
     },
     {
       "code": "02",
@@ -192,7 +192,7 @@
       "source_verified": false,
       "papers_loaded": 19,
       "questions_loaded": 1300,
-      "data_status": "Paper-II: 1300 questions across 19 sessions (2002-2025), all matched with the official keys; 12 official Z/X answers are not evaluated. 250 compared with the official scans, 1050 await the same check. All are placed in the 10 official syllabus units.",
+      "data_status": "Paper-II: 1300 questions across 19 sessions (2002-2025), all matched with the official keys; 12 official Z/X answers are not evaluated. 250 compared by eye with the official scans; the other 1050 still need that check. All are placed in the 10 official syllabus units.",
       "questions_pending_review": 48
     },
     {
@@ -254,7 +254,7 @@
       "source_verified": false,
       "papers_loaded": 19,
       "questions_loaded": 1300,
-      "data_status": "Paper-II: 1300 questions across 19 sessions (Jan 2002 to Nov 2025). Official answer keys attached; 3 official Z answers are not scored. 79 questions carry review notes where the key looks debatable or wrong. English text only; unit mapping is provisional."
+      "data_status": "Paper-II: 1300 questions across 19 sessions (Jan 2002 to Nov 2025). All answers match the official keys; 3 official Z answers are not scored. 79 questions carry review notes where the key looks debatable. 1231 questions have a provisional unit; 69 labour-law questions fall outside the current official syllabus. The papers are bilingual, but only the English text is in the app."
     },
     {
       "code": "17",
@@ -329,7 +329,7 @@
       "source_verified": false,
       "papers_loaded": 19,
       "questions_loaded": 1300,
-      "data_status": "Paper-II: 1300 questions across 19 sessions (Jan 2002 to Nov 2025). Official answer keys attached; 1 official X answer is not scored. Jan 2002 Q37-45 are True/False items. English text only; unit mapping is provisional."
+      "data_status": "Paper-II: 1300 questions across 19 sessions (Jan 2002 to Nov 2025). All answers match the official keys; 1 official X answer is not scored. Jan 2002 Q37-45 are True/False items. Unit mapping is provisional. The papers are bilingual, but only the English text is in the app."
     },
     {
       "code": "22",
@@ -364,7 +364,7 @@
       "code": "24",
       "id": "geography",
       "name_en": "Geography",
-      "medium": "English",
+      "medium": "English & Gujarati",
       "eligibility": "M.Sc./M.A. or equivalent",
       "category": "Social Sciences",
       "icon": "map_rounded",
@@ -373,7 +373,7 @@
       "source_verified": true,
       "papers_loaded": 8,
       "questions_loaded": 700,
-      "data_status": "700 English Paper-II questions from eight sessions, all compared with the official papers, matched with the official final keys and mapped to the 10 official syllabus units. 23 carry a note, nearly all about a doubtful official key.",
+      "data_status": "700 English Paper-II questions from eight sessions, all compared with the official papers, matched with the official final keys and mapped to the 10 official syllabus units. 23 carry a note, nearly all about a doubtful official key. The official papers are printed in English and Gujarati; the Gujarati text is not in the app yet.",
       "questions_pending_review": 23
     },
     {
@@ -406,7 +406,7 @@
       "papers_loaded": 3,
       "questions_loaded": 300,
       "questions_pending_review": 2,
-      "data_status": "300 Paper-II questions across 3 sessions, matched with the official final keys and all mapped to the 10 official units. 2 keep a note about a doubtful official key (Dec 2024 Q88, Nov 2025 Q26). Independent second-pass proofreading: 231/300.",
+      "data_status": "300 Paper-II questions across 3 sessions, matched with the official final keys and all mapped to the 10 official units. 2 keep a note about a doubtful official key (Dec 2024 Q88, Nov 2025 Q26). Independent second-pass proofreading: 300/300.",
       "unit_mapping_status": "297 verified, 3 placed in the closest unit by content, 0 pending",
       "unit_mapping_counts": {
         "verified": 297,

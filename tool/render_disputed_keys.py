@@ -4,22 +4,10 @@ import subprocess, time, urllib.request
 from pathlib import Path
 
 URLS = [
-    "https://gujaratset.ac.in/assets/anskey/paperII/dec02/dec0202.pdf",
-    "https://gujaratset.ac.in/assets/anskey/paperII/dec03/dec0301.pdf",
-    "https://gujaratset.ac.in/assets/anskey/paperII/jan02/jan0208.pdf",
-    "https://gujaratset.ac.in/assets/anskey/paperII/jy04/jy0409.pdf",
-    "https://gujaratset.ac.in/assets/anskey/paperII/jy06/jy0601.pdf",
-    "https://gujaratset.ac.in/assets/anskey/paperII/jy06/jy0605.pdf",
-    "https://gujaratset.ac.in/assets/anskey/paperII/jy06/jy0609.pdf",
-    "https://gujaratset.ac.in/assets/anskey/paperII/jy06/jy0611.pdf",
-    "https://gujaratset.ac.in/assets/anskey/paperII/jy06/jy0623.pdf",
-    "https://gujaratset.ac.in/assets/anskey/paperII/oct11/oct1105.pdf",
-    "https://gujaratset.ac.in/assets/anskey/paperII/oct11/oct1111.pdf",
-    "https://gujaratset.ac.in/assets/anskey/paperII/sept13/sept1304.pdf",
-    "https://gujaratset.ac.in/assets/anskey/paperII/sept13/sept1305.pdf",
-    "https://gujaratset.ac.in/assets/anskey/paperII/sept13/sept1311.pdf",
-    "https://gujaratset.ac.in/assets/anskey/paperII/sept13/sept1316.pdf",
-    "https://gujaratset.ac.in/assets/anskey/paperII/sept13/sept1317.pdf"
+    "https://gujaratset.ac.in/assets/anskey/paperII/sept13/sept1313.pdf",
+    "https://gujaratset.ac.in/assets/anskey/paperII/jy06/jy0603.pdf",
+    "https://gujaratset.ac.in/assets/anskey/paperII/jan02/jan0217.pdf",
+    "https://gujaratset.ac.in/assets/anskey/paperII/oct11/oct1123.pdf",
 ]
 OUT = Path(__file__).resolve().parents[1] / "reports/evidence/official_keys"
 OUT.mkdir(parents=True, exist_ok=True)
@@ -38,3 +26,16 @@ for url in URLS:
         continue
     subprocess.run(["pdftoppm", "-r", "90", "-gray", "-jpeg", "-jpegopt", "quality=60", str(pdf), str(OUT / name)], check=True)
 print("CROPPED", len(list(OUT.glob("*.jpg"))), "pages")
+
+# Printed questions whose stored wording needed a second look.
+import crop_official_figures as crop
+crop.OUT = OUT.parent / "questions"
+crop.OUT.mkdir(parents=True, exist_ok=True)
+crop.FIGURES = {
+    "iks_nov25_q78": ("nov25", "29", 78, None),
+    "english_dec08_q3": ("dec08", "12", 3, None),
+    "english_jy06_q50": ("jy06", "12", 50, None),
+    "english_jy04_q26": ("jy04", "12", 26, None),
+    "library_jy06_q20": ("jy06", "15", 20, None),
+}
+crop.main()
