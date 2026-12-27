@@ -4,20 +4,11 @@ import csv, json, re, subprocess
 from collections import defaultdict
 from pathlib import Path
 
+from mapping_state import mapping
+
 ROOT = Path(__file__).resolve().parents[1]
 S = ROOT / "assets/subjects"
 load = lambda p: json.loads(p.read_text(encoding="utf-8"))
-
-
-def mapping(q):
-    s = str(q.get("syllabus_mapping_status") or q.get("unit_mapping_status") or "").lower()
-    if not s or "pending" in s and "provisional" not in s or "unmapped" in s or "manual_review_required" in s:
-        return "pending"
-    if "provis" in s or "closest" in s:
-        return "provisional"
-    if "outside" in s or "not_in_" in s or "out_of" in s:
-        return "outside"
-    return "confirmed"
 
 
 checks = defaultdict(list)
@@ -43,15 +34,15 @@ for s in load(S / "subjects.json")["subjects"]:
         official_key_matched=sum(p["answers_matching"] for p in c), no_official_key=len(bank) - sum(p["answers_in_official_key"] for p in c),
         not_evaluated=sum((q.get("answer") or "Z") in "ZX" for q in bank),
         options_incomplete=sum(not any(isinstance(q.get(k), list) and len(q[k]) in (2, 4) and all(str(o or "").strip() for o in q[k]) for k in ("options_en", "options_gu")) for q in bank),
-        mapping_confirmed=units.count("confirmed"), mapping_provisional=units.count("provisional"), mapping_pending=units.count("pending"), mapping_outside_syllabus=units.count("outside"),
+        mapping_confirmed=units.count("confirmed"), mapping_content_reviewed=units.count("content_reviewed"), mapping_provisional=units.count("provisional"), mapping_pending=units.count("pending"), mapping_outside_syllabus=units.count("outside"),
         gujarati_text_missing=sum(not str(q.get("question_gu") or "").strip() for q in bank) if bilingual else "n/a")
-    row["status"] = "DONE" if row["review_only"] == 0 and row["mapping_provisional"] + row["mapping_pending"] == 0 and row["source_marked_verified"] == len(bank) and not (bilingual and row["gujarati_text_missing"]) else "REVIEW_REQUIRED"
+    row["status"] = "DONE" if row["review_only"] == 0 and row["mapping_content_reviewed"] + row["mapping_provisional"] + row["mapping_pending"] == 0 and row["source_marked_verified"] == len(bank) and not (bilingual and row["gujarati_text_missing"]) else "REVIEW_REQUIRED"
     rows.append(row)
     for k, v in row.items():
         if isinstance(v, int):
             total[k] += v
 fields = ["code", "subject", "medium", "status", "papers", "total", "active", "review_only", "source_marked_verified", "text_machine_matched", "official_key_matched",
-          "no_official_key", "not_evaluated", "options_incomplete", "mapping_confirmed", "mapping_provisional", "mapping_pending", "mapping_outside_syllabus", "gujarati_text_missing"]
+          "no_official_key", "not_evaluated", "options_incomplete", "mapping_confirmed", "mapping_content_reviewed", "mapping_provisional", "mapping_pending", "mapping_outside_syllabus", "gujarati_text_missing"]
 with open(ROOT / "reports/subject_verification_matrix.csv", "w", newline="", encoding="utf-8") as fh:
     w = csv.DictWriter(fh, fields)
     w.writeheader()

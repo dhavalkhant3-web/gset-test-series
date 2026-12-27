@@ -213,6 +213,7 @@ class SubjectHubPage extends StatefulWidget {
 
 class _SubjectHubPageState extends State<SubjectHubPage> {
   List<Map<String, dynamic>> subjects = [];
+  bool loading = true;
   String query = '';
   String category = 'All';
 
@@ -232,8 +233,10 @@ class _SubjectHubPageState extends State<SubjectHubPage> {
     try {
       final raw = jsonDecode(await rootBundle.loadString('assets/subjects/subjects.json')) as Map;
       final list = (raw['subjects'] as List).map((e) => Map<String, dynamic>.from(e as Map)).toList();
-      if (mounted) setState(() => subjects = list);
-    } catch (_) { if (mounted) setState(() => subjects = []); }
+      // Subjects without any official paper stay in the registry but are not shown.
+      final ready = list.where((e) => ((e['questions_loaded'] as num?) ?? 0) > 0).toList();
+      if (mounted) setState(() { subjects = ready; loading = false; });
+    } catch (_) { if (mounted) setState(() { subjects = []; loading = false; }); }
   }
 
   List<String> get categories {
@@ -266,10 +269,10 @@ class _SubjectHubPageState extends State<SubjectHubPage> {
         actions: [Padding(padding: const EdgeInsets.only(right: 12), child: Center(child: Container(
           padding: const EdgeInsets.symmetric(horizontal: 11, vertical: 7),
           decoration: BoxDecoration(color: const Color(0xFFEDE9FE), borderRadius: BorderRadius.circular(20)),
-          child: const Text('36 Subjects', style: TextStyle(fontSize: 11, fontWeight: FontWeight.w900, color: Color(0xFF5B21B6))),
+          child: Text('${subjects.length} Subjects', style: const TextStyle(fontSize: 11, fontWeight: FontWeight.w900, color: Color(0xFF5B21B6))),
         )))],
       ),
-      body: subjects.isEmpty ? const Center(child: CircularProgressIndicator()) : RefreshIndicator(
+      body: loading ? const Center(child: CircularProgressIndicator()) : subjects.isEmpty ? Center(child: Padding(padding: const EdgeInsets.all(24), child: Text(widget.gu ? 'વિષયોની યાદી ખૂલી નથી. App બંધ કરીને ફરી ખોલો.' : 'The subject list could not be opened. Close the app and open it again.', textAlign: TextAlign.center))) : RefreshIndicator(
         onRefresh: _loadSubjects,
         child: ListView(
           padding: const EdgeInsets.fromLTRB(14, 6, 14, 90),
@@ -287,7 +290,7 @@ class _SubjectHubPageState extends State<SubjectHubPage> {
                 Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                   Text(widget.gu ? 'તમારો Subject પસંદ કરો' : 'Choose Your Subject', style: const TextStyle(color: Colors.white, fontSize: 21, fontWeight: FontWeight.w900)),
                   const SizedBox(height: 5),
-                  Text(widget.gu ? '36 વિષય • Previous Papers • Tests • Practice' : '36 Subjects • Previous Papers • Tests • Practice', style: const TextStyle(color: Colors.white70, fontSize: 12, fontWeight: FontWeight.w600)),
+                  Text(widget.gu ? '${subjects.length} વિષય • Previous Papers • Tests • Practice' : '${subjects.length} Subjects • Previous Papers • Tests • Practice', style: const TextStyle(color: Colors.white70, fontSize: 12, fontWeight: FontWeight.w600)),
                 ])),
               ]),
             ),
@@ -305,6 +308,7 @@ class _SubjectHubPageState extends State<SubjectHubPage> {
               },
             )),
             const SizedBox(height: 13),
+            if (shown.isEmpty) Padding(padding: const EdgeInsets.all(24), child: Text(widget.gu ? 'કોઈ વિષય મળ્યો નથી.' : 'No subject found.', textAlign: TextAlign.center)),
             LayoutBuilder(builder: (_, constraints) {
               final columns = constraints.maxWidth >= 900 ? 3 : (constraints.maxWidth >= 560 ? 2 : 1);
               return GridView.builder(
@@ -1362,7 +1366,7 @@ class _HomePageState extends State<HomePage> {
           Container(width: 52, height: 52, decoration: BoxDecoration(color: const Color(0xFF5B21B6), borderRadius: BorderRadius.circular(16)), child: const Icon(Icons.school_rounded, color: Colors.white, size: 28)),
           const SizedBox(width: 12),
           Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-            const Text('🎯 GSET Paper-II — 36 Subjects', style: TextStyle(fontSize: 15, fontWeight: FontWeight.w900, color: Color(0xFF312E81))),
+            const Text('🎯 GSET Paper-II — 31 Subjects', style: TextStyle(fontSize: 15, fontWeight: FontWeight.w900, color: Color(0xFF312E81))),
             const SizedBox(height: 3),
             Text(gu ? 'Subject પસંદ કરો • PYQ • Unit Test • Mock Test' : 'Choose Subject • PYQ • Unit Test • Mock Test', style: const TextStyle(fontSize: 11, fontWeight: FontWeight.w700, color: Color(0xFF475569))),
           ])),
@@ -1828,6 +1832,8 @@ class _TestPageState extends State<TestPage> {
 
   Future<void> submit() async {
     if (selected == null || submitted) return;
+    // Locked first, so a double tap cannot count the same answer twice.
+    submitted = true;
     answers[i] = selected!; answered = answers.length;
     final correct = (q['answer'] ?? 'Z').toString();
     if (!{'Z', 'X'}.contains(correct)) {
@@ -1840,7 +1846,8 @@ class _TestPageState extends State<TestPage> {
       final topic = (q['topic'] ?? 'General').toString();
       await _recordTopicStat(topic, isRight);
     }
-    setState(() => submitted = true); widget.onStateChanged(b, m);
+    if (mounted) setState(() {});
+    widget.onStateChanged(b, m);
   }
 
   Future<void> _recordTopicStat(String topic, bool correct) async {
@@ -1866,18 +1873,9 @@ class _TestPageState extends State<TestPage> {
   }
 
   void next() {
-    if (widget.mock) {
-      if (i < widget.data.length - 1) {
-        setState(() { i++; selected = answers[i]; submitted = false; _visualAsset = null; });
-        _resolveVisualAsset();
-      } else {
-        _finish();
-      }
-      return;
-    }
+    // _goTo keeps an answered question locked, so it cannot be scored again.
     if (i < widget.data.length - 1) {
-      setState(() { i++; selected = null; submitted = false; _visualAsset = null; });
-      _resolveVisualAsset();
+      _goTo(i + 1);
     } else {
       _finish();
     }
@@ -1924,7 +1922,9 @@ class _TestPageState extends State<TestPage> {
     }
     done = min(10, done + widget.data.length);
     final currentXp = (prefs.getInt('gset_xp') ?? 0) + (score * 10);
-    final totalAttempted = (prefs.getInt('gset_total_attempted') ?? 0) + answered;
+    // Questions without an official answer do not count towards accuracy.
+    final scoredAttempts = answers.keys.where((n) => !{'Z', 'X'}.contains((widget.data[n]['answer'] ?? 'Z').toString())).length;
+    final totalAttempted = (prefs.getInt('gset_total_attempted') ?? 0) + scoredAttempts;
     final totalCorrect = (prefs.getInt('gset_total_correct') ?? 0) + score;
     await prefs.setInt('gset_today_done', done);
     await prefs.setInt('gset_streak', currentStreak);    await prefs.setInt('gset_xp', currentXp);
@@ -2004,7 +2004,8 @@ class _TestPageState extends State<TestPage> {
           else if (!submitted)
             FilledButton.icon(onPressed: selected == null ? null : submit, icon: const Icon(Icons.check), label: Text(gu ? 'જવાબ Submit કરો' : 'Submit Answer')),
           if (submitted && !widget.mock) Card(child: Padding(padding: const EdgeInsets.all(14), child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-            Text(notEval ? (gu ? '⚠️ સત્તાવાર key મુજબ evaluationમાં ગણાતો નથી.' : '⚠️ Not evaluated according to the official key.') : (isCorrect ? (gu ? '✅ સાચો જવાબ' : '✅ Correct') : (gu ? '❌ ખોટો જવાબ' : '❌ Wrong')), style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 16)),
+            Text(notEval ? _notScoredText(q, gu) : (isCorrect ? (gu ? '✅ સાચો જવાબ' : '✅ Correct') : (gu ? '❌ ખોટો જવાબ' : '❌ Wrong')), style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 16)),
+            if (_unofficialAnswerText(q, gu).isNotEmpty) ...[const SizedBox(height: 8), Text(_unofficialAnswerText(q, gu))],
             if (!notEval) ...[const SizedBox(height: 8), Text('${gu ? 'સાચો જવાબ' : 'Correct Answer'}: $correct'), if (_qText(q, gu, 'explanation').isNotEmpty) ...[const Divider(), MathAwareText(text: _qText(q, gu, 'explanation'))]],
             if (q['review_flag'] == true) ...[const SizedBox(height: 10), Container(width: double.infinity, padding: const EdgeInsets.all(10), decoration: BoxDecoration(color: Colors.amber.withValues(alpha: .16), borderRadius: BorderRadius.circular(8)), child: Text('⚠️ ${gu ? 'સમીક્ષા નોંધ / Review Note' : 'Review Note'}: ${q['review_note']}'))],
             if (_qText(q, gu, 'tip').isNotEmpty) ...[const SizedBox(height: 10), Text('💡 Exam Tip: ${_qText(q, gu, 'tip')}')],
@@ -2318,8 +2319,23 @@ class ReviewPage extends StatelessWidget {
   const ReviewPage({super.key, required this.title, required this.questions, required this.answers, required this.gu});
   @override Widget build(BuildContext context) => Scaffold(appBar: AppBar(title: Text(gu ? 'જવાબોની સમીક્ષા' : 'Answer Review')), body: ListView.builder(padding: const EdgeInsets.all(14), itemCount: questions.length, itemBuilder: (_, i) {
     final q = questions[i]; final correct = (q['answer'] ?? 'Z').toString(); final selected = answers[i]; final notEval = {'Z', 'X'}.contains(correct); final ok = !notEval && selected == correct;
-    return Card(margin: const EdgeInsets.only(bottom: 10), child: ExpansionTile(leading: CircleAvatar(child: Text('${i + 1}')), title: MathAwareText(text: _qText(q, gu, 'question')), subtitle: Text(selected == null ? (gu ? 'અનઉત્તરિત' : 'Unanswered') : '${gu ? 'તમારો જવાબ' : 'Your answer'}: $selected • ${notEval ? 'Not evaluated' : (ok ? 'Correct' : 'Wrong')}'), childrenPadding: const EdgeInsets.fromLTRB(16, 0, 16, 16), children: [Text('Correct Answer: ${notEval ? '—' : correct}'), if (!notEval && _qText(q, gu, 'explanation').isNotEmpty) ...[const SizedBox(height: 8), MathAwareText(text: _qText(q, gu, 'explanation'))], if (_qText(q, gu, 'tip').isNotEmpty) ...[const SizedBox(height: 8), Text('💡 Exam Tip: ${_qText(q, gu, 'tip')}', style: const TextStyle(fontWeight: FontWeight.w700))]]));
+    return Card(margin: const EdgeInsets.only(bottom: 10), child: ExpansionTile(leading: CircleAvatar(child: Text('${i + 1}')), title: MathAwareText(text: _qText(q, gu, 'question')), subtitle: Text(selected == null ? (gu ? 'અનઉત્તરિત' : 'Unanswered') : '${gu ? 'તમારો જવાબ' : 'Your answer'}: $selected • ${notEval ? 'Not evaluated' : (ok ? 'Correct' : 'Wrong')}'), childrenPadding: const EdgeInsets.fromLTRB(16, 0, 16, 16), children: [Text(notEval ? _notScoredText(q, gu) : 'Correct Answer: $correct'), if (_unofficialAnswerText(q, gu).isNotEmpty) Text(_unofficialAnswerText(q, gu)), if (!notEval && _qText(q, gu, 'explanation').isNotEmpty) ...[const SizedBox(height: 8), MathAwareText(text: _qText(q, gu, 'explanation'))], if (_qText(q, gu, 'tip').isNotEmpty) ...[const SizedBox(height: 8), Text('💡 Exam Tip: ${_qText(q, gu, 'tip')}', style: const TextStyle(fontWeight: FontWeight.w700))]]));
   }));
+}
+
+/// Why a question is not scored.
+String _notScoredText(Map<String, dynamic> q, bool gu) {
+  if (q['official_key_status'] == 'not_available') {
+    return gu ? '⚠️ આ પ્રશ્નનો સત્તાવાર જવાબ ઉપલબ્ધ નથી, એટલે ગુણમાં ગણાતો નથી.' : '⚠️ Not scored: no official answer is available for this question.';
+  }
+  return gu ? '⚠️ સત્તાવાર key મુજબ evaluationમાં ગણાતો નથી.' : '⚠️ Not evaluated according to the official key.';
+}
+
+/// A worked answer that does not come from GSET, always labelled as not official; '' when there is none.
+String _unofficialAnswerText(Map<String, dynamic> q, bool gu) {
+  final a = (q['unofficial_worked_answer'] ?? '').toString();
+  if (a.isEmpty) return '';
+  return gu ? 'ગણતરીથી મેળવેલો જવાબ (સત્તાવાર નથી): $a' : 'Worked answer (not official): $a';
 }
 
 /// Text of a question field in the chosen language, falling back to the other language; '' when empty.

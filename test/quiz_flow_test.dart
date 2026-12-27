@@ -129,4 +129,83 @@ void main() {
     expect(find.textContaining('ગુજરાતી લખાણ app માં નથી'), findsNothing);
     await close(tester);
   });
+
+  testWidgets('a worked answer without an official key is shown but never scored', (tester) async {
+    final q = question('q1', 'Z')..addAll({'official_key_status': 'not_available', 'unofficial_worked_answer': 'C'});
+    await open(tester, [q, question('q2', 'A')]);
+    await answer(tester, 'C. third');
+    expect(find.text('⚠️ Not scored: no official answer is available for this question.'), findsOneWidget);
+    expect(find.text('Worked answer (not official): C'), findsOneWidget);
+    expect(find.text('✅ Correct'), findsNothing);
+    await tester.tap(find.text('Next'));
+    await settle(tester);
+    await answer(tester, 'A. first');
+    await tester.tap(find.text('View Result'));
+    await settle(tester);
+    expect(find.text('1 / 1'), findsOneWidget);
+    final prefs = await SharedPreferences.getInstance();
+    expect(prefs.getInt('gset_total_attempted'), 1);
+    expect(prefs.getInt('gset_total_correct'), 1);
+    await close(tester);
+  });
+
+  testWidgets('an answered question cannot be scored twice', (tester) async {
+    await open(tester, [question('q1', 'A'), question('q2', 'B')]);
+    await answer(tester, 'A. first');
+    await tester.tap(find.widgetWithText(ChoiceChip, '2'));
+    await settle(tester);
+    await answer(tester, 'B. second');
+    await tester.tap(find.widgetWithText(ChoiceChip, '1'));
+    await settle(tester);
+    await tester.tap(find.text('Next'));
+    await settle(tester);
+    expect(find.text('Submit Answer'), findsNothing);
+    await tester.tap(find.text('View Result'));
+    await settle(tester);
+    expect(find.text('2 / 2'), findsOneWidget);
+    await close(tester);
+  });
+
+  testWidgets('Previous and Next keep mock answers', (tester) async {
+    await open(tester, [question('q1', 'A'), question('q2', 'B')], mock: true);
+    await tester.tap(rich('A. first').first);
+    await tester.pump();
+    await tester.tap(find.text('Next'));
+    await settle(tester);
+    expect(rich('Stem q2'), findsWidgets);
+    await tester.tap(find.text('Previous'));
+    await settle(tester);
+    expect(rich('Stem q1'), findsWidgets);
+    await tester.tap(find.text('Next'));
+    await settle(tester);
+    await tester.tap(find.text('Submit Mock Test'));
+    await settle(tester);
+    expect(find.text('1 / 2'), findsOneWidget);
+    await close(tester);
+  });
+
+  testWidgets('wrong answers cost no marks', (tester) async {
+    await open(tester, [question('q1', 'A'), question('q2', 'B')], mock: true);
+    await tester.tap(rich('A. first').first);
+    await tester.pump();
+    await tester.tap(find.text('Next'));
+    await settle(tester);
+    await tester.tap(rich('A. first').first);
+    await tester.pump();
+    await tester.tap(find.text('Submit Mock Test'));
+    await settle(tester);
+    expect(find.text('1 / 2'), findsOneWidget);
+    expect(find.text('50.0%'), findsOneWidget);
+    await close(tester);
+  });
+
+  testWidgets('the language button switches the question text', (tester) async {
+    await open(tester, [question('q1', 'A', gu: 'ગુજરાતી પ્રશ્ન')]);
+    expect(rich('Stem q1'), findsWidgets);
+    await tester.tap(find.byIcon(Icons.translate));
+    await settle(tester);
+    expect(rich('ગુજરાતી પ્રશ્ન'), findsWidgets);
+    expect(rich('Stem q1'), findsNothing);
+    await close(tester);
+  });
 }

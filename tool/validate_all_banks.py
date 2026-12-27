@@ -139,6 +139,39 @@ def main():
         keys.update({(f"mathematical_sciences_{f.name.split('_')[0]}", int(n)): v for n, v in d["answers"].items()})
     parity("Mathematical Sciences", "mathematical_sciences", keys)
 
+    # An answer without an official key is never scored; the worked answer stays separate and labelled.
+    unscored = 0
+    for q in bank("mathematical_sciences"):
+        if q.get("answer_key_verified") is False:
+            unscored += 1
+            if q.get("answer") != "Z" or q.get("official_key_status") != "not_available":
+                errors.append(f"Mathematical Sciences: {q['id']} has no official key but is scored")
+        elif q.get("unofficial_worked_answer"):
+            errors.append(f"Mathematical Sciences: {q['id']} has both an official and a worked answer")
+    notes.append(f"Mathematical Sciences: {unscored} questions without an official key, all unscored")
+
+    # Every mapped unit exists in the official unit list, and Gujarati fields hold Gujarati script.
+    units = read(S / "syllabus_units.json")["subjects"]
+    for s in read(S / "subjects.json")["subjects"]:
+        listed_units = (units.get(s["id"]) or {}).get("units", [])
+        known = {str(u.get("id")).lower() for u in listed_units}
+        known |= {str(u.get("number")) for u in listed_units} | {m[1] for u in listed_units if (m := re.search(r"(\d+)$", str(u.get("id") or "")))}
+        for q in bank(s["id"]) if s.get("questions_loaded") else []:
+            used = [str(q[k]) for k in ("unit_id", "unit_number") if q.get(k)]
+            if used and known and not any(u.lower() in known or u.lower().replace("unit_", "") in known for u in used):
+                errors.append(f"{s['id']}: {q['id']} points to unit {used}, which is not in the official unit list")
+            if s["id"] in ("law", "physical_education", "social_work", "geography") and str(q.get("question_gu") or "").strip() \
+                    and not re.search(r"[\u0A80-\u0AFF]", q["question_gu"]):
+                errors.append(f"{s['id']}: {q['id']} has a Gujarati field without Gujarati text")
+            tail = r"\s(ee+|eee?\s?ae|rae|eae|een)$|®\)|©\)" if s["id"] in ("law", "physical_education", "management") else r"®\)|©\)"
+            noise = [o for o in q.get("options_en") or [] if re.search(tail, str(o or ""))]
+            if noise:
+                errors.append(f"{s['id']}: {q['id']} has scanning noise in an option: {noise[0]!r}")
+
+    paper1 = read(ROOT / "assets/questions.json")
+    if len(paper1) != 1070 or len({q["id"] for q in paper1}) != 1070:
+        errors.append(f"Paper-I: {len(paper1)} records, expected 1,070 unique")
+
     for line in notes:
         print("NOTE:", line)
     if errors:
