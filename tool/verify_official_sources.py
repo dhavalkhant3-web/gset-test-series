@@ -1,0 +1,225 @@
+#!/usr/bin/env python3
+"""Compare stored questions and answers with the official GSET PDFs.
+
+Read-only: it never edits a question bank. It downloads the official question
+paper and answer key of every loaded Paper-II session from gujaratset.ac.in
+(normal TLS certificate validation; the bare host has a valid certificate, the
+"www." host does not), then writes one JSON report per subject.
+
+What a result means
+  key   text      : answers read from the key PDF's text layer (exact)
+        ocr       : answers read by OCR; a difference needs a human look
+        unreadable: the key could not be read completely
+  text  matched   : stem and all four options were found in the paper
+        partial   : something differs or OCR could not read it; human look
+A machine text match is evidence for a reviewer. It is not a human proofread,
+so this tool does not set source_verified.
+
+Usage: python3 tool/verify_official_sources.py CODE [CODE ...] [--out DIR]
+Needs: poppler-utils, tesseract-ocr, pip install rapidfuzz
+"""
+from __future__ import annotations
+import argparse, concurrent.futures as cf, json, re, subprocess, sys, tempfile, time, unicodedata, urllib.error, urllib.request
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+SUBJECTS = ROOT / "assets/subjects"
+HOST = "https://gujaratset.ac.in/assets"
+TAGS = ["jan02", "dec02", "dec03", "jy04", "jy06", "dec08", "oct10", "oct11", "sept13", "oct14", "sept16",
+        "aug17", "sept18", "dec19", "dec21", "nov22", "nov23", "dec24", "nov25"]
+# Symbol-heavy or non-English papers: only the answer key is compared.
+KEY_ONLY = {"01", "02", "03", "05", "06", "07"}
+
+
+def tag_of(paper_id: str):
+    m = re.search(r"(?:^|_)(jan|dec|jul|jy|oct|sept|sep|aug|nov)(\d\d)", paper_id)
+    if not m:
+        return None
+    month = {"jul": "jy", "sep": "sept"}.get(m[1], m[1])
+    tag = month + m[2]
+    return tag if tag in TAGS else None
+
+
+def load_bank(subject_id: str):
+    folder = SUBJECTS / subject_id
+    rows = json.loads((folder / "questions.json").read_text(encoding="utf-8"))
+    extra = folder / "questions_sep16_p2.json"
+    if subject_id == "chemical_sciences" and extra.exists():
+        rows += json.loads(extra.read_text(encoding="utf-8"))
+    return rows
+
+
+def number_of(q):
+    n = q.get("question_no") or q.get("question_number")
+    return int(n) if n else int(re.findall(r"(\d+)$", q["id"])[0])
+
+
+def download(url: str, dest: Path):
+    last = "unknown"
+    for attempt in range(4):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "gset-test-series source check"})
+            data = urllib.request.urlopen(req, timeout=90).read()
+            if data[:5] != b"%PDF-":
+                return "not a PDF"
+            dest.write_bytes(data)
+            return None
+        except urllib.error.HTTPError as exc:
+            last = f"HTTP {exc.code}"
+            if exc.code == 404:
+                return last
+        except Exception as exc:  # network errors are retried, then reported
+            last = f"{type(exc).__name__}: {exc}"[:160]
+        time.sleep(4 * (attempt + 1))
+    return last
+
+
+def run(*args):
+    return subprocess.run(args, capture_output=True, text=True, errors="replace").stdout
+
+
+def page_count(pdf: Path):
+    m = re.search(r"Pages:\s+(\d+)", run("pdfinfo", str(pdf)))
+    return int(m[1]) if m else 0
+
+
+def ocr(pdf: Path, work: Path, dpi: int, psm: int, lang="eng", first=None, last=None):
+    prefix = work / f"{pdf.stem}_{dpi}_{lang}_{first}"
+    rng = (["-f", str(first)] if first else []) + (["-l", str(last)] if last else [])
+    subprocess.run(["pdftoppm", "-r", str(dpi), "-gray", "-png", *rng, str(pdf), str(prefix)], capture_output=True)
+    pages = sorted(work.glob(prefix.name + "*.png"))
+    with cf.ThreadPoolExecutor(4) as ex:
+        texts = list(ex.map(lambda p: run("tesseract", str(p), "-", "-l", lang, "--psm", str(psm)), pages))
+    for p in pages:
+        p.unlink()
+    return texts
+
+
+def parse_key(text: str, expected: int):
+    pairs: dict[int, set] = {}
+    for n, a in re.findall(r"(?<![\d.])(\d{1,3})\s*[.):|\-]?\s+\(?([ABCDXZ])\)?(?![A-Za-z])", text):
+        if 1 <= int(n) <= 200:
+            pairs.setdefault(int(n), set()).add(a)
+    clean = {n: next(iter(v)) for n, v in pairs.items() if len(v) == 1}
+    complete = all(n in clean for n in range(1, expected + 1))
+    return clean, complete
+
+
+def norm(text) -> str:
+    text = unicodedata.normalize("NFKC", str(text or "")).lower()
+    return re.sub(r"[^a-z0-9]+", "", text)
+
+
+def compare_text(q, doc: str):
+    from rapidfuzz import fuzz
+    stem = norm(q.get("question_en"))
+    options = [norm(o) for o in (q.get("options_en") or [])]
+    if len(stem) < 8 or not doc:
+        return {"status": "partial", "stem": None, "options": []}
+    probe = stem[:600]
+    hit = fuzz.partial_ratio_alignment(probe, doc)
+    start = hit.dest_start if hit else 0
+    window = doc[start: start + len(stem) * 2 + sum(map(len, options)) * 3 + 500]
+    scores = []
+    for o in options:
+        if not o:
+            scores.append(None)            # symbol-only option, cannot be compared
+        elif len(o) < 4:
+            scores.append(100 if o in window else 0)
+        else:
+            scores.append(round(fuzz.partial_ratio(o, window)))
+    s = round(hit.score) if hit else 0
+    good = s >= 92 and all(x is not None and x >= 88 for x in scores)
+    return {"status": "matched" if good else "partial", "stem": s, "options": scores}
+
+
+def check(code: str, out: Path):
+    registry = json.loads((SUBJECTS / "subjects.json").read_text(encoding="utf-8"))["subjects"]
+    subject = next(s for s in registry if s["code"] == code)
+    papers: dict[str, list] = {}
+    for q in load_bank(subject["id"]):
+        papers.setdefault(q.get("paper_id") or q.get("paperId"), []).append(q)
+    report = {"code": code, "subject_id": subject["id"], "generated_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+              "papers": []}
+    with tempfile.TemporaryDirectory() as tmp:
+        work = Path(tmp)
+        for pid, rows in sorted(papers.items()):
+            tag = tag_of(pid)
+            entry = {"paper_id": pid, "questions": len(rows), "tag": tag}
+            report["papers"].append(entry)
+            if not tag:
+                entry["error"] = "session not recognised"
+                continue
+            stored = {number_of(q): q for q in rows}
+            key_url = f"{HOST}/anskey/paperII/{tag}/{tag}{code}.pdf"
+            key_pdf = work / f"key_{tag}{code}.pdf"
+            entry["key_url"] = key_url
+            err = download(key_url, key_pdf)
+            if err:
+                entry["key"] = {"method": "unavailable", "error": err}
+            else:
+                expected = 50 if len(rows) < 100 else 100
+                text = run("pdftotext", "-layout", str(key_pdf), "-")
+                answers, complete = parse_key(text, expected)
+                method = "text"
+                if not complete:
+                    method = "ocr"
+                    votes = [parse_key("\n".join(ocr(key_pdf, work, d, p)), expected)[0] for d, p in ((300, 6), (400, 6), (300, 4))]
+                    answers = {}
+                    for n in range(1, expected + 1):
+                        seen = [v[n] for v in votes if n in v]
+                        if len(seen) >= 2 and len(set(seen)) == 1:
+                            answers[n] = seen[0]
+                    if len(answers) < expected * 0.5:
+                        method = "unreadable"
+                diff, same, missing = [], 0, []
+                for n, q in sorted(stored.items()):
+                    if n not in answers:
+                        missing.append(n)
+                    elif (q.get("answer") or "Z") == answers[n]:
+                        same += 1
+                    else:
+                        diff.append({"id": q["id"], "no": n, "stored": q.get("answer"), "official": answers[n]})
+                head = re.sub(r"\s+", " ", text)[:240]
+                entry["key"] = {"method": method, "same": same, "different": diff, "not_read": missing, "is_final": "FINAL" in text.upper() or None, "head": head}
+            if code in KEY_ONLY:
+                continue
+            paper_url = f"{HOST}/papers/paperII/{tag}/{tag}{code}.pdf"
+            pdf = work / f"paper_{tag}{code}.pdf"
+            entry["paper_url"] = paper_url
+            err = download(paper_url, pdf)
+            if err:
+                entry["text"] = {"method": "unavailable", "error": err}
+                continue
+            pages = page_count(pdf)
+            raw = run("pdftotext", str(pdf), "-")
+            method = "text"
+            latin = len(re.findall(r"[A-Za-z]", raw))
+            if latin < 300 * max(pages, 1):
+                method = "ocr"
+                raw = "\n".join(ocr(pdf, work, 250, 4))
+            doc = norm(raw)
+            details = {q["id"]: compare_text(q, doc) for q in rows}
+            sample = "".join(ocr(pdf, work, 200, 3, "eng+guj", min(4, pages), min(6, pages)))
+            guj, lat = len(re.findall(r"[\u0A80-\u0AFF]", sample)), len(re.findall(r"[A-Za-z]", sample))
+            entry["text"] = {"method": method, "pages": pages,
+                             "matched": sum(d["status"] == "matched" for d in details.values()),
+                             "partial": {k: [d["stem"], d["options"]] for k, d in details.items() if d["status"] != "matched"},
+                             "script_sample": {"gujarati_chars": guj, "latin_chars": lat}}
+            print(code, pid, "key", entry["key"].get("method"), entry["key"].get("same"), "diff", len(entry["key"].get("different", [])),
+                  "| text", method, entry["text"]["matched"], "/", len(rows), "| gu/lat", guj, lat, flush=True)
+            time.sleep(1)
+    out.mkdir(parents=True, exist_ok=True)
+    (out / f"official_check_{code}.json").write_text(json.dumps(report, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    for p in report["papers"]:
+        k = p.get("key", {})
+        print("KEY", code, p["paper_id"], k.get("method"), "same", k.get("same"), "diff", k.get("different"), "unread", len(k.get("not_read", [])), k.get("error", ""))
+
+
+if __name__ == "__main__":
+    ap = argparse.ArgumentParser()
+    ap.add_argument("codes", nargs="+")
+    ap.add_argument("--out", default="official_check")
+    a = ap.parse_args()
+    for c in a.codes:
+        check(c, Path(a.out))
