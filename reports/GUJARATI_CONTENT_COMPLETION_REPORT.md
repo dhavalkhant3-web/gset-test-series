@@ -1,6 +1,8 @@
 # Gujarati text
 
-3,994 questions in 53 papers have no Gujarati text. 3,794 are in papers known to be printed in both languages. For Hindu Studies (200) it is not known whether Gujarati was printed. The app shows English with a notice. No translation was added.
+3,894 questions in 52 papers have no Gujarati text. 3,794 are in papers known to be printed in both languages. For Hindu Studies November 2023 (100) it is not known whether Gujarati was printed. The app shows English with a notice. No translation was added.
+
+Hindu Studies December 2024 (100) is no longer counted as missing. The question notes record an English-medium paper, and the official 2024 bulletin lists the medium as English.
 
 Needed: the PDFs below, uploaded in chat, or access to `gujaratset.ac.in` (Claude Settings > Capabilities). The site cannot be opened from the workspace.
 
@@ -57,5 +59,4 @@ Needed: the PDFs below, uploaded in chat, or access to `gujaratset.ac.in` (Claud
 | Social Work (25) | nov2022 | Q1-Q100 (100) | [nov2225.pdf](https://gujaratset.ac.in/assets/papers/paperII/nov22/nov2225.pdf) |
 | Social Work (25) | nov2023 | Q1-Q100 (100) | [nov2325.pdf](https://gujaratset.ac.in/assets/papers/paperII/nov23/nov2325.pdf) |
 | Social Work (25) | dec2024 | Q1-Q94 (94) | [dec2425.pdf](https://gujaratset.ac.in/assets/papers/paperII/dec24/dec2425.pdf) |
-| Hindu Studies (28) | dec24 | Q1-Q100 (100) | [dec2428.pdf](https://gujaratset.ac.in/assets/papers/paperII/dec24/dec2428.pdf) |
 | Hindu Studies (28) | nov23 | Q1-Q100 (100) | [nov2328.pdf](https://gujaratset.ac.in/assets/papers/paperII/nov23/nov2328.pdf) |

@@ -8,9 +8,9 @@
 | Answers match official keys | PASS, 28,950 of 28,950 |
 | Questions without a key are not scored | PASS |
 | Law and Physical Education proofread | OPEN, 2,600 questions were read by machine |
-| Review flags | OPEN, 983 |
-| Syllabus units | OPEN, 4,750 provisional; affects unit-wise tests |
-| Gujarati | OPEN, 3,994; English is shown |
+| Review flags | OPEN, 844 |
+| Syllabus units | OPEN, 420 doubtful, 5,915 to be confirmed; affects unit-wise tests |
+| Gujarati | OPEN, 3,894; English is shown |
 | Real phone | NOT TESTED |
 | Signed APK and AAB | NOT BUILT |
 | Owner approval | NOT GIVEN |

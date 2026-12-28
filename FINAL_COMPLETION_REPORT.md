@@ -6,11 +6,11 @@
 2. **Unique Paper-II questions:** 29,086.
 3. **Counts by subject:** `COMPLETION_LEDGER.md`.
 4. **Source verification:** 25,422 are marked as proofread. 3,664 are not: Law 1,300, Physical Education 1,300, English 1,050, Visual Art 14.
-5. **Answer keys:** 28,950 of 28,950 answers match the official key. 136 Mathematics questions have no official key and are not scored.
-6. **Syllabus units:** 22,631 confirmed, 1,585 read by Claude and waiting for an expert, 4,750 provisional, 16 missing, 104 outside the syllabus.
-7. **Review flags:** 983 (1,255 on 27 December).
+5. **Answer keys:** 28,950 of 28,950 answers match the official key. 136 Mathematics questions have no official key and are not scored; see `reports/MATHEMATICS_136_INVESTIGATION.md`.
+6. **Syllabus units:** 22,631 confirmed, 5,915 read in short form by Claude and waiting for an expert, 420 doubtful, 16 missing, 104 outside the syllabus.
+7. **Review flags:** 844 (1,255 on 27 December). Sheets for the experts: `reports/EXPERT_REVIEW_GUIDE.md`.
 8. **Figures:** all linked files exist; no question marked with a figure lacks it.
-9. **Languages:** 3,994 questions have no Gujarati text and show English with a notice.
+9. **Languages:** 3,894 questions have no Gujarati text and show English with a notice.
 10. **Duplicates:** no duplicate question IDs.
 11. **Tests:** 10 of 10 validators pass on the current data. 21 of 21 app tests passed on `7e4f7185`; they have not run on the changes of 28 December.
 12. **GitHub Actions:** all checks passed on `30dba3eb`. Nothing later has been uploaded, because GitHub refuses access until the account email is verified.

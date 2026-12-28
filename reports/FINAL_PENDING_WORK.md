@@ -5,7 +5,7 @@
 | Item | What is needed |
 | --- | --- |
 | Phone test | `PHONE_TESTING_CHECKLIST.md` |
-| Gujarati text, 3,794 questions, and 200 Hindu Studies questions to confirm | Official PDFs, listed in `GUJARATI_CONTENT_COMPLETION_REPORT.md` |
+| Gujarati text, 3,794 questions, and 100 Hindu Studies questions to confirm | Official PDFs, listed in `GUJARATI_CONTENT_COMPLETION_REPORT.md` |
 | 14 Law questions checked against the print | Compare the images in `evidence/law_unclear` with the app text and confirm |
 | Five hidden subjects | Official papers, final keys and syllabus |
 | Signed build | Four secrets, see `ANDROID_RELEASE_GUIDE.md` |
@@ -14,12 +14,16 @@
 
 ## A subject expert has to decide
 
+Sheets to fill in: `EXPERT_REVIEW_GUIDE.md`.
+
 | Item | Questions |
 | --- | --- |
 | Official key looks doubtful | 361 |
 | Mathematics without an official answer | 136 |
-| Second content review: Public Administration 28, Music 185, Hindu Studies 19 | 232 |
-| Syllabus unit read by Claude | 1,585 |
+| Second content review: Public Administration 28, Music 126, Hindu Studies 9 | 163 |
+| Syllabus unit doubtful | 420 |
+| No syllabus unit | 16 |
+| Syllabus unit read by Claude, to confirm | 5,915 |
 | Outside the current syllabus: keep or not | 104 |
 | Answer has changed since the exam date | 10 |
 
@@ -27,12 +31,10 @@
 
 | Item | Questions |
 | --- | --- |
-| Provisional syllabus units | 4,750 |
-| No syllabus unit | 16 |
 | Proofread Law and Physical Education against the print (needs the PDFs) | 2,600 |
 | Proofread English | 1,050 |
 | Wording not matched by machine | 1,732 |
 | Gujarati and English differ, or Gujarati is unclear | 88 |
-| Print, scan or other notes | 94 |
+| Print, scan or other notes | 86 |
 
 Groups overlap; one question can be in several.

@@ -84,7 +84,9 @@ def main():
             if q["id"] in text:
                 issues.append({"type": "text_not_machine_matched", "class": text[q["id"]][0], "stem_read_percent": round(text[q["id"]][1]), "needs": "Compare with the printed paper by eye"})
             bilingual = "Gujarati" in s["medium"] and s["medium"] != "Gujarati"
-            if bilingual and not str(q.get("question_gu") or "").strip():
+            # December 2024 Hindu Studies: the notes record an English-medium paper and the 2024 official bulletin.
+            english_only = pid == "hindu_studies_dec24"
+            if bilingual and not english_only and not str(q.get("question_gu") or "").strip():
                 missing[pid][0].append(number)
                 missing[pid][2] = q.get("exam") or q.get("exam_session") or pid
                 issues.append({"type": "gujarati_text_missing", "needs": "Official bilingual paper"})

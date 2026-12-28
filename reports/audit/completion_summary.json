@@ -1,20 +1,20 @@
 {
  "questions": 29086,
- "without_open_items": 18881,
+ "without_open_items": 19058,
  "open": {
-  "gujarati_text_missing": 3994,
+  "gujarati_text_missing": 3894,
   "review_flag:dated_answer": 10,
   "review_flag:gujarati_differs_or_unclear": 88,
-  "review_flag:independent_review_pending": 232,
+  "review_flag:independent_review_pending": 163,
   "review_flag:no_official_answer": 136,
-  "review_flag:not_evaluated_by_official_key": 48,
+  "review_flag:not_evaluated_by_official_key": 2,
   "review_flag:official_key_doubtful": 361,
-  "review_flag:other_note": 37,
-  "review_flag:print_or_scan_problem": 71,
-  "syllabus_unit:content_reviewed": 1585,
+  "review_flag:other_note": 35,
+  "review_flag:print_or_scan_problem": 49,
+  "syllabus_unit:content_reviewed": 5915,
   "syllabus_unit:outside": 104,
   "syllabus_unit:pending": 16,
-  "syllabus_unit:provisional": 4750,
+  "syllabus_unit:provisional": 420,
   "text_not_machine_matched:codes_or_short_options": 184,
   "text_not_machine_matched:option_wording": 146,
   "text_not_machine_matched:stem_not_found": 1213,
@@ -42,19 +42,17 @@
   "03": {
    "subject": "Chemical Sciences",
    "questions": 1300,
-   "without_open_items": 1290,
+   "without_open_items": 1291,
    "open": {
     "review_flag:gujarati_differs_or_unclear": 5,
-    "review_flag:not_evaluated_by_official_key": 1,
     "review_flag:official_key_doubtful": 4
    }
   },
   "04": {
    "subject": "Life Sciences",
    "questions": 1300,
-   "without_open_items": 1224,
+   "without_open_items": 1225,
    "open": {
-    "review_flag:not_evaluated_by_official_key": 1,
     "review_flag:official_key_doubtful": 7,
     "syllabus_unit:provisional": 21,
     "text_not_machine_matched:codes_or_short_options": 33,
@@ -66,22 +64,18 @@
   "05": {
    "subject": "Hindi",
    "questions": 1300,
-   "without_open_items": 432,
+   "without_open_items": 433,
    "open": {
-    "review_flag:not_evaluated_by_official_key": 2,
     "review_flag:official_key_doubtful": 4,
-    "review_flag:other_note": 1,
-    "review_flag:print_or_scan_problem": 4,
-    "syllabus_unit:content_reviewed": 3,
-    "syllabus_unit:provisional": 860
+    "syllabus_unit:content_reviewed": 853,
+    "syllabus_unit:provisional": 10
    }
   },
   "06": {
    "subject": "Gujarati",
    "questions": 1300,
-   "without_open_items": 1177,
+   "without_open_items": 1180,
    "open": {
-    "review_flag:not_evaluated_by_official_key": 3,
     "review_flag:official_key_doubtful": 3,
     "review_flag:print_or_scan_problem": 1,
     "syllabus_unit:provisional": 116
@@ -90,23 +84,19 @@
   "07": {
    "subject": "Sanskrit",
    "questions": 850,
-   "without_open_items": 832,
+   "without_open_items": 835,
    "open": {
-    "review_flag:not_evaluated_by_official_key": 2,
     "review_flag:official_key_doubtful": 14,
-    "review_flag:other_note": 1,
-    "review_flag:print_or_scan_problem": 1
+    "review_flag:other_note": 1
    }
   },
   "08": {
    "subject": "History",
    "questions": 1000,
-   "without_open_items": 858,
+   "without_open_items": 861,
    "open": {
-    "review_flag:not_evaluated_by_official_key": 1,
     "review_flag:official_key_doubtful": 14,
     "review_flag:other_note": 2,
-    "review_flag:print_or_scan_problem": 2,
     "syllabus_unit:outside": 25,
     "syllabus_unit:provisional": 24,
     "text_not_machine_matched:codes_or_short_options": 7,
@@ -118,12 +108,11 @@
   "09": {
    "subject": "Sociology",
    "questions": 1300,
-   "without_open_items": 1150,
+   "without_open_items": 1154,
    "open": {
     "review_flag:gujarati_differs_or_unclear": 12,
-    "review_flag:not_evaluated_by_official_key": 2,
+    "review_flag:not_evaluated_by_official_key": 1,
     "review_flag:official_key_doubtful": 39,
-    "review_flag:print_or_scan_problem": 3,
     "text_not_machine_matched:codes_or_short_options": 1,
     "text_not_machine_matched:option_wording": 1,
     "text_not_machine_matched:stem_not_found": 85,
@@ -133,9 +122,8 @@
   "10": {
    "subject": "Economics",
    "questions": 1300,
-   "without_open_items": 1175,
+   "without_open_items": 1180,
    "open": {
-    "review_flag:not_evaluated_by_official_key": 6,
     "review_flag:official_key_doubtful": 37,
     "text_not_machine_matched:codes_or_short_options": 11,
     "text_not_machine_matched:option_wording": 7,
@@ -146,13 +134,12 @@
   "11": {
    "subject": "Political Science",
    "questions": 1300,
-   "without_open_items": 1114,
+   "without_open_items": 1120,
    "open": {
     "review_flag:dated_answer": 8,
     "review_flag:gujarati_differs_or_unclear": 3,
     "review_flag:official_key_doubtful": 14,
-    "review_flag:other_note": 1,
-    "review_flag:print_or_scan_problem": 7,
+    "review_flag:print_or_scan_problem": 2,
     "text_not_machine_matched:codes_or_short_options": 4,
     "text_not_machine_matched:option_wording": 3,
     "text_not_machine_matched:stem_not_found": 137,
@@ -162,11 +149,10 @@
   "12": {
    "subject": "English",
    "questions": 1300,
-   "without_open_items": 133,
+   "without_open_items": 136,
    "open": {
-    "review_flag:not_evaluated_by_official_key": 12,
     "review_flag:official_key_doubtful": 9,
-    "review_flag:print_or_scan_problem": 27,
+    "review_flag:print_or_scan_problem": 23,
     "syllabus_unit:content_reviewed": 483,
     "syllabus_unit:provisional": 17,
     "text_not_machine_matched:codes_or_short_options": 6,
@@ -179,9 +165,8 @@
   "13": {
    "subject": "Education",
    "questions": 1300,
-   "without_open_items": 1222,
+   "without_open_items": 1224,
    "open": {
-    "review_flag:not_evaluated_by_official_key": 2,
     "review_flag:official_key_doubtful": 29,
     "text_not_machine_matched:codes_or_short_options": 3,
     "text_not_machine_matched:option_wording": 2,
@@ -196,8 +181,8 @@
    "open": {
     "review_flag:gujarati_differs_or_unclear": 19,
     "review_flag:official_key_doubtful": 2,
-    "syllabus_unit:content_reviewed": 102,
-    "syllabus_unit:provisional": 1139,
+    "syllabus_unit:content_reviewed": 1226,
+    "syllabus_unit:provisional": 15,
     "text_not_machine_matched:codes_or_short_options": 4,
     "text_not_machine_matched:option_wording": 8,
     "text_not_machine_matched:stem_not_found": 58,
@@ -207,9 +192,8 @@
   "15": {
    "subject": "Library & Information Science",
    "questions": 1300,
-   "without_open_items": 1090,
+   "without_open_items": 1091,
    "open": {
-    "review_flag:not_evaluated_by_official_key": 1,
     "review_flag:official_key_doubtful": 29,
     "text_not_machine_matched:codes_or_short_options": 6,
     "text_not_machine_matched:option_wording": 7,
@@ -223,13 +207,12 @@
    "without_open_items": 0,
    "open": {
     "gujarati_text_missing": 1300,
-    "review_flag:not_evaluated_by_official_key": 3,
     "review_flag:official_key_doubtful": 46,
     "review_flag:other_note": 29,
     "review_flag:print_or_scan_problem": 14,
-    "syllabus_unit:content_reviewed": 21,
+    "syllabus_unit:content_reviewed": 1228,
     "syllabus_unit:outside": 69,
-    "syllabus_unit:provisional": 1210,
+    "syllabus_unit:provisional": 3,
     "text_not_machine_matched:codes_or_short_options": 2,
     "text_not_machine_matched:option_wording": 3,
     "text_not_machine_matched:stem_not_found": 97,
@@ -240,10 +223,9 @@
   "17": {
    "subject": "Commerce",
    "questions": 1300,
-   "without_open_items": 1207,
+   "without_open_items": 1213,
    "open": {
     "review_flag:gujarati_differs_or_unclear": 5,
-    "review_flag:not_evaluated_by_official_key": 9,
     "review_flag:official_key_doubtful": 8,
     "review_flag:other_note": 1,
     "syllabus_unit:outside": 6,
@@ -271,11 +253,9 @@
   "20": {
    "subject": "Earth Sciences",
    "questions": 600,
-   "without_open_items": 542,
+   "without_open_items": 543,
    "open": {
-    "review_flag:not_evaluated_by_official_key": 1,
     "review_flag:official_key_doubtful": 3,
-    "review_flag:print_or_scan_problem": 1,
     "text_not_machine_matched:codes_or_short_options": 18,
     "text_not_machine_matched:option_wording": 11,
     "text_not_machine_matched:stem_not_found": 10,
@@ -288,9 +268,8 @@
    "without_open_items": 0,
    "open": {
     "gujarati_text_missing": 1300,
-    "review_flag:not_evaluated_by_official_key": 1,
-    "syllabus_unit:content_reviewed": 125,
-    "syllabus_unit:provisional": 1175,
+    "syllabus_unit:content_reviewed": 1274,
+    "syllabus_unit:provisional": 26,
     "text_not_machine_matched:codes_or_short_options": 6,
     "text_not_machine_matched:option_wording": 7,
     "text_not_machine_matched:stem_not_found": 95,
@@ -301,13 +280,12 @@
   "23": {
    "subject": "Home Science",
    "questions": 1200,
-   "without_open_items": 1099,
+   "without_open_items": 1101,
    "open": {
     "review_flag:gujarati_differs_or_unclear": 1,
     "review_flag:not_evaluated_by_official_key": 1,
     "review_flag:official_key_doubtful": 44,
     "review_flag:other_note": 1,
-    "review_flag:print_or_scan_problem": 2,
     "text_not_machine_matched:codes_or_short_options": 3,
     "text_not_machine_matched:option_wording": 2,
     "text_not_machine_matched:stem_not_found": 39,
@@ -370,11 +348,11 @@
   "28": {
    "subject": "Hindu Studies",
    "questions": 300,
-   "without_open_items": 68,
+   "without_open_items": 144,
    "open": {
-    "gujarati_text_missing": 200,
+    "gujarati_text_missing": 100,
     "review_flag:gujarati_differs_or_unclear": 21,
-    "review_flag:independent_review_pending": 19,
+    "review_flag:independent_review_pending": 9,
     "syllabus_unit:provisional": 8,
     "text_not_machine_matched:codes_or_short_options": 16,
     "text_not_machine_matched:option_wording": 25,
@@ -396,10 +374,10 @@
   "30": {
    "subject": "Music",
    "questions": 300,
-   "without_open_items": 66,
+   "without_open_items": 125,
    "open": {
     "review_flag:gujarati_differs_or_unclear": 22,
-    "review_flag:independent_review_pending": 185,
+    "review_flag:independent_review_pending": 126,
     "review_flag:print_or_scan_problem": 5,
     "syllabus_unit:content_reviewed": 1,
     "syllabus_unit:pending": 14,
