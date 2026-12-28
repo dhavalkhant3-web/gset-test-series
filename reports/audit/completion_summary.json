@@ -1,5 +1,5 @@
 {
- "questions": 29086,
+ "questions": 30384,
  "without_open_items": 18826,
  "open": {
   "gujarati_text_missing": 4394,
@@ -11,10 +11,10 @@
   "review_flag:official_key_doubtful": 371,
   "review_flag:other_note": 35,
   "review_flag:print_or_scan_problem": 41,
-  "syllabus_unit:content_reviewed": 5915,
+  "syllabus_unit:content_reviewed": 5917,
   "syllabus_unit:outside": 104,
-  "syllabus_unit:pending": 16,
-  "syllabus_unit:provisional": 420,
+  "syllabus_unit:pending": 32,
+  "syllabus_unit:provisional": 1700,
   "text_not_machine_matched:codes_or_short_options": 172,
   "text_not_machine_matched:option_wording": 123,
   "text_not_machine_matched:stem_not_found": 998,
@@ -244,6 +244,16 @@
     "text_not_machine_matched:option_wording": 13,
     "text_not_machine_matched:stem_not_found": 8,
     "text_not_machine_matched:stem_partly_read": 15
+   }
+  },
+  "19": {
+   "subject": "Computer Science & Applications",
+   "questions": 1298,
+   "without_open_items": 0,
+   "open": {
+    "syllabus_unit:content_reviewed": 2,
+    "syllabus_unit:pending": 16,
+    "syllabus_unit:provisional": 1280
    }
   },
   "20": {

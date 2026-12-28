@@ -18,7 +18,7 @@ No signed APK or AAB exists for this version. The workflow stops if a signing se
 
 ## Release notes draft, 1.60.2
 
-- 31 Paper-II subjects with 29,086 previous-year questions
+- 32 Paper-II subjects with 30,384 previous-year questions
 - New: Law and Physical Education
 - Mock tests now show the right score
 - Questions without an official answer are not scored

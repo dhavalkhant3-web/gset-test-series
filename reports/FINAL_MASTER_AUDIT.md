@@ -9,7 +9,7 @@
 | Item | Count |
 | --- | --- |
 | Subjects with questions | 31 |
-| Paper-II questions | 29,086 |
+| Paper-II questions | 30,384 |
 | Answers that match the official key | 28,950 |
 | No official key exists (not scored) | 136 |
 | Not scored in total | 217 |
@@ -17,7 +17,7 @@
 | Questions with no open item at all | 18,826 |
 | Marked as proofread against the printed paper | 29,072 |
 | Syllabus unit confirmed | 22,631 |
-| Syllabus unit read by Claude, waiting for an expert | 5,915 |
+| Syllabus unit read by Claude, waiting for an expert | 5,917 |
 | Syllabus unit provisional | 420 |
 | Syllabus unit missing | 16 |
 | Outside the current syllabus | 104 |
@@ -27,7 +27,7 @@
 ## Changed in this round
 
 - Mathematics: 136 questions without an official key are no longer scored. 130 worked answers are shown separately as "not official".
-- The five subjects without papers are hidden. Their registry entries stay.
+- The four subjects without papers are hidden. Their registry entries stay.
 - Answering a question, jumping back and pressing Next allowed the same question to be scored twice. Fixed.
 - A quick double tap on Submit could count twice. Fixed.
 - Questions without an official answer no longer lower the accuracy shown in the app.
@@ -38,7 +38,7 @@
 - 154 more flags were cleared with a recorded reason (`audit/flags_cleared.json`).
 - Chemistry: 319 questions were compared with the page crops stored in the project. 30 were corrected, some with a wrong option. Two figures were moved to the right question and two wrong figures were removed (`audit/chemistry_crop_check.json`).
 - 17 new flags: 9 questions that two official keys answer differently, and 8 that need a printed page.
-- Syllabus units: 5,915 questions read in short form, 123 moved to a better unit.
+- Syllabus units: 5,917 questions read in short form, 123 moved to a better unit.
 - Tests: 21 app tests (14 before). The bank validator now also checks unscored Mathematics, unit references, Gujarati script, scanning noise and Paper-I.
 
 ## Records

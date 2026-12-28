@@ -3,7 +3,7 @@
 | State | Questions |
 | --- | --- |
 | Confirmed | 22,631 |
-| Read by Claude, expert must confirm | 5,915 |
+| Read by Claude, expert must confirm | 5,917 |
 | Provisional | 420 |
 | No unit | 16 |
 | Outside the current syllabus | 104 |

@@ -17,9 +17,10 @@ Future<void> open(WidgetTester tester) async {
 void main() {
   testWidgets('subjects without official papers are hidden', (tester) async {
     await open(tester);
-    expect(find.text('31 Subjects'), findsOneWidget);
+    expect(find.text('32 Subjects'), findsOneWidget);
     expect(find.text('Physical Sciences'), findsOneWidget);
     expect(find.text('Law'), findsOneWidget);
+    expect(find.text('Computer Science & Applications'), findsOneWidget);
     for (final name in ['Philosophy', 'Yoga', 'Statistics']) {
       expect(find.text(name), findsNothing);
     }

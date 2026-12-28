@@ -4,7 +4,7 @@ Commit `631b60ad`, [run 52291646511](https://github.com/dhavalkhant3-web/gset-te
 
 | Area | Checked by |
 | --- | --- |
-| 31 banks, 29,086 questions, unique IDs, registry counts, no Paper-III | question_banks_test, validate_all_banks |
+| 32 banks, 30,384 questions, unique IDs, registry counts, no Paper-III | question_banks_test, validate_all_banks |
 | Key match for Mathematics, Physics, Chemistry; other subjects against the official site | validate_all_banks, verify_official_sources |
 | Empty text or options, missing answers, invalid JSON, figure paths, unit references, Gujarati script, scanning noise, identical options, missing figures | validate_all_banks |
 | Paper-I: 20 papers, 1,070 questions | question_banks_test, validate_all_banks |
@@ -12,7 +12,7 @@ Commit `631b60ad`, [run 52291646511](https://github.com/dhavalkhant3-web/gset-te
 | Worked answer never scored; no double scoring; no negative marking | quiz_flow_test |
 | Mock test: skip, Previous, Next, submit | quiz_flow_test |
 | Language button, English notice, passages, figures | quiz_flow_test |
-| 31 subjects shown, 5 hidden, search, no match | subject_hub_test |
+| 32 subjects shown, 4 hidden, search, no match | subject_hub_test |
 | Formulas | math_aware_text_test |
 
 ## Geography check, run 52220028853

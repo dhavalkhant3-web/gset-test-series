@@ -148,6 +148,13 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 - 39 doubtful syllabus units.
 - 761 syllabus units read by Claude, for an expert to confirm.
 
+## Computer Science & Applications (19)
+
+- Compare 1,298 answers and texts with the official keys and papers. The owner's file says this was done; it was not checked again here.
+- 1,280 doubtful syllabus units.
+- 16 questions without a syllabus unit.
+- 2 syllabus units read by Claude, for an expert to confirm.
+
 ## Earth Sciences (20)
 
 - Look at the printed page for 54 questions whose text the machine could not match.

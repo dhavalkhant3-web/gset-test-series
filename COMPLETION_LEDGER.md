@@ -6,7 +6,7 @@ COMPLETED: done. VERIFIED: done and checked by a test or a source. PENDING: can 
 
 | Work | Status | Detail |
 | --- | --- | --- |
-| Integration of 31 subjects, PR #32 included | VERIFIED | 29,086 unique questions on `integration/final-31-subject-release` |
+| Integration of 32 subjects, PR #32 included | VERIFIED | 30,384 unique questions on `integration/final-31-subject-release` |
 | `pubspec.yaml` and `syllabus_units.json` conflicts | COMPLETED | |
 | Physical Sciences (38) and Chemical Sciences (34) wrong answers | VERIFIED | Compared with the official keys |
 | Gujarati, Sanskrit, History and English empty or unscored answers | VERIFIED | Compared with the official keys |
@@ -22,12 +22,12 @@ COMPLETED: done. VERIFIED: done and checked by a test or a source. PENDING: can 
 | Second flag review | COMPLETED | 154 more cleared, with the reason for each in `reports/audit/flags_cleared.json` |
 | Other review flags | NEEDS HUMAN REVIEW | 818 besides the 28 above, of which 370 are doubtful official keys |
 | Syllabus units | NEEDS HUMAN REVIEW | 420 doubtful, 16 without a unit |
-| Syllabus units read by Claude | NEEDS HUMAN REVIEW | 5,915; an expert has to confirm |
+| Syllabus units read by Claude | NEEDS HUMAN REVIEW | 5,917; an expert has to confirm |
 | Expert-review sheets | COMPLETED | 1,136 questions in `reports/expert_review/`, guide in `reports/EXPERT_REVIEW_GUIDE.md` |
 | Outside the current syllabus | COMPLETED | 104 marked separately |
 | Figures | VERIFIED | Six Chemistry figures and one Psychology figure added; no broken links |
 | Gujarati text | BLOCKED | 4,394 missing. 2,100 (Law, Physical Education) can be copied from recovered page images; for the rest see `reports/PDFs_PENDING.md` |
-| Five subjects without papers | BLOCKED | Hidden; official papers, keys and syllabus needed |
+| Four subjects without papers | BLOCKED | Hidden; official papers, keys and syllabus needed |
 | App fixes | VERIFIED | 21 of 21 tests passed on commit `631b60ad` |
 | Paper-reading tool | COMPLETED | `tool/paper_to_json.py`; drafts only |
 | Paper-I unchanged, Paper-III kept out | VERIFIED | |

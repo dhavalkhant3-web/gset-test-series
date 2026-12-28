@@ -11,6 +11,7 @@ load = lambda p: json.loads(Path(p).read_text(encoding="utf-8"))
 n = lambda v: f"{v:,}"
 HELD = {"16", "21"}
 RECORD_ONLY = {"01", "02", "05", "06", "07"}
+OWNER = load(ROOT / "reports/audit/owner_supplied_banks.json") if (ROOT / "reports/audit/owner_supplied_banks.json").exists() else {}
 subjects = {s["code"]: s for s in load(S / "subjects.json")["subjects"]}
 summary = load(A / "completion_summary.json")["subjects"]
 gu = load(A / "gujarati_missing_sources.json")["papers"]
@@ -43,11 +44,13 @@ for c in sorted(summary):
     pics = [x["image_asset"] for x in q if x.get("image_asset")]
     units = sum(v for k, v in o.items() if k.startswith("syllabus_unit"))
     done = {x["id"] for x in q} - opened
+    if c in OWNER:
+        done = set()
     if c == "03":
         done &= set(chem["compared_ids"])
     gd = g("review_flag:gujarati_differs_or_unclear")
-    R[c] = dict(q=len(q), key=key[c], text=chem["compared"] if c == "03" else len(q) - g(m + "stem_not_found") - g(m + "stem_partly_read") - eye,
-                opt=chem["compared"] if c == "03" else len(q) - unread - eye, miss=miss, gu=None if not (miss or have) or c in ("02", "03") else (have - gd, have + miss),
+    R[c] = dict(q=len(q), key=key[c], text=0 if c in OWNER else chem["compared"] if c == "03" else len(q) - g(m + "stem_not_found") - g(m + "stem_partly_read") - eye,
+                opt=0 if c in OWNER else chem["compared"] if c == "03" else len(q) - unread - eye, miss=miss, gu=None if not (miss or have) or c in ("02", "03") else (have - gd, have + miss),
                 pics=len(pics), pok=sum((ROOT / p).exists() for p in pics), unit=len(q) - units, flags=sum(v for k, v in o.items() if k.startswith("review_flag")),
                 units=units, unread=unread, eye=eye, done=len(done), o=o)
 T = lambda k: sum(r[k] for r in R.values())
@@ -64,12 +67,13 @@ Date: 28 December 2026. Branch `integration/final-31-subject-release`, draft PR 
 
 ## Main results
 
-- The app data holds {n(T('q'))} questions in 26 subjects. {n(T('key'))} answers match the official final keys and none differs.
-- No subject is COMPLETE under your rule. 26 are PARTIAL and 5 are BLOCKED because they have no papers.
+- The app data holds {n(T('q'))} questions in {len(R)} subjects. {n(T('key'))} answers match the official final keys and none differs.
+- No subject is COMPLETE under your rule. {len(R)} are PARTIAL and {len(subjects) - len(R)} are BLOCKED because they have no papers. (Earlier versions of this report said 26 PARTIAL; that count was wrong, it was 31.)
+- **New on 28 December:** Computer Science & Applications, 1,298 questions from 19 papers, supplied by the owner. It is in the app data. Its answers and text were not checked again against the official PDFs.
 - No finished question work was lost. Nothing on the 45 other branches is missing from the app data, apart from translations that must not count as official.
 - **Recovered:** page images of all 38 Law and Physical Education papers. 2,550 missing Gujarati texts could be copied from them; {n(in_hand)} are left. The earlier PDF list asked you for these papers by mistake.
 - **New gap:** the 14 History papers are printed in English and Gujarati, but earlier reports treated History as English only. Its 1,000 Gujarati texts are missing. The true total was 4,844, not 3,844. Now {n(missing)}.
-- **PDFs still needed: {need}**, not 57, plus all papers of the 5 blocked subjects.
+- **PDFs still needed: {need}**, not 57, plus all papers of the {len(subjects) - len(R)} blocked subjects.
 
 ## 1. Work successfully recovered
 
@@ -87,7 +91,7 @@ One stored build file could not be opened from here: machine-read page data of C
 
 ## 2. Work already integrated
 
-- All {n(T('q'))} questions, 399 papers and the answers.
+- All {n(T('q'))} questions, 418 papers and the answers.
 - Law January 2002 Gujarati (50) and Social Work November 2025 Gujarati, with 6 more from December 2024 (106).
 - Corrections from the page check of English, Law and Physical Education, and {len(chem['corrected'])} Chemical Sciences corrections.
 - {n(T('pics'))} figures and page crops. Every file they name exists.
@@ -111,8 +115,8 @@ One stored build file could not be opened from here: machine-read page data of C
 | Compare Chemical Sciences text with the print | {n(chem['not_compared_with_a_page_in_this_check'])} | 5 PDFs for the known doubts; the other papers for a full check |
 | Look at the page where the machine could not match the text | {n(T('unread'))} | The page, by eye |
 | Review flags | {n(T('flags'))} | Mostly a subject expert |
-| Syllabus units read by Claude | 5,915 | Expert confirms |
-| Syllabus units doubtful or not set | 436 | Expert decides |
+| Syllabus units read by Claude | 5,917 | Expert confirms |
+| Syllabus units doubtful or not set | 1,732 | Someone reads each question against the unit list; an expert decides the doubtful ones |
 | Mathematics questions without an official key | 136 | An official key, if one exists |
 | Phone test, signing, approval to merge | - | You |
 
@@ -157,10 +161,11 @@ for c in sorted(subjects):
     assert not full
     t += (f"| {c} | {s['name_en']} | {n(r['q'])} | {n(r['key'])} | {n(r['text'])}{star} | {n(r['opt'])}{star} | {'not printed' if r['gu'] is None else n(r['gu'][0]) + ' of ' + n(r['gu'][1])} | "
           f"{str(r['pok']) + ' of ' + str(r['pics']) if r['pics'] else '-'} | {n(r['unit'])} | {r['flags']} | {PDFS.get(c, 0)} | {pct(r['done'], r['q'])} | PARTIAL |\n")
-t += f"|  | **Total** | {n(T('q'))} | {n(T('key'))} | {n(T('text'))} | {n(T('opt'))} | {n(missing)} missing | {T('pok')} of {T('pics')} | {n(T('unit'))} | {T('flags')} | {need} | {pct(T('done'), T('q'))} | 26 PARTIAL, 5 BLOCKED |\n"
+t += f"|  | **Total** | {n(T('q'))} | {n(T('key'))} | {n(T('text'))} | {n(T('opt'))} | {n(missing)} missing | {T('pok')} of {T('pics')} | {n(T('unit'))} | {T('flags')} | {need} | {pct(T('done'), T('q'))} | {len(R)} PARTIAL, {len(subjects) - len(R)} BLOCKED |\n"
 t += f"""
 \\* The files record these texts as checked against the paper, but the later machine check covered only the answers. For Hindi, Gujarati and Sanskrit the text column means the question in that language.
 
+- Computer Science & Applications: the owner's file states that all 1,298 answers match the official final keys. 0 is shown until that is checked here.
 - Chemical Sciences: only the {chem['compared']} questions compared with stored crops count as confirmed.
 - The 136 questions without a matching answer are Mathematics questions that have no official key.
 - "Figures present" means that the picture file exists. Whether each picture is the right one was checked for Chemical Sciences only.
@@ -177,6 +182,8 @@ for c in sorted(R):
         k.append(f"copy {n(r['miss'])} Gujarati texts ({'pages in hand' if c in HELD else 'PDFs needed'})")
     if c == "03":
         k.append(f"compare {chem['not_compared_with_a_page_in_this_check']} texts with the print")
+    if c in OWNER:
+        k.append(f"compare {n(r['q'])} answers and texts with the official keys and papers (the owner's file says this was done)")
     if r["unread"]:
         k.append(f"look at {n(r['unread'])} unmatched texts on the page")
     if r["eye"]:

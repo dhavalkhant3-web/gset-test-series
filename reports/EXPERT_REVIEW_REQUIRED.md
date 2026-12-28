@@ -39,6 +39,7 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 | 16 | Law | 90 | 3 | 1,228 |
 | 17 | Commerce | 14 | 0 | 0 |
 | 18 | Management | 3 | 39 | 761 |
+| 19 | Computer Science & Applications | 0 | 1,296 | 2 |
 | 20 | Earth Sciences | 3 | 0 | 0 |
 | 21 | Physical Education | 14 | 26 | 1,274 |
 | 23 | Home Science | 47 | 0 | 0 |

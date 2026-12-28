@@ -102,19 +102,22 @@ def main():
                 errors.append(f"{where}: {qid} image {image} is missing")
             if image and f"- {str(Path(image).parent)}/" not in pubspec:
                 errors.append(f"{where}: {qid} image folder is not declared in pubspec.yaml")
+        listed = read(S / sid / "papers.json")
+        listed = listed.get("papers", []) if isinstance(listed, dict) else (listed or [])
         for pid, numbers in papers.items():
             repeats = [n for n, c in Counter(numbers).items() if c > 1]
             if repeats:
                 errors.append(f"{where}: {pid} repeats question numbers {repeats[:5]}")
             gaps = sorted(set(range(1, max(numbers) + 1)) - set(numbers))
-            if gaps:
+            left_out = next((x.get("left_out_questions") for x in listed if x.get("paper_id") == pid), None)
+            if gaps and gaps == left_out:  # recorded in papers.json with the reason; only this exact list is accepted
+                notes.append(f"{where}: {pid} leaves out question {gaps}, not evaluated by the official key")
+            elif gaps:
                 errors.append(f"{where}: {pid} is missing question numbers {gaps[:10]}")
         if s.get("questions_loaded") != len(rows):
             errors.append(f"{where}: registry says {s.get('questions_loaded')}, bank has {len(rows)}")
         if s.get("papers_loaded") != len(papers):
             errors.append(f"{where}: registry says {s.get('papers_loaded')} papers, bank has {len(papers)}")
-        listed = read(S / sid / "papers.json")
-        listed = listed.get("papers", []) if isinstance(listed, dict) else (listed or [])
         missing = set(papers) - {p.get("paper_id") for p in listed}
         if missing:
             errors.append(f"{where}: papers.json does not list {sorted(missing)[:5]}")

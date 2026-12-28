@@ -22,7 +22,7 @@ Sheets to fill in: `EXPERT_REVIEW_GUIDE.md`.
 | Second content review: Public Administration 28, Music 126, Hindu Studies 9 | 163 |
 | Syllabus unit doubtful | 420 |
 | No syllabus unit | 16 |
-| Syllabus unit read by Claude, to confirm | 5,915 |
+| Syllabus unit read by Claude, to confirm | 5,917 |
 | Outside the current syllabus: keep or not | 104 |
 | Answer has changed since the exam date | 10 |
 

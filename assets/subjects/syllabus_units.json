@@ -1912,6 +1912,63 @@
           "name_gu": "Management in physical education and sports"
         }
       ]
+    },
+    "computer_science_applications": {
+      "code": "19",
+      "name_en": "Computer Science & Applications",
+      "units": [
+        {
+          "id": "unit_1",
+          "number": 1,
+          "name": "Discrete Structures and Optimization"
+        },
+        {
+          "id": "unit_2",
+          "number": 2,
+          "name": "Computer System Architecture"
+        },
+        {
+          "id": "unit_3",
+          "number": 3,
+          "name": "Programming Languages and Computer Graphics"
+        },
+        {
+          "id": "unit_4",
+          "number": 4,
+          "name": "Database Management Systems"
+        },
+        {
+          "id": "unit_5",
+          "number": 5,
+          "name": "System Software and Operating System"
+        },
+        {
+          "id": "unit_6",
+          "number": 6,
+          "name": "Software Engineering"
+        },
+        {
+          "id": "unit_7",
+          "number": 7,
+          "name": "Data Structures and Algorithms"
+        },
+        {
+          "id": "unit_8",
+          "number": 8,
+          "name": "Theory of Computation and Compilers"
+        },
+        {
+          "id": "unit_9",
+          "number": 9,
+          "name": "Data Communication and Computer Networks"
+        },
+        {
+          "id": "unit_10",
+          "number": 10,
+          "name": "Artificial Intelligence (AI)"
+        }
+      ],
+      "source": "official syllabus PDF, read by the GSET Workbench"
     }
   }
 }

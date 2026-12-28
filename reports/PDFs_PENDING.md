@@ -51,7 +51,6 @@ All 19 Law and all 19 Physical Education papers. Page images of every question a
 
 For each: every Paper-II question paper, its final key, and the syllabus.
 
-- Computer Science & Applications (19)
 - Philosophy (22)
 - Indian Culture (34)
 - Yoga (35)

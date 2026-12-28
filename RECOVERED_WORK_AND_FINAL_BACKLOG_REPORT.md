@@ -6,12 +6,13 @@ Date: 28 December 2026. Branch `integration/final-31-subject-release`, draft PR 
 
 ## Main results
 
-- The app data holds 29,086 questions in 26 subjects. 28,950 answers match the official final keys and none differs.
-- No subject is COMPLETE under your rule. 26 are PARTIAL and 5 are BLOCKED because they have no papers.
+- The app data holds 30,384 questions in 32 subjects. 28,950 answers match the official final keys and none differs.
+- No subject is COMPLETE under your rule. 32 are PARTIAL and 4 are BLOCKED because they have no papers. (Earlier versions of this report said 26 PARTIAL; that count was wrong, it was 31.)
+- **New on 28 December:** Computer Science & Applications, 1,298 questions from 19 papers, supplied by the owner. It is in the app data. Its answers and text were not checked again against the official PDFs.
 - No finished question work was lost. Nothing on the 45 other branches is missing from the app data, apart from translations that must not count as official.
 - **Recovered:** page images of all 38 Law and Physical Education papers. 2,550 missing Gujarati texts could be copied from them; 2,100 are left. The earlier PDF list asked you for these papers by mistake.
 - **New gap:** the 14 History papers are printed in English and Gujarati, but earlier reports treated History as English only. Its 1,000 Gujarati texts are missing. The true total was 4,844, not 3,844. Now 4,394.
-- **PDFs still needed: 34**, not 57, plus all papers of the 5 blocked subjects.
+- **PDFs still needed: 34**, not 57, plus all papers of the 4 blocked subjects.
 
 ## 1. Work successfully recovered
 
@@ -29,10 +30,10 @@ One stored build file could not be opened from here: machine-read page data of C
 
 ## 2. Work already integrated
 
-- All 29,086 questions, 399 papers and the answers.
+- All 30,384 questions, 418 papers and the answers.
 - Law January 2002 Gujarati (50) and Social Work November 2025 Gujarati, with 6 more from December 2024 (106).
 - Corrections from the page check of English, Law and Physical Education, and 30 Chemical Sciences corrections.
-- 410 figures and page crops. Every file they name exists.
+- 437 figures and page crops. Every file they name exists.
 
 ## 3. Completed but not integrated
 
@@ -53,8 +54,8 @@ One stored build file could not be opened from here: machine-read page data of C
 | Compare Chemical Sciences text with the print | 981 | 5 PDFs for the known doubts; the other papers for a full check |
 | Look at the page where the machine could not match the text | 1,451 | The page, by eye |
 | Review flags | 852 | Mostly a subject expert |
-| Syllabus units read by Claude | 5,915 | Expert confirms |
-| Syllabus units doubtful or not set | 436 | Expert decides |
+| Syllabus units read by Claude | 5,917 | Expert confirms |
+| Syllabus units doubtful or not set | 1,732 | Someone reads each question against the unit list; an expert decides the doubtful ones |
 | Mathematics questions without an official key | 136 | An official key, if one exists |
 | Phone test, signing, approval to merge | - | You |
 
@@ -80,7 +81,7 @@ Please do not send any of these.
 | 5 | Gujarati | 1 | December 2003 Q21 |
 | 6 | Hindu Studies | 1 | November 2023: only to see whether Gujarati is printed (100 questions) |
 
-For Computer Science & Applications (19), Philosophy (22), Indian Culture (34), Yoga (35), Statistics (36): every Paper-II question paper, its final key and the syllabus.
+For Philosophy (22), Indian Culture (34), Yoga (35), Statistics (36): every Paper-II question paper, its final key and the syllabus.
 
 ## 7. Status and percentages by subject
 
@@ -106,7 +107,7 @@ For Computer Science & Applications (19), Philosophy (22), Indian Culture (34), 
 | 16 | Law | 1,300 | 1,300 | 1,300 | 1,300 | 50 of 1,300 | - | 0 | 90 | 0 | 0.0% | PARTIAL |
 | 17 | Commerce | 1,300 | 1,300 | 1,239 | 1,231 | 1,295 of 1,300 | - | 1,294 | 14 | 0 | 93.3% | PARTIAL |
 | 18 | Management | 800 | 800 | 777 | 758 | 50 of 50 | - | 0 | 3 | 0 | 0.0% | PARTIAL |
-| 19 | Computer Science & Applications | 0 | - | - | - | - | - | - | - | All | 0% | BLOCKED |
+| 19 | Computer Science & Applications | 1,298 | 0 | 0 | 0 | not printed | 27 of 27 | 0 | 0 | 0 | 0.0% | PARTIAL |
 | 20 | Earth Sciences | 600 | 600 | 575 | 546 | not printed | - | 600 | 3 | 0 | 90.5% | PARTIAL |
 | 21 | Physical Education | 1,300 | 1,300 | 1,300 | 1,300 | 444 of 1,300 | - | 0 | 14 | 0 | 0.0% | PARTIAL |
 | 22 | Philosophy | 0 | - | - | - | - | - | - | - | All | 0% | BLOCKED |
@@ -124,10 +125,11 @@ For Computer Science & Applications (19), Philosophy (22), Indian Culture (34), 
 | 34 | Indian Culture | 0 | - | - | - | - | - | - | - | All | 0% | BLOCKED |
 | 35 | Yoga | 0 | - | - | - | - | - | - | - | All | 0% | BLOCKED |
 | 36 | Statistics | 0 | - | - | - | - | - | - | - | All | 0% | BLOCKED |
-|  | **Total** | 29,086 | 28,950 | 26,935 | 26,640 | 4,394 missing | 410 of 410 | 22,631 | 852 | 34 | 61.4% | 26 PARTIAL, 5 BLOCKED |
+|  | **Total** | 30,384 | 28,950 | 26,935 | 26,640 | 4,394 missing | 437 of 437 | 22,631 | 852 | 34 | 58.8% | 32 PARTIAL, 4 BLOCKED |
 
 \* The files record these texts as checked against the paper, but the later machine check covered only the answers. For Hindi, Gujarati and Sanskrit the text column means the question in that language.
 
+- Computer Science & Applications: the owner's file states that all 1,298 answers match the official final keys. 0 is shown until that is checked here.
 - Chemical Sciences: only the 319 questions compared with stored crops count as confirmed.
 - The 136 questions without a matching answer are Mathematics questions that have no official key.
 - "Figures present" means that the picture file exists. Whether each picture is the right one was checked for Chemical Sciences only.
@@ -154,6 +156,7 @@ For Computer Science & Applications (19), Philosophy (22), Indian Culture (34), 
 - **Law (16):** copy 1,250 Gujarati texts (pages in hand); 47 doubtful keys; 14 print or scan problems; 29 other notes; expert confirms 1,228 units; 3 units doubtful or not set; 69 outside the syllabus, keep or not.
 - **Commerce (17):** look at 69 unmatched texts on the page; 8 doubtful keys; 5 Gujarati wordings to settle; 1 other notes; 6 outside the syllabus, keep or not.
 - **Management (18):** look at 42 unmatched texts on the page; 1 print or scan problems; 2 dated answers; expert confirms 761 units; 39 units doubtful or not set.
+- **Computer Science & Applications (19):** compare 1,298 answers and texts with the official keys and papers (the owner's file says this was done); expert confirms 2 units; 1296 units doubtful or not set.
 - **Earth Sciences (20):** look at 54 unmatched texts on the page; 3 doubtful keys.
 - **Physical Education (21):** copy 850 Gujarati texts (pages in hand); 8 doubtful keys; 6 Gujarati wordings to settle; expert confirms 1,274 units; 26 units doubtful or not set.
 - **Home Science (23):** look at 54 unmatched texts on the page; 44 doubtful keys; 1 Gujarati wordings to settle; 1 other notes; 1 dropped questions with a note.

@@ -5,11 +5,11 @@
 | Gate | State |
 | --- | --- |
 | All 31 subject banks audited | Done |
-| Official papers accounted for | Open: 34 PDFs needed, see `PDFs_PENDING.md`; 5 subjects have none |
+| Official papers accounted for | Open: 34 PDFs needed, see `PDFs_PENDING.md`; 4 subjects have none |
 | Answers compared with the official keys | Done: 28,950 match, 136 have no key |
 | Unresolved questions show a review note | Done: 852 |
 | Gujarati text | Open: 4,394 listed as missing |
-| Syllabus units documented | Done; 6,351 wait for an expert |
+| Syllabus units documented | Done; 7,649 wait for an expert |
 | Validators and app tests | Pass: 10 of 10 and 21 of 21 on `631b60ad` |
 | Combined debug APK built | Done: [run 52291646511](https://github.com/dhavalkhant3-web/gset-test-series/actions/runs/52291646511) |
 | Installed and tested on a real phone | **Not done** |

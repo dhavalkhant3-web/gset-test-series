@@ -2,7 +2,7 @@
 
 Built by `tool/build_master_reports.py` from the question banks and `reports/audit/`. Do not edit by hand.
 
-28,950 answers match the official final key, and none differs. The keys were compared on 27 December 2026; no answer has changed since.
+28,950 answers match the official final key, and none differs. For Computer Science & Applications the owner's file states a match for all 1,298; not checked again here. The keys were compared on 27 December 2026; no answer has changed since.
 
 | Code | Subject | Questions | Match the key | No official key | Dropped by the key | Key looks doubtful |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -28,6 +28,7 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 | 16 | Law | 1,300 | 1,300 | 0 | 3 | 47 |
 | 17 | Commerce | 1,300 | 1,300 | 0 | 9 | 8 |
 | 18 | Management | 800 | 800 | 0 | 3 | 0 |
+| 19 | Computer Science & Applications | 1,298 | 0 | 0 | 0 | 0 |
 | 20 | Earth Sciences | 600 | 600 | 0 | 1 | 3 |
 | 21 | Physical Education | 1,300 | 1,300 | 0 | 1 | 8 |
 | 23 | Home Science | 1,200 | 1,200 | 0 | 1 | 44 |

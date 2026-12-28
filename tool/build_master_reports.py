@@ -20,6 +20,7 @@ check = load(OUT / "official_source_check.json")["papers"]
 key_ok = Counter()
 for p in check:
     key_ok[p["code"]] += p["answers_matching"]
+owner = load(A / "owner_supplied_banks.json")  # received as a finished file; keys and text not checked again here
 order = FIRST + sorted(c for c in summary if c not in FIRST)
 PAGE = defaultdict(list)  # single questions that need a printed page
 PAGE["03"] = ["Chemical Sciences December 2021, whole paper, Q6 first|dec21/dec2103.pdf", "Chemical Sciences November 2023, whole paper, Q73 first|nov23/nov2303.pdf",
@@ -42,7 +43,7 @@ def facts(code):
     unit = {k.split(":")[1]: v for k, v in o.items() if k.startswith("syllabus_unit")}
     left = sum(unit.get(k, 0) for k in ("provisional", "pending", "content_reviewed"))
     pdfs = len({p["official_paper"] for p in gu if p["code"] == code and code not in HELD} | {B + x.split("|")[1] for x in PAGE[code]})
-    open_items = sum(flags.values()) + left + o.get("gujarati_text_missing", 0) + o.get("text_not_proofread_by_eye", 0) + sum(v for k, v in o.items() if k.startswith("text_not_machine")) + (1 if code == "03" else 0)
+    open_items = sum(flags.values()) + left + o.get("gujarati_text_missing", 0) + o.get("text_not_proofread_by_eye", 0) + sum(v for k, v in o.items() if k.startswith("text_not_machine")) + (1 if code == "03" or code in owner else 0)
     return dict(name=summary[code]["subject"], q=len(q), papers=len({x.get("paper_id") or x.get("paperId") for x in q}),
                 marked=sum(x.get("source_verified") is True for x in q), key=key_ok[code], flags=flags, unit=unit, left=left,
                 gu=o.get("gujarati_text_missing", 0), unread=sum(v for k, v in o.items() if k.startswith("text_not_machine")),
@@ -66,6 +67,7 @@ for c in order:
     f = F[c]
     t += f"| {c} | {f['name']} | {f['papers']} | {n(f['q'])} | {n(f['marked'])} | {n(f['key'])} | {n(f['gu'])} | {n(f['left'])} | {n(flags(f))} | {f['pdfs']} | {'Complete' if f['done'] else 'Partial'} |\n"
 t += f"|  | **Total** | {tot('papers')} | {n(tot('q'))} | {n(tot('marked'))} | {n(tot('key'))} | {n(tot('gu'))} | {n(tot('left'))} | {n(sum(map(flags, F.values())))} | {tot('pdfs')} | {sum(f['done'] for f in F.values())} complete |\n"
+t += "\nComputer Science & Applications came as a finished file from the owner on 28 December 2026. The file says that all 1,298 answers are the official final key and that the text was read twice. That was not checked again here, so 0 is shown under the key.\n"
 t += "\nBlocked, no bank: " + ", ".join(f"{s['name_en']} ({c})" for c, s in subjects.items() if c not in F) + ".\n"
 only = sum(F[c]["q"] for c in ("01", "02", "03", "05", "06", "07"))
 t += (f"\n## How far to trust \"marked compared with print\"\n\nThe mark comes from several rounds of work and is not equally strong.\n\n"
@@ -87,6 +89,8 @@ for c in order:
         items.append(f"Gujarati text for {n(f['gu'])} questions. " + (f"All {sum(p['code'] == c for p in gu)} papers are in hand as page images; no PDF is needed." if c in HELD else f"Needs {sum(p['code'] == c for p in gu)} official papers."))
     if c == "03":
         items.append(f"Compare the text of {n(chem['not_compared_with_a_page_in_this_check'])} questions with the printed pages. Start with December 2021 and November 2023.")
+    if c in owner:
+        items.append(f"Compare {n(f['q'])} answers and texts with the official keys and papers. The owner's file says this was done; it was not checked again here.")
     if f["unread"]:
         items.append(f"Look at the printed page for {n(f['unread'])} questions whose text the machine could not match.")
     for k, v in sorted(f["flags"].items(), key=lambda x: -x[1]):
@@ -138,7 +142,7 @@ t += f"\n\n## Read on gujaratset.ac.in on 28 December 2026: {len(seen)}\n\nThey 
 t += "".join(f"| {s.replace('_', ' ').title()} | [{u.rsplit('/', 1)[1]}]({u}) |\n" for u, (s, d) in sorted(seen.items(), key=lambda x: (x[1], x[0])))
 write("PDFs_RECEIVED.md", t)
 
-t = "# Answer key audit\n\n" + HEAD + f"{n(tot('key'))} answers match the official final key, and none differs. The keys were compared on 27 December 2026; no answer has changed since.\n\n| Code | Subject | Questions | Match the key | No official key | Dropped by the key | Key looks doubtful |\n| --- | --- | --- | --- | --- | --- | --- |\n"
+t = "# Answer key audit\n\n" + HEAD + f"{n(tot('key'))} answers match the official final key, and none differs. For Computer Science & Applications the owner's file states a match for all 1,298; not checked again here. The keys were compared on 27 December 2026; no answer has changed since.\n\n| Code | Subject | Questions | Match the key | No official key | Dropped by the key | Key looks doubtful |\n| --- | --- | --- | --- | --- | --- | --- |\n"
 for c in order:
     q = rows_of(c)
     none = sum(x.get("official_key_status") == "not_available" for x in q)
