@@ -26,7 +26,7 @@ COMPLETED: done. VERIFIED: done and checked by a test or a source. PENDING: can 
 | Expert-review sheets | COMPLETED | 1,136 questions in `reports/expert_review/`, guide in `reports/EXPERT_REVIEW_GUIDE.md` |
 | Outside the current syllabus | COMPLETED | 104 marked separately |
 | Figures | VERIFIED | Six Chemistry figures and one Psychology figure added; no broken links |
-| Gujarati text | BLOCKED | 4,844 missing. 2,550 (Law, Physical Education) can be copied from recovered page images; for the rest see `reports/PDFs_PENDING.md` |
+| Gujarati text | BLOCKED | 4,544 missing. 2,250 (Law, Physical Education) can be copied from recovered page images; for the rest see `reports/PDFs_PENDING.md` |
 | Five subjects without papers | BLOCKED | Hidden; official papers, keys and syllabus needed |
 | App fixes | VERIFIED | 21 of 21 tests passed on commit `631b60ad` |
 | Paper-reading tool | COMPLETED | `tool/paper_to_json.py`; drafts only |

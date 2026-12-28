@@ -2,15 +2,15 @@
  "questions": 29086,
  "without_open_items": 18826,
  "open": {
-  "gujarati_text_missing": 4844,
+  "gujarati_text_missing": 4544,
   "review_flag:dated_answer": 10,
-  "review_flag:gujarati_differs_or_unclear": 88,
+  "review_flag:gujarati_differs_or_unclear": 92,
   "review_flag:independent_review_pending": 163,
   "review_flag:no_official_answer": 136,
   "review_flag:not_evaluated_by_official_key": 2,
-  "review_flag:official_key_doubtful": 370,
+  "review_flag:official_key_doubtful": 371,
   "review_flag:other_note": 35,
-  "review_flag:print_or_scan_problem": 42,
+  "review_flag:print_or_scan_problem": 41,
   "syllabus_unit:content_reviewed": 5915,
   "syllabus_unit:outside": 104,
   "syllabus_unit:pending": 16,
@@ -208,9 +208,9 @@
    "without_open_items": 0,
    "open": {
     "gujarati_text_missing": 1250,
-    "review_flag:official_key_doubtful": 46,
+    "review_flag:official_key_doubtful": 47,
     "review_flag:other_note": 29,
-    "review_flag:print_or_scan_problem": 15,
+    "review_flag:print_or_scan_problem": 14,
     "syllabus_unit:content_reviewed": 1228,
     "syllabus_unit:outside": 69,
     "syllabus_unit:provisional": 3
@@ -263,7 +263,8 @@
    "questions": 1300,
    "without_open_items": 0,
    "open": {
-    "gujarati_text_missing": 1300,
+    "gujarati_text_missing": 1000,
+    "review_flag:gujarati_differs_or_unclear": 4,
     "review_flag:official_key_doubtful": 8,
     "syllabus_unit:content_reviewed": 1274,
     "syllabus_unit:provisional": 26

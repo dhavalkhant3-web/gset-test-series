@@ -29,7 +29,7 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 | 17 | Commerce | 19 | 1,300 | 1,300 | 1,300 | 0 | 0 | 14 | 0 | Partial |
 | 18 | Management | 9 | 800 | 800 | 800 | 0 | 800 | 3 | 0 | Partial |
 | 20 | Earth Sciences | 6 | 600 | 600 | 600 | 0 | 0 | 3 | 0 | Partial |
-| 21 | Physical Education | 19 | 1,300 | 1,300 | 1,300 | 1,300 | 1,300 | 8 | 0 | Partial |
+| 21 | Physical Education | 19 | 1,300 | 1,300 | 1,300 | 1,000 | 1,300 | 12 | 0 | Partial |
 | 23 | Home Science | 17 | 1,200 | 1,200 | 1,200 | 0 | 0 | 47 | 0 | Partial |
 | 28 | Hindu Studies | 3 | 300 | 300 | 300 | 100 | 8 | 30 | 1 | Partial |
 | 29 | Indian Knowledge System | 3 | 300 | 300 | 300 | 0 | 0 | 0 | 0 | Partial |
@@ -37,7 +37,7 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 | 31 | Performing Art - Dance/Drama/Theatre | 3 | 300 | 300 | 300 | 0 | 2 | 0 | 0 | Partial |
 | 32 | Public Administration | 3 | 300 | 300 | 300 | 0 | 0 | 28 | 0 | Partial |
 | 33 | Visual Art | 3 | 300 | 286 | 300 | 0 | 5 | 14 | 0 | Partial |
-|  | **Total** | 399 | 29,086 | 29,072 | 28,950 | 4,844 | 6,351 | 846 | 34 | 0 complete |
+|  | **Total** | 399 | 29,086 | 29,072 | 28,950 | 4,544 | 6,351 | 850 | 34 | 0 complete |
 
 Blocked, no bank: Computer Science & Applications (19), Philosophy (22), Indian Culture (34), Yoga (35), Statistics (36).
 

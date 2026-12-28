@@ -1,8 +1,10 @@
 # Gujarati text
 
-4,844 questions in 65 papers have no Gujarati text. 4,744 are in papers known to be printed in both languages. For Hindu Studies November 2023 (100) it is not known whether Gujarati was printed. The app shows English with a notice. No translation was added.
+4,544 questions in 59 papers have no Gujarati text. 4,444 are in papers known to be printed in both languages. For Hindu Studies November 2023 (100) it is not known whether Gujarati was printed. The app shows English with a notice. No translation was added.
 
 Hindu Studies December 2024 (100) is no longer counted as missing. The question notes record an English-medium paper, and the official 2024 bulletin lists the medium as English.
+
+Physical Education January 2002, December 2002, December 2003, July 2004, July 2006 and December 2008 (300 questions) were copied from the recovered pages on 28 December, see `audit/gujarati_text_added.json`.
 
 Law January 2002 (50 questions) was added on 28 December, copied from the official paper by Claude. A machine reading agreed on 1,183 of 1,231 words, and the other 48 were checked on the page. A native reader should still sample it.
 
@@ -28,12 +30,6 @@ History was missed until 28 December: the catalogue calls it English, but all 14
 | Law (16) | nov23 | Q1-Q100 (100) | [nov2316.pdf](https://gujaratset.ac.in/assets/papers/paperII/nov23/nov2316.pdf) |
 | Law (16) | dec24 | Q1-Q100 (100) | [dec2416.pdf](https://gujaratset.ac.in/assets/papers/paperII/dec24/dec2416.pdf) |
 | Law (16) | nov25 | Q1-Q100 (100) | [nov2516.pdf](https://gujaratset.ac.in/assets/papers/paperII/nov25/nov2516.pdf) |
-| Physical Education (21) | jan02 | Q1-Q50 (50) | [jan0221.pdf](https://gujaratset.ac.in/assets/papers/paperII/jan02/jan0221.pdf) |
-| Physical Education (21) | dec02 | Q1-Q50 (50) | [dec0221.pdf](https://gujaratset.ac.in/assets/papers/paperII/dec02/dec0221.pdf) |
-| Physical Education (21) | dec03 | Q1-Q50 (50) | [dec0321.pdf](https://gujaratset.ac.in/assets/papers/paperII/dec03/dec0321.pdf) |
-| Physical Education (21) | jy04 | Q1-Q50 (50) | [jy0421.pdf](https://gujaratset.ac.in/assets/papers/paperII/jy04/jy0421.pdf) |
-| Physical Education (21) | jy06 | Q1-Q50 (50) | [jy0621.pdf](https://gujaratset.ac.in/assets/papers/paperII/jy06/jy0621.pdf) |
-| Physical Education (21) | dec08 | Q1-Q50 (50) | [dec0821.pdf](https://gujaratset.ac.in/assets/papers/paperII/dec08/dec0821.pdf) |
 | Physical Education (21) | oct10 | Q1-Q50 (50) | [oct1021.pdf](https://gujaratset.ac.in/assets/papers/paperII/oct10/oct1021.pdf) |
 | Physical Education (21) | oct11 | Q1-Q50 (50) | [oct1121.pdf](https://gujaratset.ac.in/assets/papers/paperII/oct11/oct1121.pdf) |
 | Physical Education (21) | sept13 | Q1-Q50 (50) | [sept1321.pdf](https://gujaratset.ac.in/assets/papers/paperII/sept13/sept1321.pdf) |

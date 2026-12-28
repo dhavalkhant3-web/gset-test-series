@@ -1,21 +1,23 @@
 # Recovered work and final backlog
 
-Date: 28 December 2026. Branch `integration/final-31-subject-release`, draft PR #33. `main` was not changed. No question was edited for this report.
+Date: 28 December 2026. Branch `integration/final-31-subject-release`, draft PR #33. `main` was not changed. The audit was finished before any question was edited (commit `b01940ac`). The numbers below include the work done since.
+
+**Done since the audit:** Gujarati text of 300 questions in 6 papers, copied from the recovered pages: physical_education_jan02, physical_education_dec02, physical_education_dec03, physical_education_jy04, physical_education_jy06, physical_education_dec08.
 
 ## Main results
 
 - The app data holds 29,086 questions in 26 subjects. 28,950 answers match the official final keys and none differs.
 - No subject is COMPLETE under your rule. 26 are PARTIAL and 5 are BLOCKED because they have no papers.
 - No finished question work was lost. Nothing on the 45 other branches is missing from the app data, apart from translations that must not count as official.
-- **Recovered:** page images of all 38 Law and Physical Education papers. 2,550 missing Gujarati texts can be copied from them. The earlier PDF list asked you for these papers by mistake.
-- **New gap:** the 14 History papers are printed in English and Gujarati, but earlier reports treated History as English only. Its 1,000 Gujarati texts are missing. The true total is 4,844, not 3,844.
+- **Recovered:** page images of all 38 Law and Physical Education papers. 2,550 missing Gujarati texts could be copied from them; 2,250 are left. The earlier PDF list asked you for these papers by mistake.
+- **New gap:** the 14 History papers are printed in English and Gujarati, but earlier reports treated History as English only. Its 1,000 Gujarati texts are missing. The true total was 4,844, not 3,844. Now 4,544.
 - **PDFs still needed: 34**, not 57, plus all papers of the 5 blocked subjects.
 
 ## 1. Work successfully recovered
 
 | What | Where it was | Use |
 | --- | --- | --- |
-| 928 page images covering all 2,600 Law and Physical Education questions, both languages | Work space, from the page check of 28 December | Copy 2,550 Gujarati texts |
+| 928 page images covering all 2,600 Law and Physical Education questions, both languages | Work space, from the page check of 28 December | Copy the Gujarati text; 2,250 left |
 | Page image of Law December 2019 Q62 | Same place | Settles the doubt: the paper itself prints options A and D alike |
 | Machine readings of the official papers and keys | Check runs of 27 December | Showed that History is bilingual |
 
@@ -46,11 +48,11 @@ One stored build file could not be opened from here: machine-read page data of C
 
 | Work | Questions | What it needs |
 | --- | --- | --- |
-| Copy Gujarati for Law and Physical Education | 2,550 | Nothing. The pages are in hand |
+| Copy Gujarati for Law and Physical Education | 2,250 | Nothing. The pages are in hand |
 | Copy Gujarati for History, Geography, Social Work and Hindu Studies | 2,294 | 28 PDFs |
 | Compare Chemical Sciences text with the print | 981 | 5 PDFs for the known doubts; the other papers for a full check |
 | Look at the page where the machine could not match the text | 1,451 | The page, by eye |
-| Review flags | 846 | Mostly a subject expert |
+| Review flags | 850 | Mostly a subject expert |
 | Syllabus units read by Claude | 5,915 | Expert confirms |
 | Syllabus units doubtful or not set | 436 | Expert decides |
 | Mathematics questions without an official key | 136 | An official key, if one exists |
@@ -106,7 +108,7 @@ For Computer Science & Applications (19), Philosophy (22), Indian Culture (34), 
 | 18 | Management | 800 | 800 | 777 | 758 | 50 of 50 | - | 0 | 3 | 0 | 0.0% | PARTIAL |
 | 19 | Computer Science & Applications | 0 | - | - | - | - | - | - | - | All | 0% | BLOCKED |
 | 20 | Earth Sciences | 600 | 600 | 575 | 546 | not printed | - | 600 | 3 | 0 | 90.5% | PARTIAL |
-| 21 | Physical Education | 1,300 | 1,300 | 1,300 | 1,300 | 0 of 1,300 | - | 0 | 8 | 0 | 0.0% | PARTIAL |
+| 21 | Physical Education | 1,300 | 1,300 | 1,300 | 1,300 | 296 of 1,300 | - | 0 | 12 | 0 | 0.0% | PARTIAL |
 | 22 | Philosophy | 0 | - | - | - | - | - | - | - | All | 0% | BLOCKED |
 | 23 | Home Science | 1,200 | 1,200 | 1,151 | 1,146 | 1,199 of 1,200 | 1 of 1 | 1,200 | 47 | 0 | 91.8% | PARTIAL |
 | 24 | Geography | 700 | 700 | 634 | 630 | 0 of 700 | - | 700 | 23 | 8 | 0.0% | PARTIAL |
@@ -122,7 +124,7 @@ For Computer Science & Applications (19), Philosophy (22), Indian Culture (34), 
 | 34 | Indian Culture | 0 | - | - | - | - | - | - | - | All | 0% | BLOCKED |
 | 35 | Yoga | 0 | - | - | - | - | - | - | - | All | 0% | BLOCKED |
 | 36 | Statistics | 0 | - | - | - | - | - | - | - | All | 0% | BLOCKED |
-|  | **Total** | 29,086 | 28,950 | 26,935 | 26,640 | 4,844 missing | 410 of 410 | 22,631 | 846 | 34 | 61.4% | 26 PARTIAL, 5 BLOCKED |
+|  | **Total** | 29,086 | 28,950 | 26,935 | 26,640 | 4,544 missing | 410 of 410 | 22,631 | 850 | 34 | 61.4% | 26 PARTIAL, 5 BLOCKED |
 
 \* The files record these texts as checked against the paper, but the later machine check covered only the answers. For Hindi, Gujarati and Sanskrit the text column means the question in that language.
 
@@ -149,11 +151,11 @@ For Computer Science & Applications (19), Philosophy (22), Indian Culture (34), 
 - **Education (13):** look at 48 unmatched texts on the page; 29 doubtful keys.
 - **Psychology (14):** look at 79 unmatched texts on the page; 3 doubtful keys; 19 Gujarati wordings to settle; expert confirms 1,226 units; 15 units doubtful or not set.
 - **Library & Information Science (15):** look at 184 unmatched texts on the page; 29 doubtful keys.
-- **Law (16):** copy 1,250 Gujarati texts (pages in hand); 46 doubtful keys; 15 print or scan problems; 29 other notes; expert confirms 1,228 units; 3 units doubtful or not set; 69 outside the syllabus, keep or not.
+- **Law (16):** copy 1,250 Gujarati texts (pages in hand); 47 doubtful keys; 14 print or scan problems; 29 other notes; expert confirms 1,228 units; 3 units doubtful or not set; 69 outside the syllabus, keep or not.
 - **Commerce (17):** look at 69 unmatched texts on the page; 8 doubtful keys; 5 Gujarati wordings to settle; 1 other notes; 6 outside the syllabus, keep or not.
 - **Management (18):** look at 42 unmatched texts on the page; 1 print or scan problems; 2 dated answers; expert confirms 761 units; 39 units doubtful or not set.
 - **Earth Sciences (20):** look at 54 unmatched texts on the page; 3 doubtful keys.
-- **Physical Education (21):** copy 1,300 Gujarati texts (pages in hand); 8 doubtful keys; expert confirms 1,274 units; 26 units doubtful or not set.
+- **Physical Education (21):** copy 1,000 Gujarati texts (pages in hand); 8 doubtful keys; 4 Gujarati wordings to settle; expert confirms 1,274 units; 26 units doubtful or not set.
 - **Home Science (23):** look at 54 unmatched texts on the page; 44 doubtful keys; 1 Gujarati wordings to settle; 1 other notes; 1 dropped questions with a note.
 - **Geography (24):** copy 700 Gujarati texts (PDFs needed); look at 70 unmatched texts on the page; 23 doubtful keys.
 - **Social Work (25):** copy 494 Gujarati texts (PDFs needed); look at 24 unmatched texts on the page; 3 doubtful keys; 5 units doubtful or not set.
@@ -168,8 +170,8 @@ For Computer Science & Applications (19), Philosophy (22), Indian Culture (34), 
 
 ## 8. Next steps, in order
 
-1. **Physical Education Gujarati, 1,300.** Read each saved page by eye and copy question and options. One paper per commit. Unclear words stay flagged. Nothing is translated.
-2. **Law Gujarati, 1,250.** Same method.
+1. **Physical Education Gujarati, 1,000 left.** Read each saved page by eye and copy question and options. One paper per commit. Unclear words stay flagged. Nothing is translated.
+2. **Law Gujarati, 1,250 left.** Same method.
 3. **When the PDFs arrive:** Geography, Social Work, History, then Chemical Sciences, Gujarati and Hindu Studies.
 4. **Unmatched texts, 1,451.** Needs the pages. English, Law and Physical Education are already done.
 5. **Expert sheets** in `reports/expert_review/`: put the returned answers into the app.

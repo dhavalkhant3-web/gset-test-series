@@ -20,6 +20,7 @@ opened = {r["id"] for r in ledger if r["open"]}
 key = Counter()
 for p in load(ROOT / "reports/official_source_check.json")["papers"]:
     key[p["code"]] += p["answers_matching"]
+added = load(A / "gujarati_text_added.json")["papers"]
 pages = len(load(A / "recovered_page_images.json")["images"])
 PDFS = {"24": 8, "25": 5, "08": 14, "03": 5, "06": 1, "28": 1}
 assert all(PDFS[c] == sum(p["code"] == c for p in gu) for c in ("24", "25", "08", "28"))
@@ -57,22 +58,24 @@ pct = lambda a, b: f"{100 * a / b:.1f}%" if a in (0, b) or 0.1 <= 100 * a / b < 
 
 t = f"""# Recovered work and final backlog
 
-Date: 28 December 2026. Branch `integration/final-31-subject-release`, draft PR #33. `main` was not changed. No question was edited for this report.
+Date: 28 December 2026. Branch `integration/final-31-subject-release`, draft PR #33. `main` was not changed. The audit was finished before any question was edited (commit `b01940ac`). The numbers below include the work done since.
+
+**Done since the audit:** Gujarati text of {n(sum(p['questions'] for p in added))} questions in {len(added)} papers, copied from the recovered pages: {', '.join(p['paper'] for p in added)}.
 
 ## Main results
 
 - The app data holds {n(T('q'))} questions in 26 subjects. {n(T('key'))} answers match the official final keys and none differs.
 - No subject is COMPLETE under your rule. 26 are PARTIAL and 5 are BLOCKED because they have no papers.
 - No finished question work was lost. Nothing on the 45 other branches is missing from the app data, apart from translations that must not count as official.
-- **Recovered:** page images of all 38 Law and Physical Education papers. {n(in_hand)} missing Gujarati texts can be copied from them. The earlier PDF list asked you for these papers by mistake.
-- **New gap:** the 14 History papers are printed in English and Gujarati, but earlier reports treated History as English only. Its 1,000 Gujarati texts are missing. The true total is {n(missing)}, not 3,844.
+- **Recovered:** page images of all 38 Law and Physical Education papers. 2,550 missing Gujarati texts could be copied from them; {n(in_hand)} are left. The earlier PDF list asked you for these papers by mistake.
+- **New gap:** the 14 History papers are printed in English and Gujarati, but earlier reports treated History as English only. Its 1,000 Gujarati texts are missing. The true total was 4,844, not 3,844. Now {n(missing)}.
 - **PDFs still needed: {need}**, not 57, plus all papers of the 5 blocked subjects.
 
 ## 1. Work successfully recovered
 
 | What | Where it was | Use |
 | --- | --- | --- |
-| {pages} page images covering all 2,600 Law and Physical Education questions, both languages | Work space, from the page check of 28 December | Copy {n(in_hand)} Gujarati texts |
+| {pages} page images covering all 2,600 Law and Physical Education questions, both languages | Work space, from the page check of 28 December | Copy the Gujarati text; {n(in_hand)} left |
 | Page image of Law December 2019 Q62 | Same place | Settles the doubt: the paper itself prints options A and D alike |
 | Machine readings of the official papers and keys | Check runs of 27 December | Showed that History is bilingual |
 
@@ -192,8 +195,8 @@ for c in sorted(R):
 t += f"""
 ## 8. Next steps, in order
 
-1. **Physical Education Gujarati, 1,300.** Read each saved page by eye and copy question and options. One paper per commit. Unclear words stay flagged. Nothing is translated.
-2. **Law Gujarati, 1,250.** Same method.
+1. **Physical Education Gujarati, {n(R['21']['miss'])} left.** Read each saved page by eye and copy question and options. One paper per commit. Unclear words stay flagged. Nothing is translated.
+2. **Law Gujarati, {n(R['16']['miss'])} left.** Same method.
 3. **When the PDFs arrive:** Geography, Social Work, History, then Chemical Sciences, Gujarati and Hindu Studies.
 4. **Unmatched texts, {n(T('unread'))}.** Needs the pages. English, Law and Physical Education are already done.
 5. **Expert sheets** in `reports/expert_review/`: put the returned answers into the app.
