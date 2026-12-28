@@ -155,9 +155,9 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 
 ## Physical Education (21)
 
-- Gujarati text for 1,000 questions. All 13 papers are in hand as page images; no PDF is needed.
+- Gujarati text for 850 questions. All 10 papers are in hand as page images; no PDF is needed.
 - 8 official keys that look wrong.
-- 4 questions where Gujarati differs or is unclear.
+- 6 questions where Gujarati differs or is unclear.
 - 26 doubtful syllabus units.
 - 1,274 syllabus units read by Claude, for an expert to confirm.
 

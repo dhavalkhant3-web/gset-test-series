@@ -10,9 +10,9 @@
 | Law and Physical Education compared with the print | DONE, 2,600 questions |
 | Chemistry text compared with the print | OPEN, 981 questions |
 | Visual Art, 14 questions | OPEN, official keys in doubt |
-| Review flags | OPEN, 850 |
+| Review flags | OPEN, 852 |
 | Syllabus units | OPEN, 420 doubtful, 5,915 to be confirmed; affects unit-wise tests |
-| Gujarati | OPEN, 4,544; English is shown |
+| Gujarati | OPEN, 4,394; English is shown |
 | Real phone | NOT TESTED |
 | Signed APK and AAB | NOT BUILT |
 | Owner approval | NOT GIVEN |

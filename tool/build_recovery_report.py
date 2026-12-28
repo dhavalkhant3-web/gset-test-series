@@ -99,7 +99,7 @@ One stored build file could not be opened from here: machine-read page data of C
 | Visual Art, Gujarati for 300 questions | PR #12 (12 of them also in PR #22) | Leave out. The file calls it a translation by an assistant, and the official papers are in English |
 | Physical Sciences 95 and Mathematics 6 Gujarati texts | Older branches | Leave out. They have no official Gujarati source |
 | Different syllabus units: Geography 6 papers, Social Work 5, Environmental Sciences 6, Forensic Science 5 | PR #22 | A subject expert decides |
-| Different answers for 105 scored Mathematics, Physics, Chemistry and Life Sciences questions | Older branches | Leave out. The answers in the app match the official keys |
+| Different answers for 109 scored questions, nearly all in Mathematics, Physics and Chemistry | Older branches | Leave out. The answers in the app match the official keys |
 | History Paper-III | Older branch | Leave out. It is not Paper-II |
 
 ## 4. Work genuinely pending

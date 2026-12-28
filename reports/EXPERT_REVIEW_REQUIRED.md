@@ -2,14 +2,14 @@
 
 Built by `tool/build_master_reports.py` from the question banks and `reports/audit/`. Do not edit by hand.
 
-850 questions carry a review flag. The app shows the note with the question. The sheets to fill in are in `reports/expert_review/`, one per subject, with the guide in `EXPERT_REVIEW_GUIDE.md`.
+852 questions carry a review flag. The app shows the note with the question. The sheets to fill in are in `reports/expert_review/`, one per subject, with the guide in `EXPERT_REVIEW_GUIDE.md`.
 
 | Reason | Questions |
 | --- | --- |
 | Official keys that look wrong | 371 |
 | Questions waiting for a second content review | 163 |
 | Questions without an official answer | 136 |
-| Questions where Gujarati differs or is unclear | 92 |
+| Questions where Gujarati differs or is unclear | 94 |
 | Print or scan problems | 41 |
 | Other notes | 35 |
 | Answers that changed since the exam | 10 |
@@ -40,7 +40,7 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 | 17 | Commerce | 14 | 0 | 0 |
 | 18 | Management | 3 | 39 | 761 |
 | 20 | Earth Sciences | 3 | 0 | 0 |
-| 21 | Physical Education | 12 | 26 | 1,274 |
+| 21 | Physical Education | 14 | 26 | 1,274 |
 | 23 | Home Science | 47 | 0 | 0 |
 | 28 | Hindu Studies | 30 | 8 | 0 |
 | 30 | Music | 153 | 137 | 1 |

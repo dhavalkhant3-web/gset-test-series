@@ -2,22 +2,22 @@
 
 Date: 28 December 2026. Branch `integration/final-31-subject-release`, draft PR #33. `main` was not changed. The audit was finished before any question was edited (commit `b01940ac`). The numbers below include the work done since.
 
-**Done since the audit:** Gujarati text of 300 questions in 6 papers, copied from the recovered pages: physical_education_jan02, physical_education_dec02, physical_education_dec03, physical_education_jy04, physical_education_jy06, physical_education_dec08.
+**Done since the audit:** Gujarati text of 450 questions in 9 papers, copied from the recovered pages: physical_education_jan02, physical_education_dec02, physical_education_dec03, physical_education_jy04, physical_education_jy06, physical_education_dec08, physical_education_oct10, physical_education_oct11, physical_education_sept13.
 
 ## Main results
 
 - The app data holds 29,086 questions in 26 subjects. 28,950 answers match the official final keys and none differs.
 - No subject is COMPLETE under your rule. 26 are PARTIAL and 5 are BLOCKED because they have no papers.
 - No finished question work was lost. Nothing on the 45 other branches is missing from the app data, apart from translations that must not count as official.
-- **Recovered:** page images of all 38 Law and Physical Education papers. 2,550 missing Gujarati texts could be copied from them; 2,250 are left. The earlier PDF list asked you for these papers by mistake.
-- **New gap:** the 14 History papers are printed in English and Gujarati, but earlier reports treated History as English only. Its 1,000 Gujarati texts are missing. The true total was 4,844, not 3,844. Now 4,544.
+- **Recovered:** page images of all 38 Law and Physical Education papers. 2,550 missing Gujarati texts could be copied from them; 2,100 are left. The earlier PDF list asked you for these papers by mistake.
+- **New gap:** the 14 History papers are printed in English and Gujarati, but earlier reports treated History as English only. Its 1,000 Gujarati texts are missing. The true total was 4,844, not 3,844. Now 4,394.
 - **PDFs still needed: 34**, not 57, plus all papers of the 5 blocked subjects.
 
 ## 1. Work successfully recovered
 
 | What | Where it was | Use |
 | --- | --- | --- |
-| 928 page images covering all 2,600 Law and Physical Education questions, both languages | Work space, from the page check of 28 December | Copy the Gujarati text; 2,250 left |
+| 928 page images covering all 2,600 Law and Physical Education questions, both languages | Work space, from the page check of 28 December | Copy the Gujarati text; 2,100 left |
 | Page image of Law December 2019 Q62 | Same place | Settles the doubt: the paper itself prints options A and D alike |
 | Machine readings of the official papers and keys | Check runs of 27 December | Showed that History is bilingual |
 
@@ -41,18 +41,18 @@ One stored build file could not be opened from here: machine-read page data of C
 | Visual Art, Gujarati for 300 questions | PR #12 (12 of them also in PR #22) | Leave out. The file calls it a translation by an assistant, and the official papers are in English |
 | Physical Sciences 95 and Mathematics 6 Gujarati texts | Older branches | Leave out. They have no official Gujarati source |
 | Different syllabus units: Geography 6 papers, Social Work 5, Environmental Sciences 6, Forensic Science 5 | PR #22 | A subject expert decides |
-| Different answers for 105 scored Mathematics, Physics, Chemistry and Life Sciences questions | Older branches | Leave out. The answers in the app match the official keys |
+| Different answers for 109 scored questions, nearly all in Mathematics, Physics and Chemistry | Older branches | Leave out. The answers in the app match the official keys |
 | History Paper-III | Older branch | Leave out. It is not Paper-II |
 
 ## 4. Work genuinely pending
 
 | Work | Questions | What it needs |
 | --- | --- | --- |
-| Copy Gujarati for Law and Physical Education | 2,250 | Nothing. The pages are in hand |
+| Copy Gujarati for Law and Physical Education | 2,100 | Nothing. The pages are in hand |
 | Copy Gujarati for History, Geography, Social Work and Hindu Studies | 2,294 | 28 PDFs |
 | Compare Chemical Sciences text with the print | 981 | 5 PDFs for the known doubts; the other papers for a full check |
 | Look at the page where the machine could not match the text | 1,451 | The page, by eye |
-| Review flags | 850 | Mostly a subject expert |
+| Review flags | 852 | Mostly a subject expert |
 | Syllabus units read by Claude | 5,915 | Expert confirms |
 | Syllabus units doubtful or not set | 436 | Expert decides |
 | Mathematics questions without an official key | 136 | An official key, if one exists |
@@ -108,7 +108,7 @@ For Computer Science & Applications (19), Philosophy (22), Indian Culture (34), 
 | 18 | Management | 800 | 800 | 777 | 758 | 50 of 50 | - | 0 | 3 | 0 | 0.0% | PARTIAL |
 | 19 | Computer Science & Applications | 0 | - | - | - | - | - | - | - | All | 0% | BLOCKED |
 | 20 | Earth Sciences | 600 | 600 | 575 | 546 | not printed | - | 600 | 3 | 0 | 90.5% | PARTIAL |
-| 21 | Physical Education | 1,300 | 1,300 | 1,300 | 1,300 | 296 of 1,300 | - | 0 | 12 | 0 | 0.0% | PARTIAL |
+| 21 | Physical Education | 1,300 | 1,300 | 1,300 | 1,300 | 444 of 1,300 | - | 0 | 14 | 0 | 0.0% | PARTIAL |
 | 22 | Philosophy | 0 | - | - | - | - | - | - | - | All | 0% | BLOCKED |
 | 23 | Home Science | 1,200 | 1,200 | 1,151 | 1,146 | 1,199 of 1,200 | 1 of 1 | 1,200 | 47 | 0 | 91.8% | PARTIAL |
 | 24 | Geography | 700 | 700 | 634 | 630 | 0 of 700 | - | 700 | 23 | 8 | 0.0% | PARTIAL |
@@ -124,7 +124,7 @@ For Computer Science & Applications (19), Philosophy (22), Indian Culture (34), 
 | 34 | Indian Culture | 0 | - | - | - | - | - | - | - | All | 0% | BLOCKED |
 | 35 | Yoga | 0 | - | - | - | - | - | - | - | All | 0% | BLOCKED |
 | 36 | Statistics | 0 | - | - | - | - | - | - | - | All | 0% | BLOCKED |
-|  | **Total** | 29,086 | 28,950 | 26,935 | 26,640 | 4,544 missing | 410 of 410 | 22,631 | 850 | 34 | 61.4% | 26 PARTIAL, 5 BLOCKED |
+|  | **Total** | 29,086 | 28,950 | 26,935 | 26,640 | 4,394 missing | 410 of 410 | 22,631 | 852 | 34 | 61.4% | 26 PARTIAL, 5 BLOCKED |
 
 \* The files record these texts as checked against the paper, but the later machine check covered only the answers. For Hindi, Gujarati and Sanskrit the text column means the question in that language.
 
@@ -155,7 +155,7 @@ For Computer Science & Applications (19), Philosophy (22), Indian Culture (34), 
 - **Commerce (17):** look at 69 unmatched texts on the page; 8 doubtful keys; 5 Gujarati wordings to settle; 1 other notes; 6 outside the syllabus, keep or not.
 - **Management (18):** look at 42 unmatched texts on the page; 1 print or scan problems; 2 dated answers; expert confirms 761 units; 39 units doubtful or not set.
 - **Earth Sciences (20):** look at 54 unmatched texts on the page; 3 doubtful keys.
-- **Physical Education (21):** copy 1,000 Gujarati texts (pages in hand); 8 doubtful keys; 4 Gujarati wordings to settle; expert confirms 1,274 units; 26 units doubtful or not set.
+- **Physical Education (21):** copy 850 Gujarati texts (pages in hand); 8 doubtful keys; 6 Gujarati wordings to settle; expert confirms 1,274 units; 26 units doubtful or not set.
 - **Home Science (23):** look at 54 unmatched texts on the page; 44 doubtful keys; 1 Gujarati wordings to settle; 1 other notes; 1 dropped questions with a note.
 - **Geography (24):** copy 700 Gujarati texts (PDFs needed); look at 70 unmatched texts on the page; 23 doubtful keys.
 - **Social Work (25):** copy 494 Gujarati texts (PDFs needed); look at 24 unmatched texts on the page; 3 doubtful keys; 5 units doubtful or not set.
@@ -170,7 +170,7 @@ For Computer Science & Applications (19), Philosophy (22), Indian Culture (34), 
 
 ## 8. Next steps, in order
 
-1. **Physical Education Gujarati, 1,000 left.** Read each saved page by eye and copy question and options. One paper per commit. Unclear words stay flagged. Nothing is translated.
+1. **Physical Education Gujarati, 850 left.** Read each saved page by eye and copy question and options. One paper per commit. Unclear words stay flagged. Nothing is translated.
 2. **Law Gujarati, 1,250 left.** Same method.
 3. **When the PDFs arrive:** Geography, Social Work, History, then Chemical Sciences, Gujarati and Hindu Studies.
 4. **Unmatched texts, 1,451.** Needs the pages. English, Law and Physical Education are already done.
