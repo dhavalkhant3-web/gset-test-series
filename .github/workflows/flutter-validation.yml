@@ -53,6 +53,8 @@ jobs:
           test -s "$APK"
           APKSIGNER=$(find "${ANDROID_HOME}/build-tools" -type f -name apksigner | sort -V | tail -n 1)
           "$APKSIGNER" verify "$APK"
+          AAPT=$(find "${ANDROID_HOME}/build-tools" -type f -name aapt | sort -V | tail -n 1)
+          "$AAPT" dump badging "$APK" | sed -n '1p' | tee -a "$GITHUB_STEP_SUMMARY"
           echo "APK commit=${GITHUB_SHA} bytes=$(stat -c %s "$APK") sha256=$(sha256sum "$APK" | cut -d' ' -f1)" | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Upload Debug APK artifact
         uses: actions/upload-artifact@v4
