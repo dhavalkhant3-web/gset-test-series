@@ -12,7 +12,7 @@
 | Visual Art, 14 questions | OPEN, official keys in doubt |
 | Review flags | OPEN, 846 |
 | Syllabus units | OPEN, 420 doubtful, 5,915 to be confirmed; affects unit-wise tests |
-| Gujarati | OPEN, 3,844; English is shown |
+| Gujarati | OPEN, 4,844; English is shown |
 | Real phone | NOT TESTED |
 | Signed APK and AAB | NOT BUILT |
 | Owner approval | NOT GIVEN |

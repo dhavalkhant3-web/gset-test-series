@@ -10,7 +10,7 @@
 6. **Syllabus units:** 22,631 confirmed, 5,915 read in short form by Claude and waiting for an expert, 420 doubtful, 16 missing, 104 outside the syllabus.
 7. **Review flags:** 846 (1,255 on 27 December). Sheets for the experts: `reports/EXPERT_REVIEW_GUIDE.md`.
 8. **Figures:** all linked files exist; no question marked with a figure lacks it.
-9. **Languages:** 3,844 questions have no Gujarati text and show English with a notice.
+9. **Languages:** 4,844 questions have no Gujarati text and show English. This includes 1,000 History questions that earlier reports missed.
 10. **Duplicates:** no duplicate question IDs.
 11. **Tests:** 10 of 10 validators pass on the current data. 21 of 21 app tests passed on `631b60ad`.
 12. **GitHub Actions:** all 8 runs passed on `631b60ad`. The failed Geography run 52220028853 belongs to PR #22; see `reports/AUTOMATED_TEST_REPORT.md`.

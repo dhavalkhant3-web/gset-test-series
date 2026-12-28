@@ -1,5 +1,5 @@
 {
- "data_commit": "8b06b959617ff88c1a12cfd3a38b7aa0330e9620",
+ "data_commit": "10ca6878a2d085bf960e7e7d96a0eb650b4c2cb4",
  "subjects_with_banks": 31,
  "totals": {
   "papers": 399,
@@ -17,7 +17,7 @@
   "mapping_pending": 16,
   "mapping_outside_syllabus": 104,
   "text_machine_matched": 19868,
-  "gujarati_text_missing": 3844
+  "gujarati_text_missing": 4844
  },
  "subjects": [
   {
@@ -193,7 +193,7 @@
    "mapping_provisional": 24,
    "mapping_pending": 0,
    "mapping_outside_syllabus": 25,
-   "gujarati_text_missing": "n/a",
+   "gujarati_text_missing": 1000,
    "status": "REVIEW_REQUIRED"
   },
   {

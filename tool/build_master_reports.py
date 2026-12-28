@@ -25,7 +25,7 @@ PAGE = defaultdict(list)  # single questions that need a printed page
 PAGE["03"] = ["Chemical Sciences December 2021, whole paper, Q6 first|dec21/dec2103.pdf", "Chemical Sciences November 2023, whole paper, Q73 first|nov23/nov2303.pdf",
               "Chemical Sciences August 2017, Q44|aug17/aug1703.pdf", "Chemical Sciences July 2006, Q18 and Q27|jy06/jy0603.pdf", "Chemical Sciences October 2011, Q30|oct11/oct1103.pdf"]
 PAGE["06"] = ["Gujarati December 2003, Q21|dec03/dec0306.pdf"]
-PAGE["16"] = ["Law December 2019, Q62|dec19/dec1916.pdf"]
+HELD = {"16", "21"}  # every page of these papers was recovered, see recovered_page_images.json; no PDF is needed
 
 
 def rows_of(code):
@@ -41,8 +41,8 @@ def facts(code):
     flags = {k.split(":")[1]: v for k, v in o.items() if k.startswith("review_flag")}
     unit = {k.split(":")[1]: v for k, v in o.items() if k.startswith("syllabus_unit")}
     left = sum(unit.get(k, 0) for k in ("provisional", "pending", "content_reviewed"))
-    pdfs = len({p["official_paper"] for p in gu if p["code"] == code} | {B + x.split("|")[1] for x in PAGE[code]})
-    open_items = sum(flags.values()) + left + o.get("gujarati_text_missing", 0) + o.get("text_not_proofread_by_eye", 0) + (1 if code == "03" else 0)
+    pdfs = len({p["official_paper"] for p in gu if p["code"] == code and code not in HELD} | {B + x.split("|")[1] for x in PAGE[code]})
+    open_items = sum(flags.values()) + left + o.get("gujarati_text_missing", 0) + o.get("text_not_proofread_by_eye", 0) + sum(v for k, v in o.items() if k.startswith("text_not_machine")) + (1 if code == "03" else 0)
     return dict(name=summary[code]["subject"], q=len(q), papers=len({x.get("paper_id") or x.get("paperId") for x in q}),
                 marked=sum(x.get("source_verified") is True for x in q), key=key_ok[code], flags=flags, unit=unit, left=left,
                 gu=o.get("gujarati_text_missing", 0), unread=sum(v for k, v in o.items() if k.startswith("text_not_machine")),
@@ -60,7 +60,7 @@ def write(name, text):
 
 
 t = "# Progress by subject\n\n" + HEAD
-t += ("**Complete** means no review flag, no open syllabus unit, no missing Gujarati and no known text problem. **Partial** means the subject works in the app but has open items.\n\n"
+t += ("**Complete** means no review flag, no open syllabus unit, no missing Gujarati and no text that still needs a look at the page. **Partial** means the subject works in the app but has open items.\n\n"
       "| Code | Subject | Papers | Questions | Marked compared with print | Answers matching the key | Gujarati missing | Units open | Flags | PDFs needed | Status |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n")
 for c in order:
     f = F[c]
@@ -84,9 +84,11 @@ for c in order:
     t += f"## {f['name']} ({c})\n\n"
     items = []
     if f["gu"]:
-        items.append(f"Gujarati text for {n(f['gu'])} questions. Needs {sum(p['code'] == c for p in gu)} official papers.")
+        items.append(f"Gujarati text for {n(f['gu'])} questions. " + (f"All {sum(p['code'] == c for p in gu)} papers are in hand as page images; no PDF is needed." if c in HELD else f"Needs {sum(p['code'] == c for p in gu)} official papers."))
     if c == "03":
         items.append(f"Compare the text of {n(chem['not_compared_with_a_page_in_this_check'])} questions with the printed pages. Start with December 2021 and November 2023.")
+    if f["unread"]:
+        items.append(f"Look at the printed page for {n(f['unread'])} questions whose text the machine could not match.")
     for k, v in sorted(f["flags"].items(), key=lambda x: -x[1]):
         items.append(f"{n(v)} {NAME.get(k, k)}.")
     for k, w in (("provisional", "doubtful syllabus units"), ("pending", "questions without a syllabus unit"), ("content_reviewed", "syllabus units read by Claude, for an expert to confirm")):
@@ -102,7 +104,7 @@ write("SUBJECT_WISE_PENDING_WORK.md", t)
 t = "# Official PDFs needed\n\n" + HEAD + "Please attach these in the chat. Only question papers are needed. All final keys for the loaded papers were already compared. The links show which file is meant.\n\n"
 t += "| Order | Subject | Paper | File | Needed for |\n| --- | --- | --- | --- | --- |\n"
 k = 0
-groups = [("24", "gu"), ("25", "gu"), ("03", "page"), ("06", "page"), ("16", "both"), ("21", "gu"), ("28", "gu")]
+groups = [("24", "gu"), ("25", "gu"), ("08", "gu"), ("03", "page"), ("06", "page"), ("28", "gu")]
 listed = set()
 for c, kind in groups:
     if kind in ("page", "both"):
@@ -119,9 +121,10 @@ for c, kind in groups:
                 listed.add(p["paper"])
                 extra = [x.split("|")[0].split(", ")[1] for x in PAGE[c] if B + x.split("|")[1] == p["official_paper"]]
                 t += f"| {k} | {F[c]['name']} | {p['exam']} | [{p['official_paper'].rsplit('/', 1)[1]}]({p['official_paper']}) | Gujarati text of {p['question_numbers']} ({p['missing']}){'; check ' + extra[0] if extra else ''} |\n"
-assert listed == {p["paper"] for p in gu}
+assert listed == {p["paper"] for p in gu if p["code"] not in HELD}
 PENDING = k
 assert PENDING == tot("pdfs")
+t += "\nHindu Studies November 2023 may be an English-only paper. One look at any question page settles it.\n\n## Do not send: already recovered\n\nAll 19 Law and all 19 Physical Education papers. Page images of every question are in hand.\n"
 t += "\n## Subjects without any papers\n\nFor each: every Paper-II question paper, its final key, and the syllabus.\n\n" + "\n".join(f"- {s['name_en']} ({c})" for c, s in subjects.items() if c not in F) + "\n"
 write("PDFs_PENDING.md", t)
 

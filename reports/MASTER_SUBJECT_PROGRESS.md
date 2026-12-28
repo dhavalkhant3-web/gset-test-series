@@ -2,7 +2,7 @@
 
 Built by `tool/build_master_reports.py` from the question banks and `reports/audit/`. Do not edit by hand.
 
-**Complete** means no review flag, no open syllabus unit, no missing Gujarati and no known text problem. **Partial** means the subject works in the app but has open items.
+**Complete** means no review flag, no open syllabus unit, no missing Gujarati and no text that still needs a look at the page. **Partial** means the subject works in the app but has open items.
 
 | Code | Subject | Papers | Questions | Marked compared with print | Answers matching the key | Gujarati missing | Units open | Flags | PDFs needed | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10,7 +10,7 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 | 25 | Social Work | 6 | 600 | 600 | 600 | 494 | 5 | 3 | 5 | Partial |
 | 07 | Sanskrit | 11 | 850 | 850 | 850 | 0 | 0 | 15 | 0 | Partial |
 | 06 | Gujarati | 19 | 1,300 | 1,300 | 1,300 | 0 | 116 | 5 | 1 | Partial |
-| 08 | History | 14 | 1,000 | 1,000 | 1,000 | 0 | 24 | 16 | 0 | Partial |
+| 08 | History | 14 | 1,000 | 1,000 | 1,000 | 1,000 | 24 | 16 | 14 | Partial |
 | 27 | Forensic Science | 3 | 300 | 300 | 300 | 0 | 94 | 0 | 0 | Partial |
 | 26 | Environmental Sciences | 3 | 300 | 300 | 300 | 0 | 3 | 2 | 0 | Partial |
 | 01 | Mathematical Sciences | 19 | 1,436 | 1,436 | 1,300 | 0 | 0 | 136 | 0 | Partial |
@@ -25,19 +25,19 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 | 13 | Education | 19 | 1,300 | 1,300 | 1,300 | 0 | 0 | 29 | 0 | Partial |
 | 14 | Psychology | 19 | 1,300 | 1,300 | 1,300 | 0 | 1,241 | 22 | 0 | Partial |
 | 15 | Library & Information Science | 19 | 1,300 | 1,300 | 1,300 | 0 | 0 | 29 | 0 | Partial |
-| 16 | Law | 19 | 1,300 | 1,300 | 1,300 | 1,250 | 1,231 | 90 | 18 | Partial |
+| 16 | Law | 19 | 1,300 | 1,300 | 1,300 | 1,250 | 1,231 | 90 | 0 | Partial |
 | 17 | Commerce | 19 | 1,300 | 1,300 | 1,300 | 0 | 0 | 14 | 0 | Partial |
 | 18 | Management | 9 | 800 | 800 | 800 | 0 | 800 | 3 | 0 | Partial |
 | 20 | Earth Sciences | 6 | 600 | 600 | 600 | 0 | 0 | 3 | 0 | Partial |
-| 21 | Physical Education | 19 | 1,300 | 1,300 | 1,300 | 1,300 | 1,300 | 8 | 19 | Partial |
+| 21 | Physical Education | 19 | 1,300 | 1,300 | 1,300 | 1,300 | 1,300 | 8 | 0 | Partial |
 | 23 | Home Science | 17 | 1,200 | 1,200 | 1,200 | 0 | 0 | 47 | 0 | Partial |
 | 28 | Hindu Studies | 3 | 300 | 300 | 300 | 100 | 8 | 30 | 1 | Partial |
-| 29 | Indian Knowledge System | 3 | 300 | 300 | 300 | 0 | 0 | 0 | 0 | Complete |
+| 29 | Indian Knowledge System | 3 | 300 | 300 | 300 | 0 | 0 | 0 | 0 | Partial |
 | 30 | Music | 3 | 300 | 300 | 300 | 0 | 138 | 153 | 0 | Partial |
 | 31 | Performing Art - Dance/Drama/Theatre | 3 | 300 | 300 | 300 | 0 | 2 | 0 | 0 | Partial |
 | 32 | Public Administration | 3 | 300 | 300 | 300 | 0 | 0 | 28 | 0 | Partial |
 | 33 | Visual Art | 3 | 300 | 286 | 300 | 0 | 5 | 14 | 0 | Partial |
-|  | **Total** | 399 | 29,086 | 29,072 | 28,950 | 3,844 | 6,351 | 846 | 57 | 1 complete |
+|  | **Total** | 399 | 29,086 | 29,072 | 28,950 | 4,844 | 6,351 | 846 | 34 | 0 complete |
 
 Blocked, no bank: Computer Science & Applications (19), Philosophy (22), Indian Culture (34), Yoga (35), Statistics (36).
 
@@ -48,4 +48,4 @@ The mark comes from several rounds of work and is not equally strong.
 - English 1,050, Law 1,300 and Physical Education 1,300: every page was compared on 28 December 2026.
 - Chemical Sciences: 319 questions were compared with page crops stored in the project. 30 needed a correction, some with a wrong option. The other 981 were not part of that check and may hold similar errors, mostly in December 2021 and November 2023.
 - Mathematics, Physics, Chemistry, Hindi, Gujarati and Sanskrit (7,486 questions): a machine compared the answers with the keys, but not the question text.
-- The other subjects: the text was also matched by machine with the scans; 1,732 questions could not be matched, which is not a confirmed error.
+- The other subjects: the text was also matched by machine with the scans; 1,451 questions could not be matched, which is not a confirmed error.

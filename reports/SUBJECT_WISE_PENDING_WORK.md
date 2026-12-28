@@ -5,11 +5,13 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 ## Geography (24)
 
 - Gujarati text for 700 questions. Needs 8 official papers.
+- Look at the printed page for 70 questions whose text the machine could not match.
 - 23 official keys that look wrong.
 
 ## Social Work (25)
 
 - Gujarati text for 494 questions. Needs 5 official papers.
+- Look at the printed page for 24 questions whose text the machine could not match.
 - 3 official keys that look wrong.
 - 5 doubtful syllabus units.
 
@@ -26,6 +28,8 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 
 ## History (08)
 
+- Gujarati text for 1,000 questions. Needs 14 official papers.
+- Look at the printed page for 84 questions whose text the machine could not match.
 - 14 official keys that look wrong.
 - 2 other notes.
 - 24 doubtful syllabus units.
@@ -33,11 +37,13 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 
 ## Forensic Science (27)
 
+- Look at the printed page for 10 questions whose text the machine could not match.
 - 5 doubtful syllabus units.
 - 89 syllabus units read by Claude, for an expert to confirm.
 
 ## Environmental Sciences (26)
 
+- Look at the printed page for 40 questions whose text the machine could not match.
 - 1 official keys that look wrong.
 - 1 other notes.
 - 3 doubtful syllabus units.
@@ -60,6 +66,7 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 
 ## Life Sciences (04)
 
+- Look at the printed page for 48 questions whose text the machine could not match.
 - 7 official keys that look wrong.
 - 21 doubtful syllabus units.
 
@@ -71,16 +78,19 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 
 ## Sociology (09)
 
+- Look at the printed page for 97 questions whose text the machine could not match.
 - 39 official keys that look wrong.
 - 12 questions where Gujarati differs or is unclear.
 - 1 questions the key drops, with a note.
 
 ## Economics (10)
 
+- Look at the printed page for 84 questions whose text the machine could not match.
 - 37 official keys that look wrong.
 
 ## Political Science (11)
 
+- Look at the printed page for 155 questions whose text the machine could not match.
 - 14 official keys that look wrong.
 - 8 answers that changed since the exam.
 - 3 questions where Gujarati differs or is unclear.
@@ -88,6 +98,7 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 
 ## English (12)
 
+- Look at the printed page for 13 questions whose text the machine could not match.
 - 9 official keys that look wrong.
 - 8 print or scan problems.
 - 17 doubtful syllabus units.
@@ -95,10 +106,12 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 
 ## Education (13)
 
+- Look at the printed page for 48 questions whose text the machine could not match.
 - 29 official keys that look wrong.
 
 ## Psychology (14)
 
+- Look at the printed page for 79 questions whose text the machine could not match.
 - 19 questions where Gujarati differs or is unclear.
 - 3 official keys that look wrong.
 - 15 doubtful syllabus units.
@@ -106,11 +119,12 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 
 ## Library & Information Science (15)
 
+- Look at the printed page for 184 questions whose text the machine could not match.
 - 29 official keys that look wrong.
 
 ## Law (16)
 
-- Gujarati text for 1,250 questions. Needs 18 official papers.
+- Gujarati text for 1,250 questions. All 18 papers are in hand as page images; no PDF is needed.
 - 46 official keys that look wrong.
 - 29 other notes.
 - 15 print or scan problems.
@@ -120,6 +134,7 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 
 ## Commerce (17)
 
+- Look at the printed page for 69 questions whose text the machine could not match.
 - 8 official keys that look wrong.
 - 5 questions where Gujarati differs or is unclear.
 - 1 other notes.
@@ -127,6 +142,7 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 
 ## Management (18)
 
+- Look at the printed page for 42 questions whose text the machine could not match.
 - 2 answers that changed since the exam.
 - 1 print or scan problems.
 - 39 doubtful syllabus units.
@@ -134,17 +150,19 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 
 ## Earth Sciences (20)
 
+- Look at the printed page for 54 questions whose text the machine could not match.
 - 3 official keys that look wrong.
 
 ## Physical Education (21)
 
-- Gujarati text for 1,300 questions. Needs 19 official papers.
+- Gujarati text for 1,300 questions. All 19 papers are in hand as page images; no PDF is needed.
 - 8 official keys that look wrong.
 - 26 doubtful syllabus units.
 - 1,274 syllabus units read by Claude, for an expert to confirm.
 
 ## Home Science (23)
 
+- Look at the printed page for 54 questions whose text the machine could not match.
 - 44 official keys that look wrong.
 - 1 questions where Gujarati differs or is unclear.
 - 1 questions the key drops, with a note.
@@ -153,16 +171,18 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 ## Hindu Studies (28)
 
 - Gujarati text for 100 questions. Needs 1 official papers.
+- Look at the printed page for 62 questions whose text the machine could not match.
 - 21 questions where Gujarati differs or is unclear.
 - 9 questions waiting for a second content review.
 - 8 doubtful syllabus units.
 
 ## Indian Knowledge System (29)
 
-Nothing open.
+- Look at the printed page for 38 questions whose text the machine could not match.
 
 ## Music (30)
 
+- Look at the printed page for 71 questions whose text the machine could not match.
 - 126 questions waiting for a second content review.
 - 22 questions where Gujarati differs or is unclear.
 - 5 print or scan problems.
@@ -172,15 +192,18 @@ Nothing open.
 
 ## Performing Art - Dance/Drama/Theatre (31)
 
+- Look at the printed page for 63 questions whose text the machine could not match.
 - 2 questions without a syllabus unit.
 - 4 questions outside the current syllabus: keep or not.
 
 ## Public Administration (32)
 
+- Look at the printed page for 12 questions whose text the machine could not match.
 - 28 questions waiting for a second content review.
 
 ## Visual Art (33)
 
+- Look at the printed page for 50 questions whose text the machine could not match.
 - 14 official keys that look wrong.
 - 5 doubtful syllabus units.
 - 14 questions not marked as compared, because the official key is in doubt.

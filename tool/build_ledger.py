@@ -63,6 +63,10 @@ def runs(numbers):
 
 def main():
     rows, summary, gujarati = [], {}, []
+    # Papers compared with the print page by page, by eye, on 28 December 2026: an unread machine match is no longer open there.
+    seen = {p["paper"] for p in load(OUT / "print_verification.json")["papers"]}
+    # Papers in which the official-source check read Gujarati script, whatever medium the catalogue names (History).
+    printed = {p["paper_id"] for p in load(ROOT / "reports/official_source_check.json")["papers"] if p.get("gujarati_printed")}
     for s in load(S / "subjects.json")["subjects"]:
         f = S / s["id"] / "questions.json"
         if not f.exists():
@@ -81,12 +85,12 @@ def main():
                 issues.append({"type": "syllabus_unit", "state": m, "unit": q.get("unit_id") or q.get("unit_number"),
                                "needs": {"content_reviewed": "Subject expert confirms", "provisional": "Someone reads the question against the official unit list",
                                          "pending": "Choose a unit", "outside": "Decide: keep as extra practice or not"}[m]})
-            if q["id"] in text:
+            if q["id"] in text and pid not in seen:
                 issues.append({"type": "text_not_machine_matched", "class": text[q["id"]][0], "stem_read_percent": round(text[q["id"]][1]), "needs": "Compare with the printed paper by eye"})
-            bilingual = "Gujarati" in s["medium"] and s["medium"] != "Gujarati"
+            bilingual = ("Gujarati" in s["medium"] and s["medium"] != "Gujarati") or pid in printed
             # December 2024 Hindu Studies: the notes record an English-medium paper and the 2024 official bulletin.
             english_only = pid == "hindu_studies_dec24"
-            if bilingual and not english_only and not str(q.get("question_gu") or "").strip():
+            if bilingual and not english_only and not (str(q.get("question_gu") or "").strip() and not (s["medium"] == "English" and not re.search("[\u0a80-\u0aff]", q["question_gu"]))):
                 missing[pid][0].append(number)
                 missing[pid][2] = q.get("exam") or q.get("exam_session") or pid
                 issues.append({"type": "gujarati_text_missing", "needs": "Official bilingual paper"})
@@ -103,7 +107,7 @@ def main():
             if numbers:
                 gujarati.append({"code": s["code"], "subject": s["name_en"], "paper": pid, "exam": exam, "missing": len(numbers), "questions_in_paper": size,
                                  "question_numbers": runs(numbers), "official_paper": urls.get(pid, ""),
-                                 "current_status": "English shown, with a notice in Gujarati mode"})
+                                 "current_status": "English shown in Gujarati mode" if s["medium"] == "English" else "English shown, with a notice in Gujarati mode"})
     with open(OUT / "completion_ledger.jsonl", "w", encoding="utf-8") as fh:
         for r in rows:
             fh.write(json.dumps(r, ensure_ascii=False, separators=(",", ":")) + "\n")
