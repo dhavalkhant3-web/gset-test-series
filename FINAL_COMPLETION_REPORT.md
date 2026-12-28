@@ -5,20 +5,20 @@
 1. **Subjects:** 31 integrated, 5 hidden because no official papers are available.
 2. **Unique Paper-II questions:** 29,086.
 3. **Counts by subject:** `COMPLETION_LEDGER.md`.
-4. **Source verification:** 26,522 are compared with the printed paper. 2,564 are not: Law 1,250, Physical Education 1,300, Visual Art 14. English was completed on 28 December (1,050).
+4. **Source verification:** 29,072 are marked as compared with the printed paper. 14 are not: Visual Art, where the official key is in doubt. English (1,050), Law (1,300) and Physical Education (1,300) were completed on 28 December.
 5. **Answer keys:** 28,950 of 28,950 answers match the official key. 136 Mathematics questions have no official key and are not scored; see `reports/MATHEMATICS_136_INVESTIGATION.md`.
 6. **Syllabus units:** 22,631 confirmed, 5,915 read in short form by Claude and waiting for an expert, 420 doubtful, 16 missing, 104 outside the syllabus.
 7. **Review flags:** 829 (1,255 on 27 December). Sheets for the experts: `reports/EXPERT_REVIEW_GUIDE.md`.
 8. **Figures:** all linked files exist; no question marked with a figure lacks it.
 9. **Languages:** 3,844 questions have no Gujarati text and show English with a notice.
 10. **Duplicates:** no duplicate question IDs.
-11. **Tests:** 10 of 10 validators pass on the current data. 21 of 21 app tests passed on `7e4f7185`; they have not run on the changes of 28 December.
-12. **GitHub Actions:** all checks passed on `30dba3eb`. Nothing later has been uploaded, because GitHub refuses access until the account email is verified.
-13. **Debug APK:** version 1.60.0 from `7e4f7185`. It does not hold the corrections of 28 December. Version 1.60.1 is prepared but not built.
+11. **Tests:** 10 of 10 validators pass on the current data. 21 of 21 app tests passed on `efa7d1a5`.
+12. **GitHub Actions:** all 8 runs passed on `efa7d1a5`. The failed Geography run 52220028853 belongs to PR #22; see `reports/AUTOMATED_TEST_REPORT.md`.
+13. **Debug APK:** version 1.60.1 (61) from `efa7d1a5`, 204,416,172 bytes, SHA-256 `32049b2f78665e788816be1599e815397811920a413244d0d3a5fcc050016d84`. The build log confirms the version. The previous build was 1.60.0 (60) from `7e4f7185`.
 14. **Signed APK and AAB:** not built.
 15. **Unresolved:** `reports/FINAL_PENDING_WORK.md`.
-16. **Content commit:** `9f9736a562ed7c39fee1e40c421de355b90b4781`, on this machine only. Last uploaded commit: `30dba3ebb8b326a1c11cdf29ab9a707877f2075c`.
-17. **Artifact:** [debug APK 1.60.0](https://github.com/dhavalkhant3-web/gset-test-series/actions/runs/52085661798/artifacts/17966846942), expires 26 January 2027.
+16. **Content commit:** `efa7d1a53027f83ea1f11627f8a2578c4304cf31`. Later commits change reports only.
+17. **Artifact:** [debug APK 1.60.1](https://github.com/dhavalkhant3-web/gset-test-series/actions/runs/52272567577/artifacts/18039379672), expires 27 January 2027.
 
 ## Paper-reading tool
 

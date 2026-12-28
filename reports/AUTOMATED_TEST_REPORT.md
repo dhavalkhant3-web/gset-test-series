@@ -1,6 +1,6 @@
 # Automated tests
 
-Commit `7e4f7185`, [run 52085661798](https://github.com/dhavalkhant3-web/gset-test-series/actions/runs/52085661798): analysis without issues, 21 of 21 app tests passed, 10 of 10 validators passed, debug APK built. All other checks on the commit passed too.
+Commit `efa7d1a5`, [run 52272567577](https://github.com/dhavalkhant3-web/gset-test-series/actions/runs/52272567577): analysis without issues, 21 of 21 app tests passed, 10 of 10 validators passed, debug APK built. All other checks on the commit passed too.
 
 | Area | Checked by |
 | --- | --- |
@@ -14,6 +14,10 @@ Commit `7e4f7185`, [run 52085661798](https://github.com/dhavalkhant3-web/gset-te
 | Language button, English notice, passages, figures | quiz_flow_test |
 | 31 subjects shown, 5 hidden, search, no match | subject_hub_test |
 | Formulas | math_aware_text_test |
+
+## Geography check, run 52220028853
+
+The failed run belongs to PR #22 (branch `app/import-updated-subject-banks-2026-11-10`, commit `daead1b8`), not to this branch. Its only error is "geography_dec2024: manifest answer-key parity is not verified": the field `answer_key_question_parity_verified` is `false` in the Geography `papers.json` of that branch. The December 2024 answers there match the official key, 100 of 100. On this branch all 700 Geography answers match. Nothing had to be changed here.
 
 Negative marking is not configured in the app, so wrong answers cost nothing.
 

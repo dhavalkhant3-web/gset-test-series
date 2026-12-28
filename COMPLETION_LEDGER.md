@@ -13,8 +13,8 @@ COMPLETED: done. VERIFIED: done and checked by a test or a source. PENDING: can 
 | All answers that have an official key | VERIFIED | 28,950 of 28,950 |
 | Mathematics without an official key | NEEDS HUMAN REVIEW | 136 investigated, not scored. `reports/MATHEMATICS_136_INVESTIGATION.md` |
 | English text | VERIFIED | All 1,050 open questions compared with the official papers; record in `reports/audit/print_verification.json` |
-| Law, January 2002 | VERIFIED | 50 questions compared, printed Gujarati added |
-| Law and Physical Education text | PENDING | 2,550 to compare. The official papers can be opened in the cloud browser |
+| Law text | VERIFIED | All 1,300 questions (19 papers) compared with the official papers; 87 corrected, no answer changed. Printed Gujarati added for January 2002 |
+| Physical Education text | VERIFIED | All 1,300 questions (19 papers) compared with the official papers; 17 corrected, no answer changed |
 | Visual Art, 14 questions | NEEDS HUMAN REVIEW | Text compared; official key in doubt |
 | 14 unclear Law questions | NEEDS HUMAN REVIEW | Corrected from the printed page, still flagged |
 | Public Administration flags | COMPLETED | 272 cleared on evidence, 28 kept |
@@ -27,10 +27,11 @@ COMPLETED: done. VERIFIED: done and checked by a test or a source. PENDING: can 
 | Figures | VERIFIED | Six Chemistry figures and one Psychology figure added; no broken links |
 | Gujarati text | PENDING | 3,844 missing. The printed Gujarati is readable in the official papers |
 | Five subjects without papers | BLOCKED | Hidden; official papers, keys and syllabus needed |
-| App fixes | VERIFIED | Tests passed on commit `7e4f7185` |
+| App fixes | VERIFIED | 21 of 21 tests passed on commit `efa7d1a5` |
 | Paper-reading tool | COMPLETED | `tool/paper_to_json.py`; drafts only |
 | Paper-I unchanged, Paper-III kept out | VERIFIED | |
-| Commit upload, new tests and new APK | BLOCKED | GitHub refuses access until the account email is verified |
+| Commit upload, new tests and new APK | VERIFIED | Debug APK 1.60.1 from [run 52272567577](https://github.com/dhavalkhant3-web/gset-test-series/actions/runs/52272567577) |
+| Geography check, run 52220028853 | NEEDS HUMAN REVIEW | Belongs to PR #22, not to this branch. One bookkeeping field is unset there; see `reports/AUTOMATED_TEST_REPORT.md` |
 | PR #22 daily updates | BLOCKED | Pushed by an outside tool from the owner's account |
 | Phone test | NEEDS HUMAN REVIEW | Not done |
 | Signed APK and AAB | BLOCKED | Not built. Signing secrets could not be checked |

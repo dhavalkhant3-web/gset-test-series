@@ -30,7 +30,6 @@ Sheets to fill in: `EXPERT_REVIEW_GUIDE.md`.
 
 | Item | Questions |
 | --- | --- |
-| Compare Law and Physical Education with the print | 2,550 |
 | Copy the printed Gujarati text, see `GUJARATI_CONTENT_COMPLETION_REPORT.md` | 3,844 |
 | Wording not matched by machine | 1,732 |
 | Gujarati and English differ, or Gujarati is unclear | 88 |
