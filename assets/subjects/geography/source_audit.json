@@ -1895,8 +1895,8 @@
     },
     "note": "Q51 option C wording corrected from duplicated 'Statement I' to printed 'Statement II'. Q52 author spelling restored as printed 'Whittlesey'; Q53-Q55 damaged OCR restored; Q58 option B corrected to printed 'Zipf'. Q51 remains review-flagged for expert review of apparent statement/key semantics; official key C retained. All ten remain review-only under human-promotion gate. Existing source/key verification totals were already recorded; this is a corrective transcription and syllabus-mapping audit, not an additional source-count increase."
   },
-  "syllabus_mapping_verified_count": 351,
-  "syllabus_mapping_pending_count": 240,
+  "syllabus_mapping_verified_count": 355,
+  "syllabus_mapping_pending_count": 236,
   "dec2024_q61_q70_official_source_mapping_reaudit_2026_12_27": {
     "date": "2026-12-27",
     "official_question_paper_url": "https://gujaratset.ac.in/assets/papers/paperII/dec24/dec2424.pdf",
@@ -2008,5 +2008,92 @@
       "dec2024_pending": 38
     },
     "note": "Q61-Q70 were already marked source/key verified from an uploaded scan, but the records lacked the official PDF URL and retained visibly damaged OCR text. This run directly checked the official GSET PDF page images, corrected the stems/options to the printed English wording, set the official paper URL, and verified nine direct syllabus mappings. Q70 remains unmapped and review-flagged due a possible official-key/content semantic issue. All ten remain review-only; no promotion."
+  },
+  "dec2024_q71_q75_official_source_reaudit_2026_12_28": {
+    "date": "2026-12-28",
+    "official_question_paper_url": "https://gujaratset.ac.in/assets/papers/paperII/dec24/dec2424.pdf",
+    "official_final_key_url": "https://gujaratset.ac.in/assets/anskey/paperII/dec24/dec2424.pdf",
+    "official_syllabus_url": "https://gujaratset.ac.in/assets/syllabus/24.pdf",
+    "question_numbers": [
+      71,
+      72,
+      73,
+      74,
+      75
+    ],
+    "pdf_zero_based_pages": [
+      21,
+      22
+    ],
+    "printed_pages": [
+      22,
+      23
+    ],
+    "visual_evidence": "Direct page-image inspection of the official PDF. Q71 inspected on PDF index 21 / printed page 22; Q72-Q75 inspected on PDF index 22 / printed page 23. All five English stems and 20 options checked. No figures or tables in this range.",
+    "final_key_letters": [
+      "B",
+      "A",
+      "D",
+      "C",
+      "D"
+    ],
+    "final_key_matches": 5,
+    "answer_key_mismatches": 0,
+    "syllabus_mapping_verified_question_numbers": [
+      71,
+      73,
+      74,
+      75
+    ],
+    "syllabus_units": {
+      "71": "Unit VIII",
+      "73": "Unit VIII",
+      "74": "Unit VIII",
+      "75": "Unit VIII"
+    },
+    "syllabus_mapping_pending_question_numbers": [
+      72
+    ],
+    "figures": 0,
+    "tables": 0,
+    "active_promotions": 0,
+    "review_only_retained": [
+      71,
+      72,
+      73,
+      74,
+      75
+    ],
+    "before": {
+      "total": 606,
+      "source": 604,
+      "key": 606,
+      "mapped": 351,
+      "provisional": 15,
+      "pending": 240,
+      "active": 304,
+      "review": 302,
+      "dec2024_source": 98,
+      "dec2024_key": 100,
+      "dec2024_mapped": 53,
+      "dec2024_provisional": 9,
+      "dec2024_pending": 38
+    },
+    "after": {
+      "total": 606,
+      "source": 604,
+      "key": 606,
+      "mapped": 355,
+      "provisional": 15,
+      "pending": 236,
+      "active": 304,
+      "review": 302,
+      "dec2024_source": 98,
+      "dec2024_key": 100,
+      "dec2024_mapped": 57,
+      "dec2024_provisional": 9,
+      "dec2024_pending": 34
+    },
+    "note": "These five records already carried source/key flags from an uploaded scan; this run directly inspected the official December 2024 GSET PDF, attached its canonical URL, corrected Q71 punctuation, retained printed spellings (including Probabalism, Emmanual Martone, Muhammod al-Idrisi and Anaxi Mander), and independently reconciled the final key. Four explicit Unit VIII mappings were added. Q72 remains unmapped because the syllabus does not explicitly identify probabilism; no forced mapping. All five remain review-only."
   }
 }
