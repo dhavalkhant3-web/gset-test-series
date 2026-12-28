@@ -21,7 +21,7 @@ Every ID is in `audit/text_match_classes.json`. They are not confirmed errors, a
 
 ## Compared page by page on 28 December
 
-All 1,050 open English questions (17 papers) and Law January 2002 (50). Each page of the official PDF was opened and read by Claude, and also read by machine. 10 English questions were corrected, 15 flags about cut lines were cleared, and the poem missing from September 2018 Q96 to Q100 was added. Record: `audit/print_verification.json`.
+All 1,050 open English questions (16 papers) and Law January 2002 (50). Each page of the official PDF was opened and read by Claude, and also read by machine. 10 English questions were corrected, 15 flags about cut lines were cleared, and the poem missing from September 2018 Q96 to Q100 was added. Record: `audit/print_verification.json`.
 
 ## Law and Physical Education need a full comparison
 
