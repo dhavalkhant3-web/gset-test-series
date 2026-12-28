@@ -8,8 +8,9 @@
 | Answers match official keys | PASS, 28,950 of 28,950 |
 | Questions without a key are not scored | PASS |
 | Law and Physical Education compared with the print | DONE, 2,600 questions |
+| Chemistry text compared with the print | OPEN, 981 questions |
 | Visual Art, 14 questions | OPEN, official keys in doubt |
-| Review flags | OPEN, 829 |
+| Review flags | OPEN, 846 |
 | Syllabus units | OPEN, 420 doubtful, 5,915 to be confirmed; affects unit-wise tests |
 | Gujarati | OPEN, 3,844; English is shown |
 | Real phone | NOT TESTED |
@@ -20,12 +21,12 @@
 
 | Item | Value |
 | --- | --- |
-| Version | 1.60.1+61 |
-| Commit | `efa7d1a53027f83ea1f11627f8a2578c4304cf31` |
-| Build run | [52272567577](https://github.com/dhavalkhant3-web/gset-test-series/actions/runs/52272567577) |
-| Download | [gset-test-series-debug-apk](https://github.com/dhavalkhant3-web/gset-test-series/actions/runs/52272567577/artifacts/18039379672) (126 MB zip, GitHub sign-in needed) |
-| APK size | 204,416,172 bytes |
-| SHA-256 | `32049b2f78665e788816be1599e815397811920a413244d0d3a5fcc050016d84` |
+| Version | 1.60.2+62 |
+| Commit | `631b60aded8e567bd538db8b9b636ee8d6ad4a22` |
+| Build run | [52291646511](https://github.com/dhavalkhant3-web/gset-test-series/actions/runs/52291646511) |
+| Download | [gset-test-series-debug-apk](https://github.com/dhavalkhant3-web/gset-test-series/actions/runs/52291646511/artifacts/18049201554) (126 MB zip, GitHub sign-in needed) |
+| APK size | 203,979,252 bytes |
+| SHA-256 | `51d357ce6fd98e212215daf6da663423c700b721f27274e97874be91b291ef4e` |
 | Expires | 27 January 2027 |
 
 This APK holds all question corrections up to 28 December. Later commits change reports only.

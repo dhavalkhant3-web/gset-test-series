@@ -5,20 +5,34 @@
 1. **Subjects:** 31 integrated, 5 hidden because no official papers are available.
 2. **Unique Paper-II questions:** 29,086.
 3. **Counts by subject:** `COMPLETION_LEDGER.md`.
-4. **Source verification:** 29,072 are marked as compared with the printed paper. 14 are not: Visual Art, where the official key is in doubt. English (1,050), Law (1,300) and Physical Education (1,300) were completed on 28 December.
+4. **Source verification:** 29,072 are marked as compared with the printed paper, but the mark is not equally strong everywhere. In Chemistry 319 questions were compared again and 30 needed a correction; 981 are still to be compared again. See `reports/MASTER_SUBJECT_PROGRESS.md`. 14 are not: Visual Art, where the official key is in doubt. English (1,050), Law (1,300) and Physical Education (1,300) were completed on 28 December.
 5. **Answer keys:** 28,950 of 28,950 answers match the official key. 136 Mathematics questions have no official key and are not scored; see `reports/MATHEMATICS_136_INVESTIGATION.md`.
 6. **Syllabus units:** 22,631 confirmed, 5,915 read in short form by Claude and waiting for an expert, 420 doubtful, 16 missing, 104 outside the syllabus.
-7. **Review flags:** 829 (1,255 on 27 December). Sheets for the experts: `reports/EXPERT_REVIEW_GUIDE.md`.
+7. **Review flags:** 846 (1,255 on 27 December). Sheets for the experts: `reports/EXPERT_REVIEW_GUIDE.md`.
 8. **Figures:** all linked files exist; no question marked with a figure lacks it.
 9. **Languages:** 3,844 questions have no Gujarati text and show English with a notice.
 10. **Duplicates:** no duplicate question IDs.
-11. **Tests:** 10 of 10 validators pass on the current data. 21 of 21 app tests passed on `efa7d1a5`.
-12. **GitHub Actions:** all 8 runs passed on `efa7d1a5`. The failed Geography run 52220028853 belongs to PR #22; see `reports/AUTOMATED_TEST_REPORT.md`.
-13. **Debug APK:** version 1.60.1 (61) from `efa7d1a5`, 204,416,172 bytes, SHA-256 `32049b2f78665e788816be1599e815397811920a413244d0d3a5fcc050016d84`. The build log confirms the version. The previous build was 1.60.0 (60) from `7e4f7185`.
+11. **Tests:** 10 of 10 validators pass on the current data. 21 of 21 app tests passed on `631b60ad`.
+12. **GitHub Actions:** all 8 runs passed on `631b60ad`. The failed Geography run 52220028853 belongs to PR #22; see `reports/AUTOMATED_TEST_REPORT.md`.
+13. **Debug APK:** version 1.60.2 (62) from `631b60ad`, 203,979,252 bytes, SHA-256 `51d357ce6fd98e212215daf6da663423c700b721f27274e97874be91b291ef4e`. The build log confirms the version. The previous build was 1.60.1 (61) from `efa7d1a5`.
 14. **Signed APK and AAB:** not built.
 15. **Unresolved:** `reports/FINAL_PENDING_WORK.md`.
-16. **Content commit:** `efa7d1a53027f83ea1f11627f8a2578c4304cf31`. Later commits change reports only.
-17. **Artifact:** [debug APK 1.60.1](https://github.com/dhavalkhant3-web/gset-test-series/actions/runs/52272567577/artifacts/18039379672), expires 27 January 2027.
+16. **Content commit:** `631b60aded8e567bd538db8b9b636ee8d6ad4a22`. Later commits change reports only.
+17. **Artifact:** [debug APK 1.60.2](https://github.com/dhavalkhant3-web/gset-test-series/actions/runs/52291646511/artifacts/18049201554), expires 27 January 2027.
+
+## Reports by topic
+
+- Progress by subject: `reports/MASTER_SUBJECT_PROGRESS.md`
+- Pending work by subject: `reports/SUBJECT_WISE_PENDING_WORK.md`
+- PDFs: `reports/PDFs_PENDING.md`, `reports/PDFs_RECEIVED.md`
+- Answer keys: `reports/OFFICIAL_ANSWER_KEY_AUDIT.md`
+- Syllabus units: `reports/SYLLABUS_MAPPING_AUDIT.md`
+- Expert review: `reports/EXPERT_REVIEW_REQUIRED.md`
+- Release: `reports/PHONE_TESTING_CHECKLIST.md`, `reports/FINAL_RELEASE_CHECKLIST.md`
+
+## Next action
+
+When the Geography papers arrive, add the printed Gujarati text, starting with August 2017 Q1. Then Social Work, then the Chemistry papers of December 2021 and November 2023.
 
 ## Paper-reading tool
 

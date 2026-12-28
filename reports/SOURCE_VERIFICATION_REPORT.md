@@ -23,6 +23,10 @@ Every ID is in `audit/text_match_classes.json`. They are not confirmed errors, a
 
 All 1,050 open English questions (16 papers), all 1,300 Law questions (19 papers) and all 1,300 Physical Education questions (19 papers). Each page of the official PDF was opened and read by Claude, and also read by machine. 10 English, 87 Law and 17 Physical Education questions were corrected. No answer letter was changed. The most serious errors were options that repeated or missed a line, for example Physical Education December 2021 Q28 and December 2019 Q48. Where the paper itself has a clear misprint and the app already showed the right word, the app text was kept and the difference recorded. 15 flags about cut lines were cleared, and the poem missing from September 2018 Q96 to Q100 was added. Record: `audit/print_verification.json`.
 
+## Chemistry: the mark is weaker than it looks
+
+All 1,300 Chemistry questions were marked as compared in an earlier round. On 28 December, 319 of them were compared with the page crops stored in the project, and 30 needed a correction. The other 981 may hold similar errors, mostly in December 2021 (8 of 33 were wrong) and November 2023 (8 of 49). They keep the mark, but should be compared again when the papers arrive. `MASTER_SUBJECT_PROGRESS.md` explains how strong the mark is for each subject.
+
 ## Earlier cleanup and open points
 
 This comparison was made by Claude, not by a person. The 1,732 texts without a machine match keep that label, also where the page comparison is done.

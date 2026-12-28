@@ -1,12 +1,12 @@
 # Automated tests
 
-Commit `efa7d1a5`, [run 52272567577](https://github.com/dhavalkhant3-web/gset-test-series/actions/runs/52272567577): analysis without issues, 21 of 21 app tests passed, 10 of 10 validators passed, debug APK built. All other checks on the commit passed too.
+Commit `631b60ad`, [run 52291646511](https://github.com/dhavalkhant3-web/gset-test-series/actions/runs/52291646511): analysis without issues, 21 of 21 app tests passed, 10 of 10 validators passed, debug APK built. All other checks on the commit passed too.
 
 | Area | Checked by |
 | --- | --- |
 | 31 banks, 29,086 questions, unique IDs, registry counts, no Paper-III | question_banks_test, validate_all_banks |
 | Key match for Mathematics, Physics, Chemistry; other subjects against the official site | validate_all_banks, verify_official_sources |
-| Empty text or options, missing answers, invalid JSON, figure paths, unit references, Gujarati script, scanning noise | validate_all_banks |
+| Empty text or options, missing answers, invalid JSON, figure paths, unit references, Gujarati script, scanning noise, identical options, missing figures | validate_all_banks |
 | Paper-I: 20 papers, 1,070 questions | question_banks_test, validate_all_banks |
 | Right, wrong and unscored answers; result; saved totals | quiz_flow_test |
 | Worked answer never scored; no double scoring; no negative marking | quiz_flow_test |

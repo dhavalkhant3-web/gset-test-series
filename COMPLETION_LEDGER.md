@@ -15,22 +15,23 @@ COMPLETED: done. VERIFIED: done and checked by a test or a source. PENDING: can 
 | English text | VERIFIED | All 1,050 open questions compared with the official papers; record in `reports/audit/print_verification.json` |
 | Law text | VERIFIED | All 1,300 questions (19 papers) compared with the official papers; 87 corrected, no answer changed. Printed Gujarati added for January 2002 |
 | Physical Education text | VERIFIED | All 1,300 questions (19 papers) compared with the official papers; 17 corrected, no answer changed |
+| Chemistry text | PENDING | 319 questions compared with the stored page crops, 30 corrected. The other 981 need the official papers, December 2021 and November 2023 first |
 | Visual Art, 14 questions | NEEDS HUMAN REVIEW | Text compared; official key in doubt |
 | 14 unclear Law questions | NEEDS HUMAN REVIEW | Corrected from the printed page, still flagged |
 | Public Administration flags | COMPLETED | 272 cleared on evidence, 28 kept |
 | Second flag review | COMPLETED | 154 more cleared, with the reason for each in `reports/audit/flags_cleared.json` |
-| Other review flags | NEEDS HUMAN REVIEW | 801 besides the 28 above, of which 361 are doubtful official keys |
+| Other review flags | NEEDS HUMAN REVIEW | 818 besides the 28 above, of which 370 are doubtful official keys |
 | Syllabus units | NEEDS HUMAN REVIEW | 420 doubtful, 16 without a unit |
 | Syllabus units read by Claude | NEEDS HUMAN REVIEW | 5,915; an expert has to confirm |
-| Expert-review sheets | COMPLETED | 1,119 questions in `reports/expert_review/`, guide in `reports/EXPERT_REVIEW_GUIDE.md` |
+| Expert-review sheets | COMPLETED | 1,136 questions in `reports/expert_review/`, guide in `reports/EXPERT_REVIEW_GUIDE.md` |
 | Outside the current syllabus | COMPLETED | 104 marked separately |
 | Figures | VERIFIED | Six Chemistry figures and one Psychology figure added; no broken links |
-| Gujarati text | PENDING | 3,844 missing. The printed Gujarati is readable in the official papers |
+| Gujarati text | BLOCKED | 3,844 missing. The owner will supply the papers, see `reports/PDFs_PENDING.md` |
 | Five subjects without papers | BLOCKED | Hidden; official papers, keys and syllabus needed |
-| App fixes | VERIFIED | 21 of 21 tests passed on commit `efa7d1a5` |
+| App fixes | VERIFIED | 21 of 21 tests passed on commit `631b60ad` |
 | Paper-reading tool | COMPLETED | `tool/paper_to_json.py`; drafts only |
 | Paper-I unchanged, Paper-III kept out | VERIFIED | |
-| Commit upload, new tests and new APK | VERIFIED | Debug APK 1.60.1 from [run 52272567577](https://github.com/dhavalkhant3-web/gset-test-series/actions/runs/52272567577) |
+| Commit upload, new tests and new APK | VERIFIED | Debug APK 1.60.2 from [run 52291646511](https://github.com/dhavalkhant3-web/gset-test-series/actions/runs/52291646511) |
 | Geography check, run 52220028853 | NEEDS HUMAN REVIEW | Belongs to PR #22, not to this branch. One bookkeeping field is unset there; see `reports/AUTOMATED_TEST_REPORT.md` |
 | PR #22 daily updates | BLOCKED | Pushed by an outside tool from the owner's account |
 | Phone test | NEEDS HUMAN REVIEW | Not done |
@@ -42,10 +43,10 @@ COMPLETED: done. VERIFIED: done and checked by a test or a source. PENDING: can 
 | --- | --- | --- | --- |
 | 01 | Mathematical Sciences | 1,436 | 1,300 |
 | 02 | Physical Sciences | 1,300 | 1,283 |
-| 03 | Chemical Sciences | 1,300 | 1,291 |
+| 03 | Chemical Sciences | 1,300 | 1,285 |
 | 04 | Life Sciences | 1,300 | 1,225 |
 | 05 | Hindi | 1,300 | 433 |
-| 06 | Gujarati | 1,300 | 1,180 |
+| 06 | Gujarati | 1,300 | 1,179 |
 | 07 | Sanskrit | 850 | 835 |
 | 08 | History | 1,000 | 861 |
 | 09 | Sociology | 1,300 | 1,154 |

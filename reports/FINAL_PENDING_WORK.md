@@ -17,7 +17,7 @@ Sheets to fill in: `EXPERT_REVIEW_GUIDE.md`.
 
 | Item | Questions |
 | --- | --- |
-| Official key looks doubtful | 361 |
+| Official key looks doubtful | 370 |
 | Mathematics without an official answer | 136 |
 | Second content review: Public Administration 28, Music 126, Hindu Studies 9 | 163 |
 | Syllabus unit doubtful | 420 |
@@ -30,9 +30,10 @@ Sheets to fill in: `EXPERT_REVIEW_GUIDE.md`.
 
 | Item | Questions |
 | --- | --- |
-| Copy the printed Gujarati text, see `GUJARATI_CONTENT_COMPLETION_REPORT.md` | 3,844 |
+| Copy the printed Gujarati text once the papers in `PDFs_PENDING.md` arrive | 3,844 |
+| Compare Chemistry text with the print, same file | 981 |
 | Wording not matched by machine | 1,732 |
 | Gujarati and English differ, or Gujarati is unclear | 88 |
-| Print, scan or other notes | 71 |
+| Print, scan or other notes | 79 |
 
 Groups overlap; one question can be in several.

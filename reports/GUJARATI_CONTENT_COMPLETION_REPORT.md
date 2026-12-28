@@ -6,7 +6,7 @@ Hindu Studies December 2024 (100) is no longer counted as missing. The question 
 
 Law January 2002 (50 questions) was added on 28 December, copied from the official paper by Claude. A machine reading agreed on 1,183 of 1,231 words, and the other 48 were checked on the page. A native reader should still sample it.
 
-The papers below can be opened page by page in the cloud browser, so this work can continue without uploads.
+The owner will supply the papers below. The full list of needed files is in `PDFs_PENDING.md`.
 
 | Subject | Paper | Questions missing | Official PDF |
 | --- | --- | --- | --- |

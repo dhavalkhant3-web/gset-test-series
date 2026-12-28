@@ -6,3 +6,5 @@
 - Sanskrit November 2025 Q53 shows Brahmi letters with keyboard symbols; the exact shapes need a crop.
 
 A question whose stem mentions a figure but was never marked would not be found by these checks.
+
+28 December: Chemistry August 2017 Q39 and Q43 showed the figure of another question and were corrected. August 2017 Q44 and December 2019 Q30 also showed a wrong picture, which was removed. Q44 needs its own figure from the official paper; December 2019 Q30 has none.
