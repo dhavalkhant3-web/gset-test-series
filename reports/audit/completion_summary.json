@@ -1,6 +1,6 @@
 {
  "questions": 29086,
- "without_open_items": 19646,
+ "without_open_items": 19639,
  "open": {
   "gujarati_text_missing": 3844,
   "review_flag:dated_answer": 10,
@@ -8,9 +8,9 @@
   "review_flag:independent_review_pending": 163,
   "review_flag:no_official_answer": 136,
   "review_flag:not_evaluated_by_official_key": 2,
-  "review_flag:official_key_doubtful": 361,
+  "review_flag:official_key_doubtful": 370,
   "review_flag:other_note": 35,
-  "review_flag:print_or_scan_problem": 34,
+  "review_flag:print_or_scan_problem": 42,
   "syllabus_unit:content_reviewed": 5915,
   "syllabus_unit:outside": 104,
   "syllabus_unit:pending": 16,
@@ -42,10 +42,11 @@
   "03": {
    "subject": "Chemical Sciences",
    "questions": 1300,
-   "without_open_items": 1291,
+   "without_open_items": 1285,
    "open": {
     "review_flag:gujarati_differs_or_unclear": 5,
-    "review_flag:official_key_doubtful": 4
+    "review_flag:official_key_doubtful": 4,
+    "review_flag:print_or_scan_problem": 6
    }
   },
   "04": {
@@ -74,10 +75,10 @@
   "06": {
    "subject": "Gujarati",
    "questions": 1300,
-   "without_open_items": 1180,
+   "without_open_items": 1179,
    "open": {
     "review_flag:official_key_doubtful": 3,
-    "review_flag:print_or_scan_problem": 1,
+    "review_flag:print_or_scan_problem": 2,
     "syllabus_unit:provisional": 116
    }
   },
@@ -179,7 +180,7 @@
    "without_open_items": 51,
    "open": {
     "review_flag:gujarati_differs_or_unclear": 19,
-    "review_flag:official_key_doubtful": 2,
+    "review_flag:official_key_doubtful": 3,
     "syllabus_unit:content_reviewed": 1226,
     "syllabus_unit:provisional": 15,
     "text_not_machine_matched:codes_or_short_options": 4,
@@ -208,7 +209,7 @@
     "gujarati_text_missing": 1250,
     "review_flag:official_key_doubtful": 46,
     "review_flag:other_note": 29,
-    "review_flag:print_or_scan_problem": 14,
+    "review_flag:print_or_scan_problem": 15,
     "syllabus_unit:content_reviewed": 1228,
     "syllabus_unit:outside": 69,
     "syllabus_unit:provisional": 3,
@@ -266,6 +267,7 @@
    "without_open_items": 0,
    "open": {
     "gujarati_text_missing": 1300,
+    "review_flag:official_key_doubtful": 8,
     "syllabus_unit:content_reviewed": 1274,
     "syllabus_unit:provisional": 26,
     "text_not_machine_matched:codes_or_short_options": 6,

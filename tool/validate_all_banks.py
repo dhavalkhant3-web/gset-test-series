@@ -10,6 +10,8 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+# The official paper itself prints options A and C alike.
+PRINTED_TWICE = {"chemical_jul06_q34"}
 S = ROOT / "assets/subjects"
 errors, notes = [], []
 
@@ -89,7 +91,13 @@ def main():
                 errors.append(f"{where}: {qid} does not have four usable options")
             elif answer in ("A", "B", "C", "D") and "ABCD".index(answer) >= len(shown):
                 errors.append(f"{where}: {qid} answer {answer} is outside its options")
+            texts = [str(x).strip() for x in shown or []]
+            if answer in ("A", "B", "C", "D") and len(set(texts)) < len(texts) and q.get("review_flag") is not True and qid not in PRINTED_TWICE:
+                errors.append(f"{where}: {qid} shows two identical options without a review flag")
             image = q.get("image_asset")
+            figure = image or (f"assets/images/{qid}.png" if sid == "chemical_sciences" else "")
+            if any("(see figure)" in x for x in texts) and not (figure and (ROOT / str(figure)).is_file()) and q.get("review_flag") is not True:
+                errors.append(f"{where}: {qid} refers to a figure that is not in the app")
             if image and not (ROOT / str(image)).is_file():
                 errors.append(f"{where}: {qid} image {image} is missing")
             if image and f"- {str(Path(image).parent)}/" not in pubspec:

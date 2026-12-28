@@ -30,7 +30,7 @@ Status: **WAITING FOR OWNER DEVICE TEST.** Nothing here has been tested on a rea
 - [ ] Answer a question, go back to it with the number row, press Next: the score does not grow
 - [ ] Previous and Next in a mock test keep your answers
 - [ ] Gujarati, Sanskrit and Hindi letters look right; Mathematics formulas look right
-- [ ] Chemistry August 2017 Q21 and Psychology October 2011 Q30 show their figure
+- [ ] Chemistry August 2017 Q21, Q39, Q43 and Psychology October 2011 Q30 show their figure
 - [ ] Jump from a question with a figure to one without: the figure disappears
 - [ ] Law in Gujarati mode: English text with a notice
 - [ ] Sanskrit August 2017 Q22: shown as not evaluated

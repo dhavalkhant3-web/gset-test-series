@@ -10,10 +10,10 @@ Rules: the official key stays the scored answer unless GSET itself corrects it. 
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mathematical Sciences | 136 | 0 | 136 | 0 | 0 |
 | 02 | Physical Sciences | 17 | 14 | 3 | 0 | 0 |
-| 03 | Chemical Sciences | 9 | 4 | 5 | 0 | 0 |
+| 03 | Chemical Sciences | 15 | 4 | 11 | 0 | 0 |
 | 04 | Life Sciences | 28 | 7 | 0 | 21 | 0 |
 | 05 | Hindi | 14 | 4 | 0 | 10 | 853 |
-| 06 | Gujarati | 120 | 3 | 1 | 116 | 0 |
+| 06 | Gujarati | 121 | 3 | 2 | 116 | 0 |
 | 07 | Sanskrit | 15 | 14 | 1 | 0 | 0 |
 | 08 | History | 40 | 14 | 2 | 24 | 0 |
 | 09 | Sociology | 52 | 39 | 13 | 0 | 0 |
@@ -21,13 +21,13 @@ Rules: the official key stays the scored answer unless GSET itself corrects it. 
 | 11 | Political Science | 27 | 14 | 13 | 0 | 0 |
 | 12 | English | 34 | 9 | 8 | 17 | 483 |
 | 13 | Education | 29 | 29 | 0 | 0 | 0 |
-| 14 | Psychology | 36 | 2 | 19 | 15 | 1,226 |
+| 14 | Psychology | 37 | 3 | 19 | 15 | 1,226 |
 | 15 | Library & Information Science | 29 | 29 | 0 | 0 | 0 |
-| 16 | Law | 91 | 46 | 43 | 3 | 1,228 |
+| 16 | Law | 92 | 46 | 44 | 3 | 1,228 |
 | 17 | Commerce | 14 | 8 | 6 | 0 | 0 |
 | 18 | Management | 42 | 0 | 3 | 39 | 761 |
 | 20 | Earth Sciences | 3 | 3 | 0 | 0 | 0 |
-| 21 | Physical Education | 26 | 0 | 0 | 26 | 1,274 |
+| 21 | Physical Education | 34 | 8 | 0 | 26 | 1,274 |
 | 23 | Home Science | 47 | 44 | 3 | 0 | 0 |
 | 24 | Geography | 23 | 23 | 0 | 0 | 0 |
 | 25 | Social Work | 8 | 3 | 0 | 5 | 0 |
@@ -39,6 +39,6 @@ Rules: the official key stays the scored answer unless GSET itself corrects it. 
 | 31 | Performing Art - Dance/Drama/Theatre | 2 | 0 | 0 | 2 | 0 |
 | 32 | Public Administration | 28 | 0 | 28 | 0 | 0 |
 | 33 | Visual Art | 19 | 14 | 0 | 5 | 0 |
-| | **Total** | **1,119** | **361** | **468** | **436** | **5,915** |
+| | **Total** | **1,136** | **370** | **476** | **436** | **5,915** |
 
 One row can count in two columns. Created by `tool/build_expert_review.py`.

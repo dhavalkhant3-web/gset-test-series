@@ -1,0 +1,171 @@
+#!/usr/bin/env python3
+"""Write the subject-wise progress reports from the banks and the audit records. Never edits a bank."""
+import json
+from collections import Counter, defaultdict
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+S, A, OUT = ROOT / "assets/subjects", ROOT / "reports/audit", ROOT / "reports"
+load = lambda p: json.loads(Path(p).read_text(encoding="utf-8"))
+n = lambda v: f"{v:,}"
+FIRST = ["24", "25", "07", "06", "08", "27", "26"]  # the owner's order; the rest follows by code
+B = "https://gujaratset.ac.in/assets/papers/paperII/"
+
+subjects = {s["code"]: s for s in load(S / "subjects.json")["subjects"]}
+summary = load(A / "completion_summary.json")["subjects"]
+gu = load(A / "gujarati_missing_sources.json")["papers"]
+chem = load(A / "chemistry_crop_check.json")
+printed = load(A / "print_verification.json")["papers"]
+check = load(OUT / "official_source_check.json")["papers"]
+key_ok = Counter()
+for p in check:
+    key_ok[p["code"]] += p["answers_matching"]
+order = FIRST + sorted(c for c in summary if c not in FIRST)
+PAGE = defaultdict(list)  # single questions that need a printed page
+PAGE["03"] = ["Chemical Sciences December 2021, whole paper, Q6 first|dec21/dec2103.pdf", "Chemical Sciences November 2023, whole paper, Q73 first|nov23/nov2303.pdf",
+              "Chemical Sciences August 2017, Q44|aug17/aug1703.pdf", "Chemical Sciences July 2006, Q18 and Q27|jy06/jy0603.pdf", "Chemical Sciences October 2011, Q30|oct11/oct1103.pdf"]
+PAGE["06"] = ["Gujarati December 2003, Q21|dec03/dec0306.pdf"]
+PAGE["16"] = ["Law December 2019, Q62|dec19/dec1916.pdf"]
+
+
+def rows_of(code):
+    s = subjects[code]
+    rows = load(S / s["id"] / "questions.json")
+    if code == "03":
+        rows += load(S / s["id"] / "questions_sep16_p2.json")
+    return rows
+
+
+def facts(code):
+    q, o = rows_of(code), summary[code]["open"]
+    flags = {k.split(":")[1]: v for k, v in o.items() if k.startswith("review_flag")}
+    unit = {k.split(":")[1]: v for k, v in o.items() if k.startswith("syllabus_unit")}
+    left = sum(unit.get(k, 0) for k in ("provisional", "pending", "content_reviewed"))
+    pdfs = len({p["official_paper"] for p in gu if p["code"] == code} | {B + x.split("|")[1] for x in PAGE[code]})
+    open_items = sum(flags.values()) + left + o.get("gujarati_text_missing", 0) + o.get("text_not_proofread_by_eye", 0) + (1 if code == "03" else 0)
+    return dict(name=summary[code]["subject"], q=len(q), papers=len({x.get("paper_id") or x.get("paperId") for x in q}),
+                marked=sum(x.get("source_verified") is True for x in q), key=key_ok[code], flags=flags, unit=unit, left=left,
+                gu=o.get("gujarati_text_missing", 0), unread=sum(v for k, v in o.items() if k.startswith("text_not_machine")),
+                eye=o.get("text_not_proofread_by_eye", 0), pdfs=pdfs, done=not open_items)
+
+
+F = {c: facts(c) for c in order}
+tot = lambda k: sum(f[k] for f in F.values())
+flags = lambda f: sum(f["flags"].values())
+HEAD = "Built by `tool/build_master_reports.py` from the question banks and `reports/audit/`. Do not edit by hand.\n\n"
+
+
+def write(name, text):
+    (OUT / name).write_text(text.rstrip() + "\n", encoding="utf-8")
+
+
+t = "# Progress by subject\n\n" + HEAD
+t += ("**Complete** means no review flag, no open syllabus unit, no missing Gujarati and no known text problem. **Partial** means the subject works in the app but has open items.\n\n"
+      "| Code | Subject | Papers | Questions | Marked compared with print | Answers matching the key | Gujarati missing | Units open | Flags | PDFs needed | Status |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n")
+for c in order:
+    f = F[c]
+    t += f"| {c} | {f['name']} | {f['papers']} | {n(f['q'])} | {n(f['marked'])} | {n(f['key'])} | {n(f['gu'])} | {n(f['left'])} | {n(flags(f))} | {f['pdfs']} | {'Complete' if f['done'] else 'Partial'} |\n"
+t += f"|  | **Total** | {tot('papers')} | {n(tot('q'))} | {n(tot('marked'))} | {n(tot('key'))} | {n(tot('gu'))} | {n(tot('left'))} | {n(sum(map(flags, F.values())))} | {tot('pdfs')} | {sum(f['done'] for f in F.values())} complete |\n"
+t += "\nBlocked, no bank: " + ", ".join(f"{s['name_en']} ({c})" for c, s in subjects.items() if c not in F) + ".\n"
+only = sum(F[c]["q"] for c in ("01", "02", "03", "05", "06", "07"))
+t += (f"\n## How far to trust \"marked compared with print\"\n\nThe mark comes from several rounds of work and is not equally strong.\n\n"
+      f"- English 1,050, Law 1,300 and Physical Education 1,300: every page was compared on 28 December 2026.\n"
+      f"- Chemical Sciences: {chem['compared']} questions were compared with page crops stored in the project. {len(chem['corrected'])} needed a correction, some with a wrong option. The other {n(chem['not_compared_with_a_page_in_this_check'])} were not part of that check and may hold similar errors, mostly in December 2021 and November 2023.\n"
+      f"- Mathematics, Physics, Chemistry, Hindi, Gujarati and Sanskrit ({n(only)} questions): a machine compared the answers with the keys, but not the question text.\n"
+      f"- The other subjects: the text was also matched by machine with the scans; {n(tot('unread'))} questions could not be matched, which is not a confirmed error.\n")
+write("MASTER_SUBJECT_PROGRESS.md", t)
+
+NAME = {"official_key_doubtful": "official keys that look wrong", "no_official_answer": "questions without an official answer", "independent_review_pending": "questions waiting for a second content review",
+        "gujarati_differs_or_unclear": "questions where Gujarati differs or is unclear", "print_or_scan_problem": "print or scan problems", "dated_answer": "answers that changed since the exam",
+        "other_note": "other notes", "not_evaluated_by_official_key": "questions the key drops, with a note", "scan_text_unclear": "unclear scans"}
+t = "# Pending work by subject\n\n" + HEAD
+for c in order:
+    f = F[c]
+    t += f"## {f['name']} ({c})\n\n"
+    items = []
+    if f["gu"]:
+        items.append(f"Gujarati text for {n(f['gu'])} questions. Needs {sum(p['code'] == c for p in gu)} official papers.")
+    if c == "03":
+        items.append(f"Compare the text of {n(chem['not_compared_with_a_page_in_this_check'])} questions with the printed pages. Start with December 2021 and November 2023.")
+    for k, v in sorted(f["flags"].items(), key=lambda x: -x[1]):
+        items.append(f"{n(v)} {NAME.get(k, k)}.")
+    for k, w in (("provisional", "doubtful syllabus units"), ("pending", "questions without a syllabus unit"), ("content_reviewed", "syllabus units read by Claude, for an expert to confirm")):
+        if f["unit"].get(k):
+            items.append(f"{n(f['unit'][k])} {w}.")
+    if f["unit"].get("outside"):
+        items.append(f"{n(f['unit']['outside'])} questions outside the current syllabus: keep or not.")
+    if f["eye"]:
+        items.append(f"{f['eye']} questions not marked as compared, because the official key is in doubt.")
+    t += ("\n".join("- " + i for i in items) if items else "Nothing open.") + "\n\n"
+write("SUBJECT_WISE_PENDING_WORK.md", t)
+
+t = "# Official PDFs needed\n\n" + HEAD + "Please attach these in the chat. Only question papers are needed. All final keys for the loaded papers were already compared. The links show which file is meant.\n\n"
+t += "| Order | Subject | Paper | File | Needed for |\n| --- | --- | --- | --- | --- |\n"
+k = 0
+groups = [("24", "gu"), ("25", "gu"), ("03", "page"), ("06", "page"), ("16", "both"), ("21", "gu"), ("28", "gu")]
+listed = set()
+for c, kind in groups:
+    if kind in ("page", "both"):
+        for x in PAGE[c]:
+            what, path = x.split("|")
+            if any(p["official_paper"] == B + path for p in gu):
+                continue
+            k += 1
+            t += f"| {k} | {F[c]['name']} | {what.split(',')[0].replace(F[c]['name'] + ' ', '')} | [{path.split('/')[1]}]({B + path}) | {what.split(', ', 1)[1]} |\n"
+    if kind in ("gu", "both"):
+        for p in gu:
+            if p["code"] == c:
+                k += 1
+                listed.add(p["paper"])
+                extra = [x.split("|")[0].split(", ")[1] for x in PAGE[c] if B + x.split("|")[1] == p["official_paper"]]
+                t += f"| {k} | {F[c]['name']} | {p['exam']} | [{p['official_paper'].rsplit('/', 1)[1]}]({p['official_paper']}) | Gujarati text of {p['question_numbers']} ({p['missing']}){'; check ' + extra[0] if extra else ''} |\n"
+assert listed == {p["paper"] for p in gu}
+PENDING = k
+assert PENDING == tot("pdfs")
+t += "\n## Subjects without any papers\n\nFor each: every Paper-II question paper, its final key, and the syllabus.\n\n" + "\n".join(f"- {s['name_en']} ({c})" for c, s in subjects.items() if c not in F) + "\n"
+write("PDFs_PENDING.md", t)
+
+pdf = sorted(str(p.relative_to(ROOT)) for p in (ROOT / "assets").rglob("*.pdf"))
+t = "# Official PDFs received or used\n\n" + HEAD
+t += f"## Stored in the repository: {len(pdf)}\n\nAll belong to Paper-I. No Paper-II question paper is stored.\n\n" + "\n".join(f"- `{p}`" for p in pdf)
+seen = {}
+for p in printed:
+    seen.setdefault(p["pdf"], [p["subject"], p["date"]])
+t += f"\n\n## Read on gujaratset.ac.in on 28 December 2026: {len(seen)}\n\nThey were read page by page and not stored. Since the new rule of 28 December, further PDFs come from the owner.\n\n| Subject | File |\n| --- | --- |\n"
+t += "".join(f"| {s.replace('_', ' ').title()} | [{u.rsplit('/', 1)[1]}]({u}) |\n" for u, (s, d) in sorted(seen.items(), key=lambda x: (x[1], x[0])))
+write("PDFs_RECEIVED.md", t)
+
+t = "# Answer key audit\n\n" + HEAD + f"{n(tot('key'))} answers match the official final key, and none differs. The keys were compared on 27 December 2026; no answer has changed since.\n\n| Code | Subject | Questions | Match the key | No official key | Dropped by the key | Key looks doubtful |\n| --- | --- | --- | --- | --- | --- | --- |\n"
+for c in order:
+    q = rows_of(c)
+    none = sum(x.get("official_key_status") == "not_available" for x in q)
+    z = sum((x.get("answer") or "Z") in "ZX" for x in q) - none
+    t += f"| {c} | {F[c]['name']} | {n(len(q))} | {n(key_ok[c])} | {none} | {z} | {F[c]['flags'].get('official_key_doubtful', 0)} |\n"
+t += "\nQuestions without a key and dropped questions are not scored. A doubtful key is kept as it is until an expert decides.\n\n## Same question, different official answers\n\nThese 9 questions were flagged on 28 December because another official paper keys the same question differently. The answers were not changed.\n\n| Question | Official answer | Note |\n| --- | --- | --- |\n"
+for c in ("21", "14"):
+    for x in rows_of(c):
+        if x.get("review_flag") is True and "officially keys this question as" in str(x.get("review_note")):
+            t += f"| {x['id']} | {x['answer']} | {x['review_note'].split(') ', 1)[-1].split('). ', 1)[-1].replace(' Official key retained; confirm.', '')} |\n"
+write("OFFICIAL_ANSWER_KEY_AUDIT.md", t)
+
+t = "# Syllabus mapping audit\n\n" + HEAD + "| Code | Subject | Confirmed | Read by Claude, expert to confirm | Doubtful | No unit | Outside the syllabus |\n| --- | --- | --- | --- | --- | --- | --- |\n"
+s4 = Counter()
+for c in order:
+    u = F[c]["unit"]
+    v = [F[c]["q"] - sum(u.values())] + [u.get(k, 0) for k in ("content_reviewed", "provisional", "pending", "outside")]
+    for i, x in enumerate(v):
+        s4[i] += x
+    t += f"| {c} | {F[c]['name']} | " + " | ".join(map(n, v)) + " |\n"
+t += "|  | **Total** | " + " | ".join(n(s4[i]) for i in range(5)) + " |\n"
+t += "\nNo unit was forced. PR #22 leaves some units open that are set here, or sets another one: Geography 6 papers, Social Work 5 questions, Environmental Sciences 6, Forensic Science 5. An expert should compare those first.\n"
+write("SYLLABUS_MAPPING_AUDIT.md", t)
+
+guide = Counter()
+for f in F.values():
+    guide.update(f["flags"])
+t = "# Expert review required\n\n" + HEAD + f"{n(sum(guide.values()))} questions carry a review flag. The app shows the note with the question. The sheets to fill in are in `reports/expert_review/`, one per subject, with the guide in `EXPERT_REVIEW_GUIDE.md`.\n\n| Reason | Questions |\n| --- | --- |\n"
+t += "".join(f"| {NAME.get(k, k)[0].upper() + NAME.get(k, k)[1:]} | {n(v)} |\n" for k, v in guide.most_common())
+t += "\n| Code | Subject | Flags | Units to settle | Units to confirm |\n| --- | --- | --- | --- | --- |\n"
+t += "".join(f"| {c} | {f['name']} | {n(flags(f))} | {n(f['unit'].get('provisional', 0) + f['unit'].get('pending', 0))} | {n(f['unit'].get('content_reviewed', 0))} |\n" for c, f in F.items() if flags(f) or f["left"])
+write("EXPERT_REVIEW_REQUIRED.md", t)
+print(json.dumps({"subjects": len(F), "complete": [c for c in F if F[c]["done"]], "flags": sum(guide.values()), "key": tot("key"), "pdfs": PENDING, "questions": tot("q")}))

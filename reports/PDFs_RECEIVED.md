@@ -1,0 +1,90 @@
+# Official PDFs received or used
+
+Built by `tool/build_master_reports.py` from the question banks and `reports/audit/`. Do not edit by hand.
+
+## Stored in the repository: 21
+
+All belong to Paper-I. No Paper-II question paper is stored.
+
+- `assets/dec19p1 (1).pdf`
+- `assets/dec19p1.pdf`
+- `assets/dec24p1.pdf`
+- `assets/nov22p1.pdf`
+- `assets/nov23p1.pdf`
+- `assets/nov25p1.pdf`
+- `assets/sept18p1 (1).pdf`
+- `assets/sept18p1.pdf`
+- `assets/source_papers/aug17p1.pdf`
+- `assets/source_papers/dec02p1.pdf`
+- `assets/source_papers/dec03p1.pdf`
+- `assets/source_papers/dec08p1.pdf`
+- `assets/source_papers/dec13p1.pdf`
+- `assets/source_papers/jy04p1.pdf`
+- `assets/source_papers/jy06p1.pdf`
+- `assets/source_papers/oct11p1 (1).pdf`
+- `assets/source_papers/oct11p1.pdf`
+- `assets/source_papers/sept13p1.pdf`
+- `assets/source_papers/sept16p1.pdf`
+- `assets/source_papers/sept16p1_key.pdf`
+- `assets/sources/oct10p1.pdf`
+
+## Read on gujaratset.ac.in on 28 December 2026: 54
+
+They were read page by page and not stored. Since the new rule of 28 December, further PDFs come from the owner.
+
+| Subject | File |
+| --- | --- |
+| English | [aug1712.pdf](https://gujaratset.ac.in/assets/papers/paperII/aug17/aug1712.pdf) |
+| English | [dec0212.pdf](https://gujaratset.ac.in/assets/papers/paperII/dec02/dec0212.pdf) |
+| English | [dec0312.pdf](https://gujaratset.ac.in/assets/papers/paperII/dec03/dec0312.pdf) |
+| English | [dec0812.pdf](https://gujaratset.ac.in/assets/papers/paperII/dec08/dec0812.pdf) |
+| English | [dec2112.pdf](https://gujaratset.ac.in/assets/papers/paperII/dec21/dec2112.pdf) |
+| English | [dec2412.pdf](https://gujaratset.ac.in/assets/papers/paperII/dec24/dec2412.pdf) |
+| English | [jy0412.pdf](https://gujaratset.ac.in/assets/papers/paperII/jy04/jy0412.pdf) |
+| English | [jy0612.pdf](https://gujaratset.ac.in/assets/papers/paperII/jy06/jy0612.pdf) |
+| English | [nov2212.pdf](https://gujaratset.ac.in/assets/papers/paperII/nov22/nov2212.pdf) |
+| English | [nov2312.pdf](https://gujaratset.ac.in/assets/papers/paperII/nov23/nov2312.pdf) |
+| English | [oct1012.pdf](https://gujaratset.ac.in/assets/papers/paperII/oct10/oct1012.pdf) |
+| English | [oct1112.pdf](https://gujaratset.ac.in/assets/papers/paperII/oct11/oct1112.pdf) |
+| English | [oct1412.pdf](https://gujaratset.ac.in/assets/papers/paperII/oct14/oct1412.pdf) |
+| English | [sept1312.pdf](https://gujaratset.ac.in/assets/papers/paperII/sept13/sept1312.pdf) |
+| English | [sept1612.pdf](https://gujaratset.ac.in/assets/papers/paperII/sept16/sept1612.pdf) |
+| English | [sept1812.pdf](https://gujaratset.ac.in/assets/papers/paperII/sept18/sept1812.pdf) |
+| Law | [aug1716.pdf](https://gujaratset.ac.in/assets/papers/paperII/aug17/aug1716.pdf) |
+| Law | [dec0216.pdf](https://gujaratset.ac.in/assets/papers/paperII/dec02/dec0216.pdf) |
+| Law | [dec0316.pdf](https://gujaratset.ac.in/assets/papers/paperII/dec03/dec0316.pdf) |
+| Law | [dec0816.pdf](https://gujaratset.ac.in/assets/papers/paperII/dec08/dec0816.pdf) |
+| Law | [dec1916.pdf](https://gujaratset.ac.in/assets/papers/paperII/dec19/dec1916.pdf) |
+| Law | [dec2116.pdf](https://gujaratset.ac.in/assets/papers/paperII/dec21/dec2116.pdf) |
+| Law | [dec2416.pdf](https://gujaratset.ac.in/assets/papers/paperII/dec24/dec2416.pdf) |
+| Law | [jan0216.pdf](https://gujaratset.ac.in/assets/papers/paperII/jan02/jan0216.pdf) |
+| Law | [jy0416.pdf](https://gujaratset.ac.in/assets/papers/paperII/jy04/jy0416.pdf) |
+| Law | [jy0616.pdf](https://gujaratset.ac.in/assets/papers/paperII/jy06/jy0616.pdf) |
+| Law | [nov2216.pdf](https://gujaratset.ac.in/assets/papers/paperII/nov22/nov2216.pdf) |
+| Law | [nov2316.pdf](https://gujaratset.ac.in/assets/papers/paperII/nov23/nov2316.pdf) |
+| Law | [nov2516.pdf](https://gujaratset.ac.in/assets/papers/paperII/nov25/nov2516.pdf) |
+| Law | [oct1016.pdf](https://gujaratset.ac.in/assets/papers/paperII/oct10/oct1016.pdf) |
+| Law | [oct1116.pdf](https://gujaratset.ac.in/assets/papers/paperII/oct11/oct1116.pdf) |
+| Law | [oct1416.pdf](https://gujaratset.ac.in/assets/papers/paperII/oct14/oct1416.pdf) |
+| Law | [sept1316.pdf](https://gujaratset.ac.in/assets/papers/paperII/sept13/sept1316.pdf) |
+| Law | [sept1616.pdf](https://gujaratset.ac.in/assets/papers/paperII/sept16/sept1616.pdf) |
+| Law | [sept1816.pdf](https://gujaratset.ac.in/assets/papers/paperII/sept18/sept1816.pdf) |
+| Physical Education | [aug1721.pdf](https://gujaratset.ac.in/assets/papers/paperII/aug17/aug1721.pdf) |
+| Physical Education | [dec0221.pdf](https://gujaratset.ac.in/assets/papers/paperII/dec02/dec0221.pdf) |
+| Physical Education | [dec0321.pdf](https://gujaratset.ac.in/assets/papers/paperII/dec03/dec0321.pdf) |
+| Physical Education | [dec0821.pdf](https://gujaratset.ac.in/assets/papers/paperII/dec08/dec0821.pdf) |
+| Physical Education | [dec1921.pdf](https://gujaratset.ac.in/assets/papers/paperII/dec19/dec1921.pdf) |
+| Physical Education | [dec2121.pdf](https://gujaratset.ac.in/assets/papers/paperII/dec21/dec2121.pdf) |
+| Physical Education | [dec2421.pdf](https://gujaratset.ac.in/assets/papers/paperII/dec24/dec2421.pdf) |
+| Physical Education | [jan0221.pdf](https://gujaratset.ac.in/assets/papers/paperII/jan02/jan0221.pdf) |
+| Physical Education | [jy0421.pdf](https://gujaratset.ac.in/assets/papers/paperII/jy04/jy0421.pdf) |
+| Physical Education | [jy0621.pdf](https://gujaratset.ac.in/assets/papers/paperII/jy06/jy0621.pdf) |
+| Physical Education | [nov2221.pdf](https://gujaratset.ac.in/assets/papers/paperII/nov22/nov2221.pdf) |
+| Physical Education | [nov2321.pdf](https://gujaratset.ac.in/assets/papers/paperII/nov23/nov2321.pdf) |
+| Physical Education | [nov2521.pdf](https://gujaratset.ac.in/assets/papers/paperII/nov25/nov2521.pdf) |
+| Physical Education | [oct1021.pdf](https://gujaratset.ac.in/assets/papers/paperII/oct10/oct1021.pdf) |
+| Physical Education | [oct1121.pdf](https://gujaratset.ac.in/assets/papers/paperII/oct11/oct1121.pdf) |
+| Physical Education | [oct1421.pdf](https://gujaratset.ac.in/assets/papers/paperII/oct14/oct1421.pdf) |
+| Physical Education | [sept1321.pdf](https://gujaratset.ac.in/assets/papers/paperII/sept13/sept1321.pdf) |
+| Physical Education | [sept1621.pdf](https://gujaratset.ac.in/assets/papers/paperII/sept16/sept1621.pdf) |
+| Physical Education | [sept1821.pdf](https://gujaratset.ac.in/assets/papers/paperII/sept18/sept1821.pdf) |

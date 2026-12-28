@@ -1,7 +1,7 @@
 name: gset_test_series
 description: GSET Paper-I bilingual series with 36-subject Paper-II banks.
 publish_to: 'none'
-version: 1.60.1+61
+version: 1.60.2+62
 
 environment:
   sdk: '>=3.4.0 <4.0.0'
