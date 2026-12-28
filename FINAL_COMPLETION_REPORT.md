@@ -17,7 +17,7 @@
 13. **Debug APK:** version 1.60.0 from `7e4f7185`. It does not hold the corrections of 28 December. Version 1.60.1 is prepared but not built.
 14. **Signed APK and AAB:** not built.
 15. **Unresolved:** `reports/FINAL_PENDING_WORK.md`.
-16. **Final commit:** none yet. Last uploaded commit: `30dba3ebb8b326a1c11cdf29ab9a707877f2075c`.
+16. **Content commit:** `9f9736a562ed7c39fee1e40c421de355b90b4781`, on this machine only. Last uploaded commit: `30dba3ebb8b326a1c11cdf29ab9a707877f2075c`.
 17. **Artifact:** [debug APK 1.60.0](https://github.com/dhavalkhant3-web/gset-test-series/actions/runs/52085661798/artifacts/17966846942), expires 26 January 2027.
 
 ## Paper-reading tool
