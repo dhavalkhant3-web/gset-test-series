@@ -4,8 +4,8 @@
 | --- | --- |
 | Confirmed | 22,631 |
 | Read by Claude, expert must confirm | 5,917 |
-| Provisional | 420 |
-| No unit | 16 |
+| Provisional | 1,700 |
+| No unit | 32 |
 | Outside the current syllabus | 104 |
 
 ## How the questions were read

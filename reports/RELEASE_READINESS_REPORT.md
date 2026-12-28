@@ -21,7 +21,7 @@
 
 | Item | Value |
 | --- | --- |
-| Version | 1.60.2+62 |
+| Version | 1.61.0+63 |
 | Commit | `631b60aded8e567bd538db8b9b636ee8d6ad4a22` |
 | Build run | [52291646511](https://github.com/dhavalkhant3-web/gset-test-series/actions/runs/52291646511) |
 | Download | [gset-test-series-debug-apk](https://github.com/dhavalkhant3-web/gset-test-series/actions/runs/52291646511/artifacts/18049201554) (126 MB zip, GitHub sign-in needed) |

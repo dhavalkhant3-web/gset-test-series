@@ -18,8 +18,8 @@
 | Marked as proofread against the printed paper | 29,072 |
 | Syllabus unit confirmed | 22,631 |
 | Syllabus unit read by Claude, waiting for an expert | 5,917 |
-| Syllabus unit provisional | 420 |
-| Syllabus unit missing | 16 |
+| Syllabus unit provisional | 1,700 |
+| Syllabus unit missing | 32 |
 | Outside the current syllabus | 104 |
 | Gujarati text missing | 4,394 |
 | Paper-I questions (unchanged) | 1,070 |
