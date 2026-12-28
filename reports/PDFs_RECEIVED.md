@@ -88,3 +88,7 @@ They were read page by page and not stored. Since the new rule of 28 December, f
 | Physical Education | [sept1321.pdf](https://gujaratset.ac.in/assets/papers/paperII/sept13/sept1321.pdf) |
 | Physical Education | [sept1621.pdf](https://gujaratset.ac.in/assets/papers/paperII/sept16/sept1621.pdf) |
 | Physical Education | [sept1821.pdf](https://gujaratset.ac.in/assets/papers/paperII/sept18/sept1821.pdf) |
+
+## Sent by the owner on 28 December 2026
+
+Geography (24): 8 question papers, 8 official final keys and the syllabus in English and Gujarati. Used for the Gujarati text, a second comparison of all 700 answers, and 70 English texts the machine could not match. The files are not stored in the repository.

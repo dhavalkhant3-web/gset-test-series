@@ -1,10 +1,10 @@
 {
  "questions": 31084,
- "without_open_items": 18826,
+ "without_open_items": 19486,
  "open": {
-  "gujarati_text_missing": 4144,
+  "gujarati_text_missing": 3444,
   "review_flag:dated_answer": 10,
-  "review_flag:gujarati_differs_or_unclear": 131,
+  "review_flag:gujarati_differs_or_unclear": 148,
   "review_flag:independent_review_pending": 163,
   "review_flag:no_official_answer": 136,
   "review_flag:not_evaluated_by_official_key": 2,
@@ -15,10 +15,10 @@
   "syllabus_unit:outside": 104,
   "syllabus_unit:pending": 34,
   "syllabus_unit:provisional": 420,
-  "text_not_machine_matched:codes_or_short_options": 172,
-  "text_not_machine_matched:option_wording": 123,
-  "text_not_machine_matched:stem_not_found": 998,
-  "text_not_machine_matched:stem_partly_read": 158,
+  "text_not_machine_matched:codes_or_short_options": 169,
+  "text_not_machine_matched:option_wording": 122,
+  "text_not_machine_matched:stem_not_found": 936,
+  "text_not_machine_matched:stem_partly_read": 154,
   "text_not_proofread_by_eye": 14
  },
  "subjects": {
@@ -308,14 +308,10 @@
   "24": {
    "subject": "Geography",
    "questions": 700,
-   "without_open_items": 0,
+   "without_open_items": 660,
    "open": {
-    "gujarati_text_missing": 700,
-    "review_flag:official_key_doubtful": 23,
-    "text_not_machine_matched:codes_or_short_options": 3,
-    "text_not_machine_matched:option_wording": 1,
-    "text_not_machine_matched:stem_not_found": 62,
-    "text_not_machine_matched:stem_partly_read": 4
+    "review_flag:gujarati_differs_or_unclear": 17,
+    "review_flag:official_key_doubtful": 23
    }
   },
   "25": {

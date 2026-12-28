@@ -4,9 +4,8 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 
 ## Geography (24)
 
-- Gujarati text for 700 questions. Needs 8 official papers.
-- Look at the printed page for 70 questions whose text the machine could not match.
 - 23 official keys that look wrong.
+- 17 questions where Gujarati differs or is unclear.
 
 ## Social Work (25)
 

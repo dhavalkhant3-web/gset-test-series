@@ -108,7 +108,7 @@ write("SUBJECT_WISE_PENDING_WORK.md", t)
 t = "# Official PDFs needed\n\n" + HEAD + "Please attach these in the chat. Only question papers are needed. All final keys for the loaded papers were already compared. The links show which file is meant.\n\n"
 t += "| Order | Subject | Paper | File | Needed for |\n| --- | --- | --- | --- | --- |\n"
 k = 0
-groups = [("24", "gu"), ("25", "gu"), ("08", "gu"), ("03", "page"), ("06", "page"), ("28", "gu")]
+groups = [("25", "gu"), ("08", "gu"), ("03", "page"), ("06", "page"), ("28", "gu")]
 listed = set()
 for c, kind in groups:
     if kind in ("page", "both"):
@@ -141,6 +141,7 @@ for p in printed:
     seen.setdefault(p["pdf"], [p["subject"], p["date"]])
 t += f"\n\n## Read on gujaratset.ac.in on 28 December 2026: {len(seen)}\n\nThey were read page by page and not stored. Since the new rule of 28 December, further PDFs come from the owner.\n\n| Subject | File |\n| --- | --- |\n"
 t += "".join(f"| {s.replace('_', ' ').title()} | [{u.rsplit('/', 1)[1]}]({u}) |\n" for u, (s, d) in sorted(seen.items(), key=lambda x: (x[1], x[0])))
+t += "\n## Sent by the owner on 28 December 2026\n\nGeography (24): 8 question papers, 8 official final keys and the syllabus in English and Gujarati. Used for the Gujarati text, a second comparison of all 700 answers, and 70 English texts the machine could not match. The files are not stored in the repository.\n"
 write("PDFs_RECEIVED.md", t)
 
 t = "# Answer key audit\n\n" + HEAD + f"{n(tot('key'))} answers match the official final key, and none differs. For {' and '.join(o['subject'] for o in owner.values())} the owner's files state a match for every question; not checked again here. The keys were compared on 27 December 2026; no answer has changed since.\n\n| Code | Subject | Questions | Match the key | No official key | Dropped by the key | Key looks doubtful |\n| --- | --- | --- | --- | --- | --- | --- |\n"

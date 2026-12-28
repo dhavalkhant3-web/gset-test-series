@@ -10,9 +10,9 @@
 | Law and Physical Education compared with the print | DONE, 2,600 questions |
 | Chemistry text compared with the print | OPEN, 981 questions |
 | Visual Art, 14 questions | OPEN, official keys in doubt |
-| Review flags | OPEN, 892 |
+| Review flags | OPEN, 909 |
 | Syllabus units | OPEN, 420 doubtful, 7,895 to be confirmed; affects unit-wise tests |
-| Gujarati | OPEN, 4,144; English is shown |
+| Gujarati | OPEN, 3,444; English is shown |
 | Real phone | NOT TESTED |
 | Signed APK and AAB | NOT BUILT |
 | Owner approval | NOT GIVEN |
@@ -21,7 +21,7 @@
 
 | Item | Value |
 | --- | --- |
-| Version | 1.63.0+65 |
+| Version | 1.64.0+66 |
 | Commit | `0b847cca4a1233cf38c634ffb34383b9f3c880a3` |
 | Build run | [52340651781](https://github.com/dhavalkhant3-web/gset-test-series/actions/runs/52340651781) |
 | Download | [gset-test-series-debug-apk](https://github.com/dhavalkhant3-web/gset-test-series/actions/runs/52340651781/artifacts/18068998353) (126 MB zip, GitHub sign-in needed) |

@@ -23,8 +23,8 @@ for p in load(ROOT / "reports/official_source_check.json")["papers"]:
     key[p["code"]] += p["answers_matching"]
 added = load(A / "gujarati_text_added.json")["papers"]
 pages = len(load(A / "recovered_page_images.json")["images"])
-PDFS = {"24": 8, "25": 5, "08": 14, "03": 5, "06": 1, "28": 1}
-assert all(PDFS[c] == sum(p["code"] == c for p in gu) for c in ("24", "25", "08", "28"))
+PDFS = {"25": 5, "08": 14, "03": 5, "06": 1, "28": 1}
+assert all(PDFS[c] == sum(p["code"] == c for p in gu) for c in ("25", "08", "28"))
 
 
 def bank(c):
@@ -63,7 +63,7 @@ t = f"""# Recovered work and final backlog
 
 Date: 28 December 2026. Branch `integration/final-31-subject-release`, draft PR #33. `main` was not changed. The audit was finished before any question was edited (commit `b01940ac`). The numbers below include the work done since.
 
-**Done since the audit:** Gujarati text of {n(sum(p['questions'] for p in added))} questions in {len(added)} papers, copied from the recovered pages: {', '.join(p['paper'] for p in added)}.
+**Done since the audit:** Gujarati text of {n(sum(p['questions'] for p in added))} questions in {len(added)} papers, copied from the recovered pages and, for Geography, from the PDFs you sent: {', '.join(p['paper'] for p in added)}.
 
 ## Main results
 
@@ -71,7 +71,7 @@ Date: 28 December 2026. Branch `integration/final-31-subject-release`, draft PR 
 - No subject is COMPLETE under your rule. {len(R)} are PARTIAL and {len(subjects) - len(R)} are BLOCKED because they have no papers. (Earlier versions of this report said 26 PARTIAL; that count was wrong, it was 31.)
 - **New on 28 December, supplied by the owner:** {', '.join(f"{o['subject']} ({n(o['questions'])} questions, {o['papers']} papers)" for o in OWNER.values())}. They are in the app data. Their answers and text were not checked again against the official PDFs.
 - No finished question work was lost. Nothing on the 45 other branches is missing from the app data, apart from translations that must not count as official.
-- **Recovered:** page images of all 38 Law and Physical Education papers. 2,550 missing Gujarati texts could be copied from them; {n(in_hand)} are left. The earlier PDF list asked you for these papers by mistake.
+- **Recovered:** page images of all 38 Law and Physical Education papers. 2,550 missing Gujarati texts could be copied from them; {n(in_hand)} are left. An earlier PDF list asked you for these papers by mistake.
 - **New gap:** the 14 History papers are printed in English and Gujarati, but earlier reports treated History as English only. Its 1,000 Gujarati texts are missing. The true total was 4,844, not 3,844. Now {n(missing)}.
 - **PDFs still needed: {need}**, not 57, plus all papers of the {len(subjects) - len(R)} blocked subjects.
 
@@ -111,7 +111,7 @@ One stored build file could not be opened from here: machine-read page data of C
 | Work | Questions | What it needs |
 | --- | --- | --- |
 | Copy Gujarati for Law and Physical Education | {n(in_hand)} | Nothing. The pages are in hand |
-| Copy Gujarati for History, Geography, Social Work and Hindu Studies | {n(missing - in_hand)} | {PDFS['24'] + PDFS['25'] + PDFS['08'] + PDFS['28']} PDFs |
+| Copy Gujarati for History, Social Work and Hindu Studies | {n(missing - in_hand)} | {PDFS['25'] + PDFS['08'] + PDFS['28']} PDFs |
 | Compare Chemical Sciences text with the print | {n(chem['not_compared_with_a_page_in_this_check'])} | 5 PDFs for the known doubts; the other papers for a full check |
 | Look at the page where the machine could not match the text | {n(T('unread'))} | The page, by eye |
 | Review flags | {n(T('flags'))} | Mostly a subject expert |
@@ -125,6 +125,7 @@ One stored build file could not be opened from here: machine-read page data of C
 - Law: all 19 papers, as page images.
 - Physical Education: all 19 papers, as page images.
 - English: page images of most papers. That check is finished.
+- Geography: all 8 papers with their final keys, received on 28 December. All 700 answers were compared again and match.
 - Paper-I: the PDFs in the repository.
 
 Please do not send any of these.
@@ -136,7 +137,7 @@ Please do not send any of these.
 | Order | Subject | Files | For |
 | --- | --- | --- | --- |
 """
-W = {"24": "700 Gujarati texts", "25": "494 Gujarati texts", "08": "1,000 Gujarati texts", "03": "December 2021 and November 2023 in full; August 2017 Q44; July 2006 Q18 and Q27; October 2011 Q30",
+W = {"25": "494 Gujarati texts", "08": "1,000 Gujarati texts", "03": "December 2021 and November 2023 in full; August 2017 Q44; July 2006 Q18 and Q27; October 2011 Q30",
      "06": "December 2003 Q21", "28": "November 2023: only to see whether Gujarati is printed (100 questions)"}
 for i, c in enumerate(PDFS, 1):
     t += f"| {i} | {subjects[c]['name_en']} | {PDFS[c]} | {W[c]} |\n"
@@ -204,7 +205,7 @@ t += f"""
 
 1. **Physical Education Gujarati, {n(R['21']['miss'])} left.** Read each saved page by eye and copy question and options. One paper per commit. Unclear words stay flagged. Nothing is translated.
 2. **Law Gujarati, {n(R['16']['miss'])} left.** Same method.
-3. **When the PDFs arrive:** Geography, Social Work, History, then Chemical Sciences, Gujarati and Hindu Studies.
+3. **When the PDFs arrive:** Social Work, History, then Chemical Sciences, Gujarati and Hindu Studies.
 4. **Unmatched texts, {n(T('unread'))}.** Needs the pages. English, Law and Physical Education are already done.
 5. **Expert sheets** in `reports/expert_review/`: put the returned answers into the app.
 6. **At the end:** all checks, one test APK, your phone test, signing, then your approval to merge.

@@ -65,6 +65,7 @@ def main():
     rows, summary, gujarati = [], {}, []
     # Papers compared with the print page by page, by eye, on 28 December 2026: an unread machine match is no longer open there.
     seen = {p["paper"] for p in load(OUT / "print_verification.json")["papers"]}
+    seen_ids = set(load(OUT / "text_read_on_page.json")["items"])
     # Papers in which the official-source check read Gujarati script, whatever medium the catalogue names (History).
     printed = {p["paper_id"] for p in load(ROOT / "reports/official_source_check.json")["papers"] if p.get("gujarati_printed")}
     for s in load(S / "subjects.json")["subjects"]:
@@ -85,7 +86,7 @@ def main():
                 issues.append({"type": "syllabus_unit", "state": m, "unit": q.get("unit_id") or q.get("unit_number"),
                                "needs": {"content_reviewed": "Subject expert confirms", "provisional": "Someone reads the question against the official unit list",
                                          "pending": "Choose a unit", "outside": "Decide: keep as extra practice or not"}[m]})
-            if q["id"] in text and pid not in seen:
+            if q["id"] in text and pid not in seen and q["id"] not in seen_ids:
                 issues.append({"type": "text_not_machine_matched", "class": text[q["id"]][0], "stem_read_percent": round(text[q["id"]][1]), "needs": "Compare with the printed paper by eye"})
             bilingual = ("Gujarati" in s["medium"] and s["medium"] != "Gujarati") or pid in printed
             # December 2024 Hindu Studies: the notes record an English-medium paper and the 2024 official bulletin.

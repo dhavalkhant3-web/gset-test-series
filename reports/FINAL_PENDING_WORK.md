@@ -30,9 +30,9 @@ Sheets to fill in: `EXPERT_REVIEW_GUIDE.md`.
 
 | Item | Questions |
 | --- | --- |
-| Copy the printed Gujarati text: Law and Physical Education (1,850) from the recovered pages, the rest once the papers in `PDFs_PENDING.md` arrive | 4,144 |
+| Copy the printed Gujarati text: Law and Physical Education (1,850) from the recovered pages, the rest once the papers in `PDFs_PENDING.md` arrive | 3,444 |
 | Compare Chemistry text with the print, same file | 981 |
-| Wording not matched by machine | 1,451 |
+| Wording not matched by machine | 1,381 |
 | Gujarati and English differ, or Gujarati is unclear | 88 |
 | Print, scan or other notes | 79 |
 

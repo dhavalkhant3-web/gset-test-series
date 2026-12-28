@@ -2,7 +2,7 @@
 
 Date: 28 December 2026. Branch `integration/final-31-subject-release`, draft PR #33. `main` was not changed. The audit was finished before any question was edited (commit `b01940ac`). The numbers below include the work done since.
 
-**Done since the audit:** Gujarati text of 700 questions in 13 papers, copied from the recovered pages: physical_education_jan02, physical_education_dec02, physical_education_dec03, physical_education_jy04, physical_education_jy06, physical_education_dec08, physical_education_oct10, physical_education_oct11, physical_education_sept13, physical_education_oct14, physical_education_sept16, physical_education_aug17, physical_education_sept18.
+**Done since the audit:** Gujarati text of 1,400 questions in 21 papers, copied from the recovered pages and, for Geography, from the PDFs you sent: physical_education_jan02, physical_education_dec02, physical_education_dec03, physical_education_jy04, physical_education_jy06, physical_education_dec08, physical_education_oct10, physical_education_oct11, physical_education_sept13, physical_education_oct14, physical_education_sept16, physical_education_aug17, physical_education_sept18, geography_aug2017, geography_sep2016, geography_sep2018, geography_dec2021, geography_nov2022, geography_dec2024, geography_nov2025, geography_nov2023.
 
 ## Main results
 
@@ -10,9 +10,9 @@ Date: 28 December 2026. Branch `integration/final-31-subject-release`, draft PR 
 - No subject is COMPLETE under your rule. 33 are PARTIAL and 3 are BLOCKED because they have no papers. (Earlier versions of this report said 26 PARTIAL; that count was wrong, it was 31.)
 - **New on 28 December, supplied by the owner:** Computer Science & Applications (1,298 questions, 19 papers), Philosophy (700 questions, 8 papers). They are in the app data. Their answers and text were not checked again against the official PDFs.
 - No finished question work was lost. Nothing on the 45 other branches is missing from the app data, apart from translations that must not count as official.
-- **Recovered:** page images of all 38 Law and Physical Education papers. 2,550 missing Gujarati texts could be copied from them; 1,850 are left. The earlier PDF list asked you for these papers by mistake.
-- **New gap:** the 14 History papers are printed in English and Gujarati, but earlier reports treated History as English only. Its 1,000 Gujarati texts are missing. The true total was 4,844, not 3,844. Now 4,144.
-- **PDFs still needed: 34**, not 57, plus all papers of the 3 blocked subjects.
+- **Recovered:** page images of all 38 Law and Physical Education papers. 2,550 missing Gujarati texts could be copied from them; 1,850 are left. An earlier PDF list asked you for these papers by mistake.
+- **New gap:** the 14 History papers are printed in English and Gujarati, but earlier reports treated History as English only. Its 1,000 Gujarati texts are missing. The true total was 4,844, not 3,844. Now 3,444.
+- **PDFs still needed: 26**, not 57, plus all papers of the 3 blocked subjects.
 
 ## 1. Work successfully recovered
 
@@ -50,10 +50,10 @@ One stored build file could not be opened from here: machine-read page data of C
 | Work | Questions | What it needs |
 | --- | --- | --- |
 | Copy Gujarati for Law and Physical Education | 1,850 | Nothing. The pages are in hand |
-| Copy Gujarati for History, Geography, Social Work and Hindu Studies | 2,294 | 28 PDFs |
+| Copy Gujarati for History, Social Work and Hindu Studies | 1,594 | 20 PDFs |
 | Compare Chemical Sciences text with the print | 981 | 5 PDFs for the known doubts; the other papers for a full check |
-| Look at the page where the machine could not match the text | 1,451 | The page, by eye |
-| Review flags | 892 | Mostly a subject expert |
+| Look at the page where the machine could not match the text | 1,381 | The page, by eye |
+| Review flags | 909 | Mostly a subject expert |
 | Syllabus units read by Claude | 7,895 | Expert confirms |
 | Syllabus units doubtful or not set | 1,732 | Someone reads each question against the unit list; an expert decides the doubtful ones |
 | Mathematics questions without an official key | 136 | An official key, if one exists |
@@ -64,22 +64,22 @@ One stored build file could not be opened from here: machine-read page data of C
 - Law: all 19 papers, as page images.
 - Physical Education: all 19 papers, as page images.
 - English: page images of most papers. That check is finished.
+- Geography: all 8 papers with their final keys, received on 28 December. All 700 answers were compared again and match.
 - Paper-I: the PDFs in the repository.
 
 Please do not send any of these.
 
 ## 6. PDFs genuinely missing
 
-34 question papers. The exact file names are in `reports/PDFs_PENDING.md`.
+26 question papers. The exact file names are in `reports/PDFs_PENDING.md`.
 
 | Order | Subject | Files | For |
 | --- | --- | --- | --- |
-| 1 | Geography | 8 | 700 Gujarati texts |
-| 2 | Social Work | 5 | 494 Gujarati texts |
-| 3 | History | 14 | 1,000 Gujarati texts |
-| 4 | Chemical Sciences | 5 | December 2021 and November 2023 in full; August 2017 Q44; July 2006 Q18 and Q27; October 2011 Q30 |
-| 5 | Gujarati | 1 | December 2003 Q21 |
-| 6 | Hindu Studies | 1 | November 2023: only to see whether Gujarati is printed (100 questions) |
+| 1 | Social Work | 5 | 494 Gujarati texts |
+| 2 | History | 14 | 1,000 Gujarati texts |
+| 3 | Chemical Sciences | 5 | December 2021 and November 2023 in full; August 2017 Q44; July 2006 Q18 and Q27; October 2011 Q30 |
+| 4 | Gujarati | 1 | December 2003 Q21 |
+| 5 | Hindu Studies | 1 | November 2023: only to see whether Gujarati is printed (100 questions) |
 
 For Indian Culture (34), Yoga (35), Statistics (36): every Paper-II question paper, its final key and the syllabus.
 
@@ -112,7 +112,7 @@ For Indian Culture (34), Yoga (35), Statistics (36): every Paper-II question pap
 | 21 | Physical Education | 1,300 | 1,300 | 1,300 | 1,300 | 689 of 1,300 | - | 0 | 19 | 0 | 0.0% | PARTIAL |
 | 22 | Philosophy | 700 | 0 | 0 | 0 | 668 of 700 | - | 0 | 35 | 0 | 0.0% | PARTIAL |
 | 23 | Home Science | 1,200 | 1,200 | 1,151 | 1,146 | 1,199 of 1,200 | 1 of 1 | 1,200 | 47 | 0 | 91.8% | PARTIAL |
-| 24 | Geography | 700 | 700 | 634 | 630 | 0 of 700 | - | 700 | 23 | 8 | 0.0% | PARTIAL |
+| 24 | Geography | 700 | 700 | 700 | 700 | 683 of 700 | - | 700 | 40 | 0 | 94.3% | PARTIAL |
 | 25 | Social Work | 600 | 600 | 577 | 576 | 106 of 600 | - | 595 | 3 | 5 | 17.3% | PARTIAL |
 | 26 | Environmental Sciences | 300 | 300 | 298 | 260 | not printed | - | 297 | 2 | 0 | 85.7% | PARTIAL |
 | 27 | Forensic Science | 300 | 300 | 295 | 290 | not printed | - | 206 | 0 | 0 | 67.3% | PARTIAL |
@@ -125,7 +125,7 @@ For Indian Culture (34), Yoga (35), Statistics (36): every Paper-II question pap
 | 34 | Indian Culture | 0 | - | - | - | - | - | - | - | All | 0% | BLOCKED |
 | 35 | Yoga | 0 | - | - | - | - | - | - | - | All | 0% | BLOCKED |
 | 36 | Statistics | 0 | - | - | - | - | - | - | - | All | 0% | BLOCKED |
-|  | **Total** | 31,084 | 28,950 | 26,935 | 26,640 | 4,144 missing | 437 of 437 | 22,631 | 892 | 34 | 57.5% | 33 PARTIAL, 3 BLOCKED |
+|  | **Total** | 31,084 | 28,950 | 27,001 | 26,710 | 3,444 missing | 437 of 437 | 22,631 | 909 | 26 | 59.6% | 33 PARTIAL, 3 BLOCKED |
 
 \* The files record these texts as checked against the paper, but the later machine check covered only the answers. For Hindi, Gujarati and Sanskrit the text column means the question in that language.
 
@@ -161,7 +161,7 @@ For Indian Culture (34), Yoga (35), Statistics (36): every Paper-II question pap
 - **Physical Education (21):** copy 600 Gujarati texts (pages in hand); 8 doubtful keys; 11 Gujarati wordings to settle; expert confirms 1,274 units; 26 units doubtful or not set.
 - **Philosophy (22):** compare 700 answers and texts with the official keys and papers (the owner's file says this was done); 1 doubtful keys; 32 Gujarati wordings to settle; 2 print or scan problems; expert confirms 700 units.
 - **Home Science (23):** look at 54 unmatched texts on the page; 44 doubtful keys; 1 Gujarati wordings to settle; 1 other notes; 1 dropped questions with a note.
-- **Geography (24):** copy 700 Gujarati texts (PDFs needed); look at 70 unmatched texts on the page; 23 doubtful keys.
+- **Geography (24):** 23 doubtful keys; 17 Gujarati wordings to settle.
 - **Social Work (25):** copy 494 Gujarati texts (PDFs needed); look at 24 unmatched texts on the page; 3 doubtful keys; 5 units doubtful or not set.
 - **Environmental Sciences (26):** look at 40 unmatched texts on the page; 1 doubtful keys; 1 other notes; 3 units doubtful or not set.
 - **Forensic Science (27):** look at 10 unmatched texts on the page; expert confirms 89 units; 5 units doubtful or not set.
@@ -176,8 +176,8 @@ For Indian Culture (34), Yoga (35), Statistics (36): every Paper-II question pap
 
 1. **Physical Education Gujarati, 600 left.** Read each saved page by eye and copy question and options. One paper per commit. Unclear words stay flagged. Nothing is translated.
 2. **Law Gujarati, 1,250 left.** Same method.
-3. **When the PDFs arrive:** Geography, Social Work, History, then Chemical Sciences, Gujarati and Hindu Studies.
-4. **Unmatched texts, 1,451.** Needs the pages. English, Law and Physical Education are already done.
+3. **When the PDFs arrive:** Social Work, History, then Chemical Sciences, Gujarati and Hindu Studies.
+4. **Unmatched texts, 1,381.** Needs the pages. English, Law and Physical Education are already done.
 5. **Expert sheets** in `reports/expert_review/`: put the returned answers into the app.
 6. **At the end:** all checks, one test APK, your phone test, signing, then your approval to merge.
 
