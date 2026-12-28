@@ -29,6 +29,7 @@ Rules: the official key stays the scored answer unless GSET itself corrects it. 
 | 19 | Computer Science & Applications | 1,296 | 0 | 0 | 1,296 | 2 |
 | 20 | Earth Sciences | 3 | 3 | 0 | 0 | 0 |
 | 21 | Physical Education | 40 | 8 | 6 | 26 | 1,274 |
+| 22 | Philosophy | 35 | 1 | 34 | 0 | 700 |
 | 23 | Home Science | 47 | 44 | 3 | 0 | 0 |
 | 24 | Geography | 23 | 23 | 0 | 0 | 0 |
 | 25 | Social Work | 8 | 3 | 0 | 5 | 0 |
@@ -40,6 +41,6 @@ Rules: the official key stays the scored answer unless GSET itself corrects it. 
 | 31 | Performing Art - Dance/Drama/Theatre | 2 | 0 | 0 | 2 | 0 |
 | 32 | Public Administration | 28 | 0 | 28 | 0 | 0 |
 | 33 | Visual Art | 19 | 14 | 0 | 5 | 0 |
-| | **Total** | **2,438** | **371** | **481** | **1,732** | **5,917** |
+| | **Total** | **2,473** | **372** | **515** | **1,732** | **6,617** |
 
 One row can count in two columns. Created by `tool/build_expert_review.py`.

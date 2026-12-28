@@ -69,7 +69,7 @@ Date: 28 December 2026. Branch `integration/final-31-subject-release`, draft PR 
 
 - The app data holds {n(T('q'))} questions in {len(R)} subjects. {n(T('key'))} answers match the official final keys and none differs.
 - No subject is COMPLETE under your rule. {len(R)} are PARTIAL and {len(subjects) - len(R)} are BLOCKED because they have no papers. (Earlier versions of this report said 26 PARTIAL; that count was wrong, it was 31.)
-- **New on 28 December:** Computer Science & Applications, 1,298 questions from 19 papers, supplied by the owner. It is in the app data. Its answers and text were not checked again against the official PDFs.
+- **New on 28 December, supplied by the owner:** {', '.join(f"{o['subject']} ({n(o['questions'])} questions, {o['papers']} papers)" for o in OWNER.values())}. They are in the app data. Their answers and text were not checked again against the official PDFs.
 - No finished question work was lost. Nothing on the 45 other branches is missing from the app data, apart from translations that must not count as official.
 - **Recovered:** page images of all 38 Law and Physical Education papers. 2,550 missing Gujarati texts could be copied from them; {n(in_hand)} are left. The earlier PDF list asked you for these papers by mistake.
 - **New gap:** the 14 History papers are printed in English and Gujarati, but earlier reports treated History as English only. Its 1,000 Gujarati texts are missing. The true total was 4,844, not 3,844. Now {n(missing)}.
@@ -91,7 +91,7 @@ One stored build file could not be opened from here: machine-read page data of C
 
 ## 2. Work already integrated
 
-- All {n(T('q'))} questions, 418 papers and the answers.
+- All {n(T('q'))} questions, 426 papers and the answers.
 - Law January 2002 Gujarati (50) and Social Work November 2025 Gujarati, with 6 more from December 2024 (106).
 - Corrections from the page check of English, Law and Physical Education, and {len(chem['corrected'])} Chemical Sciences corrections.
 - {n(T('pics'))} figures and page crops. Every file they name exists.
@@ -115,7 +115,7 @@ One stored build file could not be opened from here: machine-read page data of C
 | Compare Chemical Sciences text with the print | {n(chem['not_compared_with_a_page_in_this_check'])} | 5 PDFs for the known doubts; the other papers for a full check |
 | Look at the page where the machine could not match the text | {n(T('unread'))} | The page, by eye |
 | Review flags | {n(T('flags'))} | Mostly a subject expert |
-| Syllabus units read by Claude | 5,917 | Expert confirms |
+| Syllabus units read by Claude | 6,617 | Expert confirms |
 | Syllabus units doubtful or not set | 1,732 | Someone reads each question against the unit list; an expert decides the doubtful ones |
 | Mathematics questions without an official key | 136 | An official key, if one exists |
 | Phone test, signing, approval to merge | - | You |
@@ -165,7 +165,7 @@ t += f"|  | **Total** | {n(T('q'))} | {n(T('key'))} | {n(T('text'))} | {n(T('opt
 t += f"""
 \\* The files record these texts as checked against the paper, but the later machine check covered only the answers. For Hindi, Gujarati and Sanskrit the text column means the question in that language.
 
-- Computer Science & Applications: the owner's file states that all 1,298 answers match the official final keys. 0 is shown until that is checked here.
+- {' and '.join(o['subject'] for o in OWNER.values())}: the owner's files state that every answer matches the official final key. 0 is shown until that is checked here.
 - Chemical Sciences: only the {chem['compared']} questions compared with stored crops count as confirmed.
 - The 136 questions without a matching answer are Mathematics questions that have no official key.
 - "Figures present" means that the picture file exists. Whether each picture is the right one was checked for Chemical Sciences only.

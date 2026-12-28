@@ -34,8 +34,8 @@ void main() {
         expect(paperIds, contains((q['paper_id'] ?? q['paperId']).toString()), reason: '${q['id']} has no paper');
       }
     }
-    expect(banks, 32);
-    expect(all.length, 30384);
+    expect(banks, 33);
+    expect(all.length, 31084);
   });
 
   test('Paper-III never appears in Paper-II', () async {
@@ -50,7 +50,7 @@ void main() {
   });
 
   test('a subject without a bank is empty instead of failing', () async {
-    for (final id in ['indian_culture', 'philosophy', 'yoga', 'no_such_subject']) {
+    for (final id in ['indian_culture', 'statistics', 'yoga', 'no_such_subject']) {
       expect(await PaperIIDataService.loadQuestions(id), isEmpty);
       expect(await PaperIIDataService.loadPapers(id), isEmpty);
       expect(await PaperIIDataService.loadPaperIIIQuestions(id), isEmpty);

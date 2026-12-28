@@ -23,7 +23,7 @@ Status: **WAITING FOR OWNER DEVICE TEST.** Nothing here has been tested on a rea
 - [ ] App opens; the Paper-I home screen looks as before
 - [ ] Paper-I: open a paper, answer 5 questions, finish, check the score
 - [ ] Paper-I mock test shows a real score, not 0
-- [ ] Paper-II shows 32 subjects; Philosophy, Indian Culture, Yoga and Statistics are not listed
+- [ ] Paper-II shows 33 subjects; Indian Culture, Yoga and Statistics are not listed
 - [ ] Open each subject once and start one paper
 - [ ] Search "physical": two subjects are shown
 - [ ] Mathematics December 2002 Q51: "Not scored" and a worked answer marked "not official"

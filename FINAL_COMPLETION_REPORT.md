@@ -3,12 +3,12 @@
 28 December 2026. **The project is not complete and not ready for public release.**
 
 1. **Subjects:** 31 integrated, 5 hidden because no official papers are available.
-2. **Unique Paper-II questions:** 30,384, including 1,298 for Computer Science & Applications, supplied by the owner on 28 December and not checked again against the official PDFs.
+2. **Unique Paper-II questions:** 31,084, including 1,298 for Computer Science & Applications and 700 for Philosophy, supplied by the owner on 28 December and not checked again against the official PDFs.
 3. **Counts by subject:** `COMPLETION_LEDGER.md`.
 4. **Source verification:** 29,072 are marked as compared with the printed paper, but the mark is not equally strong everywhere. In Chemistry 319 questions were compared again and 30 needed a correction; 981 are still to be compared again. See `reports/MASTER_SUBJECT_PROGRESS.md`. 14 are not: Visual Art, where the official key is in doubt. English (1,050), Law (1,300) and Physical Education (1,300) were completed on 28 December.
 5. **Answer keys:** 28,950 of 28,950 answers match the official key. 136 Mathematics questions have no official key and are not scored; see `reports/MATHEMATICS_136_INVESTIGATION.md`.
-6. **Syllabus units:** 22,631 confirmed, 5,917 read in short form by Claude and waiting for an expert, 1,700 doubtful (1,280 of them Computer Science, set by a program), 32 missing, 104 outside the syllabus.
-7. **Review flags:** 852 (1,255 on 27 December). Sheets for the experts: `reports/EXPERT_REVIEW_GUIDE.md`.
+6. **Syllabus units:** 22,631 confirmed, 6,617 read in short form by Claude and waiting for an expert, 1,700 doubtful (1,280 of them Computer Science, set by a program), 32 missing, 104 outside the syllabus.
+7. **Review flags:** 887 (1,255 on 27 December). Sheets for the experts: `reports/EXPERT_REVIEW_GUIDE.md`.
 8. **Figures:** all linked files exist; no question marked with a figure lacks it.
 9. **Languages:** 4,394 questions have no Gujarati text and show English. This includes 1,000 History questions that earlier reports missed.
 10. **Duplicates:** no duplicate question IDs.

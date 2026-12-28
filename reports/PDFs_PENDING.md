@@ -41,6 +41,8 @@ Please attach these in the chat. Only question papers are needed. All final keys
 | 33 | Gujarati | December 2003 | [dec0306.pdf](https://gujaratset.ac.in/assets/papers/paperII/dec03/dec0306.pdf) | Q21 |
 | 34 | Hindu Studies | November 2023 | [nov2328.pdf](https://gujaratset.ac.in/assets/papers/paperII/nov23/nov2328.pdf) | Gujarati text of Q1-Q100 (100) |
 
+Philosophy December 2019: neither the paper nor the key was in the owner's package. Send both if Philosophy was held that year.
+
 Hindu Studies November 2023 may be an English-only paper. One look at any question page settles it.
 
 ## Do not send: already recovered
@@ -51,7 +53,6 @@ All 19 Law and all 19 Physical Education papers. Page images of every question a
 
 For each: every Paper-II question paper, its final key, and the syllabus.
 
-- Philosophy (22)
 - Indian Culture (34)
 - Yoga (35)
 - Statistics (36)

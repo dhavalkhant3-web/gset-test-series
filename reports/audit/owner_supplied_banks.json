@@ -23,5 +23,27 @@
    "text against the official papers",
    "syllabus units"
   ]
+ },
+ "22": {
+  "subject": "Philosophy",
+  "file": "philosophy22_package_1.zip",
+  "sha256": "c12404d91604020afc6479208e149ba7cb6039f68b318c1bb86a8992acbd1e1c",
+  "received": "2026-12-28",
+  "questions": 700,
+  "papers": 8,
+  "figures": 0,
+  "left_out": [],
+  "missing_paper": "December 2019 (14th GSET)",
+  "states": "Every page read by eye in both languages; every answer from the official final key.",
+  "checked_here": [
+   "700 unique IDs, 4 different options each in both languages, no gaps",
+   "answers against the package's own copy of the 8 final keys: 700 of 700",
+   "15 stray marks or words left by machine reading removed from the English text, 5 line-break hyphens joined",
+   "528 questions with a unit set by keyword were read again; 71 moved to another unit"
+  ],
+  "not_checked_here": [
+   "answers against the official key PDFs",
+   "text against the official papers"
+  ]
  }
 }

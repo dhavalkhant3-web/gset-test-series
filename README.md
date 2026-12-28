@@ -1,8 +1,8 @@
 # GSET Test Series
 
-Flutter app for the GSET Paper-I test series (1,070 questions, 20 papers) and Paper-II subject banks (30,384 questions, 32 subjects).
+Flutter app for the GSET Paper-I test series (1,070 questions, 20 papers) and Paper-II subject banks (31,084 questions, 33 subjects).
 
-Four registered subjects have no questions yet because no official papers were supplied: Philosophy (22), Indian Culture (34), Yoga (35) and Statistics (36). The app hides them.
+Three registered subjects have no questions yet because no official papers were supplied: Indian Culture (34), Yoga (35) and Statistics (36). The app hides them.
 
 ## Status of the data
 

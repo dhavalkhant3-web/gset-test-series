@@ -1969,6 +1969,63 @@
         }
       ],
       "source": "official syllabus PDF, read by the GSET Workbench"
+    },
+    "philosophy": {
+      "code": "22",
+      "name_en": "Philosophy",
+      "units": [
+        {
+          "id": "unit_1",
+          "number": 1,
+          "name": "Classical Indian: Epistemology and Metaphysics"
+        },
+        {
+          "id": "unit_2",
+          "number": 2,
+          "name": "Classical Western: Ancient, Medieval, and Modern: Epistemology and Metaphysics"
+        },
+        {
+          "id": "unit_3",
+          "number": 3,
+          "name": "Indian Ethics"
+        },
+        {
+          "id": "unit_4",
+          "number": 4,
+          "name": "Western Ethics"
+        },
+        {
+          "id": "unit_5",
+          "number": 5,
+          "name": "Contemporary Indian Philosophy"
+        },
+        {
+          "id": "unit_6",
+          "number": 6,
+          "name": "Recent Western Philosophy"
+        },
+        {
+          "id": "unit_7",
+          "number": 7,
+          "name": "Social and Political Philosophy: Indian"
+        },
+        {
+          "id": "unit_8",
+          "number": 8,
+          "name": "Social and Political Philosophy: Western"
+        },
+        {
+          "id": "unit_9",
+          "number": 9,
+          "name": "Logic"
+        },
+        {
+          "id": "unit_10",
+          "number": 10,
+          "name": "Applied Philosophy"
+        }
+      ],
+      "source": "Official GSET syllabus, code 22, text in the owner package"
     }
   }
 }

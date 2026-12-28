@@ -1,7 +1,7 @@
 name: gset_test_series
 description: GSET Paper-I bilingual series with 36-subject Paper-II banks.
 publish_to: 'none'
-version: 1.61.0+63
+version: 1.62.0+64
 
 environment:
   sdk: '>=3.4.0 <4.0.0'
@@ -64,5 +64,6 @@ flutter:
     - assets/subjects/computer_science_applications/figures/
     - assets/subjects/law/
     - assets/subjects/physical_education/
+    - assets/subjects/philosophy/
     - assets/json/
     - assets/subjects/visual_art/figures/

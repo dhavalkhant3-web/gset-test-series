@@ -67,7 +67,7 @@ for c in order:
     f = F[c]
     t += f"| {c} | {f['name']} | {f['papers']} | {n(f['q'])} | {n(f['marked'])} | {n(f['key'])} | {n(f['gu'])} | {n(f['left'])} | {n(flags(f))} | {f['pdfs']} | {'Complete' if f['done'] else 'Partial'} |\n"
 t += f"|  | **Total** | {tot('papers')} | {n(tot('q'))} | {n(tot('marked'))} | {n(tot('key'))} | {n(tot('gu'))} | {n(tot('left'))} | {n(sum(map(flags, F.values())))} | {tot('pdfs')} | {sum(f['done'] for f in F.values())} complete |\n"
-t += "\nComputer Science & Applications came as a finished file from the owner on 28 December 2026. The file says that all 1,298 answers are the official final key and that the text was read twice. That was not checked again here, so 0 is shown under the key.\n"
+t += "\n" + " and ".join(o["subject"] for o in owner.values()) + " came as finished files from the owner on 28 December 2026. The files say that every answer is the official final key and that the text was read against the papers. That was not checked again here, so 0 is shown under the key.\n"
 t += "\nBlocked, no bank: " + ", ".join(f"{s['name_en']} ({c})" for c, s in subjects.items() if c not in F) + ".\n"
 only = sum(F[c]["q"] for c in ("01", "02", "03", "05", "06", "07"))
 t += (f"\n## How far to trust \"marked compared with print\"\n\nThe mark comes from several rounds of work and is not equally strong.\n\n"
@@ -128,6 +128,7 @@ for c, kind in groups:
 assert listed == {p["paper"] for p in gu if p["code"] not in HELD}
 PENDING = k
 assert PENDING == tot("pdfs")
+t += "\nPhilosophy December 2019: neither the paper nor the key was in the owner's package. Send both if Philosophy was held that year.\n"
 t += "\nHindu Studies November 2023 may be an English-only paper. One look at any question page settles it.\n\n## Do not send: already recovered\n\nAll 19 Law and all 19 Physical Education papers. Page images of every question are in hand.\n"
 t += "\n## Subjects without any papers\n\nFor each: every Paper-II question paper, its final key, and the syllabus.\n\n" + "\n".join(f"- {s['name_en']} ({c})" for c, s in subjects.items() if c not in F) + "\n"
 write("PDFs_PENDING.md", t)
@@ -142,7 +143,7 @@ t += f"\n\n## Read on gujaratset.ac.in on 28 December 2026: {len(seen)}\n\nThey 
 t += "".join(f"| {s.replace('_', ' ').title()} | [{u.rsplit('/', 1)[1]}]({u}) |\n" for u, (s, d) in sorted(seen.items(), key=lambda x: (x[1], x[0])))
 write("PDFs_RECEIVED.md", t)
 
-t = "# Answer key audit\n\n" + HEAD + f"{n(tot('key'))} answers match the official final key, and none differs. For Computer Science & Applications the owner's file states a match for all 1,298; not checked again here. The keys were compared on 27 December 2026; no answer has changed since.\n\n| Code | Subject | Questions | Match the key | No official key | Dropped by the key | Key looks doubtful |\n| --- | --- | --- | --- | --- | --- | --- |\n"
+t = "# Answer key audit\n\n" + HEAD + f"{n(tot('key'))} answers match the official final key, and none differs. For {' and '.join(o['subject'] for o in owner.values())} the owner's files state a match for every question; not checked again here. The keys were compared on 27 December 2026; no answer has changed since.\n\n| Code | Subject | Questions | Match the key | No official key | Dropped by the key | Key looks doubtful |\n| --- | --- | --- | --- | --- | --- | --- |\n"
 for c in order:
     q = rows_of(c)
     none = sum(x.get("official_key_status") == "not_available" for x in q)
