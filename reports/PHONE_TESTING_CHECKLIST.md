@@ -5,7 +5,7 @@ Status: **WAITING FOR OWNER DEVICE TEST.** Nothing here has been tested on a rea
 | Item | Value |
 | --- | --- |
 | Version | 1.61.0+63 |
-| Commit | `bfa8f5caed8e567bd538db8b9b636ee8d6ad4a22` |
+| Commit | `bfa8f5cafe8bb858f7619010038fe288c3b346b4` |
 | Build run | [52335906352](https://github.com/dhavalkhant3-web/gset-test-series/actions/runs/52335906352) |
 | Download | [gset-test-series-debug-apk](https://github.com/dhavalkhant3-web/gset-test-series/actions/runs/52335906352/artifacts/18066658862) (126 MB zip, GitHub sign-in needed) |
 | APK size | 204,981,342 bytes |
