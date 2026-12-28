@@ -14,11 +14,11 @@
 10. **Duplicates:** no duplicate question IDs.
 11. **Tests:** 10 of 10 validators pass on the current data. 21 of 21 app tests passed on `631b60ad`.
 12. **GitHub Actions:** all 8 runs passed on `631b60ad`. The failed Geography run 52220028853 belongs to PR #22; see `reports/AUTOMATED_TEST_REPORT.md`.
-13. **Debug APK:** version 1.62.0 (64) from `86bedc45`, 205,172,261 bytes, SHA-256 `fc15b0ea68989097cd8c9fc3cc103e6ef7b5d1d71d6108ef13307aa15a83cb2f`. The build log confirms the version. The previous build was 1.61.0 (63) from `bfa8f5ca`.
+13. **Debug APK:** version 1.63.0 (65) from `0b847cca`, 205,208,045 bytes, SHA-256 `5e7170b20246527c2d84f7ef906d91b1b934a7ca3fcd268113ceda145ac7ec5d`. The build log confirms the version. The previous build was 1.62.0 (64) from `86bedc45`.
 14. **Signed APK and AAB:** not built.
 15. **Unresolved:** `reports/FINAL_PENDING_WORK.md`.
 16. **Content commit:** `631b60aded8e567bd538db8b9b636ee8d6ad4a22`. Later commits change reports only.
-17. **Artifact:** [debug APK 1.62.0](https://github.com/dhavalkhant3-web/gset-test-series/actions/runs/52337732911/artifacts/18069225355), expires 27 January 2027.
+17. **Artifact:** [debug APK 1.63.0](https://github.com/dhavalkhant3-web/gset-test-series/actions/runs/52340651781/artifacts/18068998353), expires 27 January 2027.
 
 ## Reports by topic
 
