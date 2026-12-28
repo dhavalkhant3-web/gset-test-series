@@ -26,7 +26,7 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 | 16 | Law | 0 | 1,228 | 3 | 0 | 69 |
 | 17 | Commerce | 1,294 | 0 | 0 | 0 | 6 |
 | 18 | Management | 0 | 761 | 39 | 0 | 0 |
-| 19 | Computer Science & Applications | 0 | 2 | 1,280 | 16 | 0 |
+| 19 | Computer Science & Applications | 0 | 1,280 | 0 | 18 | 0 |
 | 20 | Earth Sciences | 600 | 0 | 0 | 0 | 0 |
 | 21 | Physical Education | 0 | 1,274 | 26 | 0 | 0 |
 | 22 | Philosophy | 0 | 700 | 0 | 0 | 0 |
@@ -37,6 +37,6 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 | 31 | Performing Art - Dance/Drama/Theatre | 294 | 0 | 0 | 2 | 4 |
 | 32 | Public Administration | 300 | 0 | 0 | 0 | 0 |
 | 33 | Visual Art | 295 | 0 | 5 | 0 | 0 |
-|  | **Total** | 22,631 | 6,617 | 1,700 | 32 | 104 |
+|  | **Total** | 22,631 | 7,895 | 420 | 34 | 104 |
 
 No unit was forced. PR #22 leaves some units open that are set here, or sets another one: Geography 6 papers, Social Work 5 questions, Environmental Sciences 6, Forensic Science 5. An expert should compare those first.

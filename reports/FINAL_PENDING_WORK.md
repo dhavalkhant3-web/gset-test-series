@@ -20,9 +20,9 @@ Sheets to fill in: `EXPERT_REVIEW_GUIDE.md`.
 | Official key looks doubtful | 370 |
 | Mathematics without an official answer | 136 |
 | Second content review: Public Administration 28, Music 126, Hindu Studies 9 | 163 |
-| Syllabus unit doubtful | 1,700 |
-| No syllabus unit | 32 |
-| Syllabus unit read by Claude, to confirm | 6,617 |
+| Syllabus unit doubtful | 420 |
+| No syllabus unit | 34 |
+| Syllabus unit read by Claude, to confirm | 7,895 |
 | Outside the current syllabus: keep or not | 104 |
 | Answer has changed since the exam date | 10 |
 
@@ -30,7 +30,7 @@ Sheets to fill in: `EXPERT_REVIEW_GUIDE.md`.
 
 | Item | Questions |
 | --- | --- |
-| Copy the printed Gujarati text: Law and Physical Education (2,100) from the recovered pages, the rest once the papers in `PDFs_PENDING.md` arrive | 4,394 |
+| Copy the printed Gujarati text: Law and Physical Education (1,850) from the recovered pages, the rest once the papers in `PDFs_PENDING.md` arrive | 4,144 |
 | Compare Chemistry text with the print, same file | 981 |
 | Wording not matched by machine | 1,451 |
 | Gujarati and English differ, or Gujarati is unclear | 88 |

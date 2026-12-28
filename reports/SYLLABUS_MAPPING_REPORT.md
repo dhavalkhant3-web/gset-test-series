@@ -3,9 +3,9 @@
 | State | Questions |
 | --- | --- |
 | Confirmed | 22,631 |
-| Read by Claude, expert must confirm | 6,617 |
-| Provisional | 1,700 |
-| No unit | 32 |
+| Read by Claude, expert must confirm | 7,895 |
+| Provisional | 420 |
+| No unit | 34 |
 | Outside the current syllabus | 104 |
 
 ## How the questions were read
@@ -22,6 +22,7 @@ The first 56 to 72 characters of each question and its correct option were read 
 | Physical Education | 1,257 | 17 |
 | Forensic Science | 84 | 5 |
 | Music | 0 | 1 |
+| Computer Science | 1,263 | 17 |
 
 ## Still provisional or without a unit
 
@@ -42,6 +43,7 @@ The first 56 to 72 characters of each question and its correct option were read 
 | Visual Art | 5 | 0 |
 | Law | 3 | 0 |
 | Environmental Sciences | 3 | 0 |
+| Computer Science | 0 | 18 |
 | Performing Art - Dance/Drama/Theatre | 0 | 2 |
 
 Most of the 116 Gujarati ones are questions on a printed passage, which fit no unit exactly.

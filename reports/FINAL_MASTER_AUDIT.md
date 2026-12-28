@@ -13,15 +13,15 @@
 | Answers that match the official key | 28,950 |
 | No official key exists (not scored) | 136 |
 | Not scored in total | 217 |
-| Review flags | 887 |
+| Review flags | 892 |
 | Questions with no open item at all | 18,826 |
 | Marked as proofread against the printed paper | 29,072 |
 | Syllabus unit confirmed | 22,631 |
-| Syllabus unit read by Claude, waiting for an expert | 6,617 |
-| Syllabus unit provisional | 1,700 |
-| Syllabus unit missing | 32 |
+| Syllabus unit read by Claude, waiting for an expert | 7,895 |
+| Syllabus unit provisional | 420 |
+| Syllabus unit missing | 34 |
 | Outside the current syllabus | 104 |
-| Gujarati text missing | 4,394 |
+| Gujarati text missing | 4,144 |
 | Paper-I questions (unchanged) | 1,070 |
 
 ## Changed in this round
@@ -38,7 +38,7 @@
 - 154 more flags were cleared with a recorded reason (`audit/flags_cleared.json`).
 - Chemistry: 319 questions were compared with the page crops stored in the project. 30 were corrected, some with a wrong option. Two figures were moved to the right question and two wrong figures were removed (`audit/chemistry_crop_check.json`).
 - 17 new flags: 9 questions that two official keys answer differently, and 8 that need a printed page.
-- Syllabus units: 6,617 questions read in short form, 123 moved to a better unit.
+- Syllabus units: 7,895 questions read in short form, 123 moved to a better unit.
 - Tests: 21 app tests (14 before). The bank validator now also checks unscored Mathematics, unit references, Gujarati script, scanning noise and Paper-I.
 
 ## Records

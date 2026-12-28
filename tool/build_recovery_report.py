@@ -115,7 +115,7 @@ One stored build file could not be opened from here: machine-read page data of C
 | Compare Chemical Sciences text with the print | {n(chem['not_compared_with_a_page_in_this_check'])} | 5 PDFs for the known doubts; the other papers for a full check |
 | Look at the page where the machine could not match the text | {n(T('unread'))} | The page, by eye |
 | Review flags | {n(T('flags'))} | Mostly a subject expert |
-| Syllabus units read by Claude | 6,617 | Expert confirms |
+| Syllabus units read by Claude | 7,895 | Expert confirms |
 | Syllabus units doubtful or not set | 1,732 | Someone reads each question against the unit list; an expert decides the doubtful ones |
 | Mathematics questions without an official key | 136 | An official key, if one exists |
 | Phone test, signing, approval to merge | - | You |

@@ -151,9 +151,8 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 ## Computer Science & Applications (19)
 
 - Compare 1,298 answers and texts with the official keys and papers. The owner's file says this was done; it was not checked again here.
-- 1,280 doubtful syllabus units.
-- 16 questions without a syllabus unit.
-- 2 syllabus units read by Claude, for an expert to confirm.
+- 18 questions without a syllabus unit.
+- 1,280 syllabus units read by Claude, for an expert to confirm.
 
 ## Earth Sciences (20)
 
@@ -162,9 +161,9 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 
 ## Physical Education (21)
 
-- Gujarati text for 850 questions. All 10 papers are in hand as page images; no PDF is needed.
+- Gujarati text for 600 questions. All 6 papers are in hand as page images; no PDF is needed.
+- 11 questions where Gujarati differs or is unclear.
 - 8 official keys that look wrong.
-- 6 questions where Gujarati differs or is unclear.
 - 26 doubtful syllabus units.
 - 1,274 syllabus units read by Claude, for an expert to confirm.
 

@@ -1,11 +1,11 @@
 {
- "data_commit": "58d3db9dd0d83828c4a346c678218cf358b9d5bb",
+ "data_commit": "5563fadc50a7eb0c62c776c25cfe22f57a5d0160",
  "subjects_with_banks": 33,
  "totals": {
   "papers": 426,
   "total": 31084,
-  "active": 30197,
-  "review_only": 887,
+  "active": 30192,
+  "review_only": 892,
   "source_marked_verified": 31070,
   "official_key_matched": 28950,
   "no_official_key": 136,
@@ -13,12 +13,12 @@
   "not_evaluated": 217,
   "options_incomplete": 0,
   "mapping_confirmed": 22631,
-  "mapping_content_reviewed": 6617,
-  "mapping_provisional": 1700,
-  "mapping_pending": 32,
+  "mapping_content_reviewed": 7895,
+  "mapping_provisional": 420,
+  "mapping_pending": 34,
   "mapping_outside_syllabus": 104,
   "text_machine_matched": 19868,
-  "gujarati_text_missing": 4394
+  "gujarati_text_missing": 4144
  },
  "subjects": [
   {
@@ -451,9 +451,9 @@
    "not_evaluated": 0,
    "options_incomplete": 0,
    "mapping_confirmed": 0,
-   "mapping_content_reviewed": 2,
-   "mapping_provisional": 1280,
-   "mapping_pending": 16,
+   "mapping_content_reviewed": 1280,
+   "mapping_provisional": 0,
+   "mapping_pending": 18,
    "mapping_outside_syllabus": 0,
    "gujarati_text_missing": "n/a",
    "status": "REVIEW_REQUIRED"
@@ -487,8 +487,8 @@
    "medium": "English & Gujarati",
    "papers": 19,
    "total": 1300,
-   "active": 1286,
-   "review_only": 14,
+   "active": 1281,
+   "review_only": 19,
    "source_marked_verified": 1300,
    "text_machine_matched": 1184,
    "official_key_matched": 1300,
@@ -501,7 +501,7 @@
    "mapping_provisional": 26,
    "mapping_pending": 0,
    "mapping_outside_syllabus": 0,
-   "gujarati_text_missing": 850,
+   "gujarati_text_missing": 600,
    "status": "REVIEW_REQUIRED"
   },
   {
