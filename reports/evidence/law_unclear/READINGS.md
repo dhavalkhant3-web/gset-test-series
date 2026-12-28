@@ -1,10 +1,10 @@
 # Printed text of the 14 unclear Law questions
 
-Read by Claude from the images in this folder on 27 December 2026. All 14 are legible. The question bank was not changed and all 14 stay flagged until a person confirms them.
+Read by Claude from the images in this folder on 27 December 2026. All 14 are legible. On 28 December 2026 the bank text was corrected to match the print. The answers were not changed, and all 14 stay flagged until a person confirms them.
 
 ## Stored text differs from the print (9)
 
-| Question | Stored | Printed |
+| Question | Stored before | Printed |
 | --- | --- | --- |
 | December 2021 Q1 | According to Gray | According to Aray |
 | November 2022 Q16 C | i, 4, iv, iii | ii, i, iv, iii |
@@ -18,14 +18,14 @@ Read by Claude from the images in this folder on 27 December 2026. All 14 are le
 | November 2025 Q48 | the two lists run together, stray "_" and "\|" | two clear lists, see the image |
 | November 2025 Q52 B | only iis true | only i is true |
 
-"Gray" was put in by Claude earlier the same day in place of "Aray". The print, in English and Gujarati, shows "Aray", so that change was wrong and should be undone.
+"Gray" was put in by Claude earlier the same day in place of "Aray". The print, in English and Gujarati, shows "Aray", so that change was wrong and has been undone.
 
 ## Stored text agrees with the print (5)
 
 - July 2004 Q42: "In hetty talks X stabled" is printed that way. The print spells "enimy"; the bank has "enemy".
 - September 2018 Q10
 - November 2022 Q9 and Q12
-- November 2022 Q34: the bank has one extra full stop after "excusat"
+- November 2022 Q34: an extra full stop after "excusat" was removed
 
 ## For a subject expert
 

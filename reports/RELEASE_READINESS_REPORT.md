@@ -8,8 +8,8 @@
 | Answers match official keys | PASS, 28,950 of 28,950 |
 | Questions without a key are not scored | PASS |
 | Law and Physical Education proofread | OPEN, 2,600 questions were read by machine |
-| Review flags | OPEN, 1,255 |
-| Syllabus units | OPEN, 4,976 provisional; affects unit-wise tests |
+| Review flags | OPEN, 983 |
+| Syllabus units | OPEN, 4,750 provisional; affects unit-wise tests |
 | Gujarati | OPEN, 3,994; English is shown |
 | Real phone | NOT TESTED |
 | Signed APK and AAB | NOT BUILT |
@@ -27,6 +27,6 @@
 | SHA-256 | `d70b9a8d76752b7a6bebad8a4bd935bd4c83810d441fe1d892d5cab401922930` |
 | Expires | 26 January 2027 |
 
-Later commits change only reports and the README.
+This APK is older than the question corrections of 28 December. A new build (1.60.1) is needed.
 
 If you want to release before all content is finished, the minimum is: phone test, signed build, and Law and Physical Education either proofread or held back.

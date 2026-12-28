@@ -33,8 +33,8 @@
 | 29 | Indian Knowledge System | 300 | 262 | 300 | 0 | 38 | 0 | 0 | 0 | - |
 | 30 | Music | 300 | 66 | 300 | 212 | 71 | 0 | 138 | 0 | 0 |
 | 31 | Performing Art - Dance/Drama/Theatre | 300 | 232 | 300 | 0 | 63 | 0 | 2 | 4 | 0 |
-| 32 | Public Administration | 300 | 0 | 300 | 300 | 12 | 0 | 0 | 0 | - |
+| 32 | Public Administration | 300 | 272 | 300 | 28 | 12 | 0 | 0 | 0 | - |
 | 33 | Visual Art | 300 | 239 | 300 | 14 | 50 | 14 | 5 | 0 | - |
-|  | **Total** | 29,086 | 18,609 | 28,950 | 1,255 | 1,732 | 3,664 | 6,351 | 104 | 3,994 |
+|  | **Total** | 29,086 | 18,881 | 28,950 | 983 | 1,732 | 3,664 | 6,351 | 104 | 3,994 |
 
 Hidden until official papers are supplied: Computer Science & Applications (19), Philosophy (22), Indian Culture (34), Yoga (35), Statistics (36).

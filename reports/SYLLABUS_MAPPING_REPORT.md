@@ -3,8 +3,8 @@
 | State | Questions |
 | --- | --- |
 | Confirmed | 22,631 |
-| Read by Claude, expert must confirm | 1,359 |
-| Provisional | 4,976 |
+| Read by Claude, expert must confirm | 1,585 |
+| Provisional | 4,750 |
 | No unit | 16 |
 | Outside the current syllabus | 104 |
 
@@ -16,21 +16,22 @@ The opening words of each question, and its options when the stem was short, wer
 | --- | --- | --- |
 | Hindi | 0 | 3 |
 | English | 450 | 33 |
-| Law | 0 | 7 |
+| Law | 14 | 7 |
 | Management | 710 | 51 |
-| Physical Education | 0 | 15 |
+| Physical Education | 110 | 15 |
+| Psychology | 102 | 0 |
 | Forensic Science | 84 | 5 |
 | Music | 0 | 1 |
 
-In Law, Physical Education and Hindi only clear mistakes were corrected. The most suspicious mappings there and in Psychology were found with a word-pattern check and then read; those not clearly wrong stay provisional.
+In Law, Physical Education, Psychology and Hindi, the most suspicious mappings were found with a word-pattern check and then read. Clear mistakes were corrected. The Hindi ones that were not clearly wrong stay provisional.
 
 ## Still provisional or without a unit
 
 | Subject | Provisional | No unit |
 | --- | --- | --- |
-| Physical Education | 1,285 | 0 |
-| Psychology | 1,241 | 0 |
-| Law | 1,224 | 0 |
+| Physical Education | 1,175 | 0 |
+| Psychology | 1,139 | 0 |
+| Law | 1,210 | 0 |
 | Hindi | 860 | 0 |
 | Music | 123 | 14 |
 | Gujarati | 116 | 0 |

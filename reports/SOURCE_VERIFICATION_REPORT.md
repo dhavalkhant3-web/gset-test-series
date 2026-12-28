@@ -22,6 +22,6 @@ Every ID is in `audit/text_match_classes.json`. They are not confirmed errors, a
 
 These 2,600 questions were read by machine from scans. A spelling and noise search found wrong text that the machine match could not see, because both sides had the same scanning mistakes. Management had four such cases. The clear ones are fixed (163 edits, old and new text in `audit/text_corrections.json`). Some words that look misspelt, such as "Aritotle", may be printed that way and were left.
 
-14 Law questions are flagged "Scan text unclear". Their printed text is now saved and read in `evidence/law_unclear/READINGS.md`; the bank is not changed yet: NOV22 Q016, NOV22 Q017, NOV22 Q062, NOV22 Q071, DEC24 Q084, NOV23 Q089, NOV25 Q048, NOV25 Q052, SEPT18 Q010, JY04 Q042, NOV22 Q009, NOV22 Q012, NOV22 Q034, DEC21 Q001.
+14 unclear Law questions were compared with images of the printed paper (`evidence/law_unclear`). 10 were corrected to match the print, the answers were kept, and all 14 stay flagged until a person confirms them: NOV22 Q016, NOV22 Q017, NOV22 Q062, NOV22 Q071, DEC24 Q084, NOV23 Q089, NOV25 Q048, NOV25 Q052, SEPT18 Q010, JY04 Q042, NOV22 Q009, NOV22 Q012, NOV22 Q034, DEC21 Q001.
 
 English has 1,050 questions that were never marked as proofread, Visual Art 14.

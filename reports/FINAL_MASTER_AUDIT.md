@@ -1,6 +1,6 @@
 # Final master audit
 
-27 December 2026 · branch `integration/final-31-subject-release` · [PR #33](https://github.com/dhavalkhant3-web/gset-test-series/pull/33), draft · `main` unchanged at `5de284a8`
+28 December 2026 · branch `integration/final-31-subject-release` · [PR #33](https://github.com/dhavalkhant3-web/gset-test-series/pull/33), draft · `main` unchanged at `5de284a8`
 
 **Not ready for public release.** The app builds and its tests pass. The phone test, the signed build and the content checks below are still open.
 
@@ -13,12 +13,12 @@
 | Answers that match the official key | 28,950 |
 | No official key exists (not scored) | 136 |
 | Not scored in total | 217 |
-| Review flags | 1,255 |
-| Questions with no open item at all | 18,609 |
+| Review flags | 983 |
+| Questions with no open item at all | 18,881 |
 | Marked as proofread against the printed paper | 25,422 |
 | Syllabus unit confirmed | 22,631 |
-| Syllabus unit read by Claude, waiting for an expert | 1,359 |
-| Syllabus unit provisional | 4,976 |
+| Syllabus unit read by Claude, waiting for an expert | 1,585 |
+| Syllabus unit provisional | 4,750 |
 | Syllabus unit missing | 16 |
 | Outside the current syllabus | 104 |
 | Gujarati text missing | 3,994 |
@@ -31,9 +31,10 @@
 - Answering a question, jumping back and pressing Next allowed the same question to be scored twice. Fixed.
 - A quick double tap on Submit could count twice. Fixed.
 - Questions without an official answer no longer lower the accuracy shown in the app.
-- Law, Physical Education and Management: 163 text corrections in 113 questions, almost all scanning noise such as "None of these eee". No answer was changed.
-- 14 Law questions with unclear scan text got a review note; 13 of them were not flagged before.
-- Syllabus units: 1,359 questions read, 115 moved to a better unit.
+- Law, Physical Education and Management: 163 text corrections in 113 questions on 27 December, almost all scanning noise such as "None of these eee". No answer was changed.
+- 14 unclear Law questions were compared with the printed paper; 10 were corrected and all stay flagged.
+- 272 Public Administration flags were cleared on evidence (`audit/public_administration_flag_review.json`); 28 stay.
+- Syllabus units: 1,585 questions read, 115 moved to a better unit.
 - Tests: 21 app tests (14 before). The bank validator now also checks unscored Mathematics, unit references, Gujarati script, scanning noise and Paper-I.
 
 ## Records

@@ -1,6 +1,6 @@
 # Phone testing checklist
 
-Status: **WAITING FOR OWNER DEVICE TEST.** Nothing here has been tested on a real phone.
+Status: **WAITING FOR OWNER DEVICE TEST.** A newer build with the corrections of 28 December will follow. Nothing here has been tested on a real phone.
 
 | Item | Value |
 | --- | --- |
