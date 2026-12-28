@@ -1,0 +1,65 @@
+{
+ "method": "Every page of the official PDF was opened on gujaratset.ac.in and read by Claude (AI). The page pictures were also read by machine and compared with the app text, letters and digits only. Each difference was settled by looking at the page.",
+ "papers": [
+  {
+   "subject": "english",
+   "paper": "english_dec24",
+   "pdf": "https://gujaratset.ac.in/assets/papers/paperII/dec24/dec2412.pdf",
+   "date": "2026-12-28",
+   "newly_verified": 100,
+   "corrected": [],
+   "flags_cleared": [],
+   "not_verified": []
+  },
+  {
+   "subject": "english",
+   "paper": "english_dec21",
+   "pdf": "https://gujaratset.ac.in/assets/papers/paperII/dec21/dec2112.pdf",
+   "date": "2026-12-28",
+   "newly_verified": 100,
+   "corrected": [],
+   "flags_cleared": [],
+   "not_verified": []
+  },
+  {
+   "subject": "english",
+   "paper": "english_nov22",
+   "pdf": "https://gujaratset.ac.in/assets/papers/paperII/nov22/nov2212.pdf",
+   "date": "2026-12-28",
+   "newly_verified": 100,
+   "corrected": [
+    "GSET-ENG12-NOV2022-Q007"
+   ],
+   "flags_cleared": [
+    "GSET-ENG12-NOV2022-Q035",
+    "GSET-ENG12-NOV2022-Q047",
+    "GSET-ENG12-NOV2022-Q058",
+    "GSET-ENG12-NOV2022-Q060",
+    "GSET-ENG12-NOV2022-Q067",
+    "GSET-ENG12-NOV2022-Q068",
+    "GSET-ENG12-NOV2022-Q070",
+    "GSET-ENG12-NOV2022-Q077",
+    "GSET-ENG12-NOV2022-Q079",
+    "GSET-ENG12-NOV2022-Q080",
+    "GSET-ENG12-NOV2022-Q081",
+    "GSET-ENG12-NOV2022-Q091",
+    "GSET-ENG12-NOV2022-Q093",
+    "GSET-ENG12-NOV2022-Q094",
+    "GSET-ENG12-NOV2022-Q095"
+   ],
+   "not_verified": []
+  },
+  {
+   "subject": "english",
+   "paper": "english_nov23",
+   "pdf": "https://gujaratset.ac.in/assets/papers/paperII/nov23/nov2312.pdf",
+   "date": "2026-12-28",
+   "newly_verified": 100,
+   "corrected": [
+    "GSET-ENG12-NOV2023-Q005"
+   ],
+   "flags_cleared": [],
+   "not_verified": []
+  }
+ ]
+}
