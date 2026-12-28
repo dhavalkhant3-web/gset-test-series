@@ -5,7 +5,6 @@
 | Item | What is needed |
 | --- | --- |
 | Phone test | `PHONE_TESTING_CHECKLIST.md` |
-| Gujarati text, 3,794 questions, and 100 Hindu Studies questions to confirm | Official PDFs, listed in `GUJARATI_CONTENT_COMPLETION_REPORT.md` |
 | 14 Law questions checked against the print | Compare the images in `evidence/law_unclear` with the app text and confirm |
 | Five hidden subjects | Official papers, final keys and syllabus |
 | Signed build | Four secrets, see `ANDROID_RELEASE_GUIDE.md` |
@@ -31,10 +30,10 @@ Sheets to fill in: `EXPERT_REVIEW_GUIDE.md`.
 
 | Item | Questions |
 | --- | --- |
-| Proofread Law and Physical Education against the print (needs the PDFs) | 2,600 |
-| Proofread English | 1,050 |
+| Compare Law and Physical Education with the print | 2,550 |
+| Copy the printed Gujarati text, see `GUJARATI_CONTENT_COMPLETION_REPORT.md` | 3,844 |
 | Wording not matched by machine | 1,732 |
 | Gujarati and English differ, or Gujarati is unclear | 88 |
-| Print, scan or other notes | 86 |
+| Print, scan or other notes | 71 |
 
 Groups overlap; one question can be in several.

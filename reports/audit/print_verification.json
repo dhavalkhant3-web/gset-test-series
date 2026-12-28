@@ -192,6 +192,25 @@
    "corrected": [],
    "flags_cleared": [],
    "not_verified": []
+  },
+  {
+   "subject": "law",
+   "paper": "law_jan02",
+   "pdf": "https://gujaratset.ac.in/assets/papers/paperII/jan02/jan0216.pdf",
+   "date": "2026-12-28",
+   "newly_verified": 50,
+   "corrected": [],
+   "flags_cleared": [],
+   "not_verified": []
   }
- ]
+ ],
+ "gujarati_added": [
+  {
+   "paper": "law_jan02",
+   "questions": 50,
+   "pdf": "https://gujaratset.ac.in/assets/papers/paperII/jan02/jan0216.pdf",
+   "check": "1,183 of 1,231 words read the same by machine; the other 48 checked on the page"
+  }
+ ],
+ "note": "14 flagged Visual Art questions stay unverified: their text was compared earlier, but the Visual Art validator does not allow the mark while the official key is in doubt."
 }

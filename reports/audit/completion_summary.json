@@ -1,8 +1,8 @@
 {
  "questions": 29086,
- "without_open_items": 19058,
+ "without_open_items": 19646,
  "open": {
-  "gujarati_text_missing": 3894,
+  "gujarati_text_missing": 3844,
   "review_flag:dated_answer": 10,
   "review_flag:gujarati_differs_or_unclear": 88,
   "review_flag:independent_review_pending": 163,
@@ -10,7 +10,7 @@
   "review_flag:not_evaluated_by_official_key": 2,
   "review_flag:official_key_doubtful": 361,
   "review_flag:other_note": 35,
-  "review_flag:print_or_scan_problem": 49,
+  "review_flag:print_or_scan_problem": 34,
   "syllabus_unit:content_reviewed": 5915,
   "syllabus_unit:outside": 104,
   "syllabus_unit:pending": 16,
@@ -19,7 +19,7 @@
   "text_not_machine_matched:option_wording": 146,
   "text_not_machine_matched:stem_not_found": 1213,
   "text_not_machine_matched:stem_partly_read": 189,
-  "text_not_proofread_by_eye": 3664
+  "text_not_proofread_by_eye": 2564
  },
  "subjects": {
   "01": {
@@ -149,17 +149,16 @@
   "12": {
    "subject": "English",
    "questions": 1300,
-   "without_open_items": 136,
+   "without_open_items": 724,
    "open": {
     "review_flag:official_key_doubtful": 9,
-    "review_flag:print_or_scan_problem": 23,
+    "review_flag:print_or_scan_problem": 8,
     "syllabus_unit:content_reviewed": 483,
     "syllabus_unit:provisional": 17,
     "text_not_machine_matched:codes_or_short_options": 6,
     "text_not_machine_matched:option_wording": 17,
     "text_not_machine_matched:stem_not_found": 27,
-    "text_not_machine_matched:stem_partly_read": 22,
-    "text_not_proofread_by_eye": 1050
+    "text_not_machine_matched:stem_partly_read": 22
    }
   },
   "13": {
@@ -206,7 +205,7 @@
    "questions": 1300,
    "without_open_items": 0,
    "open": {
-    "gujarati_text_missing": 1300,
+    "gujarati_text_missing": 1250,
     "review_flag:official_key_doubtful": 46,
     "review_flag:other_note": 29,
     "review_flag:print_or_scan_problem": 14,
@@ -217,7 +216,7 @@
     "text_not_machine_matched:option_wording": 3,
     "text_not_machine_matched:stem_not_found": 97,
     "text_not_machine_matched:stem_partly_read": 4,
-    "text_not_proofread_by_eye": 1300
+    "text_not_proofread_by_eye": 1250
    }
   },
   "17": {

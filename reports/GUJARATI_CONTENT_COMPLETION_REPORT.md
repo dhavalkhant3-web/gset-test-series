@@ -1,14 +1,15 @@
 # Gujarati text
 
-3,894 questions in 52 papers have no Gujarati text. 3,794 are in papers known to be printed in both languages. For Hindu Studies November 2023 (100) it is not known whether Gujarati was printed. The app shows English with a notice. No translation was added.
+3,844 questions in 51 papers have no Gujarati text. 3,744 are in papers known to be printed in both languages. For Hindu Studies November 2023 (100) it is not known whether Gujarati was printed. The app shows English with a notice. No translation was added.
 
 Hindu Studies December 2024 (100) is no longer counted as missing. The question notes record an English-medium paper, and the official 2024 bulletin lists the medium as English.
 
-Needed: the PDFs below, uploaded in chat, or access to `gujaratset.ac.in` (Claude Settings > Capabilities). The site cannot be opened from the workspace.
+Law January 2002 (50 questions) was added on 28 December, copied from the official paper by Claude. A machine reading agreed on 1,183 of 1,231 words, and the other 48 were checked on the page. A native reader should still sample it.
+
+The papers below can be opened page by page in the cloud browser, so this work can continue without uploads.
 
 | Subject | Paper | Questions missing | Official PDF |
 | --- | --- | --- | --- |
-| Law (16) | jan02 | Q1-Q50 (50) | [jan0216.pdf](https://gujaratset.ac.in/assets/papers/paperII/jan02/jan0216.pdf) |
 | Law (16) | dec02 | Q1-Q50 (50) | [dec0216.pdf](https://gujaratset.ac.in/assets/papers/paperII/dec02/dec0216.pdf) |
 | Law (16) | dec03 | Q1-Q50 (50) | [dec0316.pdf](https://gujaratset.ac.in/assets/papers/paperII/dec03/dec0316.pdf) |
 | Law (16) | jy04 | Q1-Q50 (50) | [jy0416.pdf](https://gujaratset.ac.in/assets/papers/paperII/jy04/jy0416.pdf) |

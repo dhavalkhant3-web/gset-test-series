@@ -13,15 +13,15 @@
 | Answers that match the official key | 28,950 |
 | No official key exists (not scored) | 136 |
 | Not scored in total | 217 |
-| Review flags | 844 |
-| Questions with no open item at all | 19,058 |
-| Marked as proofread against the printed paper | 25,422 |
+| Review flags | 829 |
+| Questions with no open item at all | 19,646 |
+| Marked as proofread against the printed paper | 26,522 |
 | Syllabus unit confirmed | 22,631 |
 | Syllabus unit read by Claude, waiting for an expert | 5,915 |
 | Syllabus unit provisional | 420 |
 | Syllabus unit missing | 16 |
 | Outside the current syllabus | 104 |
-| Gujarati text missing | 3,894 |
+| Gujarati text missing | 3,844 |
 | Paper-I questions (unchanged) | 1,070 |
 
 ## Changed in this round
@@ -34,7 +34,8 @@
 - Law, Physical Education and Management: 163 text corrections in 113 questions on 27 December, almost all scanning noise such as "None of these eee". No answer was changed.
 - 14 unclear Law questions were compared with the printed paper; 10 were corrected and all stay flagged.
 - 272 Public Administration flags were cleared on evidence (`audit/public_administration_flag_review.json`); 28 stay.
-- 139 more flags were cleared with a recorded reason (`audit/flags_cleared.json`).
+- 1,050 English questions and 50 Law questions were compared with the official papers page by page. 10 English questions were corrected, and the poem missing from five questions of September 2018 was added.
+- 154 more flags were cleared with a recorded reason (`audit/flags_cleared.json`).
 - Law: 37 more scanning errors corrected on 28 December.
 - Syllabus units: 5,915 questions read in short form, 123 moved to a better unit.
 - Tests: 21 app tests (14 before). The bank validator now also checks unscored Mathematics, unit references, Gujarati script, scanning noise and Paper-I.

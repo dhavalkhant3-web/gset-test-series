@@ -12,18 +12,20 @@ COMPLETED: done. VERIFIED: done and checked by a test or a source. PENDING: can 
 | Gujarati, Sanskrit, History and English empty or unscored answers | VERIFIED | Compared with the official keys |
 | All answers that have an official key | VERIFIED | 28,950 of 28,950 |
 | Mathematics without an official key | NEEDS HUMAN REVIEW | 136 investigated, not scored. `reports/MATHEMATICS_136_INVESTIGATION.md` |
-| Law and Physical Education text | BLOCKED | 2,600 need a comparison with the print; official papers needed |
-| English text | BLOCKED | 1,050 matched by machine only in part; same need |
+| English text | VERIFIED | All 1,050 open questions compared with the official papers; record in `reports/audit/print_verification.json` |
+| Law, January 2002 | VERIFIED | 50 questions compared, printed Gujarati added |
+| Law and Physical Education text | PENDING | 2,550 to compare. The official papers can be opened in the cloud browser |
+| Visual Art, 14 questions | NEEDS HUMAN REVIEW | Text compared; official key in doubt |
 | 14 unclear Law questions | NEEDS HUMAN REVIEW | Corrected from the printed page, still flagged |
 | Public Administration flags | COMPLETED | 272 cleared on evidence, 28 kept |
-| Second flag review | COMPLETED | 139 more cleared, with the reason for each in `reports/audit/flags_cleared.json` |
-| Other review flags | NEEDS HUMAN REVIEW | 816 besides the 28 above, of which 361 are doubtful official keys |
+| Second flag review | COMPLETED | 154 more cleared, with the reason for each in `reports/audit/flags_cleared.json` |
+| Other review flags | NEEDS HUMAN REVIEW | 801 besides the 28 above, of which 361 are doubtful official keys |
 | Syllabus units | NEEDS HUMAN REVIEW | 420 doubtful, 16 without a unit |
 | Syllabus units read by Claude | NEEDS HUMAN REVIEW | 5,915; an expert has to confirm |
-| Expert-review sheets | COMPLETED | 1,134 questions in `reports/expert_review/`, guide in `reports/EXPERT_REVIEW_GUIDE.md` |
+| Expert-review sheets | COMPLETED | 1,119 questions in `reports/expert_review/`, guide in `reports/EXPERT_REVIEW_GUIDE.md` |
 | Outside the current syllabus | COMPLETED | 104 marked separately |
 | Figures | VERIFIED | Six Chemistry figures and one Psychology figure added; no broken links |
-| Gujarati text | BLOCKED | 3,894 missing; official papers needed |
+| Gujarati text | PENDING | 3,844 missing. The printed Gujarati is readable in the official papers |
 | Five subjects without papers | BLOCKED | Hidden; official papers, keys and syllabus needed |
 | App fixes | VERIFIED | Tests passed on commit `7e4f7185` |
 | Paper-reading tool | COMPLETED | `tool/paper_to_json.py`; drafts only |
@@ -48,7 +50,7 @@ COMPLETED: done. VERIFIED: done and checked by a test or a source. PENDING: can 
 | 09 | Sociology | 1,300 | 1,154 |
 | 10 | Economics | 1,300 | 1,180 |
 | 11 | Political Science | 1,300 | 1,120 |
-| 12 | English | 1,300 | 136 |
+| 12 | English | 1,300 | 724 |
 | 13 | Education | 1,300 | 1,224 |
 | 14 | Psychology | 1,300 | 51 |
 | 15 | Library & Information Science | 1,300 | 1,091 |
