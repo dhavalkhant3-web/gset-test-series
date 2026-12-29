@@ -92,3 +92,7 @@ They were read page by page and not stored. Since the new rule of 28 December, f
 ## Sent by the owner on 28 December 2026
 
 Geography (24): 8 question papers, 8 official final keys and the syllabus in English and Gujarati. Used for the Gujarati text, a second comparison of all 700 answers, and 70 English texts the machine could not match. The files are not stored in the repository.
+
+## Sent by the owner on 29 December 2026
+
+Physical Education (21): all 19 question papers, 19 official final keys and the syllabus in English and Gujarati. Used for the Gujarati text of the six papers from December 2019 to November 2025, the exact spelling of all 1,300 questions, and a second comparison of all 1,300 answers. The question files (JSON) sent with them hold no Gujarati and nothing the app lacks. The files are not stored in the repository.

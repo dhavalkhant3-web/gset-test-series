@@ -24,7 +24,7 @@
 | 18 | Management | 800 | 0 | 800 | 3 | 42 | 0 | 800 | 0 | - |
 | 19 | Computer Science & Applications | 1,298 | 0 | not rechecked | 0 | not run | 0 | 1,298 | 0 | - |
 | 20 | Earth Sciences | 600 | 543 | 600 | 3 | 54 | 0 | 0 | 0 | - |
-| 21 | Physical Education | 1,300 | 0 | 1,300 | 19 | 0 | 0 | 1,300 | 0 | 600 |
+| 21 | Physical Education | 1,300 | 0 | 1,300 | 30 | 0 | 0 | 1,300 | 0 | 0 |
 | 22 | Philosophy | 700 | 0 | not rechecked | 35 | not run | 0 | 700 | 0 | 0 |
 | 23 | Home Science | 1,200 | 1,101 | 1,200 | 47 | 54 | 0 | 0 | 0 | 0 |
 | 24 | Geography | 700 | 660 | 700 | 40 | 0 | 0 | 0 | 0 | 0 |
@@ -37,6 +37,6 @@
 | 31 | Performing Art - Dance/Drama/Theatre | 300 | 232 | 300 | 0 | 63 | 0 | 2 | 4 | 0 |
 | 32 | Public Administration | 300 | 272 | 300 | 28 | 12 | 0 | 0 | 0 | - |
 | 33 | Visual Art | 300 | 239 | 300 | 14 | 50 | 14 | 5 | 0 | - |
-|  | **Total** | 31,084 | 19,486 | 28,950 | 909 | 1,381 | 14 | 8,349 | 104 | 3,444 |
+|  | **Total** | 31,084 | 19,486 | 28,950 | 920 | 1,381 | 14 | 8,349 | 104 | 2,844 |
 
 Hidden until official papers are supplied: Indian Culture (34), Yoga (35), Statistics (36).

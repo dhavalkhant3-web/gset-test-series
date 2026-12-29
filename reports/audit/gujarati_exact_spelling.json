@@ -1,0 +1,1548 @@
+{
+ "date": "2026-12-29",
+ "rule": "The Gujarati in the app must be spelled exactly as the official paper prints it, print slips included.",
+ "method": "The pages were machine-read again and every stored Gujarati word was compared with the word at the same place. Words that differed, and words the machine did not find, were looked at on the page; the print decided.",
+ "scope": {
+  "geography": 700,
+  "physical_education": 1300,
+  "law_jan02": 50
+ },
+ "corrections": {
+  "geography": [
+   {
+    "id": "GSET-GE24-AUG2017-Q001",
+    "field": "stem",
+    "changed": [
+     [
+      "ઇંચ",
+      "ઈંચ"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-AUG2017-Q003",
+    "field": "stem",
+    "changed": [
+     [
+      "રાજ્યમાં",
+      "રાજયમાં"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-AUG2017-Q008",
+    "field": "A",
+    "changed": [
+     [
+      "ચોક્કસ",
+      "ચોકકસ"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-AUG2017-Q015",
+    "field": "stem",
+    "changed": [
+     [
+      "સંયુક્ત",
+      "સંયુકત"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-AUG2017-Q025",
+    "field": "stem",
+    "changed": [
+     [
+      "રાજ્યમાં",
+      "રાજયમાં"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-AUG2017-Q039",
+    "field": "stem",
+    "changed": [
+     [
+      "રાજ્યનો",
+      "રાજયનો"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-AUG2017-Q040",
+    "field": "stem",
+    "changed": [
+     [
+      "રાજ્ય",
+      "રાજય"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-AUG2017-Q046",
+    "field": "stem",
+    "changed": [
+     [
+      "રાજ્યની",
+      "રાજયની"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-NOV2022-Q005",
+    "field": "stem",
+    "changed": [
+     [
+      "જ્યારે",
+      "જયારે"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-NOV2022-Q011",
+    "field": "stem",
+    "changed": [
+     [
+      "જ્યારે",
+      "જયારે"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-NOV2022-Q020",
+    "field": "stem",
+    "changed": [
+     [
+      "ઉદ્દભવના",
+      "ઉદ્ભવના"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-NOV2022-Q026",
+    "field": "B",
+    "changed": [
+     [
+      "શીર્ષેવૃતની",
+      "શીર્ષવૃતની"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-NOV2022-Q044",
+    "field": "stem",
+    "changed": [
+     [
+      "સિદ્ધાંત",
+      "સિધ્ધાંત"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-NOV2022-Q077",
+    "field": "stem",
+    "changed": [
+     [
+      "વૃદ્ધી",
+      "વૃધ્ધી"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-NOV2022-Q092",
+    "field": "stem",
+    "changed": [
+     [
+      "ચતુર્થાંશ",
+      "ચતુર્થાશ"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-NOV2022-Q098",
+    "field": "stem",
+    "changed": [
+     [
+      "ક્રમબદ્ધ",
+      "ક્રમબધ્ધ"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-NOV2025-Q046",
+    "field": "stem",
+    "changed": [
+     [
+      "સંક્ષીપ્ત",
+      "સંસ્ક્ષીપ્ત"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-SEP2016-Q004",
+    "field": "stem",
+    "changed": [
+     [
+      "રાજ્યોને",
+      "રાજયોને"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-SEP2016-Q019",
+    "field": "stem",
+    "changed": [
+     [
+      "રાજ્ય",
+      "રાજય"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-SEP2016-Q034",
+    "field": "stem",
+    "changed": [
+     [
+      "જ્યારે",
+      "જયારે"
+     ],
+     [
+      "જ્યારે",
+      "જયારે"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-SEP2016-Q047",
+    "field": "stem",
+    "changed": [
+     [
+      "જ્યારે",
+      "જયારે"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-SEP2018-Q006",
+    "field": "C",
+    "changed": [
+     [
+      "રાજ્યો",
+      "રાજયો"
+     ],
+     [
+      "રાજ્યો",
+      "રાજયો"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-SEP2018-Q007",
+    "field": "D",
+    "changed": [
+     [
+      "સ્વયંપર્યાપ્ત",
+      "સ્વ્યંપર્યાપ્ત"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-SEP2018-Q012",
+    "field": "C",
+    "changed": [
+     [
+      "જ્યાં",
+      "જયાં"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-SEP2018-Q016",
+    "field": "stem",
+    "changed": [
+     [
+      "જ્યાં",
+      "જયાં"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-SEP2018-Q054",
+    "field": "stem",
+    "changed": [
+     [
+      "નુકસાન",
+      "નુક્સાન"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-SEP2018-Q061",
+    "field": "stem",
+    "changed": [
+     [
+      "મંતવ્યની",
+      "મંત્વયની"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-SEP2018-Q065",
+    "field": "stem",
+    "changed": [
+     [
+      "જ્યાં",
+      "જયાં"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-SEP2018-Q068",
+    "field": "stem",
+    "changed": [
+     [
+      "ઉદ્દભવસ્થાન",
+      "ઉદ્ભવસ્થાન"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-SEP2018-Q071",
+    "field": "stem",
+    "changed": [
+     [
+      "જ્યારે",
+      "જયારે"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-SEP2018-Q073",
+    "field": "stem",
+    "changed": [
+     [
+      "જ્યારે",
+      "જયારે"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-SEP2018-Q075",
+    "field": "C",
+    "changed": [
+     [
+      "જ્યારે",
+      "જયારે"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-SEP2018-Q075",
+    "field": "D",
+    "changed": [
+     [
+      "જ્યારે",
+      "જયારે"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-SEP2018-Q077",
+    "field": "stem",
+    "changed": [
+     [
+      "રાજ્ય)",
+      "રાજય)"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-SEP2018-Q094",
+    "field": "C",
+    "changed": [
+     [
+      "જ્યારે",
+      "જયારે"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-SEP2018-Q094",
+    "field": "D",
+    "changed": [
+     [
+      "જ્યારે",
+      "જયારે"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-SEP2018-Q097",
+    "field": "stem",
+    "changed": [
+     [
+      "રાજ્યોમાં",
+      "રાજયોમાં"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-DEC2021-Q002",
+    "field": "stem",
+    "changed": [
+     [
+      "રાજ્યો",
+      "રાજયો"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-DEC2021-Q007",
+    "field": "stem",
+    "changed": [
+     [
+      "કર્યો?",
+      "કર્યા?"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-DEC2021-Q014",
+    "field": "stem",
+    "changed": [
+     [
+      "તબક્કા",
+      "તબકકા"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-DEC2021-Q014",
+    "field": "A",
+    "changed": [
+     [
+      "તબક્કો",
+      "તબકકો"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-DEC2021-Q014",
+    "field": "B",
+    "changed": [
+     [
+      "તબક્કો",
+      "તબકકો"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-DEC2021-Q014",
+    "field": "C",
+    "changed": [
+     [
+      "તૃતીય",
+      "ત્રૃતીય"
+     ],
+     [
+      "તબક્કા",
+      "તબકકા"
+     ],
+     [
+      "વિશ્વયુદ્ધ",
+      "વિશ્વયુધ્ધ"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-DEC2021-Q014",
+    "field": "D",
+    "changed": [
+     [
+      "તબક્કો",
+      "તબકકો"
+     ],
+     [
+      "વિશ્વયુદ્ધ",
+      "વિશ્વયુધ્ધ"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-DEC2021-Q018",
+    "field": "stem",
+    "changed": [
+     [
+      "સંખ્યાઓની",
+      "સંક્યાઓની"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-DEC2021-Q022",
+    "field": "stem",
+    "changed": [
+     [
+      "કર્યો?",
+      "કર્યા?"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-DEC2021-Q023",
+    "field": "stem",
+    "changed": [
+     [
+      "સિદ્ધાંતમાં",
+      "સિધ્ધાંતમાં"
+     ],
+     [
+      "સિદ્ધાંતનો",
+      "સિધ્ધાંતનો"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-DEC2021-Q027",
+    "field": "stem",
+    "changed": [
+     [
+      "ઉર્ધ્વીગામી",
+      "ઉધર્વીગામી"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-DEC2021-Q036",
+    "field": "B",
+    "changed": [
+     [
+      "પદ્ધતિ",
+      "પધ્ધતિ"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-DEC2021-Q041",
+    "field": "stem",
+    "changed": [
+     [
+      "મેમોઇર;",
+      "મેમોઈર;"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-DEC2021-Q042",
+    "field": "stem",
+    "changed": [
+     [
+      "ઇકવીલીબ્રીયમ.",
+      "ઇક્વીલીબ્રીયમ."
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-DEC2021-Q050",
+    "field": "A",
+    "changed": [
+     [
+      "પદ્ધતી",
+      "પધ્ધતી"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-DEC2021-Q064",
+    "field": "A",
+    "changed": [
+     [
+      "પાણીનુ",
+      "પાણીનું"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-DEC2021-Q069",
+    "field": "A",
+    "changed": [
+     [
+      "ઇ.",
+      "ઈ."
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-DEC2021-Q074",
+    "field": "B",
+    "changed": [
+     [
+      "વૃદ્ધિના",
+      "વૃધ્ધિના"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-DEC2021-Q076",
+    "field": "B",
+    "changed": [
+     [
+      "વૃદ્ધિના",
+      "વૃધ્ધિના"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-DEC2021-Q084",
+    "field": "stem",
+    "changed": [
+     [
+      "વૃદ્ધિદર",
+      "વૃધ્ધિદર"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-DEC2021-Q086",
+    "field": "stem",
+    "changed": [
+     [
+      "પંક્તિઓ",
+      "પંકિતઓ"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-DEC2021-Q087",
+    "field": "stem",
+    "changed": [
+     [
+      "એટલાન્ટીક",
+      "એટલાન્ટીંક"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-DEC2021-Q089",
+    "field": "stem",
+    "changed": [
+     [
+      "તબક્કાની",
+      "તબકકાની"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-DEC2021-Q089",
+    "field": "A",
+    "changed": [
+     [
+      "તબક્કો",
+      "તબકકો"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-DEC2021-Q089",
+    "field": "B",
+    "changed": [
+     [
+      "તબક્કો",
+      "તબકકો"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-DEC2021-Q089",
+    "field": "C",
+    "changed": [
+     [
+      "તબક્કો",
+      "તબકકો"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-DEC2021-Q089",
+    "field": "D",
+    "changed": [
+     [
+      "તબક્કો",
+      "તબકકો"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-DEC2021-Q091",
+    "field": "C",
+    "changed": [
+     [
+      "ડિફરન્સીએશન",
+      "ફિફરન્સીએશન"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-DEC2021-Q092",
+    "field": "stem",
+    "changed": [
+     [
+      "સિંચાઇ",
+      "સિચાંઇ"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-DEC2021-Q095",
+    "field": "stem",
+    "changed": [
+     [
+      "તેલંગાના;",
+      "તેંલગાના;"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-DEC2021-Q096",
+    "field": "D",
+    "changed": [
+     [
+      "બ્રીટીશ",
+      "બ્રટીશ"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-DEC2021-Q098",
+    "field": "stem",
+    "changed": [
+     [
+      "છુટીછવાઈ",
+      "છુટીછવાઇ"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-NOV2023-Q096",
+    "field": "stem",
+    "changed": [
+     [
+      "નિમજ્જન",
+      "નિમજજન"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-DEC2024-Q010",
+    "field": "C",
+    "changed": [
+     [
+      "ફ્લો’",
+      "ફલો’"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-DEC2024-Q021",
+    "field": "stem",
+    "changed": [
+     [
+      "ઉપરોક્ત",
+      "ઉપરોકત"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-DEC2024-Q040",
+    "field": "stem",
+    "changed": [
+     [
+      "ઉંચાઇએ",
+      "ઉચાઇએ"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-DEC2024-Q045",
+    "field": "B",
+    "changed": [
+     [
+      "પદ્ધતિ",
+      "પધ્ધતિ"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-DEC2024-Q045",
+    "field": "C",
+    "changed": [
+     [
+      "પદ્ધતિ",
+      "પધ્ધતિ"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-DEC2024-Q049",
+    "field": "D",
+    "changed": [
+     [
+      "ઉંમર",
+      "ઉમર"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-DEC2024-Q056",
+    "field": "stem",
+    "changed": [
+     [
+      "એટલે",
+      "એટ્લે"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-DEC2024-Q057",
+    "field": "stem",
+    "changed": [
+     [
+      "સિદ્ધાંત",
+      "સિધ્ધાંત"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-DEC2024-Q062",
+    "field": "stem",
+    "changed": [
+     [
+      "સિદ્ધાંત",
+      "સિધ્ધાંત"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-DEC2024-Q063",
+    "field": "stem",
+    "changed": [
+     [
+      "કયો",
+      "ક્યો"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-DEC2024-Q070",
+    "field": "stem",
+    "changed": [
+     [
+      "રાજ્ય",
+      "રાજય"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-DEC2024-Q081",
+    "field": "stem",
+    "changed": [
+     [
+      "કયો",
+      "ક્યો"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-DEC2024-Q081",
+    "field": "A",
+    "changed": [
+     [
+      "યુક્લેડિયન",
+      "યુકલેડિયન"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-DEC2024-Q090",
+    "field": "stem",
+    "changed": [
+     [
+      "વિદ્યાર્થીઓની",
+      "વિધ્યાર્થીઓની"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-DEC2024-Q097",
+    "field": "stem",
+    "changed": [
+     [
+      "ઉદ્યોગના",
+      "ઉધ્યોગના"
+     ],
+     [
+      "ઉદ્યોગના",
+      "ઉધ્યોગના"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-DEC2024-Q097",
+    "field": "C",
+    "changed": [
+     [
+      "ઉદ્યોગ",
+      "ઉધ્યોગ"
+     ]
+    ]
+   },
+   {
+    "id": "GSET-GE24-DEC2024-Q097",
+    "field": "D",
+    "changed": [
+     [
+      "ઉદ્યોગ",
+      "ઉધ્યોગ"
+     ]
+    ]
+   }
+  ],
+  "physical_education": [
+   {
+    "id": "PE-GSET-2002-JAN02-P2-Q042",
+    "field": "stem",
+    "changed": [
+     [
+      "ધક્કો",
+      "ધકકો"
+     ]
+    ]
+   },
+   {
+    "id": "PE-GSET-2002-DEC02-P2-Q007",
+    "field": "B",
+    "changed": [
+     [
+      "ક્વોડ્રીસેપ્સ",
+      "કવોડ્રીસેપ્સ"
+     ]
+    ]
+   },
+   {
+    "id": "PE-GSET-2002-DEC02-P2-Q018",
+    "field": "stem",
+    "changed": [
+     [
+      "ઉમર",
+      "ઉંમર"
+     ]
+    ]
+   },
+   {
+    "id": "PE-GSET-2002-DEC02-P2-Q018",
+    "field": "A",
+    "changed": [
+     [
+      "ઉમર",
+      "ઉંમર"
+     ]
+    ]
+   },
+   {
+    "id": "PE-GSET-2002-DEC02-P2-Q018",
+    "field": "B",
+    "changed": [
+     [
+      "ઉમર",
+      "ઉંમર"
+     ]
+    ]
+   },
+   {
+    "id": "PE-GSET-2002-DEC02-P2-Q018",
+    "field": "C",
+    "changed": [
+     [
+      "ઉમર",
+      "ઉંમર"
+     ]
+    ]
+   },
+   {
+    "id": "PE-GSET-2002-DEC02-P2-Q045",
+    "field": "stem",
+    "changed": [
+     [
+      "ઓક્સીજન,",
+      "ઓકસીજન,"
+     ]
+    ]
+   },
+   {
+    "id": "PE-GSET-2002-DEC02-P2-Q047",
+    "field": "stem",
+    "changed": [
+     [
+      "ટોક્યો,",
+      "ટોકયો,"
+     ]
+    ]
+   },
+   {
+    "id": "PE-GSET-2002-DEC02-P2-Q049",
+    "field": "stem",
+    "changed": [
+     [
+      "એથ્લેટિક્સ",
+      "એથ્લેટિકસ"
+     ]
+    ]
+   },
+   {
+    "id": "PE-GSET-2003-DEC03-P2-Q005",
+    "field": "A",
+    "changed": [
+     [
+      "મોઢામાં",
+      "મોંઢામાં"
+     ]
+    ]
+   },
+   {
+    "id": "PE-GSET-2003-DEC03-P2-Q021",
+    "field": "C",
+    "changed": [
+     [
+      "તબક્કામાં",
+      "તબકકામાં"
+     ]
+    ]
+   },
+   {
+    "id": "PE-GSET-2011-OCT11-P2-Q006",
+    "field": "D",
+    "changed": [
+     [
+      "ક્વાડ્રીસેપ્સ",
+      "કવાડ્રીસેપ્સ"
+     ]
+    ]
+   },
+   {
+    "id": "PE-GSET-2011-OCT11-P2-Q029",
+    "field": "stem",
+    "changed": [
+     [
+      "ઉચક",
+      "ઉંચક"
+     ]
+    ]
+   },
+   {
+    "id": "PE-GSET-2011-OCT11-P2-Q049",
+    "field": "D",
+    "changed": [
+     [
+      "વજન-ઉચક",
+      "વજન-ઉંચક"
+     ]
+    ]
+   },
+   {
+    "id": "PE-GSET-2013-SEPT13-P2-Q005",
+    "field": "stem",
+    "changed": [
+     [
+      "ઈતિહાસમાં",
+      "ઇતિહાસમાં"
+     ]
+    ]
+   },
+   {
+    "id": "PE-GSET-2013-SEPT13-P2-Q011",
+    "field": "stem",
+    "changed": [
+     [
+      "નક્કી",
+      "નકકી"
+     ]
+    ]
+   },
+   {
+    "id": "PE-GSET-2013-SEPT13-P2-Q040",
+    "field": "stem",
+    "changed": [
+     [
+      "નક્કી",
+      "નકકી"
+     ]
+    ]
+   },
+   {
+    "id": "PE-GSET-2013-SEPT13-P2-Q040",
+    "field": "D",
+    "changed": [
+     [
+      "નક્કરતા",
+      "નકકરતા"
+     ]
+    ]
+   },
+   {
+    "id": "PE-GSET-2013-SEPT13-P2-Q050",
+    "field": "A",
+    "changed": [
+     [
+      "પૃથક્કરણ",
+      "પૃથકકરણ"
+     ]
+    ]
+   },
+   {
+    "id": "PE-GSET-2014-OCT14-P2-Q024",
+    "field": "A",
+    "changed": [
+     [
+      "નક્કી",
+      "નકકી"
+     ]
+    ]
+   },
+   {
+    "id": "PE-GSET-2014-OCT14-P2-Q024",
+    "field": "C",
+    "changed": [
+     [
+      "નક્કી",
+      "નકકી"
+     ]
+    ]
+   },
+   {
+    "id": "PE-GSET-2014-OCT14-P2-Q032",
+    "field": "A",
+    "changed": [
+     [
+      "શક્ય",
+      "શકય"
+     ]
+    ]
+   },
+   {
+    "id": "PE-GSET-2014-OCT14-P2-Q046",
+    "field": "stem",
+    "changed": [
+     [
+      "તબક્કામાં",
+      "તબકકામાં"
+     ]
+    ]
+   },
+   {
+    "id": "PE-GSET-2016-SEPT16-P2-Q002",
+    "field": "stem",
+    "changed": [
+     [
+      "તબક્કામાં",
+      "તબકકામાં"
+     ]
+    ]
+   },
+   {
+    "id": "PE-GSET-2016-SEPT16-P2-Q009",
+    "field": "C",
+    "changed": [
+     [
+      "બેક્ટેરિયા",
+      "બેકટેરિયા"
+     ]
+    ]
+   },
+   {
+    "id": "PE-GSET-2016-SEPT16-P2-Q019",
+    "field": "stem",
+    "changed": [
+     [
+      "જ્યારે",
+      "જયારે"
+     ]
+    ]
+   },
+   {
+    "id": "PE-GSET-2016-SEPT16-P2-Q022",
+    "field": "C",
+    "changed": [
+     [
+      "નક્કી",
+      "નકકી"
+     ]
+    ]
+   },
+   {
+    "id": "PE-GSET-2016-SEPT16-P2-Q034",
+    "field": "stem",
+    "changed": [
+     [
+      "સંબંધ",
+      "સંબંદ"
+     ]
+    ]
+   },
+   {
+    "id": "PE-GSET-2016-SEPT16-P2-Q043",
+    "field": "stem",
+    "changed": [
+     [
+      "નક્કી",
+      "નકકી"
+     ]
+    ]
+   },
+   {
+    "id": "PE-GSET-2016-SEPT16-P2-Q045",
+    "field": "C",
+    "changed": [
+     [
+      "વિઘ્ન",
+      "વિદન"
+     ]
+    ]
+   },
+   {
+    "id": "PE-GSET-2018-SEPT18-P2-Q008",
+    "field": "stem",
+    "changed": [
+     [
+      "તબક્કામાં",
+      "તબકકામાં"
+     ]
+    ]
+   },
+   {
+    "id": "PE-GSET-2018-SEPT18-P2-Q014",
+    "field": "stem",
+    "changed": [
+     [
+      "દવા",
+      "દેવા"
+     ]
+    ]
+   },
+   {
+    "id": "PE-GSET-2018-SEPT18-P2-Q025",
+    "field": "stem",
+    "changed": [
+     [
+      "શક્ય",
+      "શકય"
+     ]
+    ]
+   },
+   {
+    "id": "PE-GSET-2018-SEPT18-P2-Q043",
+    "field": "stem",
+    "changed": [
+     [
+      "જ્યાં",
+      "જયાં"
+     ]
+    ]
+   },
+   {
+    "id": "PE-GSET-2018-SEPT18-P2-Q045",
+    "field": "stem",
+    "changed": [
+     [
+      "નક્કી",
+      "નકકી"
+     ]
+    ]
+   },
+   {
+    "id": "PE-GSET-2018-SEPT18-P2-Q045",
+    "field": "B",
+    "changed": [
+     [
+      "રાજ્ય",
+      "રાજય"
+     ]
+    ]
+   },
+   {
+    "id": "PE-GSET-2018-SEPT18-P2-Q046",
+    "field": "stem",
+    "changed": [
+     [
+      "નક્કી",
+      "નકકી"
+     ]
+    ]
+   },
+   {
+    "id": "PE-GSET-2018-SEPT18-P2-Q046",
+    "field": "B",
+    "changed": [
+     [
+      "રાજ્ય",
+      "રાજય"
+     ]
+    ]
+   },
+   {
+    "id": "PE-GSET-2018-SEPT18-P2-Q050",
+    "field": "stem",
+    "changed": [
+     [
+      "ક્યાંથી",
+      "કયાંથી"
+     ]
+    ]
+   },
+   {
+    "id": "PE-GSET-2018-SEPT18-P2-Q059",
+    "field": "stem",
+    "changed": [
+     [
+      "ક્યાં",
+      "કયાં"
+     ]
+    ]
+   },
+   {
+    "id": "PE-GSET-2018-SEPT18-P2-Q060",
+    "field": "stem",
+    "changed": [
+     [
+      "ક્યારે",
+      "કયારે"
+     ]
+    ]
+   },
+   {
+    "id": "PE-GSET-2018-SEPT18-P2-Q060",
+    "field": "B",
+    "changed": [
+     [
+      "જ્યારે",
+      "જયારે"
+     ]
+    ]
+   },
+   {
+    "id": "PE-GSET-2018-SEPT18-P2-Q060",
+    "field": "C",
+    "changed": [
+     [
+      "જ્યારે",
+      "જયારે"
+     ]
+    ]
+   },
+   {
+    "id": "PE-GSET-2018-SEPT18-P2-Q067",
+    "field": "stem",
+    "changed": [
+     [
+      "જ્યારે",
+      "જયારે"
+     ]
+    ]
+   },
+   {
+    "id": "PE-GSET-2018-SEPT18-P2-Q069",
+    "field": "stem",
+    "changed": [
+     [
+      "તબક્કા",
+      "તબકકા"
+     ]
+    ]
+   }
+  ],
+  "law": [
+   {
+    "id": "LAW-GSET-2002-JAN02-P2-Q001",
+    "field": "stem",
+    "changed": [
+     [
+      "રાજ્યનીતિના",
+      "રાજયનીતિના"
+     ]
+    ]
+   },
+   {
+    "id": "LAW-GSET-2002-JAN02-P2-Q002",
+    "field": "stem",
+    "changed": [
+     [
+      "રાજ્યનો",
+      "રાજયનો"
+     ]
+    ]
+   },
+   {
+    "id": "LAW-GSET-2002-JAN02-P2-Q002",
+    "field": "B",
+    "changed": [
+     [
+      "રાજ્યનીતિના",
+      "રાજયનીતિના"
+     ]
+    ]
+   },
+   {
+    "id": "LAW-GSET-2002-JAN02-P2-Q003",
+    "field": "stem",
+    "changed": [
+     [
+      "રાજ્યની",
+      "રાજયની"
+     ]
+    ]
+   },
+   {
+    "id": "LAW-GSET-2002-JAN02-P2-Q005",
+    "field": "A",
+    "changed": [
+     [
+      "રાજ્યની",
+      "રાજયની"
+     ]
+    ]
+   },
+   {
+    "id": "LAW-GSET-2002-JAN02-P2-Q007",
+    "field": "stem",
+    "changed": [
+     [
+      "જ્યારે",
+      "જયારે"
+     ]
+    ]
+   },
+   {
+    "id": "LAW-GSET-2002-JAN02-P2-Q015",
+    "field": "C",
+    "changed": [
+     [
+      "જ્યારે",
+      "જયારે"
+     ],
+     [
+      "રાજ્ય",
+      "રાજય"
+     ],
+     [
+      "રાજ્ય",
+      "રાજય"
+     ]
+    ]
+   },
+   {
+    "id": "LAW-GSET-2002-JAN02-P2-Q020",
+    "field": "stem",
+    "changed": [
+     [
+      "રાજ્યના",
+      "રાજયના"
+     ]
+    ]
+   },
+   {
+    "id": "LAW-GSET-2002-JAN02-P2-Q025",
+    "field": "C",
+    "changed": [
+     [
+      "રાજ્યનો",
+      "રાજયનો"
+     ]
+    ]
+   },
+   {
+    "id": "LAW-GSET-2002-JAN02-P2-Q032",
+    "field": "B",
+    "changed": [
+     [
+      "જ્યારે",
+      "જયારે"
+     ]
+    ]
+   },
+   {
+    "id": "LAW-GSET-2002-JAN02-P2-Q032",
+    "field": "C",
+    "changed": [
+     [
+      "જ્યારે",
+      "જયારે"
+     ]
+    ]
+   },
+   {
+    "id": "LAW-GSET-2002-JAN02-P2-Q035",
+    "field": "stem",
+    "changed": [
+     [
+      "જ્યારે",
+      "જયારે"
+     ]
+    ]
+   },
+   {
+    "id": "LAW-GSET-2002-JAN02-P2-Q036",
+    "field": "stem",
+    "changed": [
+     [
+      "શક્ય",
+      "શકય"
+     ]
+    ]
+   },
+   {
+    "id": "LAW-GSET-2002-JAN02-P2-Q037",
+    "field": "A",
+    "changed": [
+     [
+      "કોન્ટ્રેક્ટરનું",
+      "કોન્ટ્રેકટરનું"
+     ]
+    ]
+   },
+   {
+    "id": "LAW-GSET-2002-JAN02-P2-Q041",
+    "field": "stem",
+    "changed": [
+     [
+      "જ્યારે",
+      "જયારે"
+     ]
+    ]
+   },
+   {
+    "id": "LAW-GSET-2002-JAN02-P2-Q042",
+    "field": "stem",
+    "changed": [
+     [
+      "જ્યાં",
+      "જયાં"
+     ]
+    ]
+   },
+   {
+    "id": "LAW-GSET-2002-JAN02-P2-Q043",
+    "field": "stem",
+    "changed": [
+     [
+      "ડાયરેક્ટર",
+      "ડાયરેકટર"
+     ],
+     [
+      "પ્રોસિક્યૂટર",
+      "પ્રોસિકયૂટર"
+     ]
+    ]
+   }
+  ]
+ }
+}

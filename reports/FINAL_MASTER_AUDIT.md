@@ -13,7 +13,7 @@
 | Answers that match the official key | 28,950 |
 | No official key exists (not scored) | 136 |
 | Not scored in total | 217 |
-| Review flags | 909 |
+| Review flags | 920 |
 | Questions with no open item at all | 19,486 |
 | Marked as proofread against the printed paper | 29,072 |
 | Syllabus unit confirmed | 22,631 |
@@ -21,7 +21,7 @@
 | Syllabus unit provisional | 420 |
 | Syllabus unit missing | 34 |
 | Outside the current syllabus | 104 |
-| Gujarati text missing | 3,444 |
+| Gujarati text missing | 2,844 |
 | Paper-I questions (unchanged) | 1,070 |
 
 ## Changed in this round

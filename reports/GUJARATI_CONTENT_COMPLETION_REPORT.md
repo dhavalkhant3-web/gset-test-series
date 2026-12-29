@@ -1,6 +1,6 @@
 # Gujarati text
 
-3,444 questions in 44 papers have no Gujarati text. 3,344 are in papers known to be printed in both languages. For Hindu Studies November 2023 (100) it is not known whether Gujarati was printed. The app shows English with a notice. No translation was added.
+2,844 questions in 38 papers have no Gujarati text. 2,744 are in papers known to be printed in both languages. For Hindu Studies November 2023 (100) it is not known whether Gujarati was printed. The app shows English with a notice. No translation was added.
 
 Hindu Studies December 2024 (100) is no longer counted as missing. The question notes record an English-medium paper, and the official 2024 bulletin lists the medium as English.
 
@@ -8,9 +8,13 @@ Physical Education January 2002, December 2002, December 2003, July 2004, July 2
 
 Geography (all 700 questions in 8 papers) was copied on 28 December from the official PDFs the owner sent. In 17 newly flagged questions the printed Gujarati and English do not say the same thing.
 
+Physical Education December 2019, December 2021, November 2022, November 2023, December 2024 and November 2025 (600 questions) were copied on 29 December from the official PDFs the owner sent. 11 questions were newly flagged for the same reason. All 1,300 Physical Education questions now have the printed Gujarati.
+
+**Exact spelling.** On 29 December the Gujarati of Geography, Physical Education and Law January 2002 was compared with the pages word by word. 159 words that earlier copying had changed were put back to the printed form, such as રાજય for રાજ્ય. Printing slips are kept on purpose. See `audit/gujarati_exact_spelling.json`. Joined and unjoined letters can look alike in old scans, so a native reader should still sample them. The Gujarati of the other subjects has not had this check.
+
 Law January 2002 (50 questions) was added on 28 December, copied from the official paper by Claude. A machine reading agreed on 1,183 of 1,231 words, and the other 48 were checked on the page. A native reader should still sample it.
 
-History was missed until 28 December: the catalogue calls it English, but all 14 official papers are printed in both languages. The Law and Physical Education papers below are in hand as page images and need no PDF. The owner will supply the others. The full list of needed files is in `PDFs_PENDING.md`.
+History was missed until 28 December: the catalogue calls it English, but all 14 official papers are printed in both languages. The Law papers below are in hand as page images and need no PDF. The owner will supply the others. The full list of needed files is in `PDFs_PENDING.md`.
 
 | Subject | Paper | Questions missing | Official PDF |
 | --- | --- | --- | --- |
@@ -32,12 +36,6 @@ History was missed until 28 December: the catalogue calls it English, but all 14
 | Law (16) | nov23 | Q1-Q100 (100) | [nov2316.pdf](https://gujaratset.ac.in/assets/papers/paperII/nov23/nov2316.pdf) |
 | Law (16) | dec24 | Q1-Q100 (100) | [dec2416.pdf](https://gujaratset.ac.in/assets/papers/paperII/dec24/dec2416.pdf) |
 | Law (16) | nov25 | Q1-Q100 (100) | [nov2516.pdf](https://gujaratset.ac.in/assets/papers/paperII/nov25/nov2516.pdf) |
-| Physical Education (21) | dec19 | Q1-Q100 (100) | [dec1921.pdf](https://gujaratset.ac.in/assets/papers/paperII/dec19/dec1921.pdf) |
-| Physical Education (21) | dec21 | Q1-Q100 (100) | [dec2121.pdf](https://gujaratset.ac.in/assets/papers/paperII/dec21/dec2121.pdf) |
-| Physical Education (21) | nov22 | Q1-Q100 (100) | [nov2221.pdf](https://gujaratset.ac.in/assets/papers/paperII/nov22/nov2221.pdf) |
-| Physical Education (21) | nov23 | Q1-Q100 (100) | [nov2321.pdf](https://gujaratset.ac.in/assets/papers/paperII/nov23/nov2321.pdf) |
-| Physical Education (21) | dec24 | Q1-Q100 (100) | [dec2421.pdf](https://gujaratset.ac.in/assets/papers/paperII/dec24/dec2421.pdf) |
-| Physical Education (21) | nov25 | Q1-Q100 (100) | [nov2521.pdf](https://gujaratset.ac.in/assets/papers/paperII/nov25/nov2521.pdf) |
 | Social Work (25) | dec2019 | Q1-Q100 (100) | [dec1925.pdf](https://gujaratset.ac.in/assets/papers/paperII/dec19/dec1925.pdf) |
 | Social Work (25) | dec2021 | Q1-Q100 (100) | [dec2125.pdf](https://gujaratset.ac.in/assets/papers/paperII/dec21/dec2125.pdf) |
 | Social Work (25) | nov2022 | Q1-Q100 (100) | [nov2225.pdf](https://gujaratset.ac.in/assets/papers/paperII/nov22/nov2225.pdf) |

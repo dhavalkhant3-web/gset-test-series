@@ -61,9 +61,11 @@ pct = lambda a, b: f"{100 * a / b:.1f}%" if a in (0, b) or 0.1 <= 100 * a / b < 
 
 t = f"""# Recovered work and final backlog
 
-Date: 28 December 2026. Branch `integration/final-31-subject-release`, draft PR #33. `main` was not changed. The audit was finished before any question was edited (commit `b01940ac`). The numbers below include the work done since.
+Date: 29 December 2026. Branch `integration/final-31-subject-release`, draft PR #33. `main` was not changed. The audit was finished before any question was edited (commit `b01940ac`). The numbers below include the work done since.
 
-**Done since the audit:** Gujarati text of {n(sum(p['questions'] for p in added))} questions in {len(added)} papers, copied from the recovered pages and, for Geography, from the PDFs you sent: {', '.join(p['paper'] for p in added)}.
+**Done since the audit:** Gujarati text of {n(sum(p['questions'] for p in added))} questions in {len(added)} papers, copied from the recovered pages and, for Geography and six Physical Education papers, from the PDFs you sent: {', '.join(p['paper'] for p in added)}.
+
+**Spelling exactly as printed (29 December):** the Gujarati of Geography (700), Physical Education (1,300) and Law January 2002 (50) was compared with the pages word by word. Earlier copying had tidied some spellings, such as રાજ્ય for the printed રાજય. They are back to the print. The list is in `reports/audit/gujarati_exact_spelling.json`.
 
 ## Main results
 
@@ -110,7 +112,7 @@ One stored build file could not be opened from here: machine-read page data of C
 
 | Work | Questions | What it needs |
 | --- | --- | --- |
-| Copy Gujarati for Law and Physical Education | {n(in_hand)} | Nothing. The pages are in hand |
+| Copy Gujarati for Law | {n(in_hand)} | Nothing. The pages are in hand |
 | Copy Gujarati for History, Social Work and Hindu Studies | {n(missing - in_hand)} | {PDFS['25'] + PDFS['08'] + PDFS['28']} PDFs |
 | Compare Chemical Sciences text with the print | {n(chem['not_compared_with_a_page_in_this_check'])} | 5 PDFs for the known doubts; the other papers for a full check |
 | Look at the page where the machine could not match the text | {n(T('unread'))} | The page, by eye |
@@ -123,7 +125,7 @@ One stored build file could not be opened from here: machine-read page data of C
 ## 5. PDFs already available
 
 - Law: all 19 papers, as page images.
-- Physical Education: all 19 papers, as page images.
+- Physical Education: all 19 papers with their final keys, received on 29 December. All 1,300 answers were compared again and match.
 - English: page images of most papers. That check is finished.
 - Geography: all 8 papers with their final keys, received on 28 December. All 700 answers were compared again and match.
 - Paper-I: the PDFs in the repository.
@@ -203,12 +205,11 @@ for c in sorted(R):
 t += f"""
 ## 8. Next steps, in order
 
-1. **Physical Education Gujarati, {n(R['21']['miss'])} left.** Read each saved page by eye and copy question and options. One paper per commit. Unclear words stay flagged. Nothing is translated.
-2. **Law Gujarati, {n(R['16']['miss'])} left.** Same method.
-3. **When the PDFs arrive:** Social Work, History, then Chemical Sciences, Gujarati and Hindu Studies.
-4. **Unmatched texts, {n(T('unread'))}.** Needs the pages. English, Law and Physical Education are already done.
-5. **Expert sheets** in `reports/expert_review/`: put the returned answers into the app.
-6. **At the end:** all checks, one test APK, your phone test, signing, then your approval to merge.
+1. **Law Gujarati, {n(R['16']['miss'])} left.** Read each saved page by eye and copy question and options, spelled exactly as printed. Unclear words stay flagged. Nothing is translated.
+2. **When the PDFs arrive:** Social Work, History, then Chemical Sciences, Gujarati and Hindu Studies.
+3. **Unmatched texts, {n(T('unread'))}.** Needs the pages. English, Law and Physical Education are already done.
+4. **Expert sheets** in `reports/expert_review/`: put the returned answers into the app.
+5. **At the end:** all checks, one test APK, your phone test, signing, then your approval to merge.
 
 Rebuild this file with `python3 tool/build_recovery_report.py`.
 """
