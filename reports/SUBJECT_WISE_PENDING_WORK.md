@@ -35,13 +35,14 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 ## Forensic Science (27)
 
 - Look at the printed page for 10 questions whose text the machine could not match.
+- 9 official keys that look wrong.
 - 5 doubtful syllabus units.
 - 89 syllabus units read by Claude, for an expert to confirm.
 
 ## Environmental Sciences (26)
 
 - Look at the printed page for 40 questions whose text the machine could not match.
-- 1 official keys that look wrong.
+- 10 official keys that look wrong.
 - 1 other notes.
 - 3 doubtful syllabus units.
 

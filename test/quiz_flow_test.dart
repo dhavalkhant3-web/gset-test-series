@@ -47,6 +47,25 @@ Future<void> answer(WidgetTester tester, String option) async {
 }
 
 void main() {
+  testWidgets('tip, concept and memory trick are shown with labels in their own language', (tester) async {
+    await open(tester, [
+      {...question('q1', 'B'), 'tip_en': 'Read the units.', 'concept_en': 'Power is energy per time.', 'trick_en': 'P for per.'},
+      {...question('q2', 'B'), 'tip_en': 'એકમ વાંચો.', 'concept_en': 'કાર્ય અને સમય.'},
+      {...question('q3', 'B'), 'tip_en': 'Old tip.'},
+    ]);
+    await answer(tester, 'B. second');
+    expect(find.text('💡 Exam Tip: Read the units.\n\n📌 Concept to remember: Power is energy per time.\n\n🧠 Memory trick: P for per.'), findsOneWidget);
+    await tester.tap(find.text('Next'));
+    await settle(tester);
+    await answer(tester, 'B. second');
+    expect(find.text('💡 ટિપ: એકમ વાંચો.\n\n📌 યાદ રાખો: કાર્ય અને સમય.'), findsOneWidget);
+    await tester.tap(find.text('Next'));
+    await settle(tester);
+    await answer(tester, 'B. second');
+    expect(find.text('💡 Exam Tip: Old tip.'), findsOneWidget);
+    await close(tester);
+  });
+
   testWidgets('right, wrong and unscored answers are shown and scored correctly', (tester) async {
     await open(tester, [question('q1', 'B'), question('q2', 'A'), question('q3', 'Z'), question('q4', null)]);
 
