@@ -12,13 +12,13 @@
 8. **Figures:** all linked files exist; no question marked with a figure lacks it.
 9. **Languages:** 594 questions have no Gujarati text and show English: 494 in Social Work, 100 in Hindu Studies.
 10. **Duplicates:** no duplicate question IDs.
-11. **Tests:** 10 of 10 validators pass on the current data. 21 of 21 app tests passed on `bec1b479`.
-12. **GitHub Actions:** all 8 runs passed on `bec1b479`. The failed Geography run 52220028853 belongs to PR #22; see `reports/AUTOMATED_TEST_REPORT.md`.
-13. **Debug APK:** version 1.68.0 (70) from `bec1b479`, 205,836,233 bytes, SHA-256 `e69fd38caae6e182f2e3a477d82b631eff5b8d4a0340e7d6d939cba6eb74409b`. The build log confirms the version. The previous build was 1.67.0 (69) from `bc8c1c80`.
+11. **Tests:** 10 of 10 validators pass on the current data. 21 of 21 app tests passed on `74129078`.
+12. **GitHub Actions:** all 8 runs passed on `74129078`. The failed Geography run 52220028853 belongs to PR #22; see `reports/AUTOMATED_TEST_REPORT.md`.
+13. **Debug APK:** version 1.69.0 (71) from `74129078`, 205,842,009 bytes, SHA-256 `be46ceeee995e180b48fbcb6f88b5ddce079d7ef858b8e9b479fa243e8ea8036`. The build log confirms the version. The previous build was 1.68.0 (70) from `bec1b479`.
 14. **Signed APK and AAB:** not built.
 15. **Unresolved:** `reports/FINAL_PENDING_WORK.md`.
-16. **Content commit:** `bec1b479b98737a439c4bfdf364ab4e1d0bb9069`. Later commits change reports only.
-17. **Artifact:** [debug APK 1.68.0](https://github.com/dhavalkhant3-web/gset-test-series/actions/runs/52485880988/artifacts/18129383881), expires 28 January 2027.
+16. **Content commit:** `74129078591b2bddd2db3ff7bc1a5967e68bea3e`. Later commits change reports only.
+17. **Artifact:** [debug APK 1.69.0](https://github.com/dhavalkhant3-web/gset-test-series/actions/runs/52487778238/artifacts/18131370341), expires 28 January 2027.
 
 ## Reports by topic
 

@@ -16,7 +16,7 @@ Law: all 1,300 questions now have the printed Gujarati. January 2002 (50) was co
 
 All 14 History papers (1,000 questions) were copied on 29 December from the official PDFs the owner sent, spelled as printed. Two questions are flagged: in December 2008 Q49 the Gujarati does not name the "Annales School"; in November 2025 Q49 option A says "decentralization" in English and "centralization" in Gujarati.
 
-History was missed until 28 December: the catalogue calls it English, but all 14 official papers are printed in both languages. The owner will supply the papers below. The full list of needed files is in `PDFs_PENDING.md`.
+History was missed until 28 December: the catalogue calls it English, but all 14 official papers are printed in both languages. They are now copied. The owner will supply the papers below. The full list of needed files is in `PDFs_PENDING.md`.
 
 | Subject | Paper | Questions missing | Official PDF |
 | --- | --- | --- | --- |
