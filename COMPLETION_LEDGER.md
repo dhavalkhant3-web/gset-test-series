@@ -26,7 +26,7 @@ COMPLETED: done. VERIFIED: done and checked by a test or a source. PENDING: can 
 | Expert-review sheets | COMPLETED | 1,136 questions in `reports/expert_review/`, guide in `reports/EXPERT_REVIEW_GUIDE.md` |
 | Outside the current syllabus | COMPLETED | 104 marked separately |
 | Figures | VERIFIED | Six Chemistry figures and one Psychology figure added; no broken links |
-| Gujarati text | BLOCKED | 594 missing (Social Work 494, Hindu Studies 100). The papers are needed; see `reports/PDFs_PENDING.md` |
+| Gujarati text | BLOCKED | 100 missing (Hindu Studies). The paper is needed; see `reports/PDFs_PENDING.md` |
 | Three subjects without papers | BLOCKED | Hidden; official papers, keys and syllabus needed |
 | App fixes | VERIFIED | 21 of 21 tests passed on commit `631b60ad` |
 | Paper-reading tool | COMPLETED | `tool/paper_to_json.py`; drafts only |
@@ -63,7 +63,7 @@ COMPLETED: done. VERIFIED: done and checked by a test or a source. PENDING: can 
 | 21 | Physical Education | 1,300 | 0 |
 | 23 | Home Science | 1,200 | 1,101 |
 | 24 | Geography | 700 | 660 |
-| 25 | Social Work | 600 | 104 |
+| 25 | Social Work | 600 | 581 |
 | 26 | Environmental Sciences | 300 | 257 |
 | 27 | Forensic Science | 300 | 202 |
 | 28 | Hindu Studies | 300 | 144 |

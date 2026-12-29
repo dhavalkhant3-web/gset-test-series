@@ -1,6 +1,6 @@
 # Gujarati text
 
-594 questions in 6 papers have no Gujarati text. 494 are in papers known to be printed in both languages. For Hindu Studies November 2023 (100) it is not known whether Gujarati was printed. The app shows English with a notice. No translation was added.
+100 questions in 1 paper have no Gujarati text. For Hindu Studies November 2023 it is not known whether Gujarati was printed. The app shows English with a notice. No translation was added.
 
 Hindu Studies December 2024 (100) is no longer counted as missing. The question notes record an English-medium paper, and the official 2024 bulletin lists the medium as English.
 
@@ -16,13 +16,10 @@ Law: all 1,300 questions now have the printed Gujarati. January 2002 (50) was co
 
 All 14 History papers (1,000 questions) were copied on 29 December from the official PDFs the owner sent, spelled as printed. Two questions are flagged: in December 2008 Q49 the Gujarati does not name the "Annales School"; in November 2025 Q49 option A says "decentralization" in English and "centralization" in Gujarati.
 
-History was missed until 28 December: the catalogue calls it English, but all 14 official papers are printed in both languages. They are now copied. The owner will supply the papers below. The full list of needed files is in `PDFs_PENDING.md`.
+All 6 Social Work papers (600 questions) have the printed Gujarati. November 2025 (100) and December 2024 Q95-Q100 were there before; 494 questions were copied on 29 December from the official PDFs the owner sent, spelled as printed. In 8 questions the two languages do not say the same thing in a way that can matter for the answer: December 2019 Q97, December 2021 Q9 and Q28, November 2023 Q14 and Q89, December 2024 Q11, Q16 and Q49. They are flagged and carry a note.
+
+History was missed until 28 December: the catalogue calls it English, but all 14 official papers are printed in both languages. They are now copied. The owner will supply the paper below. The full list of needed files is in `PDFs_PENDING.md`.
 
 | Subject | Paper | Questions missing | Official PDF |
 | --- | --- | --- | --- |
-| Social Work (25) | dec2019 | Q1-Q100 (100) | [dec1925.pdf](https://gujaratset.ac.in/assets/papers/paperII/dec19/dec1925.pdf) |
-| Social Work (25) | dec2021 | Q1-Q100 (100) | [dec2125.pdf](https://gujaratset.ac.in/assets/papers/paperII/dec21/dec2125.pdf) |
-| Social Work (25) | nov2022 | Q1-Q100 (100) | [nov2225.pdf](https://gujaratset.ac.in/assets/papers/paperII/nov22/nov2225.pdf) |
-| Social Work (25) | nov2023 | Q1-Q100 (100) | [nov2325.pdf](https://gujaratset.ac.in/assets/papers/paperII/nov23/nov2325.pdf) |
-| Social Work (25) | dec2024 | Q1-Q94 (94) | [dec2425.pdf](https://gujaratset.ac.in/assets/papers/paperII/dec24/dec2425.pdf) |
 | Hindu Studies (28) | nov23 | Q1-Q100 (100) | [nov2328.pdf](https://gujaratset.ac.in/assets/papers/paperII/nov23/nov2328.pdf) |

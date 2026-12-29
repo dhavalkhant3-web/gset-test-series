@@ -7,7 +7,7 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 | Code | Subject | Papers | Questions | Marked compared with print | Answers matching the key | Gujarati missing | Units open | Flags | PDFs needed | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 24 | Geography | 8 | 700 | 700 | 700 | 0 | 0 | 40 | 0 | Partial |
-| 25 | Social Work | 6 | 600 | 600 | 600 | 494 | 5 | 3 | 5 | Partial |
+| 25 | Social Work | 6 | 600 | 600 | 600 | 0 | 5 | 14 | 0 | Partial |
 | 07 | Sanskrit | 11 | 850 | 850 | 850 | 0 | 0 | 15 | 0 | Partial |
 | 06 | Gujarati | 19 | 1,300 | 1,300 | 1,300 | 0 | 116 | 5 | 1 | Partial |
 | 08 | History | 14 | 1,000 | 1,000 | 1,000 | 0 | 24 | 18 | 0 | Partial |
@@ -39,7 +39,7 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 | 31 | Performing Art - Dance/Drama/Theatre | 3 | 300 | 300 | 300 | 0 | 2 | 0 | 0 | Partial |
 | 32 | Public Administration | 3 | 300 | 300 | 300 | 0 | 0 | 28 | 0 | Partial |
 | 33 | Visual Art | 3 | 300 | 286 | 300 | 0 | 5 | 14 | 0 | Partial |
-|  | **Total** | 426 | 31,084 | 31,070 | 28,950 | 594 | 8,349 | 927 | 12 | 0 complete |
+|  | **Total** | 426 | 31,084 | 31,070 | 28,950 | 100 | 8,349 | 938 | 7 | 0 complete |
 
 Computer Science & Applications and Philosophy came as finished files from the owner on 28 December 2026. The files say that every answer is the official final key and that the text was read against the papers. That was not checked again here, so 0 is shown under the key.
 
@@ -52,4 +52,4 @@ The mark comes from several rounds of work and is not equally strong.
 - English 1,050, Law 1,300 and Physical Education 1,300: every page was compared on 28 December 2026.
 - Chemical Sciences: 319 questions were compared with page crops stored in the project. 30 needed a correction, some with a wrong option. The other 981 were not part of that check and may hold similar errors, mostly in December 2021 and November 2023.
 - Mathematics, Physics, Chemistry, Hindi, Gujarati and Sanskrit (7,486 questions): a machine compared the answers with the keys, but not the question text.
-- The other subjects: the text was also matched by machine with the scans; 1,297 questions could not be matched, which is not a confirmed error.
+- The other subjects: the text was also matched by machine with the scans; 1,273 questions could not be matched, which is not a confirmed error.

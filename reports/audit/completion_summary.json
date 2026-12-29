@@ -1,24 +1,24 @@
 {
  "questions": 31084,
- "without_open_items": 20421,
+ "without_open_items": 20898,
  "open": {
-  "gujarati_text_missing": 594,
+  "gujarati_text_missing": 100,
   "review_flag:dated_answer": 10,
-  "review_flag:gujarati_differs_or_unclear": 168,
+  "review_flag:gujarati_differs_or_unclear": 176,
   "review_flag:independent_review_pending": 163,
   "review_flag:no_official_answer": 136,
   "review_flag:not_evaluated_by_official_key": 2,
-  "review_flag:official_key_doubtful": 372,
+  "review_flag:official_key_doubtful": 375,
   "review_flag:other_note": 33,
   "review_flag:print_or_scan_problem": 43,
   "syllabus_unit:content_reviewed": 7895,
   "syllabus_unit:outside": 104,
   "syllabus_unit:pending": 34,
   "syllabus_unit:provisional": 420,
-  "text_not_machine_matched:codes_or_short_options": 162,
+  "text_not_machine_matched:codes_or_short_options": 161,
   "text_not_machine_matched:option_wording": 119,
-  "text_not_machine_matched:stem_not_found": 871,
-  "text_not_machine_matched:stem_partly_read": 145,
+  "text_not_machine_matched:stem_not_found": 851,
+  "text_not_machine_matched:stem_partly_read": 142,
   "text_not_proofread_by_eye": 14
  },
  "subjects": {
@@ -312,14 +312,11 @@
   "25": {
    "subject": "Social Work",
    "questions": 600,
-   "without_open_items": 104,
+   "without_open_items": 581,
    "open": {
-    "gujarati_text_missing": 494,
-    "review_flag:official_key_doubtful": 3,
-    "syllabus_unit:provisional": 5,
-    "text_not_machine_matched:codes_or_short_options": 1,
-    "text_not_machine_matched:stem_not_found": 20,
-    "text_not_machine_matched:stem_partly_read": 3
+    "review_flag:gujarati_differs_or_unclear": 8,
+    "review_flag:official_key_doubtful": 6,
+    "syllabus_unit:provisional": 5
    }
   },
   "26": {

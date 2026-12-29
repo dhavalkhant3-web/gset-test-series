@@ -618,6 +618,67 @@
    "questions": 50,
    "source": "official paper PDF supplied by the owner on 29 December 2026",
    "printed_differences": {}
+  },
+  {
+   "paper": "social_work_dec2019",
+   "subject": "social_work",
+   "date": "2026-12-29",
+   "questions": 100,
+   "source": "official paper PDF supplied by the owner on 29 December 2026",
+   "printed_differences": {
+    "12": "Reason: English \"Monitoring and evaluation\", Gujarati વિનિમય (exchange) અને મૂલ્યાંકન. The answer is not affected.",
+    "33": "Option B: English \"between consenting but unmarried adults\"; Gujarati prints સંમિત વિના (without consent). The keyed answer is A, so the answer is not affected.",
+    "97": "The two languages ask opposite things: English \"considers community a political entity rather than a social organism\"; Gujarati reads \"a social organism rather than a political entity\". The official answer D fits the English text."
+   }
+  },
+  {
+   "paper": "social_work_dec2021",
+   "subject": "social_work",
+   "date": "2026-12-29",
+   "questions": 100,
+   "source": "official paper PDF supplied by the owner on 29 December 2026",
+   "printed_differences": {
+    "9": "Option B, the keyed answer: English \"Statement I is correct and statement II is not correct\"; Gujarati says statement II is not an explanation / not clear (ની સ્પષ્ટતા નથી).",
+    "27": "List II (iii): English \"Mean\", Gujarati તફાવત (difference). Only code C has c-ii and d-iv, so the answer is not affected.",
+    "28": "Option C, the keyed answer: English \"Ratio scale\"; Gujarati prints સરેરાશ સ્કેલ (average scale)."
+   }
+  },
+  {
+   "paper": "social_work_nov2022",
+   "subject": "social_work",
+   "date": "2026-12-29",
+   "questions": 100,
+   "source": "official paper PDF supplied by the owner on 29 December 2026",
+   "printed_differences": {
+    "38": "Option A: English \"Only 1 and 2\", Gujarati \"ફક્ત (1) અને (4)\". The keyed answer is B, so the answer is not affected.",
+    "44": "Options B and C are printed in the opposite order in Gujarati (B assemble, C association). The keyed answer is D, so the answer is not affected.",
+    "100": "English: the child reads TOP as POT; Gujarati: reads POT as TOP. The answer is not affected."
+   }
+  },
+  {
+   "paper": "social_work_nov2023",
+   "subject": "social_work",
+   "date": "2026-12-29",
+   "questions": 100,
+   "source": "official paper PDF supplied by the owner on 29 December 2026",
+   "printed_differences": {
+    "14": "Option C differs: English \"Commercial agriculture and trade\"; Gujarati prints પરંપરાગત રિવાજો અને દેશી સંસ્કૃતિ, almost the same as the keyed option B, so in Gujarati both B and C look right.",
+    "89": "Option A differs: English \"salary hourly, wage yearly\"; Gujarati says the wage (રોજી) is hourly and the salary (વેતન) yearly, which is the same as the keyed option B. In Gujarati both A and B look right."
+   }
+  },
+  {
+   "paper": "social_work_dec2024",
+   "subject": "social_work",
+   "date": "2026-12-29",
+   "questions": 100,
+   "source": "official paper PDF supplied by the owner on 29 December 2026",
+   "printed_differences": {
+    "11": "Option D, the keyed answer: English \"Habitus\"; Gujarati prints આવાસ (a dwelling), which does not carry the sociological term.",
+    "16": "Option C, the keyed answer: English \"Associative learning\"; Gujarati prints સાથી સાથે મળીને શીખવું (learning together with a companion), which is a different idea.",
+    "49": "Option B, the keyed answer: English \"variances\"; Gujarati prints તફાવત (difference), which is not the statistical term for variance.",
+    "65": "Option B: English \"Generate notifications\", Gujarati સ્તરીકરણને છોડવું (leave stratification). The keyed answer is A, so the answer is not affected.",
+    "94": "Option C: English \"discuss the addiction and its impact\", Gujarati \"discuss family relations\". The keyed answer is C in both languages."
+   }
   }
  ]
 }

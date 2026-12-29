@@ -32,7 +32,7 @@ Rules: the official key stays the scored answer unless GSET itself corrects it. 
 | 22 | Philosophy | 35 | 1 | 34 | 0 | 700 |
 | 23 | Home Science | 47 | 44 | 3 | 0 | 0 |
 | 24 | Geography | 40 | 23 | 17 | 0 | 0 |
-| 25 | Social Work | 8 | 3 | 0 | 5 | 0 |
+| 25 | Social Work | 19 | 6 | 8 | 5 | 0 |
 | 26 | Environmental Sciences | 5 | 1 | 1 | 3 | 0 |
 | 27 | Forensic Science | 5 | 0 | 0 | 5 | 89 |
 | 28 | Hindu Studies | 30 | 0 | 30 | 8 | 0 |
@@ -41,6 +41,6 @@ Rules: the official key stays the scored answer unless GSET itself corrects it. 
 | 31 | Performing Art - Dance/Drama/Theatre | 2 | 0 | 0 | 2 | 0 |
 | 32 | Public Administration | 28 | 0 | 28 | 0 | 0 |
 | 33 | Visual Art | 19 | 14 | 0 | 5 | 0 |
-| | **Total** | **1,234** | **372** | **555** | **454** | **7,895** |
+| | **Total** | **1,245** | **375** | **563** | **454** | **7,895** |
 
 One row can count in two columns. Created by `tool/build_expert_review.py`.

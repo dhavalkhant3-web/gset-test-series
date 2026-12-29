@@ -9,9 +9,8 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 
 ## Social Work (25)
 
-- Gujarati text for 494 questions. Needs 5 official papers.
-- Look at the printed page for 24 questions whose text the machine could not match.
-- 3 official keys that look wrong.
+- 8 questions where Gujarati differs or is unclear.
+- 6 official keys that look wrong.
 - 5 doubtful syllabus units.
 
 ## Sanskrit (07)

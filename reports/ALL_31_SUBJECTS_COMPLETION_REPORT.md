@@ -28,7 +28,7 @@
 | 22 | Philosophy | 700 | 0 | not rechecked | 35 | not run | 0 | 700 | 0 | 0 |
 | 23 | Home Science | 1,200 | 1,101 | 1,200 | 47 | 54 | 0 | 0 | 0 | 0 |
 | 24 | Geography | 700 | 660 | 700 | 40 | 0 | 0 | 0 | 0 | 0 |
-| 25 | Social Work | 600 | 104 | 600 | 3 | 24 | 0 | 5 | 0 | 494 |
+| 25 | Social Work | 600 | 581 | 600 | 14 | 0 | 0 | 5 | 0 | 0 |
 | 26 | Environmental Sciences | 300 | 257 | 300 | 2 | 40 | 0 | 3 | 0 | - |
 | 27 | Forensic Science | 300 | 202 | 300 | 0 | 10 | 0 | 94 | 0 | - |
 | 28 | Hindu Studies | 300 | 144 | 300 | 30 | 62 | 0 | 8 | 0 | 100 |
@@ -37,6 +37,6 @@
 | 31 | Performing Art - Dance/Drama/Theatre | 300 | 232 | 300 | 0 | 63 | 0 | 2 | 4 | 0 |
 | 32 | Public Administration | 300 | 272 | 300 | 28 | 12 | 0 | 0 | 0 | - |
 | 33 | Visual Art | 300 | 239 | 300 | 14 | 50 | 14 | 5 | 0 | - |
-|  | **Total** | 31,084 | 20,421 | 28,950 | 927 | 1,297 | 14 | 8,349 | 104 | 594 |
+|  | **Total** | 31,084 | 20,898 | 28,950 | 938 | 1,273 | 14 | 8,349 | 104 | 100 |
 
 Hidden until official papers are supplied: Indian Culture (34), Yoga (35), Statistics (36).
