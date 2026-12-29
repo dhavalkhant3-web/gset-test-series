@@ -25,7 +25,7 @@ All 1,050 open English questions (16 papers), all 1,300 Law questions (19 papers
 
 ## Chemistry: the mark is weaker than it looks
 
-All 1,300 Chemistry questions were marked as compared in an earlier round. On 28 December, 319 of them were compared with the page crops stored in the project, and 30 needed a correction. The other 981 may hold similar errors, mostly in December 2021 (8 of 33 were wrong) and November 2023 (8 of 49). They keep the mark, but should be compared again when the papers arrive. `MASTER_SUBJECT_PROGRESS.md` explains how strong the mark is for each subject.
+All 1,300 Chemistry questions were marked as compared in an earlier round. On 28 December, 319 of them were compared with the page crops stored in the project, and 30 needed a correction. On 29 December the whole papers of July 2006, October 2011, August 2017, December 2021 and November 2023 were compared: 71 of the texts seen for the first time were corrected. The remaining 743, in 14 papers, may hold similar errors. They keep the mark, but should be compared again when the papers arrive. The Gujarati fields of 106 Chemistry questions held explanations or an unofficial translation and now show the English text; the removed text is in `audit/chemistry_unofficial_gujarati_removed.json`. `MASTER_SUBJECT_PROGRESS.md` explains how strong the mark is for each subject.
 
 ## Earlier cleanup and open points
 

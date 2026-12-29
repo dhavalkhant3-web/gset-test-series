@@ -105,4 +105,8 @@ Social Work (25): all 6 question papers, December 2019 to November 2025, with th
 
 Hindu Studies (28): the question paper of November 2023 and its final key. The questions are printed in English and Sanskrit only, so there is no Gujarati to copy. All 100 answers agree. All 100 texts were compared by eye; the verses of Q28 to Q30, which the app only pointed to, were added in full, and 10 other texts were brought to the exact print.
 
+Chemical Sciences (03): the question papers and final keys of July 2006, October 2011, August 2017, December 2021 and November 2023. All 350 answers agree. All 350 texts were compared by eye; 71 were corrected, among them wrong or repeated options, missing statements and missing reactions. Nine figures were added or cut again. The six old doubts in these papers are settled. The Paper-III files of October 2011 and August 2017 were not used.
+
+Gujarati (06): the question paper and key of December 2003. All 50 answers agree. The paper itself prints options A and D of Q21 alike, so the note stays.
+
 Geography (24): one question file (JSON) for November 2025. All 100 answers agree with the app; it holds no Gujarati.

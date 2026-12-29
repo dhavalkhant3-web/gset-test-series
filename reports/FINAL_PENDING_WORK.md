@@ -30,7 +30,7 @@ Sheets to fill in: `EXPERT_REVIEW_GUIDE.md`.
 
 | Item | Questions |
 | --- | --- |
-| Compare Chemistry text with the print, same file | 981 |
+| Compare Chemistry text with the print, same file | 743 |
 | Wording not matched by machine | 1,242 |
 | Gujarati and English differ, or Gujarati is unclear | 167 |
 | Print, scan or other notes | 76 |

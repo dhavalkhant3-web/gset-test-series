@@ -56,9 +56,8 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 
 ## Chemical Sciences (03)
 
-- Compare the text of 981 questions with the printed pages. Start with December 2021 and November 2023.
-- 6 print or scan problems.
-- 5 questions where Gujarati differs or is unclear.
+- Compare the text of 743 questions with the printed pages. Start with November 2025 and December 2024.
+- 4 questions where Gujarati differs or is unclear.
 - 4 official keys that look wrong.
 
 ## Life Sciences (04)

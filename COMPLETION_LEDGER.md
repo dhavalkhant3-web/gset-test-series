@@ -15,7 +15,7 @@ COMPLETED: done. VERIFIED: done and checked by a test or a source. PENDING: can 
 | English text | VERIFIED | All 1,050 open questions compared with the official papers; record in `reports/audit/print_verification.json` |
 | Law text | VERIFIED | All 1,300 questions (19 papers) compared with the official papers; 87 corrected, no answer changed. Printed Gujarati added for all 19 papers |
 | Physical Education text | VERIFIED | All 1,300 questions (19 papers) compared with the official papers; 17 corrected, no answer changed |
-| Chemistry text | PENDING | 319 questions compared with the stored page crops, 30 corrected. The other 981 need the official papers, December 2021 and November 2023 first |
+| Chemistry text | PENDING | 557 questions compared with the printed page, 101 corrected. The other 743 need the 14 official papers in `reports/PDFs_PENDING.md` |
 | Visual Art, 14 questions | NEEDS HUMAN REVIEW | Text compared; official key in doubt |
 | 14 unclear Law questions | NEEDS HUMAN REVIEW | Corrected from the printed page, still flagged |
 | Public Administration flags | COMPLETED | 272 cleared on evidence, 28 kept |
@@ -25,7 +25,7 @@ COMPLETED: done. VERIFIED: done and checked by a test or a source. PENDING: can 
 | Syllabus units read by Claude | NEEDS HUMAN REVIEW | 7,895; an expert has to confirm |
 | Expert-review sheets | COMPLETED | 1,136 questions in `reports/expert_review/`, guide in `reports/EXPERT_REVIEW_GUIDE.md` |
 | Outside the current syllabus | COMPLETED | 104 marked separately |
-| Figures | VERIFIED | Six Chemistry figures and one Psychology figure added; no broken links |
+| Figures | VERIFIED | Fourteen Chemistry figures and one Psychology figure added; no broken links |
 | Gujarati text | COMPLETED | None missing. Hindu Studies November 2023 is printed in English and Sanskrit only. A native reader should still sample the text |
 | Three subjects without papers | BLOCKED | Hidden; official papers, keys and syllabus needed |
 | App fixes | VERIFIED | 21 of 21 tests passed on commit `631b60ad` |
@@ -43,7 +43,7 @@ COMPLETED: done. VERIFIED: done and checked by a test or a source. PENDING: can 
 | --- | --- | --- | --- |
 | 01 | Mathematical Sciences | 1,436 | 1,300 |
 | 02 | Physical Sciences | 1,300 | 1,283 |
-| 03 | Chemical Sciences | 1,300 | 1,285 |
+| 03 | Chemical Sciences | 1,300 | 1,292 |
 | 04 | Life Sciences | 1,300 | 1,225 |
 | 05 | Hindi | 1,300 | 433 |
 | 06 | Gujarati | 1,300 | 1,179 |

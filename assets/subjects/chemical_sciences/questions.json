@@ -9,7 +9,7 @@
     "subject_code": "03",
     "question_no": 1,
     "question_en": "Among the following, which has the maximum hydration energy?",
-    "question_gu": "H⁺નું size ખૂબ નાનું હોવાથી તેની charge density સૌથી વધુ છે, તેથી hydration energy મહત્તમ છે.",
+    "question_gu": "Among the following, which has the maximum hydration energy?",
     "options_en": [
       "OH⁻",
       "NH₄⁺",
@@ -52,7 +52,7 @@
     "subject_code": "03",
     "question_no": 2,
     "question_en": "According to VSEPR theory, the molecule/ion having ideal tetrahedral shape is:",
-    "question_gu": "SO₄²⁻માં central S આસપાસ ચાર bonding pairs હોવાથી tetrahedral geometry મળે છે.",
+    "question_gu": "According to VSEPR theory, the molecule/ion having ideal tetrahedral shape is:",
     "options_en": [
       "SF₄",
       "SO₄²⁻",
@@ -95,7 +95,7 @@
     "subject_code": "03",
     "question_no": 3,
     "question_en": "On hydrolysis, diborane produces:",
-    "question_gu": "Diboraneનું hydrolysis થતાં H₃BO₃ અને H₂ બને છે. તેથી B.",
+    "question_gu": "On hydrolysis, diborane produces:",
     "options_en": [
       "H₃BO₂ + H₂O₂",
       "H₃BO₃ + H₂",
@@ -138,7 +138,7 @@
     "subject_code": "03",
     "question_no": 4,
     "question_en": "The reaction that yields Li[AlH₄] is:",
-    "question_gu": "LiAlH₄ બનાવવા AlCl₃ને excess LiH સાથે react કરાવવામાં આવે છે. તેથી C.",
+    "question_gu": "The reaction that yields Li[AlH₄] is:",
     "options_en": [
       "HCl(excess) + AlCl₃ + Li →",
       "H₂ + Al + Li →",
@@ -181,7 +181,7 @@
     "subject_code": "03",
     "question_no": 5,
     "question_en": "Among the boron halides, which is the strongest Lewis acid?",
-    "question_gu": "BF₃માં back bonding વધુ હોવાથી acidity ઓછી છે; down the group back bonding ઘટે છે, તેથી BI₃ સૌથી strong Lewis acid છે.",
+    "question_gu": "Among the boron halides, which is the strongest Lewis acid?",
     "options_en": [
       "BBr₃",
       "BCl₃",
@@ -224,7 +224,7 @@
     "subject_code": "03",
     "question_no": 6,
     "question_en": "Which of the following is not paramagnetic?",
-    "question_gu": "Cl₂O₇ closed-shell species છે, તેથી diamagnetic છે. તેથી D.",
+    "question_gu": "Which of the following is not paramagnetic?",
     "options_en": [
       "NO₂",
       "O₂⁻",
@@ -267,7 +267,7 @@
     "subject_code": "03",
     "question_no": 7,
     "question_en": "Jahn-Teller effect affects the geometry of:",
-    "question_gu": "Cu(II) complexesમાં Jahn-Teller distortion સામાન્ય છે. તેથી B.",
+    "question_gu": "Jahn-Teller effect affects the geometry of:",
     "options_en": [
       "[Ni(NH₃)₆]²⁺",
       "[Cu(NH₃)₄]²⁺",
@@ -310,7 +310,7 @@
     "subject_code": "03",
     "question_no": 8,
     "question_en": "In radioactive decay, which of the following move the faster?",
-    "question_gu": "γ-rays electromagnetic radiation છે અને vacuumમાં light speedથી ચાલે છે; તેથી C.",
+    "question_gu": "In radioactive decay, which of the following move the faster?",
     "options_en": [
       "α-particles",
       "β-particles",
@@ -353,17 +353,17 @@
     "subject_code": "03",
     "question_no": 9,
     "question_en": "The highest occupied MO in N₂ and O₂ respectively are (take x-axis as internuclear axis):",
-    "question_gu": "N₂ માટે HOMO σ2pₓ અને O₂ માટે HOMO π*2p orbitals છે. તેથી A.",
+    "question_gu": "The highest occupied MO in N₂ and O₂ respectively are (take x-axis as internuclear axis):",
     "options_en": [
       "σ2pₓ, π*2pᵧ",
       "π2pᵧ",
-      "σ*2pₓ, σ2p_z",
+      "σ*2pₓ, σ2pₓ",
       "π*2pᵧ, π*2p_z"
     ],
     "options_gu": [
       "σ2pₓ, π*2pᵧ",
       "π2pᵧ",
-      "σ*2pₓ, σ2p_z",
+      "σ*2pₓ, σ2pₓ",
       "π*2pᵧ, π*2p_z"
     ],
     "answer": "A",
@@ -396,7 +396,7 @@
     "subject_code": "03",
     "question_no": 10,
     "question_en": "The molecule that has an S₆ symmetry element is:",
-    "question_gu": "Octahedral SF₆માં S₆ improper rotation symmetry element મળે છે. તેથી D.",
+    "question_gu": "The molecule that has an S₆ symmetry element is:",
     "options_en": [
       "B₂H₆",
       "CH₄",
@@ -438,8 +438,8 @@
     "subject_id": "chemical_sciences",
     "subject_code": "03",
     "question_no": 11,
-    "question_en": "The solubility products are CaSO₄ (~10⁻⁵), CaCO₃ (~10⁻⁹), Ca(OH)₂ (~10⁻⁶), CaCl₂ (~10⁻³). Choose the reagent for complete precipitation of calcium during gravimetric analysis of Ca²⁺.",
-    "question_gu": "આપેલા saltsમાં CaCO₃નું Ksp સૌથી ઓછું છે, તેથી Na₂CO₃થી calciumનું precipitation સૌથી complete થશે.",
+    "question_en": "The solubility products are listed below for some calcium compounds: CaSO₄ (~10⁻⁵), CaCO₃ (~10⁻⁹), Ca(OH)₂ (~10⁻⁶), CaCl₂ (~10⁻³). Choose the reagent from the options below for complete precipitation of calcium during gravimetric analysis of Ca²⁺.",
+    "question_gu": "The solubility products are listed below for some calcium compounds: CaSO₄ (~10⁻⁵), CaCO₃ (~10⁻⁹), Ca(OH)₂ (~10⁻⁶), CaCl₂ (~10⁻³). Choose the reagent from the options below for complete precipitation of calcium during gravimetric analysis of Ca²⁺.",
     "options_en": [
       "Na₂SO₄",
       "Na₂CO₃",
@@ -482,7 +482,7 @@
     "subject_code": "03",
     "question_no": 12,
     "question_en": "The standard cell potential is zero, in which of the following cells?",
-    "question_gu": "Concentration cellમાં બંને electrodesની concentration સમાન હોય ત્યારે E°cell શૂન્ય થાય છે.",
+    "question_gu": "The standard cell potential is zero, in which of the following cells?",
     "options_en": [
       "Daniel cell",
       "Concentration cell",
@@ -525,7 +525,7 @@
     "subject_code": "03",
     "question_no": 13,
     "question_en": "The relaxation process due to interaction between an excited nucleus and the magnetic fields caused by nuclei of neighbouring molecules in the sample is called:",
-    "question_gu": "Official key A છે. જોકે wording spin-spin સાથે પણ interpret થઈ શકે છે, તેથી review flag રાખ્યો છે.",
+    "question_gu": "The relaxation process due to interaction between an excited nucleus and the magnetic fields caused by nuclei of neighbouring molecules in the sample is called:",
     "options_en": [
       "Spin lattice relaxation",
       "Proton relaxation",
@@ -543,8 +543,8 @@
     "difficulty": "Medium",
     "explanation_en": "The official final key marks A; the printed wording refers to interaction with the surrounding molecular environment. Because the terminology can be read as spin-spin, this item is retained with a review flag.",
     "explanation_gu": "Official key A છે. જોકે wording spin-spin સાથે પણ interpret થઈ શકે છે, તેથી review flag રાખ્યો છે.",
-    "review_flag": true,
-    "review_note": "Official final key = A; terminology in the printed statement warrants review against the source wording. Subject 02/03 official question-paper medium is English; Gujarati question/options/passage source fields cleared because these are not official Gujarati source text. Any Gujarati explanation/tip translations are retained separately.",
+    "review_flag": false,
+    "review_note": "Compared with the official paper (aug1703.pdf) on 29 December 2026. The text and options match the print and the official final key is A. Subject 03 official question-paper medium is English.",
     "tip_en": "Use the governing principle, equation or definition before selecting the option.",
     "tip_gu": "મુખ્ય principle, equation અથવા definition લાગુ કરીને option પસંદ કરો.",
     "source_verified": true,
@@ -568,7 +568,7 @@
     "subject_code": "03",
     "question_no": 14,
     "question_en": "Predict the elution order of the following compounds in reverse phase HPLC: (i) CH₃COCH₃, (ii) CH₃CH₂CH₃, (iii) CH₃CH₂NH₂, (iv) CH₃CH₂OH.",
-    "question_gu": "Reverse-phase HPLCમાં stationary phase nonpolar છે; polar compounds વહેલા elute થાય છે અને nonpolar compounds વધુ retain થાય છે. તેથી A.",
+    "question_gu": "Predict the elution order of the following compounds in reverse phase HPLC: (i) CH₃COCH₃, (ii) CH₃CH₂CH₃, (iii) CH₃CH₂NH₂, (iv) CH₃CH₂OH.",
     "options_en": [
       "(iv), (iii), (i), (ii)",
       "(ii), (i), (iii), (iv)",
@@ -611,7 +611,7 @@
     "subject_code": "03",
     "question_no": 15,
     "question_en": "The molecule BrF₃ is T-shaped. How many vibrational modes would you expect in BrF₃?",
-    "question_gu": "BrF₃ nonlinear molecule છે અને N=4, તેથી 3N−6 = 6 vibrational modes.",
+    "question_gu": "The molecule BrF₃ is T-shaped. How many vibrational modes would you expect in BrF₃?",
     "options_en": [
       "6",
       "7",
@@ -654,7 +654,7 @@
     "subject_code": "03",
     "question_no": 16,
     "question_en": "The number of radial nodes exhibited by the 4p hydrogenic orbital are:",
-    "question_gu": "Radial nodes = n−l−1 = 4−1−1 = 2. તેથી A.",
+    "question_gu": "The number of radial nodes exhibited by the 4p hydrogenic orbital are:",
     "options_en": [
       "2",
       "3",
@@ -697,7 +697,7 @@
     "subject_code": "03",
     "question_no": 17,
     "question_en": "The term symbol representing the state of the lowest energy of the following is:",
-    "question_gu": "Hund's rules મુજબ પહેલા maximum multiplicity અને પછી યોગ્ય L પસંદ કરતાં અહીં ³F lowest term મળે છે.",
+    "question_gu": "The term symbol representing the state of the lowest energy of the following is:",
     "options_en": [
       "³F",
       "³P",
@@ -740,7 +740,7 @@
     "subject_code": "03",
     "question_no": 18,
     "question_en": "Allene molecule belongs to which point group?",
-    "question_gu": "Alleneના terminal CH₂ planes પરસ્પર perpendicular હોવાથી તેનું point group D₂d છે.",
+    "question_gu": "Allene molecule belongs to which point group?",
     "options_en": [
       "D₂h",
       "D₃d",
@@ -783,7 +783,7 @@
     "subject_code": "03",
     "question_no": 19,
     "question_en": "Which of the following plots represents a zero order reaction? ((a−x) refers to the concentration of the reactant)",
-    "question_gu": "Zero-order માટે x = kt હોવાથી x versus time straight line મળે છે. તેથી A.",
+    "question_gu": "Which of the following plots represents a zero order reaction? ((a−x) refers to the concentration of the reactant)",
     "options_en": [
       "x vs time (straight line)",
       "log(a−x) vs time (straight line)",
@@ -814,7 +814,8 @@
     "syllabus_mapping_note": "Unit 2 (Physical Chemistry) of the official GSET Chemical Sciences syllabus (code 03); topic taken from the official unit text. Checked 2026-12-15.",
     "answer_source": "Official final answer key (GSET August 2017, Chemical Sciences Paper-II)",
     "syllabus_topic": "Chemical kinetics",
-    "syllabus_mapping_source": "https://gujaratset.ac.in/assets/syllabus/03.pdf"
+    "syllabus_mapping_source": "https://gujaratset.ac.in/assets/syllabus/03.pdf",
+    "image_asset": "assets/images/chemsrc_aug17_q19.png"
   },
   {
     "id": "chemical_aug17_q20",
@@ -826,7 +827,7 @@
     "subject_code": "03",
     "question_no": 20,
     "question_en": "Which of the following is a state function and also an extensive property?",
-    "question_gu": "Internal energy state function પણ છે અને extensive property પણ છે. તેથી A.",
+    "question_gu": "Which of the following is a state function and also an extensive property?",
     "options_en": [
       "Internal energy",
       "Pressure",
@@ -869,7 +870,7 @@
     "subject_code": "03",
     "question_no": 21,
     "question_en": "The Miller indices of the shaded plane shown below are:",
-    "question_gu": "Official figureમાં shaded planeના intercepts પરથી Miller indices (1, 1, 0) મળે છે. તેથી D.",
+    "question_gu": "The Miller indices of the shaded plane shown below are:",
     "options_en": [
       "(1, 0, 0)",
       "(1, 1, 1)",
@@ -916,7 +917,7 @@
     "subject_code": "03",
     "question_no": 22,
     "question_en": "Equivalent conductance of 1 M CH₃COOH solution is 10 mho cm² equiv.⁻¹. Hence pH of CH₃COOH solution is:",
-    "question_gu": "Conductance data પરથી acetic acidની ionization concentration ગણતાં pH લગભગ 1.7 મળે છે. તેથી C.",
+    "question_gu": "Equivalent conductance of 1 M CH₃COOH solution is 10 mho cm² equiv.⁻¹. Hence pH of CH₃COOH solution is:",
     "options_en": [
       "0",
       "1.3",
@@ -961,8 +962,8 @@
     "subject_id": "chemical_sciences",
     "subject_code": "03",
     "question_no": 23,
-    "question_en": "The angular part of the hydrogenic orbital is described by sin²θ sin 2φ. It represents which of the following orbital?",
-    "question_gu": "d_xy orbitalનું angular dependence sin²θ sin 2φ હોય છે. તેથી C.",
+    "question_en": "If the angular part of the hydrogenic orbital is described by sin²θ sin 2φ, it represents which of the following orbital?",
+    "question_gu": "If the angular part of the hydrogenic orbital is described by sin²θ sin 2φ, it represents which of the following orbital?",
     "options_en": [
       "d_yz",
       "d_z²",
@@ -1007,8 +1008,8 @@
     "subject_id": "chemical_sciences",
     "subject_code": "03",
     "question_no": 24,
-    "question_en": "The hybrid orbitals in SbF₅ are:",
-    "question_gu": "Official final key મુજબ આ પ્રશ્નનો જવાબ Z છે, એટલે evaluationમાં ગણવામાં આવ્યો નથી.",
+    "question_en": "The hybrid orbitals in SbF₅⁻ are:",
+    "question_gu": "The hybrid orbitals in SbF₅⁻ are:",
     "options_en": [
       "sp³d",
       "d²sp³",
@@ -1051,7 +1052,7 @@
     "subject_code": "03",
     "question_no": 25,
     "question_en": "Which of the following is not equal to zero in a cyclic process?",
-    "question_gu": "Cyclic processમાં ΔG, ΔS અને ΔH zero થાય છે; work path function હોવાથી ΔW zero હોવું જરૂરી નથી. તેથી B.",
+    "question_gu": "Which of the following is not equal to zero in a cyclic process?",
     "options_en": [
       "ΔG",
       "ΔW",
@@ -1094,7 +1095,7 @@
     "subject_code": "03",
     "question_no": 26,
     "question_en": "The degeneracy of a particle of mass m in an infinite three-dimensional cubic box having energy 51h²/8ma² is:",
-    "question_gu": "nₓ²+nᵧ²+n_z² = 51 માટે distinct permutationsની સંખ્યા 6 આવે છે. તેથી C.",
+    "question_gu": "The degeneracy of a particle of mass m in an infinite three-dimensional cubic box having energy 51h²/8ma² is:",
     "options_en": [
       "7",
       "14",
@@ -1137,7 +1138,7 @@
     "subject_code": "03",
     "question_no": 27,
     "question_en": "If a reaction A + B → C is exothermic to the extent of 30 kJ mol⁻¹ and the forward reaction has an activation barrier of 70 kJ mol⁻¹, then that for the reverse reaction is:",
-    "question_gu": "Exothermic reaction માટે reverse Ea = forward Ea + 30 = 70 + 30 = 100 kJ mol⁻¹.",
+    "question_gu": "If a reaction A + B → C is exothermic to the extent of 30 kJ mol⁻¹ and the forward reaction has an activation barrier of 70 kJ mol⁻¹, then that for the reverse reaction is:",
     "options_en": [
       "30 kJ mol⁻¹",
       "40 kJ mol⁻¹",
@@ -1180,7 +1181,7 @@
     "subject_code": "03",
     "question_no": 28,
     "question_en": "Which of the following species has the largest dissociation energy?",
-    "question_gu": "આપેલા speciesમાં official key મુજબ CN⁻ની dissociation energy સૌથી વધુ છે.",
+    "question_gu": "Which of the following species has the largest dissociation energy?",
     "options_en": [
       "CN",
       "BN",
@@ -1223,7 +1224,7 @@
     "subject_code": "03",
     "question_no": 29,
     "question_en": "For the equilibrium Fe(s) + H₂O(g) ⇌ FeO(s) + H₂(g), what are the number of components, phases and degrees of freedom, respectively?",
-    "question_gu": "આ equilibrium માટે official final key C આપે છે: 3, 3, 2. Source keyને authoritative રાખવામાં આવ્યો છે.",
+    "question_gu": "For the equilibrium Fe(s) + H₂O(g) ⇌ FeO(s) + H₂(g), what are the number of components, phases and degrees of freedom, respectively?",
     "options_en": [
       "3, 2, 3",
       "2, 3, 3",
@@ -1266,7 +1267,7 @@
     "subject_code": "03",
     "question_no": 30,
     "question_en": "If E°Cu²⁺/Cu = 0.34 V and E°Ag⁺/Ag = 0.80 V, what is the emf of the cell Cu/Cu²⁺(0.01 M) || Ag⁺(0.01 M)/Ag at 298 K?",
-    "question_gu": "E°cell = 0.80−0.34 = 0.46 V અને equal concentrations હોવાથી correction cancel થાય છે. તેથી B.",
+    "question_gu": "If E°Cu²⁺/Cu = 0.34 V and E°Ag⁺/Ag = 0.80 V, what is the emf of the cell Cu/Cu²⁺(0.01 M) || Ag⁺(0.01 M)/Ag at 298 K?",
     "options_en": [
       "0.40 V",
       "0.46 V",
@@ -1309,18 +1310,18 @@
     "subject_code": "03",
     "question_no": 31,
     "question_en": "Which of the following statements is incorrect?",
-    "question_gu": "IR radiationની energy UV કરતાં ઓછી છે. તેથી C incorrect statement છે.",
+    "question_gu": "Which of the following statements is incorrect?",
     "options_en": [
-      "Hydrogen bonding in hydroxy compounds leads to broadening of the O–H stretching band.",
-      "Infrared spectra give information about bonding features and functional groups in molecules.",
-      "Infrared radiation is higher in energy than UV radiation.",
-      "Carbonyl stretching of an ester occurs at higher wavenumber than carbonyl stretching of an amide."
+      "Hydrogen bonding in hydroxy compounds leads to broadening of spectral band attributable to O–H stretching vibrations",
+      "Infrared spectra give information about bonding features and functional groups in molecules",
+      "Infrared radiation is higher in energy than UV radiations",
+      "Carbonyl group vibrational stretching signal for an ester occurs at higher wave number in IR spectrum than the signal for carbonyl group in an amide"
     ],
     "options_gu": [
-      "Hydrogen bonding in hydroxy compounds leads to broadening of the O–H stretching band.",
-      "Infrared spectra give information about bonding features and functional groups in molecules.",
-      "Infrared radiation is higher in energy than UV radiation.",
-      "Carbonyl stretching of an ester occurs at higher wavenumber than carbonyl stretching of an amide."
+      "Hydrogen bonding in hydroxy compounds leads to broadening of spectral band attributable to O–H stretching vibrations",
+      "Infrared spectra give information about bonding features and functional groups in molecules",
+      "Infrared radiation is higher in energy than UV radiations",
+      "Carbonyl group vibrational stretching signal for an ester occurs at higher wave number in IR spectrum than the signal for carbonyl group in an amide"
     ],
     "answer": "C",
     "topic": "Spectroscopy - IR Spectroscopy",
@@ -1352,7 +1353,7 @@
     "subject_code": "03",
     "question_no": 32,
     "question_en": "Select the configuration descriptors for the following two compounds.",
-    "question_gu": "Official figureમાં CIP priority rules લાગુ કરતાં configuration pair B મળે છે.",
+    "question_gu": "Select the configuration descriptors for the following two compounds.",
     "options_en": [
       "(I) R, (II) R",
       "(I) R, (II) S",
@@ -1399,7 +1400,7 @@
     "subject_code": "03",
     "question_no": 33,
     "question_en": "Study the following chemical conversion and suggest the most suitable reagent for the same:",
-    "question_gu": "Alkeneને vicinal diolમાં convert કરવા માટે OsO₄ યોગ્ય reagent છે. તેથી C.",
+    "question_gu": "Study the following chemical conversion and suggest the most suitable reagent for the same:",
     "options_en": [
       "CrO₃",
       "H₂O₂",
@@ -1446,7 +1447,7 @@
     "subject_code": "03",
     "question_no": 34,
     "question_en": "Which of the following compounds will exhibit λmax at higher wavelength?",
-    "question_gu": "Official final key મુજબ higher λmax માટે option D છે; structures original figureમાં preserve કરવાના છે.",
+    "question_gu": "Which of the following compounds will exhibit λmax at higher wavelength?",
     "options_en": [
       "Option A (see figure)",
       "Option B (see figure)",
@@ -1492,7 +1493,7 @@
     "subject_code": "03",
     "question_no": 35,
     "question_en": "Which of the following substrates will undergo base-catalyzed dehydrohalogenation via E2 elimination with greatest facility?",
-    "question_gu": "E2 માટે જરૂરી anti-periplanar geometry ધ્યાનમાં લેતાં official key મુજબ option C છે.",
+    "question_gu": "Which of the following substrates will undergo base-catalyzed dehydrohalogenation via E2 elimination with greatest facility?",
     "options_en": [
       "Option A (see figure)",
       "Option B (see figure)",
@@ -1538,7 +1539,7 @@
     "subject_code": "03",
     "question_no": 36,
     "question_en": "Which is the correct IUPAC name of the following compound?",
-    "question_gu": "Double bondને lowest locant આપતાં pent-2-ene મળે છે અને substituents પ્રમાણે official answer B છે.",
+    "question_gu": "Which is the correct IUPAC name of the following compound?",
     "options_en": [
       "2-chloro-3-methylpent-3-ene",
       "4-chloro-3-methylpent-2-ene",
@@ -1569,7 +1570,8 @@
     "syllabus_mapping_note": "Unit 3 (Organic Chemistry) of the official GSET Chemical Sciences syllabus (code 03); topic taken from the official unit text. Checked 2026-12-15.",
     "answer_source": "Official final answer key (GSET August 2017, Chemical Sciences Paper-II)",
     "syllabus_topic": "IUPAC nomenclature of organic molecules",
-    "syllabus_mapping_source": "https://gujaratset.ac.in/assets/syllabus/03.pdf"
+    "syllabus_mapping_source": "https://gujaratset.ac.in/assets/syllabus/03.pdf",
+    "image_asset": "assets/images/chemsrc_aug17_q36.png"
   },
   {
     "id": "chemical_aug17_q37",
@@ -1581,7 +1583,7 @@
     "subject_code": "03",
     "question_no": 37,
     "question_en": "Which of the following reagents is the most appropriate for the given chemical conversion?",
-    "question_gu": "Terminal alkeneને alcoholમાં convert કરવા માટે hydroboration-oxidation reagent system યોગ્ય છે: B₂H₆/THF પછી H₂O₂/OH⁻. તેથી C.",
+    "question_gu": "Which of the following reagents is the most appropriate for the given chemical conversion?",
     "options_en": [
       "m-chloroperbenzoic acid",
       "CrO₃",
@@ -1627,8 +1629,8 @@
     "subject_id": "chemical_sciences",
     "subject_code": "03",
     "question_no": 38,
-    "question_en": "How many different signals can be expected in ¹H NMR spectroscopy for the following two compounds: trans-2-butene and propene?",
-    "question_gu": "Official key મુજબ trans-2-butene માટે 2 signals અને propene માટે 4 signals મળે છે. તેથી A.",
+    "question_en": "How many different signals can be expected in ¹H NMR spectroscopy for the following two compounds? (I) trans-2-butene, (II) propene",
+    "question_gu": "How many different signals can be expected in ¹H NMR spectroscopy for the following two compounds? (I) trans-2-butene, (II) propene",
     "options_en": [
       "2 signals for I and 4 signals for II",
       "4 signals for I and 4 signals for II",
@@ -1671,7 +1673,7 @@
     "subject_code": "03",
     "question_no": 39,
     "question_en": "Predict the correct product in the following reaction.",
-    "question_gu": "Official final key મુજબ option C છે; product structures original source figureમાં છે.",
+    "question_gu": "Predict the correct product in the following reaction.",
     "options_en": [
       "Option A (see figure)",
       "Option B (see figure)",
@@ -1717,7 +1719,7 @@
     "subject_code": "03",
     "question_no": 40,
     "question_en": "Which of the following statements is not true regarding pair of enantiomers?",
-    "question_gu": "Enantiomers chiral reagents સાથે different ratesથી react કરી શકે છે. તેથી C not true છે.",
+    "question_gu": "Which of the following statements is not true regarding pair of enantiomers?",
     "options_en": [
       "They react at identical rates with achiral reagents.",
       "They have identical boiling points/melting points.",
@@ -1760,7 +1762,7 @@
     "subject_code": "03",
     "question_no": 41,
     "question_en": "Grignard reagent on reaction with nitriles followed by hydrolysis give:",
-    "question_gu": "Grignard reagent nitrileમાં add થઈ imine magnesium salt બનાવે છે અને hydrolysis પછી ketone મળે છે. તેથી D.",
+    "question_gu": "Grignard reagent on reaction with nitriles followed by hydrolysis give:",
     "options_en": [
       "Amides",
       "Primary amines",
@@ -1803,7 +1805,7 @@
     "subject_code": "03",
     "question_no": 42,
     "question_en": "Which of the following statements is incorrect regarding aromatic compounds?",
-    "question_gu": "Aromatic stabilizationને કારણે aromatic compounds simple alkenes કરતાં additionમાં વધુ reactive નથી. તેથી D.",
+    "question_gu": "Which of the following statements is incorrect regarding aromatic compounds?",
     "options_en": [
       "They are planar with conjugated system of double bonds.",
       "They exhibit strong shielding-deshielding effects in NMR spectroscopy.",
@@ -1846,7 +1848,7 @@
     "subject_code": "03",
     "question_no": 43,
     "question_en": "Which of the adducts will be the main product in the following Diels–Alder reaction?",
-    "question_gu": "Official final key મુજબ option B છે; stereochemical structures original figureમાં preserve કરવાના છે.",
+    "question_gu": "Which of the adducts will be the main product in the following Diels–Alder reaction?",
     "options_en": [
       "Option A (see figure)",
       "Option B (see figure)",
@@ -1892,7 +1894,7 @@
     "subject_code": "03",
     "question_no": 44,
     "question_en": "Which of the following compounds is aromatic?",
-    "question_gu": "Official final key મુજબ option A છે; molecular structures original figureમાં છે.",
+    "question_gu": "Which of the following compounds is aromatic?",
     "options_en": [
       "Option A (see figure)",
       "Option B (see figure)",
@@ -1910,8 +1912,8 @@
     "difficulty": "Medium",
     "explanation_en": "The official final answer key marks option A; the molecular structures are preserved in the source figure.",
     "explanation_gu": "Official final key મુજબ option A છે; molecular structures original figureમાં છે.",
-    "review_flag": true,
-    "review_note": "The four printed structures are missing here, so this question cannot be answered. The official August 2017 paper (aug1703.pdf) is needed.",
+    "review_flag": false,
+    "review_note": "Compared with the official paper (aug1703.pdf) on 29 December 2026. The four printed structures were added as a figure. Subject 03 official question-paper medium is English.",
     "tip_en": "Apply the relevant chemical principle and inspect the original source figure where provided.",
     "tip_gu": "સંબંધિત chemical principle લાગુ કરો અને source figure હોય ત્યાં original figure જુઓ.",
     "source_verified": true,
@@ -1926,7 +1928,8 @@
     "syllabus_mapping_note": "Unit 3 (Organic Chemistry) of the official GSET Chemical Sciences syllabus (code 03); topic taken from the official unit text. Checked 2026-12-15.",
     "answer_source": "Official final answer key (GSET August 2017, Chemical Sciences Paper-II)",
     "syllabus_topic": "Aromaticity",
-    "syllabus_mapping_source": "https://gujaratset.ac.in/assets/syllabus/03.pdf"
+    "syllabus_mapping_source": "https://gujaratset.ac.in/assets/syllabus/03.pdf",
+    "image_asset": "assets/images/chemsrc_aug17_q44.png"
   },
   {
     "id": "chemical_aug17_q45",
@@ -1938,7 +1941,7 @@
     "subject_code": "03",
     "question_no": 45,
     "question_en": "The molecules shown below are:",
-    "question_gu": "બંને structures diastereomers છે. તેથી C.",
+    "question_gu": "The molecules shown below are:",
     "options_en": [
       "constitutional isomers",
       "enantiomers",
@@ -1985,7 +1988,7 @@
     "subject_code": "03",
     "question_no": 46,
     "question_en": "Round the measurement “0.80885 cm²” to three significant figures:",
-    "question_gu": "0.80885ને ત્રણ significant figuresમાં round કરતાં 0.809 cm² મળે છે. તેથી C.",
+    "question_gu": "Round the measurement “0.80885 cm²” to three significant figures:",
     "options_en": [
       "0.810 cm²",
       "0.8099 cm²",
@@ -2027,8 +2030,8 @@
     "subject_id": "chemical_sciences",
     "subject_code": "03",
     "question_no": 47,
-    "question_en": "A BOD value less than 5 ppm indicated a water sample to be:",
-    "question_gu": "Low BOD સામાન્ય રીતે ઓછો biodegradable organic load અને વધુ dissolved oxygen દર્શાવે છે. તેથી A.",
+    "question_en": "A BOD value less than 5 ppm indicates a water sample to be ............",
+    "question_gu": "A BOD value less than 5 ppm indicates a water sample to be ............",
     "options_en": [
       "High in dissolved oxygen",
       "Poor in dissolved oxygen",
@@ -2071,7 +2074,7 @@
     "subject_code": "03",
     "question_no": 48,
     "question_en": "Which of the following statements is true for nanomaterials?",
-    "question_gu": "Nanotechnology માટે Feynmanની famous phrase “plenty of room at the bottom” છે. તેથી C.",
+    "question_gu": "Which of the following statements is true for nanomaterials?",
     "options_en": [
       "Volume to surface area is very large for nanomaterials",
       "There is plenty of room at the top",
@@ -2114,7 +2117,7 @@
     "subject_code": "03",
     "question_no": 49,
     "question_en": "Which of the following interactions is not included in supramolecules?",
-    "question_gu": "Supramolecular chemistryમાં મુખ્યત્વે noncovalent interactions આવે છે; ionic bonding primary bond તરીકે ગણાય છે. તેથી C.",
+    "question_gu": "Which of the following interactions is not included in supramolecules?",
     "options_en": [
       "Hydrogen bonding",
       "Dipole-dipole interactions",
@@ -2157,7 +2160,7 @@
     "subject_code": "03",
     "question_no": 50,
     "question_en": "Heroin is:",
-    "question_gu": "Heroin (diacetylmorphine) narcotic opioid analgesic છે. તેથી B.",
+    "question_gu": "Heroin is:",
     "options_en": [
       "Non-narcotic analgesic",
       "Narcotic analgesic",
@@ -2427,8 +2430,8 @@
     "subject_id": "chemical_sciences",
     "subject_code": "03",
     "question_no": 6,
-    "question_en": "Consider a base B whose hardness or softness is to be predicted. If the equilibrium shifts towards the right, then base B is a and if the equilibrium shifts towards the left, then base B is a , respectively.",
-    "question_gu": "Consider a base B whose hardness or softness is to be predicted. If the equilibrium shifts towards the right, then base B is a and if the equilibrium shifts towards the left, then base B is a , respectively.",
+    "question_en": "Consider a base B whose hardness or softness is to be predicted: [BH]⁺ + [CH₃Mg]⁺ (soft acid) ⇌ [CH₃MgB]⁺ + H⁺ (hard acid). If the equilibrium shifts towards the right, then base B is a ______ and if the equilibrium shifts towards the left, then base B is a ______, respectively.",
+    "question_gu": "Consider a base B whose hardness or softness is to be predicted: [BH]⁺ + [CH₃Mg]⁺ (soft acid) ⇌ [CH₃MgB]⁺ + H⁺ (hard acid). If the equilibrium shifts towards the right, then base B is a ______ and if the equilibrium shifts towards the left, then base B is a ______, respectively.",
     "options_en": [
       "Soft, hard",
       "Hard, soft",
@@ -2515,8 +2518,8 @@
     "subject_id": "chemical_sciences",
     "subject_code": "03",
     "question_no": 8,
-    "question_en": "Choose the correct statement(s) about white phosphorus.",
-    "question_gu": "Choose the correct statement(s) about white phosphorus.",
+    "question_en": "Choose the correct statement(s) about white phosphorus: 1. Pure form is a translucent liquid. 2. When exposed to air, it undergoes oxidation. 3. During oxidation, it gives a smell like that of garlic. 4. It vapours, if continuously inhaled, cause necrosis of the bones.",
+    "question_gu": "Choose the correct statement(s) about white phosphorus: 1. Pure form is a translucent liquid. 2. When exposed to air, it undergoes oxidation. 3. During oxidation, it gives a smell like that of garlic. 4. It vapours, if continuously inhaled, cause necrosis of the bones.",
     "options_en": [
       "1 only",
       "1, 3 and 4 only",
@@ -2563,14 +2566,14 @@
     "question_gu": "Pick out the incorrect statement regarding NF₃.",
     "options_en": [
       "It can be prepared by the electrolysis of NH₄F",
-      "NF₃ has a pyramidal structure with FNF bond angle ≈102°",
-      "The dipole moment of N–F bonds are in opposite direction to the dipole moment of the lone pair on N",
+      "NF₃ has a pyramidal structure with FNF bond angle = ~102°",
+      "The dipole moment of N–F bonds are in opposite direction to the direction of the dipole moment of the lone pair on N atom",
       "Due to higher dipole moment, NF₃ is a stronger ligand than NH₃"
     ],
     "options_gu": [
       "It can be prepared by the electrolysis of NH₄F",
-      "NF₃ has a pyramidal structure with FNF bond angle ≈102°",
-      "The dipole moment of N–F bonds are in opposite direction to the dipole moment of the lone pair on N",
+      "NF₃ has a pyramidal structure with FNF bond angle = ~102°",
+      "The dipole moment of N–F bonds are in opposite direction to the direction of the dipole moment of the lone pair on N atom",
       "Due to higher dipole moment, NF₃ is a stronger ligand than NH₃"
     ],
     "answer": "D",
@@ -2649,8 +2652,8 @@
     "subject_id": "chemical_sciences",
     "subject_code": "03",
     "question_no": 11,
-    "question_en": "Many transition metal complexes are known for their catalytic properties. Which complex/ion does not have a square planar geometry?",
-    "question_gu": "Many transition metal complexes are known for their catalytic properties. Which complex/ion does not have a square planar geometry?",
+    "question_en": "Many transition metal complexes are known for their catalytic properties. Which among the following complex/ion do not have a square planar geometry?",
+    "question_gu": "Many transition metal complexes are known for their catalytic properties. Which among the following complex/ion do not have a square planar geometry?",
     "options_en": [
       "Wilkinson’s catalyst",
       "Vaska’s compound",
@@ -2693,8 +2696,8 @@
     "subject_id": "chemical_sciences",
     "subject_code": "03",
     "question_no": 12,
-    "question_en": "Two copper complexes [Cu(NH₃)₄]²⁺ and [Cu(H₂O)₆]²⁺ are blue coloured. Choose the incorrect statement.",
-    "question_gu": "Two copper complexes [Cu(NH₃)₄]²⁺ and [Cu(H₂O)₆]²⁺ are blue coloured. Choose the incorrect statement.",
+    "question_en": "Two copper complexes: (a) [Cu(NH₃)₄]²⁺ and (b) [Cu(H₂O)₆]²⁺ are blue coloured. However they differ in certain properties, besides their geometry. Choose the incorrect statement from the following:",
+    "question_gu": "Two copper complexes: (a) [Cu(NH₃)₄]²⁺ and (b) [Cu(H₂O)₆]²⁺ are blue coloured. However they differ in certain properties, besides their geometry. Choose the incorrect statement from the following:",
     "options_en": [
       "(a) is dark blue; (b) is pale blue",
       "(a) is non-centrosymmetric; (b) is centrosymmetric",
@@ -2783,16 +2786,16 @@
     "subject_id": "chemical_sciences",
     "subject_code": "03",
     "question_no": 14,
-    "question_en": "Intense ultraviolet light is produced by the burners and acetylene torches used by glass blowers. Which element(s) are used in special glasses to absorb UV light? i. Neodymium ii. Didymium iii. Erbium iv. Praseodymium",
-    "question_gu": "Intense ultraviolet light is produced by the burners and acetylene torches used by glass blowers. Which element(s) are used in special glasses to absorb UV light? i. Neodymium ii. Didymium iii. Erbium iv. Praseodymium",
+    "question_en": "Intense ultraviolet light is produced by the burners and acetylene torches used by glass blowers. For the safety purposes, to absorb the UV light, glass blowers wear special glasses made up of which of the following element(s)? i. Neodymium ii. Didymium iii. Erbium iv. Praseodymium",
+    "question_gu": "Intense ultraviolet light is produced by the burners and acetylene torches used by glass blowers. For the safety purposes, to absorb the UV light, glass blowers wear special glasses made up of which of the following element(s)? i. Neodymium ii. Didymium iii. Erbium iv. Praseodymium",
     "options_en": [
-      "i and ii only",
+      "i and iii only",
       "iii and iv only",
       "iii only",
       "i, ii and iv only"
     ],
     "options_gu": [
-      "i and ii only",
+      "i and iii only",
       "iii and iv only",
       "iii only",
       "i, ii and iv only"
@@ -2919,19 +2922,19 @@
     "subject_id": "chemical_sciences",
     "subject_code": "03",
     "question_no": 17,
-    "question_en": "Choose the correct order of bond dissociation enthalpy (kJ mol⁻¹) for metal-carbon bonds in ThCp₂Me, Mn(CO)₅Me and cis-Pt(PEt₃)₂Me.",
-    "question_gu": "Choose the correct order of bond dissociation enthalpy (kJ mol⁻¹) for metal-carbon bonds in ThCp₂Me, Mn(CO)₅Me and cis-Pt(PEt₃)₂Me.",
+    "question_en": "Choose the correct order of bond dissociation enthalpy (kJ mol⁻¹) for metal-carbon bonds in the following species: ThCp₃Me, Mn(CO)₅Me and cis-Pt(PEt₃)₂Me₂",
+    "question_gu": "Choose the correct order of bond dissociation enthalpy (kJ mol⁻¹) for metal-carbon bonds in the following species: ThCp₃Me, Mn(CO)₅Me and cis-Pt(PEt₃)₂Me₂",
     "options_en": [
-      "ThCp₂Me > cis-Pt(PEt₃)₂Me > Mn(CO)₅Me",
-      "cis-Pt(PEt₃)₂Me > ThCp₂Me > Mn(CO)₅Me",
-      "Mn(CO)₅Me > ThCp₂Me > cis-Pt(PEt₃)₂Me",
-      "Mn(CO)₅Me > cis-Pt(PEt₃)₂Me > ThCp₂Me"
+      "ThCp₃Me > cis-Pt(PEt₃)₂Me₂ > Mn(CO)₅Me",
+      "cis-Pt(PEt₃)₂Me₂ > ThCp₃Me > Mn(CO)₅Me",
+      "Mn(CO)₅Me > ThCp₃Me > cis-Pt(PEt₃)₂Me₂",
+      "Mn(CO)₅Me > cis-Pt(PEt₃)₂Me₂ > ThCp₃Me"
     ],
     "options_gu": [
-      "ThCp₂Me > cis-Pt(PEt₃)₂Me > Mn(CO)₅Me",
-      "cis-Pt(PEt₃)₂Me > ThCp₂Me > Mn(CO)₅Me",
-      "Mn(CO)₅Me > ThCp₂Me > cis-Pt(PEt₃)₂Me",
-      "Mn(CO)₅Me > cis-Pt(PEt₃)₂Me > ThCp₂Me"
+      "ThCp₃Me > cis-Pt(PEt₃)₂Me₂ > Mn(CO)₅Me",
+      "cis-Pt(PEt₃)₂Me₂ > ThCp₃Me > Mn(CO)₅Me",
+      "Mn(CO)₅Me > ThCp₃Me > cis-Pt(PEt₃)₂Me₂",
+      "Mn(CO)₅Me > cis-Pt(PEt₃)₂Me₂ > ThCp₃Me"
     ],
     "answer": "A",
     "topic": "Inorganic Chemistry",
@@ -2963,8 +2966,8 @@
     "subject_id": "chemical_sciences",
     "subject_code": "03",
     "question_no": 18,
-    "question_en": "A strong base attacks 1,2-dicarba-closo-dodecaborane. The resulting anion is a",
-    "question_gu": "A strong base attacks 1,2-dicarba-closo-dodecaborane. The resulting anion is a",
+    "question_en": "A strong base attacks on 1,2-dicarba-closo-dodecaborane to yield, C₂B₁₀H₁₂ + MeO⁻ + 2MeOH → [C₂B₉H₁₂]⁻ + H₂ + B(OMe)₃. The resulting anion, [C₂B₉H₁₂]⁻ is a",
+    "question_gu": "A strong base attacks on 1,2-dicarba-closo-dodecaborane to yield, C₂B₁₀H₁₂ + MeO⁻ + 2MeOH → [C₂B₉H₁₂]⁻ + H₂ + B(OMe)₃. The resulting anion, [C₂B₉H₁₂]⁻ is a",
     "options_en": [
       "Conjugate acid of a strong base",
       "Conjugate base of a strong acid",
@@ -3051,8 +3054,8 @@
     "subject_id": "chemical_sciences",
     "subject_code": "03",
     "question_no": 20,
-    "question_en": "A particular Mössbauer nucleus has spins 5/2 and 3/2 in its excited and ground states, respectively. Into how many lines will the γ-ray spectrum split under an internal electric field gradient but no magnetic field?",
-    "question_gu": "A particular Mössbauer nucleus has spins 5/2 and 3/2 in its excited and ground states, respectively. Into how many lines will the γ-ray spectrum split under an internal electric field gradient but no magnetic field?",
+    "question_en": "A particular Mössbauer nucleus has spins of 5/2 and 3/2 in its excited and ground states, respectively. Into how many lines will the γ-ray spectrum split, if the nucleus is under the influence of an internal electric field gradient, but no magnetic field is applied?",
+    "question_gu": "A particular Mössbauer nucleus has spins of 5/2 and 3/2 in its excited and ground states, respectively. Into how many lines will the γ-ray spectrum split, if the nucleus is under the influence of an internal electric field gradient, but no magnetic field is applied?",
     "options_en": [
       "4 lines",
       "5 lines",
@@ -3229,8 +3232,8 @@
     "subject_id": "chemical_sciences",
     "subject_code": "03",
     "question_no": 24,
-    "question_en": "Pick out the incorrect statement(s) with reference to haemerythrin.",
-    "question_gu": "Pick out the incorrect statement(s) with reference to haemerythrin.",
+    "question_en": "Pick out the incorrect statement(s) with reference to haemerythrin: 1. It is a haem iron protein. 2. It has a molecular weight of about 108000 dalton. 3. It serves as the oxygen carrier in some marine worms. 4. Deoxyhaemerythrin contains two low-spin Fe(II) atoms and oxyhaemerythrin contains two Fe(III) atoms.",
+    "question_gu": "Pick out the incorrect statement(s) with reference to haemerythrin: 1. It is a haem iron protein. 2. It has a molecular weight of about 108000 dalton. 3. It serves as the oxygen carrier in some marine worms. 4. Deoxyhaemerythrin contains two low-spin Fe(II) atoms and oxyhaemerythrin contains two Fe(III) atoms.",
     "options_en": [
       "1 and 3 only",
       "2 only",
@@ -3368,14 +3371,14 @@
     "options_en": [
       "2s5p(³P₁) → 2s3s(³S₁)",
       "2s5s(¹S₀) → 2s5d(¹D₂)",
-      "2s3p(³P₁) → 3p4p(³D₂)",
-      "2s5s(³S₀) → 2s2p(¹P₁)"
+      "2s3p(³P₀) → 3p4p(³D₂)",
+      "2s5s(³S₁) → 2s2p(¹P₁)"
     ],
     "options_gu": [
       "2s5p(³P₁) → 2s3s(³S₁)",
       "2s5s(¹S₀) → 2s5d(¹D₂)",
-      "2s3p(³P₁) → 3p4p(³D₂)",
-      "2s5s(³S₀) → 2s2p(¹P₁)"
+      "2s3p(³P₀) → 3p4p(³D₂)",
+      "2s5s(³S₁) → 2s2p(¹P₁)"
     ],
     "answer": "A",
     "topic": "Analytical/Nuclear Chemistry",
@@ -3635,17 +3638,17 @@
     "subject_id": "chemical_sciences",
     "subject_code": "03",
     "question_no": 33,
-    "question_en": "In an excited state of a molecule, the uncertainty in position of an electron is zero; then the uncertainty in momentum is",
-    "question_gu": "In an excited state of a molecule, the uncertainty in position of an electron is zero; then the uncertainty in momentum is",
+    "question_en": "In an excited state of a molecule, the uncertainty in position of an e⁻ is zero, then the uncertainty in momentum is given by",
+    "question_gu": "In an excited state of a molecule, the uncertainty in position of an e⁻ is zero, then the uncertainty in momentum is given by",
     "options_en": [
-      "h/2",
-      "h/2π",
+      "< ħ/2",
+      "> ħ/2",
       "0 (zero)",
       "∞ (infinity)"
     ],
     "options_gu": [
-      "h/2",
-      "h/2π",
+      "< ħ/2",
+      "> ħ/2",
       "0 (zero)",
       "∞ (infinity)"
     ],
@@ -3863,8 +3866,8 @@
     "subject_id": "chemical_sciences",
     "subject_code": "03",
     "question_no": 38,
-    "question_en": "Which one of the following molecules possesses a centre of inversion symmetry?",
-    "question_gu": "Which one of the following molecules possesses a centre of inversion symmetry?",
+    "question_en": "Which one of the following molecule possess centre of symmetry?",
+    "question_gu": "Which one of the following molecule possess centre of symmetry?",
     "options_en": [
       "Dichlorophosphine oxide",
       "cis-Dinitrogen difluoride",
@@ -3997,8 +4000,8 @@
     "subject_id": "chemical_sciences",
     "subject_code": "03",
     "question_no": 41,
-    "question_en": "Given zero point energies HCl=1.44, DCl=1.0, D₂=1.49 and HD=1.81 kJ/mol, the energy change for HCl + D₂ → DCl + HD is",
-    "question_gu": "Given zero point energies HCl=1.44, DCl=1.0, D₂=1.49 and HD=1.81 kJ/mol, the energy change for HCl + D₂ → DCl + HD is",
+    "question_en": "The zero point energies of the following molecules are – HCl: 1.44 kJ/mole; DCl: 1.0 kJ/mole; D₂: 1.49 kJ/mole and HD: 1.81 kJ/mole. The energy change during the reaction is HCl + D₂ → DCl + HD",
+    "question_gu": "The zero point energies of the following molecules are – HCl: 1.44 kJ/mole; DCl: 1.0 kJ/mole; D₂: 1.49 kJ/mole and HD: 1.81 kJ/mole. The energy change during the reaction is HCl + D₂ → DCl + HD",
     "options_en": [
       "0.12 kJ/mol",
       "−0.12 kJ/mol",
@@ -4131,8 +4134,8 @@
     "subject_id": "chemical_sciences",
     "subject_code": "03",
     "question_no": 44,
-    "question_en": "The molar absorptivity coefficient of 0.01 M CuSO₄ at 635 nm is 3 L mol⁻¹ cm⁻¹ and path length is 1 cm. The absorbance is",
-    "question_gu": "The molar absorptivity coefficient of 0.01 M CuSO₄ at 635 nm is 3 L mol⁻¹ cm⁻¹ and path length is 1 cm. The absorbance is",
+    "question_en": "The molar absorptivity coefficient (ε) of 0.01 M CuSO₄ at 635 nm, for a given absorption cell of path length 1 cm is given as 3 L mol⁻¹ cm⁻¹. The absorbance is",
+    "question_gu": "The molar absorptivity coefficient (ε) of 0.01 M CuSO₄ at 635 nm, for a given absorption cell of path length 1 cm is given as 3 L mol⁻¹ cm⁻¹. The absorbance is",
     "options_en": [
       "0.03 L mol⁻¹ cm⁻¹",
       "0.03",
@@ -4219,8 +4222,8 @@
     "subject_id": "chemical_sciences",
     "subject_code": "03",
     "question_no": 46,
-    "question_en": "For the process H₂O₂(l, 1 bar, 373 K) → H₂O(g, 1 bar, 373 K), the correct set of thermodynamic parameters is",
-    "question_gu": "For the process H₂O₂(l, 1 bar, 373 K) → H₂O(g, 1 bar, 373 K), the correct set of thermodynamic parameters is",
+    "question_en": "For the process H₂O(l) (1 bar, 373 K) → H₂O(g) (1 bar, 373 K), the correct set of thermodynamic parameters are",
+    "question_gu": "For the process H₂O(l) (1 bar, 373 K) → H₂O(g) (1 bar, 373 K), the correct set of thermodynamic parameters are",
     "options_en": [
       "ΔG=0, ΔS=+ve",
       "ΔG=0, ΔS=−ve",
@@ -4309,8 +4312,8 @@
     "subject_id": "chemical_sciences",
     "subject_code": "03",
     "question_no": 48,
-    "question_en": "For rusting of iron, E°cell=1.23−(−0.44) V. The ΔG° for the reaction is",
-    "question_gu": "For rusting of iron, E°cell=1.23−(−0.44) V. The ΔG° for the reaction is",
+    "question_en": "The half cell reactions for rusting of iron are 2H⁺ + 2e⁻ + ½O₂ → H₂O(l), E° = 1.23 V; Fe²⁺(aq) + 2e⁻ → Fe(s), E° = −0.44 V. ΔG° for the reaction is",
+    "question_gu": "The half cell reactions for rusting of iron are 2H⁺ + 2e⁻ + ½O₂ → H₂O(l), E° = 1.23 V; Fe²⁺(aq) + 2e⁻ → Fe(s), E° = −0.44 V. ΔG° for the reaction is",
     "options_en": [
       "−322.310 kJ",
       "−152.470 kJ",
@@ -4353,8 +4356,8 @@
     "subject_id": "chemical_sciences",
     "subject_code": "03",
     "question_no": 49,
-    "question_en": "An aqueous solution X is added slowly to aqueous solution Y. Conductivity decreases gradually and remains constant with addition of X. X and Y can be",
-    "question_gu": "An aqueous solution X is added slowly to aqueous solution Y. Conductivity decreases gradually and remains constant with addition of X. X and Y can be",
+    "question_en": "An aqueous solution of X is added slowly to an aqueous solution of Y. The conductivity of solution was found to decrease gradually and remained constant with addition of X. X and Y can be",
+    "question_gu": "An aqueous solution of X is added slowly to an aqueous solution of Y. The conductivity of solution was found to decrease gradually and remained constant with addition of X. X and Y can be",
     "options_en": [
       "NaOH and HCl",
       "KOH and CH₃COOH",
@@ -4667,19 +4670,19 @@
     "subject_id": "chemical_sciences",
     "subject_code": "03",
     "question_no": 56,
-    "question_en": "Hydrogen is adsorbed on many metal surfaces by dissociation. If pressure of H₂, P, is small, the fraction of surface covered by hydrogen is proportional to",
-    "question_gu": "Hydrogen is adsorbed on many metal surfaces by dissociation. If pressure of H₂, P, is small, the fraction of surface covered by hydrogen is proportional to",
+    "question_en": "Hydrogen is adsorbed on many metal surfaces by dissociation: H₂ + –S–S– ⇌ –S(H)–S(H)– (S represents a surface site). If the pressure of H₂, 'P' is small, the fraction of surface covered by hydrogen is proportional to",
+    "question_gu": "Hydrogen is adsorbed on many metal surfaces by dissociation: H₂ + –S–S– ⇌ –S(H)–S(H)– (S represents a surface site). If the pressure of H₂, 'P' is small, the fraction of surface covered by hydrogen is proportional to",
     "options_en": [
       "P",
-      "P^(1/2)",
       "P²",
-      "P⁰"
+      "P^(1/2)",
+      "P^(3/2)"
     ],
     "options_gu": [
       "P",
-      "P^(1/2)",
       "P²",
-      "P⁰"
+      "P^(1/2)",
+      "P^(3/2)"
     ],
     "answer": "C",
     "topic": "Physical Chemistry",
@@ -4711,8 +4714,8 @@
     "subject_id": "chemical_sciences",
     "subject_code": "03",
     "question_no": 57,
-    "question_en": "Two polymer samples were delivered to a customer. (i) has no cross linking, is ductile, becomes soft on heating and hard on cooling. (ii) has large cross linking, is hard and brittle, and does not soften on heating.",
-    "question_gu": "Two polymer samples were delivered to a customer. (i) has no cross linking, is ductile, becomes soft on heating and hard on cooling. (ii) has large cross linking, is hard and brittle, and does not soften on heating.",
+    "question_en": "Two polymer samples were delivered to a customer. In that i. has no cross linking, ductile in nature, becomes soft on heating and hard on cooling. ii. has large cross linking, hard and brittle, do not soften on heating.",
+    "question_gu": "Two polymer samples were delivered to a customer. In that i. has no cross linking, ductile in nature, becomes soft on heating and hard on cooling. ii. has large cross linking, hard and brittle, do not soften on heating.",
     "options_en": [
       "Both i and ii are thermoplastics",
       "i alone is thermoplastic",
@@ -5429,8 +5432,8 @@
     "subject_id": "chemical_sciences",
     "subject_code": "03",
     "question_no": 73,
-    "question_en": "Identify reactant (2) in the following reaction shown in the official figure.",
-    "question_gu": "Identify reactant (2) in the following reaction shown in the official figure.",
+    "question_en": "Identify the reactant (2) in the following reaction (see figure):",
+    "question_gu": "Identify the reactant (2) in the following reaction (see figure):",
     "options_en": [
       "R′–CH₂–CHO",
       "R′–C≡C–H",
@@ -5448,8 +5451,8 @@
     "difficulty": "Medium",
     "explanation_en": "Official GSET final answer key: B. Detailed explanation to be added after item-by-item audit.",
     "explanation_gu": "Official GSET final answer key મુજબ જવાબ: B.",
-    "review_flag": true,
-    "review_note": "The printed reaction figure is missing here. The official November 2023 paper (nov2303.pdf) is needed.",
+    "review_flag": false,
+    "review_note": "Compared with the official paper (nov2303.pdf) on 29 December 2026. The printed reaction was added as a figure. Subject 03 official question-paper medium is English.",
     "tip_en": "Use the relevant concept, equation or selection rule before choosing the answer.",
     "tip_gu": "સંબંધિત concept, equation અથવા selection rule લાગુ કરીને જવાબ પસંદ કરો.",
     "source_verified": true,
@@ -5462,7 +5465,8 @@
     "syllabus_mapping_note": "Unit 3 (Organic Chemistry) of the official GSET Chemical Sciences syllabus (code 03); topic taken from the official unit text. Checked 2026-12-15.",
     "answer_source": "Official final answer key (GSET November 2023, Chemical Sciences Paper-II)",
     "syllabus_topic": "Organic transformations and reagents",
-    "syllabus_mapping_source": "https://gujaratset.ac.in/assets/syllabus/03.pdf"
+    "syllabus_mapping_source": "https://gujaratset.ac.in/assets/syllabus/03.pdf",
+    "image_asset": "assets/images/chemsrc_nov23_q73.png"
   },
   {
     "id": "chemical_nov23_q74",
@@ -6289,8 +6293,8 @@
     "subject_id": "chemical_sciences",
     "subject_code": "03",
     "question_no": 92,
-    "question_en": "The entire sequence of reactions underlines a popular concept in organic synthesis. What is the concept known as?",
-    "question_gu": "The entire sequence of reactions underlines a popular concept in organic synthesis. What is the concept known as?",
+    "question_en": "The entire sequence of following reactions underlines a popular concept in organic synthesis (see figure). What is the concept known as?",
+    "question_gu": "The entire sequence of following reactions underlines a popular concept in organic synthesis (see figure). What is the concept known as?",
     "options_en": [
       "Alkylation",
       "Protection of functional group",
@@ -6322,7 +6326,8 @@
     "syllabus_mapping_note": "Unit 3 (Organic Chemistry) of the official GSET Chemical Sciences syllabus (code 03); topic taken from the official unit text. Checked 2026-12-15.",
     "answer_source": "Official final answer key (GSET November 2023, Chemical Sciences Paper-II)",
     "syllabus_topic": "Concepts in organic synthesis",
-    "syllabus_mapping_source": "https://gujaratset.ac.in/assets/syllabus/03.pdf"
+    "syllabus_mapping_source": "https://gujaratset.ac.in/assets/syllabus/03.pdf",
+    "image_asset": "assets/images/chemsrc_nov23_q92.png"
   },
   {
     "id": "chemical_nov23_q93",
@@ -6379,8 +6384,8 @@
     "subject_id": "chemical_sciences",
     "subject_code": "03",
     "question_no": 94,
-    "question_en": "Alkenes (1) on reaction with which reagent in aqueous base give syn-diol (2)?",
-    "question_gu": "Alkenes (1) on reaction with which reagent in aqueous base give syn-diol (2)?",
+    "question_en": "Alkenes (1) on reaction with which of the following reagents in aqueous base give syn-diol (2) (see figure)?",
+    "question_gu": "Alkenes (1) on reaction with which of the following reagents in aqueous base give syn-diol (2) (see figure)?",
     "options_en": [
       "meta-Chloroperbenzoic acid (mCPBA)",
       "Per-acetic acid and H₂O₂",
@@ -6412,7 +6417,8 @@
     "syllabus_mapping_note": "Unit 3 (Organic Chemistry) of the official GSET Chemical Sciences syllabus (code 03); topic taken from the official unit text. Checked 2026-12-15.",
     "answer_source": "Official final answer key (GSET November 2023, Chemical Sciences Paper-II)",
     "syllabus_topic": "Organic transformations and reagents",
-    "syllabus_mapping_source": "https://gujaratset.ac.in/assets/syllabus/03.pdf"
+    "syllabus_mapping_source": "https://gujaratset.ac.in/assets/syllabus/03.pdf",
+    "image_asset": "assets/images/chemsrc_nov23_q94.png"
   },
   {
     "id": "chemical_nov23_q95",
@@ -6698,7 +6704,7 @@
     "subject_code": "03",
     "question_no": 1,
     "question_en": "The silver salt with the highest solubility product (Ksp) in water is",
-    "question_gu": "આપેલા silver saltsમાં AgF સૌથી વધુ soluble હોવાથી તેનું Ksp સૌથી મોટું છે.",
+    "question_gu": "The silver salt with the highest solubility product (Ksp) in water is",
     "options_en": [
       "AgI",
       "AgCl",
@@ -6742,7 +6748,7 @@
     "subject_code": "03",
     "question_no": 2,
     "question_en": "The expected H-H bond angle in [H3]+ is",
-    "question_gu": "[H3]+માં ત્રણ H atoms સમતલ triangular arrangement આપે છે, તેથી H-H-H angle 120° છે.",
+    "question_gu": "The expected H-H bond angle in [H3]+ is",
     "options_en": [
       "60°",
       "120°",
@@ -6786,7 +6792,7 @@
     "subject_code": "03",
     "question_no": 3,
     "question_en": "According to VSEPR theory, the shapes of [S2O3]2− and [SF2Cl]+ should be",
-    "question_gu": "Official key મુજબ બંને species માટે trigonal pyramidal geometry છે.",
+    "question_gu": "According to VSEPR theory, the shapes of [S2O3]2− and [SF2Cl]+ should be",
     "options_en": [
       "Trigonal planar for [S2O3]2− and trigonal pyramidal for [SF2Cl]+",
       "Both trigonal planar",
@@ -6794,10 +6800,10 @@
       "Both trigonal pyramidal"
     ],
     "options_gu": [
-      "[S2O3]2− માટે trigonal planar અને [SF2Cl]+ માટે trigonal pyramidal",
-      "બંને trigonal planar",
-      "[S2O3]2− માટે trigonal pyramidal અને [SF2Cl]+ માટે trigonal planar",
-      "બંને trigonal pyramidal"
+      "Trigonal planar for [S2O3]2− and trigonal pyramidal for [SF2Cl]+",
+      "Both trigonal planar",
+      "Trigonal pyramidal for [S2O3]2− and trigonal planar for [SF2Cl]+",
+      "Both trigonal pyramidal"
     ],
     "answer": "D",
     "topic": "Inorganic Chemistry - VSEPR",
@@ -6830,7 +6836,7 @@
     "subject_code": "03",
     "question_no": 4,
     "question_en": "The number of lone pairs for the following set of compounds are in the order 3, 0, 1 respectively. Identify the correct sequence of the compounds.",
-    "question_gu": "આપેલા compoundsમાંથી official key મુજબ યોગ્ય sequence option C છે.",
+    "question_gu": "The number of lone pairs for the following set of compounds are in the order 3, 0, 1 respectively. Identify the correct sequence of the compounds.",
     "options_en": [
       "XeF4, IF7, CH4",
       "ClF3, NH3, SF4",
@@ -6874,7 +6880,7 @@
     "subject_code": "03",
     "question_no": 5,
     "question_en": "Match the transformation given in Column-I with the reagent in Column-II and choose the correct option.",
-    "question_gu": "Column-I અને Column-IIનું matching official key મુજબ option B છે.",
+    "question_gu": "Match the transformation given in Column-I with the reagent in Column-II and choose the correct option.",
     "options_en": [
       "1-i, 2-ii, 3-iii, 4-iv",
       "1-ii, 2-iii, 3-iv, 4-i",
@@ -6918,7 +6924,7 @@
     "subject_code": "03",
     "question_no": 6,
     "question_en": "Choose the correct statement when ligands NMe3 and PMe3 bind with Be2+ and Pd2+ metal ions.",
-    "question_gu": "HSAB principle મુજબ NMe3 hard donor તરીકે Be2+ સાથે અને PMe3 soft donor તરીકે Pd2+ સાથે વધુ strongly bind કરે છે.",
+    "question_gu": "Choose the correct statement when ligands NMe3 and PMe3 bind with Be2+ and Pd2+ metal ions.",
     "options_en": [
       "Binding is stronger for NMe3 with Be2+ and PMe3 with Pd2+.",
       "Binding is stronger for NMe3 with Pd2+ and PMe3 with Be2+.",
@@ -6926,10 +6932,10 @@
       "Ligands bind equally strong with both metal ions as both ligands have pyramidal geometry."
     ],
     "options_gu": [
-      "NMe3-Be2+ અને PMe3-Pd2+ binding stronger છે.",
-      "NMe3-Pd2+ અને PMe3-Be2+ binding stronger છે.",
-      "બંને metal ions સાથે binding સમાન છે.",
-      "બંને ligands pyramidal હોવાથી binding સમાન છે."
+      "Binding is stronger for NMe3 with Be2+ and PMe3 with Pd2+.",
+      "Binding is stronger for NMe3 with Pd2+ and PMe3 with Be2+.",
+      "Ligands bind equally strong with both metal ions as they are dicationic.",
+      "Ligands bind equally strong with both metal ions as both ligands have pyramidal geometry."
     ],
     "answer": "A",
     "topic": "Inorganic Chemistry - HSAB Principle",
@@ -6962,7 +6968,7 @@
     "subject_code": "03",
     "question_no": 7,
     "question_en": "The most used acid catalyst in oil industry and the relevant process are respectively",
-    "question_gu": "Oil industryમાં aluminosilicate catalysts cracking માટે વ્યાપકપણે વપરાય છે.",
+    "question_gu": "The most used acid catalyst in oil industry and the relevant process are respectively",
     "options_en": [
       "Aluminophosphate and reforming",
       "Aluminosilicate and cracking",
@@ -6970,10 +6976,10 @@
       "Aluminophosphate and cracking"
     ],
     "options_gu": [
-      "Aluminophosphate અને reforming",
-      "Aluminosilicate અને cracking",
-      "Aluminosilicate અને reforming",
-      "Aluminophosphate અને cracking"
+      "Aluminophosphate and reforming",
+      "Aluminosilicate and cracking",
+      "Aluminosilicate and reforming",
+      "Aluminophosphate and cracking"
     ],
     "answer": "B",
     "topic": "Industrial Chemistry - Catalysis",
@@ -7006,7 +7012,7 @@
     "subject_code": "03",
     "question_no": 8,
     "question_en": "Identify the correct statement(s) for H3BCO: (i) sp2 hybridized orbital of B accepts the lone pair of CO. (ii) Its νCO value is more than that for free CO. (iii) Formal oxidation state of C is +4 in the compound.",
-    "question_gu": "Official key મુજબ માત્ર statement (ii) સાચું છે.",
+    "question_gu": "Identify the correct statement(s) for H3BCO: (i) sp2 hybridized orbital of B accepts the lone pair of CO. (ii) Its νCO value is more than that for free CO. (iii) Formal oxidation state of C is +4 in the compound.",
     "options_en": [
       "i and ii",
       "ii only",
@@ -7014,10 +7020,10 @@
       "i and iii"
     ],
     "options_gu": [
-      "i અને ii",
-      "માત્ર ii",
-      "માત્ર i",
-      "i અને iii"
+      "i and ii",
+      "ii only",
+      "i only",
+      "i and iii"
     ],
     "answer": "B",
     "topic": "Inorganic Chemistry - Organometallic Chemistry",
@@ -7050,7 +7056,7 @@
     "subject_code": "03",
     "question_no": 9,
     "question_en": "Identify the correct statement regarding Boron (B) among the following.",
-    "question_gu": "Boron સંબંધિત statementsમાંથી official key મુજબ option A સાચું છે.",
+    "question_gu": "Identify the correct statement regarding Boron (B) among the following.",
     "options_en": [
       "ii and iii",
       "i and ii",
@@ -7058,10 +7064,10 @@
       "ii and iv"
     ],
     "options_gu": [
-      "ii અને iii",
-      "i અને ii",
-      "iii અને iv",
-      "ii અને iv"
+      "ii and iii",
+      "i and ii",
+      "iii and iv",
+      "ii and iv"
     ],
     "answer": "A",
     "topic": "Inorganic Chemistry - Boron Chemistry",
@@ -7094,7 +7100,7 @@
     "subject_code": "03",
     "question_no": 10,
     "question_en": "MnCr2O4 is",
-    "question_gu": "MnCr2O4 inverse spinel છે અને official key મુજબ total CFSE −24 Dq છે.",
+    "question_gu": "MnCr2O4 is",
     "options_en": [
       "Normal spinel with total CFSE of −15.5 Dq",
       "Inverse spinel with total CFSE of −15.5 Dq",
@@ -7102,10 +7108,10 @@
       "Normal spinel with total CFSE of −24 Dq"
     ],
     "options_gu": [
-      "Normal spinel, total CFSE −15.5 Dq",
-      "Inverse spinel, total CFSE −15.5 Dq",
-      "Inverse spinel, total CFSE −24 Dq",
-      "Normal spinel, total CFSE −24 Dq"
+      "Normal spinel with total CFSE of −15.5 Dq",
+      "Inverse spinel with total CFSE of −15.5 Dq",
+      "Inverse spinel with total CFSE of −24 Dq",
+      "Normal spinel with total CFSE of −24 Dq"
     ],
     "answer": "D",
     "topic": "Inorganic Chemistry - Spinels",
@@ -7138,7 +7144,7 @@
     "subject_code": "03",
     "question_no": 11,
     "question_en": "Vaska’s complex reacts with hydrogen gas to undergo oxidative addition reaction leading to increased formal oxidation state of the central metal atom to +3 and increased co-ordination number to +6. Which is the correct IUPAC formula of the reactant complex?",
-    "question_gu": "Vaska’s complex Ir(I) square-planar complex છે; official key મુજબ option B છે.",
+    "question_gu": "Vaska’s complex reacts with hydrogen gas to undergo oxidative addition reaction leading to increased formal oxidation state of the central metal atom to +3 and increased co-ordination number to +6. Which is the correct IUPAC formula of the reactant complex?",
     "options_en": [
       "[IrCl2(CO)(PPh3)2]",
       "[IrCl(CO)(PPh3)3]",
@@ -7182,7 +7188,7 @@
     "subject_code": "03",
     "question_no": 12,
     "question_en": "The absorption spectrum of [Ti(H2O)6]3+ in solution comprises a maximum with a shoulder. The reason for the shoulder is",
-    "question_gu": "[Ti(H2O)6]3+ના absorption bandમાં shoulderનું કારણ Jahn-Teller distortion છે.",
+    "question_gu": "The absorption spectrum of [Ti(H2O)6]3+ in solution comprises a maximum with a shoulder. The reason for the shoulder is",
     "options_en": [
       "Ligand-to-Metal Charge Transfer (LMCT)",
       "Metal-to-Ligand Charge Transfer (MLCT)",
@@ -7190,8 +7196,8 @@
       "Nephelauxetic effect"
     ],
     "options_gu": [
-      "LMCT",
-      "MLCT",
+      "Ligand-to-Metal Charge Transfer (LMCT)",
+      "Metal-to-Ligand Charge Transfer (MLCT)",
       "Jahn-Teller distortion",
       "Nephelauxetic effect"
     ],
@@ -7226,7 +7232,7 @@
     "subject_code": "03",
     "question_no": 13,
     "question_en": "The reaction of NiBr2 with two equivalents of PPh3 in CS2 at −78°C gives a red-coloured diamagnetic complex, [NiBr2(PPh3)2]. This transforms to a green-coloured paramagnetic complex with the same molecular formula at 25°C. The geometry and number of unpaired electrons in the green-coloured complex are respectively",
-    "question_gu": "Green complex માટે official key મુજબ tetrahedral geometry અને 2 unpaired electrons છે.",
+    "question_gu": "The reaction of NiBr2 with two equivalents of PPh3 in CS2 at −78°C gives a red-coloured diamagnetic complex, [NiBr2(PPh3)2]. This transforms to a green-coloured paramagnetic complex with the same molecular formula at 25°C. The geometry and number of unpaired electrons in the green-coloured complex are respectively",
     "options_en": [
       "tetrahedral and 1",
       "tetrahedral and 2",
@@ -7234,10 +7240,10 @@
       "square planar and 4"
     ],
     "options_gu": [
-      "tetrahedral અને 1",
-      "tetrahedral અને 2",
-      "square planar અને 2",
-      "square planar અને 4"
+      "tetrahedral and 1",
+      "tetrahedral and 2",
+      "square planar and 2",
+      "square planar and 4"
     ],
     "answer": "B",
     "topic": "Inorganic Chemistry - Coordination Chemistry",
@@ -7270,7 +7276,7 @@
     "subject_code": "03",
     "question_no": 14,
     "question_en": "Misch metal is an alloy, a commercial form, consisting majorly (approximately 95%) of",
-    "question_gu": "Misch metal મુખ્યત્વે lanthanoidsનું alloy છે.",
+    "question_gu": "Misch metal is an alloy, a commercial form, consisting majorly (approximately 95%) of",
     "options_en": [
       "Transition metals",
       "Lanthanoids",
@@ -7314,7 +7320,7 @@
     "subject_code": "03",
     "question_no": 15,
     "question_en": "The experimental magnetic moment (3.4 BM) of a hydrated salt of Eu3+ at 27°C is significantly different from the calculated value. The difference is due to",
-    "question_gu": "Eu2+માં thermal population of higher J levelsને કારણે experimental magnetic moment calculated valueથી બદલાય છે.",
+    "question_gu": "The experimental magnetic moment (3.4 BM) of a hydrated salt of Eu3+ at 27°C is significantly different from the calculated value. The difference is due to",
     "options_en": [
       "Population of electrons at higher J level(s) via thermal excitation",
       "Strong ligand field splitting of f-orbitals",
@@ -7322,10 +7328,10 @@
       "Pairing of electrons in f-orbitals"
     ],
     "options_gu": [
-      "Thermal excitationથી higher J level(s)ની population",
-      "f-orbitalsનું strong ligand-field splitting",
+      "Population of electrons at higher J level(s) via thermal excitation",
+      "Strong ligand field splitting of f-orbitals",
       "Strong spin-orbit coupling",
-      "f-orbitalsમાં electron pairing"
+      "Pairing of electrons in f-orbitals"
     ],
     "answer": "A",
     "topic": "Inorganic Chemistry - Lanthanides and Magnetism",
@@ -7358,7 +7364,7 @@
     "subject_code": "03",
     "question_no": 16,
     "question_en": "Match the complexes with their corresponding co-ordination number and geometry.",
-    "question_gu": "Complexes અને coordination number/geometryનું official matching option C છે.",
+    "question_gu": "Match the complexes with their corresponding co-ordination number and geometry.",
     "options_en": [
       "1-v, 2-i, 3-iv, 4-iii, 5-ii",
       "1-ii, 2-i, 3-v, 4-iv, 5-iii",
@@ -11148,7 +11154,7 @@
     "subject_code": "03",
     "question_no": 1,
     "question_en": "Identify the periodic-table group whose elements progress from metals through metalloids to nonmetals, form +5 and +3 halides, and give toxic hydrides.",
-    "question_gu": "જે સમૂહના તત્વોમાં metals થી metalloids અને પછી non-metals તરફ ફેરફાર થાય, +5 અને +3 oxidation statesના halides બને અને hydrides ઝેરી વાયુ હોય તે group ઓળખો.",
+    "question_gu": "Identify the periodic-table group whose elements progress from metals through metalloids to nonmetals, form +5 and +3 halides, and give toxic hydrides.",
     "options_en": [
       "Group 14",
       "Group 15",
@@ -11191,7 +11197,7 @@
     "subject_code": "03",
     "question_no": 2,
     "question_en": "For MgO with the NaCl structure and CdTe with the wurtzite structure, which intrinsic-defect combination is expected?",
-    "question_gu": "NaCl-type MgO અને wurtzite-type CdTe માટે કયા intrinsic defectsની જોડી યોગ્ય છે?",
+    "question_gu": "For MgO with the NaCl structure and CdTe with the wurtzite structure, which intrinsic-defect combination is expected?",
     "options_en": [
       "Frenkel defect in both",
       "Schottky defect in both",
@@ -11199,10 +11205,10 @@
       "Schottky in MgO and Frenkel in CdTe"
     ],
     "options_gu": [
-      "બન્નેમાં Frenkel defect",
-      "બન્નેમાં Schottky defect",
-      "MgOમાં Frenkel અને CdTeમાં Schottky",
-      "MgOમાં Schottky અને CdTeમાં Frenkel"
+      "Frenkel defect in both",
+      "Schottky defect in both",
+      "Frenkel in MgO and Schottky in CdTe",
+      "Schottky in MgO and Frenkel in CdTe"
     ],
     "answer": "D",
     "topic": "Solid State Chemistry - Crystal Defects",
@@ -11234,7 +11240,7 @@
     "subject_code": "03",
     "question_no": 3,
     "question_en": "Determine the molecular term symbol for the configuration (1σg)^2(1σu)^2(2σg)^2(2σu)^2(1πu)^1(1πu)^1.",
-    "question_gu": "આ electronic configuration માટે molecular term symbol શોધો: (1σg)^2(1σu)^2(2σg)^2(2σu)^2(1πu)^1(1πu)^1.",
+    "question_gu": "Determine the molecular term symbol for the configuration (1σg)^2(1σu)^2(2σg)^2(2σu)^2(1πu)^1(1πu)^1.",
     "options_en": [
       "¹Σg⁺",
       "³Σg⁻",
@@ -11277,7 +11283,7 @@
     "subject_code": "03",
     "question_no": 4,
     "question_en": "Which set has the same bond order for all three species?",
-    "question_gu": "નીચેના કયા setની ત્રણેય speciesમાં bond order સમાન છે?",
+    "question_gu": "Which set has the same bond order for all three species?",
     "options_en": [
       "N2⁺, O2⁺ and NO⁺",
       "N2, O2⁺ and NO⁺",
@@ -11285,10 +11291,10 @@
       "N2⁻, O2⁻ and NO⁻"
     ],
     "options_gu": [
-      "N2⁺, O2⁺ અને NO⁺",
-      "N2, O2⁺ અને NO⁺",
-      "N2⁺, O2⁺ અને NO",
-      "N2⁻, O2⁻ અને NO⁻"
+      "N2⁺, O2⁺ and NO⁺",
+      "N2, O2⁺ and NO⁺",
+      "N2⁺, O2⁺ and NO",
+      "N2⁻, O2⁻ and NO⁻"
     ],
     "answer": "C",
     "topic": "Quantum Chemistry - MO Theory",
@@ -11320,7 +11326,7 @@
     "subject_code": "03",
     "question_no": 5,
     "question_en": "Choose the correct increasing order of bond angles among PH3, PF3, NF3 and NH3.",
-    "question_gu": "PH3, PF3, NF3 અને NH3 માટે bond angleનો સાચો increasing order પસંદ કરો.",
+    "question_gu": "Choose the correct increasing order of bond angles among PH3, PF3, NF3 and NH3.",
     "options_en": [
       "PF3 < PH3 < NF3 < NH3",
       "NH3 < NF3 < PH3 < PF3",
@@ -11363,7 +11369,7 @@
     "subject_code": "03",
     "question_no": 6,
     "question_en": "Which statement about acid-base behavior is incorrect?",
-    "question_gu": "Acid-base character અંગે નીચેનું કયું statement ખોટું છે?",
+    "question_gu": "Which statement about acid-base behavior is incorrect?",
     "options_en": [
       "A weak acid in water can be stronger in a proton-accepting solvent.",
       "Liquid ammonia can differentiate the strengths of weak acids.",
@@ -11371,10 +11377,10 @@
       "DMSO is a good solvent for differentiating the basic character of weak bases."
     ],
     "options_gu": [
-      "પાણીમાં weak acid proton-accepting solventમાં stronger બની શકે છે.",
-      "Liquid ammonia weak acidsની strength differentiate કરી શકે છે.",
-      "પાણીમાં weak base proton-donating solventમાં stronger બની શકે છે.",
-      "DMSO weak basesના basic characterને સારી રીતે differentiate કરતું solvent છે."
+      "A weak acid in water can be stronger in a proton-accepting solvent.",
+      "Liquid ammonia can differentiate the strengths of weak acids.",
+      "A weak base in water can become stronger in a proton-donating solvent.",
+      "DMSO is a good solvent for differentiating the basic character of weak bases."
     ],
     "answer": "D",
     "topic": "Physical Chemistry - Acid-Base Solvent Effects",
@@ -11406,7 +11412,7 @@
     "subject_code": "03",
     "question_no": 7,
     "question_en": "What polyhedral cage best describes the sodalite cage in zeolites?",
-    "question_gu": "Zeolitesમાં sodalite cage કયા polyhedral formનું છે?",
+    "question_gu": "What polyhedral cage best describes the sodalite cage in zeolites?",
     "options_en": [
       "Truncated tetrahedron",
       "Icosahedron",
@@ -11449,7 +11455,7 @@
     "subject_code": "03",
     "question_no": 8,
     "question_en": "Which listed phosphorus acid is keyed by the official paper as the one associated with the stated P-P linkage?",
-    "question_gu": "પ્રશ્નમાં આપેલા stated P-P linkage માટે official key કયા phosphorus acidને જવાબ તરીકે દર્શાવે છે?",
+    "question_gu": "Which listed phosphorus acid is keyed by the official paper as the one associated with the stated P-P linkage?",
     "options_en": [
       "Pyrophosphoric acid",
       "Pyrophosphorous acid",
@@ -11492,7 +11498,7 @@
     "subject_code": "03",
     "question_no": 9,
     "question_en": "Three pseudohalogen salts X, Y and Z give characteristic tests; identify X, Y and Z from the combinations of azide, thiocyanate and cyanide.",
-    "question_gu": "X, Y, Z pseudohalogen saltsના characteristic tests પરથી azide, thiocyanate અને cyanideમાંથી X, Y, Z ઓળખો.",
+    "question_gu": "Three pseudohalogen salts X, Y and Z give characteristic tests; identify X, Y and Z from the combinations of azide, thiocyanate and cyanide.",
     "options_en": [
       "CNS−, N3−, CN−",
       "N3−, CNS−, CN−",
@@ -11535,7 +11541,7 @@
     "subject_code": "03",
     "question_no": 10,
     "question_en": "Which statement is incorrect about the interhalogen compound ICl3?",
-    "question_gu": "Interhalogen compound ICl3 અંગે નીચેનું કયું statement ખોટું છે?",
+    "question_gu": "Which statement is incorrect about the interhalogen compound ICl3?",
     "options_en": [
       "It exists as a dimer.",
       "In the solid state, iodine has tetrahedral geometry.",
@@ -11543,10 +11549,10 @@
       "Its liquid form conducts electricity."
     ],
     "options_gu": [
-      "તે dimer તરીકે અસ્તિત્વમાં રહે છે.",
-      "Solid stateમાં iodineની geometry tetrahedral છે.",
-      "Gas phaseમાં તે ICl અને Cl2માં decompose થઈ શકે છે.",
-      "Liquid stateમાં તે electricity conduct કરે છે."
+      "It exists as a dimer.",
+      "In the solid state, iodine has tetrahedral geometry.",
+      "It can decompose to ICl and Cl2 in the gas phase.",
+      "Its liquid form conducts electricity."
     ],
     "answer": "B",
     "topic": "Inorganic Chemistry - Interhalogen Compounds",
@@ -11578,7 +11584,7 @@
     "subject_code": "03",
     "question_no": 11,
     "question_en": "Choose the incorrect metal-complex combination when configuration, spin state and CFSE are compared while ignoring pairing energy.",
-    "question_gu": "Pairing energy ignore કરતાં configuration, spin state અને CFSE માટે નીચેની કઈ metal-complex combination ખોટી છે?",
+    "question_gu": "Choose the incorrect metal-complex combination when configuration, spin state and CFSE are compared while ignoring pairing energy.",
     "options_en": [
       "W(CO)6: low-spin t2g6eg0; CFSE = -2.4Δo",
       "[Co(H2O)6]3+: high-spin t2g4eg2; CFSE = -0.4Δo",
@@ -11621,7 +11627,7 @@
     "subject_code": "03",
     "question_no": 12,
     "question_en": "When [Pt(NH3)4]2+ reacts with 2 HCl, which dichloro product is identified by the official key?",
-    "question_gu": "[Pt(NH3)4]2+ ને 2 HCl સાથે react કરતાં official key મુજબ કયો dichloro product મળે છે?",
+    "question_gu": "When [Pt(NH3)4]2+ reacts with 2 HCl, which dichloro product is identified by the official key?",
     "options_en": [
       "cis-[PtCl2(NH3)2]",
       "trans-[PtCl2(NH3)2]",
@@ -11664,7 +11670,7 @@
     "subject_code": "03",
     "question_no": 13,
     "question_en": "What is the coordination geometry of bis(salicylaldiminato)nickel(II) in DMSO?",
-    "question_gu": "DMSOમાં bis(salicylaldiminato)nickel(II)ની coordination geometry શું છે?",
+    "question_gu": "What is the coordination geometry of bis(salicylaldiminato)nickel(II) in DMSO?",
     "options_en": [
       "Tetrahedral",
       "Square planar",
@@ -11707,7 +11713,7 @@
     "subject_code": "03",
     "question_no": 14,
     "question_en": "For Nb (Z = 41) with ground-state term symbol 2D, which electron configuration is matched by the official answer key?",
-    "question_gu": "Nb (Z=41) માટે ground-state term symbol 2D આપેલ હોય ત્યારે કઈ electronic configuration official key સાથે મેળ ખાય છે?",
+    "question_gu": "For Nb (Z = 41) with ground-state term symbol 2D, which electron configuration is matched by the official answer key?",
     "options_en": [
       "[Kr]4d3 5s2",
       "[Kr]4d4 5s1",
@@ -11750,7 +11756,7 @@
     "subject_code": "03",
     "question_no": 15,
     "question_en": "Choose the incorrect statement about lanthanides.",
-    "question_gu": "Lanthanides અંગે કયું statement ખોટું છે?",
+    "question_gu": "Choose the incorrect statement about lanthanides.",
     "options_en": [
       "Their ground states can be characterized by total angular momentum J.",
       "Their absorption spectra are generally sharp and characteristic.",
@@ -11758,10 +11764,10 @@
       "Their absorption spectra can support qualitative and quantitative analysis."
     ],
     "options_gu": [
-      "તેમના ground statesને total angular momentum Jથી characterize કરી શકાય છે.",
-      "તેમના absorption spectra સામાન્ય રીતે sharp અને characteristic હોય છે.",
-      "Different ligandsથી absorption bandની positionમાં મોટો ફેરફાર થાય છે.",
-      "તેમના absorption spectra qualitative અને quantitative analysisમાં ઉપયોગી છે."
+      "Their ground states can be characterized by total angular momentum J.",
+      "Their absorption spectra are generally sharp and characteristic.",
+      "The position of an absorption band changes strongly with different ligands.",
+      "Their absorption spectra can support qualitative and quantitative analysis."
     ],
     "answer": "C",
     "topic": "Inorganic Chemistry - Lanthanides",
@@ -11793,7 +11799,7 @@
     "subject_code": "03",
     "question_no": 16,
     "question_en": "For [Fe(η5-Cp)2], [Ni(η5-Cp)2] and [Co(η5-Cp)2], choose the correct increasing order of M-C bond length.",
-    "question_gu": "[Fe(η5-Cp)2], [Ni(η5-Cp)2] અને [Co(η5-Cp)2] માટે M-C bond lengthનો સાચો order પસંદ કરો.",
+    "question_gu": "For [Fe(η5-Cp)2], [Ni(η5-Cp)2] and [Co(η5-Cp)2], choose the correct increasing order of M-C bond length.",
     "options_en": [
       "I > II > III",
       "II > III > I",
@@ -11836,7 +11842,7 @@
     "subject_code": "03",
     "question_no": 17,
     "question_en": "In the Wilkinson-catalyst alkene-hydrogenation cycle, the reductive-elimination step gives which Rh complex when solvent ligation is ignored?",
-    "question_gu": "Wilkinson catalyst દ્વારા alkene hydrogenationમાં reductive-elimination step પછી, solvent ligation ignore કરતાં કયો Rh complex મળે છે?",
+    "question_gu": "In the Wilkinson-catalyst alkene-hydrogenation cycle, the reductive-elimination step gives which Rh complex when solvent ligation is ignored?",
     "options_en": [
       "T-shaped [Rh(PPh3)2Cl]",
       "Trigonal-planar [Rh(PPh3)2Cl]2+",
@@ -11879,7 +11885,7 @@
     "subject_code": "03",
     "question_no": 18,
     "question_en": "When the dimer [CpMo(CO)3]2 loses two equivalents of CO on heating to form [CpMo(CO)2]2, how does the Mo-Mo bond order change?",
-    "question_gu": "[CpMo(CO)3]2 માંથી heatingથી 2 CO દૂર થઈ [CpMo(CO)2]2 બને ત્યારે Mo-Mo bond order કેવી રીતે બદલાય છે?",
+    "question_gu": "When the dimer [CpMo(CO)3]2 loses two equivalents of CO on heating to form [CpMo(CO)2]2, how does the Mo-Mo bond order change?",
     "options_en": [
       "0 to 2",
       "1 to 4",
@@ -11887,10 +11893,10 @@
       "1 to 3"
     ],
     "options_gu": [
-      "0 થી 2",
-      "1 થી 4",
-      "2 થી 3",
-      "1 થી 3"
+      "0 to 2",
+      "1 to 4",
+      "2 to 3",
+      "1 to 3"
     ],
     "answer": "B",
     "topic": "Organometallic Chemistry - Metal-Metal Bonding",
@@ -11922,7 +11928,7 @@
     "subject_code": "03",
     "question_no": 19,
     "question_en": "Which element is characteristically associated with an icosahedral structure?",
-    "question_gu": "Icosahedral structure માટે કયું element characteristic છે?",
+    "question_gu": "Which element is characteristically associated with an icosahedral structure?",
     "options_en": [
       "C",
       "Si",
@@ -11965,7 +11971,7 @@
     "subject_code": "03",
     "question_no": 20,
     "question_en": "In the shown ring-closing metathesis reaction using a Ru catalyst, the small coproduct X is:",
-    "question_gu": "આપેલી Ru-catalyzed ring-closing metathesis reactionમાં નાનું coproduct X શું છે?",
+    "question_gu": "In the shown ring-closing metathesis reaction using a Ru catalyst, the small coproduct X is:",
     "options_en": [
       "C2H4",
       "CO2",
@@ -12008,7 +12014,7 @@
     "subject_code": "03",
     "question_no": 21,
     "question_en": "The EPR spectrum of [B(OMe)3]•− anion radical can be best described as ________\n(Given : The natural abundance of 10B is 80%, [I = 3] and that of 11B [I = 3/2] is 20%).\nI. 11 lines of equal intensity\nII. A set of 4 lines and a set of 7 lines\nIII. 7 lines with quartets\nIV. Two sets of lines with intensity ratio of 160/7",
-    "question_gu": "[B(OMe)3]•− anion radicalના EPR spectrumનું યોગ્ય વર્ણન કયું છે? (આપેલ: 10Bની natural abundance 80%, I=3 અને 11Bની I=3/2 સાથે abundance 20% છે.)\nI. સમાન intensityની 11 lines\nII. 4 linesનો એક set અને 7 linesનો એક set\nIII. quartets સાથે 7 lines\nIV. 160/7 intensity ratio ધરાવતા બે sets of lines",
+    "question_gu": "The EPR spectrum of [B(OMe)3]•− anion radical can be best described as ________\n(Given : The natural abundance of 10B is 80%, [I = 3] and that of 11B [I = 3/2] is 20%).\nI. 11 lines of equal intensity\nII. A set of 4 lines and a set of 7 lines\nIII. 7 lines with quartets\nIV. Two sets of lines with intensity ratio of 160/7",
     "options_en": [
       "I and III",
       "II only",
@@ -12016,10 +12022,10 @@
       "II and IV"
     ],
     "options_gu": [
-      "I અને III",
-      "માત્ર II",
-      "માત્ર III",
-      "II અને IV"
+      "I and III",
+      "II only",
+      "III only",
+      "II and IV"
     ],
     "answer": "B",
     "topic": "Physical Chemistry - EPR Spectroscopy",
@@ -12052,7 +12058,7 @@
     "subject_code": "03",
     "question_no": 22,
     "question_en": "How many milliliters of 0.20 N K2Cr2O7 are required to titrate 200.0 mL of 0.30 N Fe2+ solution according to the equation given below ?\n6Fe2+ + Cr2O7^2− + 14H+ → 6Fe3+ + 2Cr3+ + 7H2O",
-    "question_gu": "આપેલી reaction મુજબ 200.0 mL 0.30 N Fe2+ solutionને titrate કરવા માટે 0.20 N K2Cr2O7ના કેટલા milliliters જરૂરી છે?\n6Fe2+ + Cr2O7^2− + 14H+ → 6Fe3+ + 2Cr3+ + 7H2O",
+    "question_gu": "How many milliliters of 0.20 N K2Cr2O7 are required to titrate 200.0 mL of 0.30 N Fe2+ solution according to the equation given below ?\n6Fe2+ + Cr2O7^2− + 14H+ → 6Fe3+ + 2Cr3+ + 7H2O",
     "options_en": [
       "50.0mL",
       "100.0mL",
@@ -12060,10 +12066,10 @@
       "300.0mL"
     ],
     "options_gu": [
-      "50.0 mL",
-      "100.0 mL",
-      "200.0 mL",
-      "300.0 mL"
+      "50.0mL",
+      "100.0mL",
+      "200.0mL",
+      "300.0mL"
     ],
     "answer": "D",
     "topic": "Analytical Chemistry - Redox Titration",
@@ -12096,7 +12102,7 @@
     "subject_code": "03",
     "question_no": 23,
     "question_en": "Choose the correct statements for oxyhemoglobin and cytochrome P450 (resting state) from the following :\nI. Both contain dianion of protoporphyrin-IX\nII. They have same fifth-ligand bonded to metal centre from the protein backbone\nIII. They contain protein-bound heme as the active site\nIV. They contain low spin iron in +3 oxidation state",
-    "question_gu": "Oxyhemoglobin અને cytochrome P450 (resting state) માટે નીચેના statementsમાંથી સાચા statements પસંદ કરો:\nI. બંનેમાં protoporphyrin-IXનું dianion હોય છે\nII. બંનેમાં protein backboneમાંથી metal centre સાથે same fifth ligand bonded હોય છે\nIII. બંનેમાં protein-bound heme active site તરીકે હોય છે\nIV. બંનેમાં +3 oxidation stateનું low-spin iron હોય છે",
+    "question_gu": "Choose the correct statements for oxyhemoglobin and cytochrome P450 (resting state) from the following :\nI. Both contain dianion of protoporphyrin-IX\nII. They have same fifth-ligand bonded to metal centre from the protein backbone\nIII. They contain protein-bound heme as the active site\nIV. They contain low spin iron in +3 oxidation state",
     "options_en": [
       "I, II and III",
       "I, III and IV",
@@ -12104,10 +12110,10 @@
       "II and III only"
     ],
     "options_gu": [
-      "I, II અને III",
-      "I, III અને IV",
-      "I, II અને IV",
-      "માત્ર II અને III"
+      "I, II and III",
+      "I, III and IV",
+      "I, II and IV",
+      "II and III only"
     ],
     "answer": "Z",
     "topic": "Bioinorganic Chemistry - Heme Proteins",
@@ -12140,7 +12146,7 @@
     "subject_code": "03",
     "question_no": 24,
     "question_en": "The correct statement regarding binding of oxygen to the iron center in oxyhemerythrin is",
-    "question_gu": "Oxyhemerythrinમાં iron center સાથે oxygen binding અંગે સાચું statement કયું છે?",
+    "question_gu": "The correct statement regarding binding of oxygen to the iron center in oxyhemerythrin is",
     "options_en": [
       "The hydroperoxide ion is bound to one of the iron center",
       "The hydroperoxide ion is bound to both iron centers",
@@ -12148,10 +12154,10 @@
       "The superoxide ion is bound to both iron centers"
     ],
     "options_gu": [
-      "Hydroperoxide ion એક iron center સાથે બંધાયેલો છે",
-      "Hydroperoxide ion બંને iron centers સાથે બંધાયેલો છે",
-      "Hydroxide ion એક iron center સાથે બંધાયેલો છે",
-      "Superoxide ion બંને iron centers સાથે બંધાયેલો છે"
+      "The hydroperoxide ion is bound to one of the iron center",
+      "The hydroperoxide ion is bound to both iron centers",
+      "The hydroxide ion is bound to one of the iron center",
+      "The superoxide ion is bound to both iron centers"
     ],
     "answer": "A",
     "topic": "Bioinorganic Chemistry - Oxygen Binding",
@@ -12184,7 +12190,7 @@
     "subject_code": "03",
     "question_no": 25,
     "question_en": "The major transition of a heme macrocycle in heme proteins arises from",
-    "question_gu": "Heme proteinsમાં heme macrocycleનું major transition કયા પ્રકારનું હોય છે?",
+    "question_gu": "The major transition of a heme macrocycle in heme proteins arises from",
     "options_en": [
       "d-d transition",
       "charge-transfer",
@@ -12228,7 +12234,7 @@
     "subject_code": "03",
     "question_no": 26,
     "question_en": "Isotope dilution method was used to determine iodine content of iodized salt.\nTo a 10.0 g iodized salt was added radiolabeled 5.0 mg sodium iodide containing 131I (t1/2 = 8 days), with a specific activity of 4.0 × 10^4 cps. After chemical separation 5.0 mg of AgI was separated and it showed specific activity of 2.0 × 10^3 cps. The amount of iodide present in the salt is",
-    "question_gu": "Iodized saltમાં iodine content નક્કી કરવા isotope dilution method વપરાઈ. 10.0 g iodized saltમાં 131I ધરાવતું 5.0 mg radiolabeled sodium iodide ઉમેરવામાં આવ્યું, specific activity 4.0×10^4 cps હતી. Chemical separation પછી 5.0 mg AgI મળ્યો અને તેની specific activity 2.0×10^3 cps હતી. Saltમાં iodideની માત્રા કેટલી છે?",
+    "question_gu": "Isotope dilution method was used to determine iodine content of iodized salt.\nTo a 10.0 g iodized salt was added radiolabeled 5.0 mg sodium iodide containing 131I (t1/2 = 8 days), with a specific activity of 4.0 × 10^4 cps. After chemical separation 5.0 mg of AgI was separated and it showed specific activity of 2.0 × 10^3 cps. The amount of iodide present in the salt is",
     "options_en": [
       "100 mg",
       "95 mg",
@@ -12272,7 +12278,7 @@
     "subject_code": "03",
     "question_no": 27,
     "question_en": "For the determination of copper in wire, one can use coulometry or colorimetry. Which of the following is appropriate for good accuracy ?",
-    "question_gu": "Wireમાં copperના determination માટે coulometry અથવા colorimetry વાપરી શકાય. Good accuracy માટે નીચેમાંથી કયું યોગ્ય છે?",
+    "question_gu": "For the determination of copper in wire, one can use coulometry or colorimetry. Which of the following is appropriate for good accuracy ?",
     "options_en": [
       "Both methods have good accuracy so both can be used",
       "Both have poor accuracy so one needs to look for a new method",
@@ -12280,10 +12286,10 @@
       "Colorimetry is preferred as it can be performed easily once standard solutions are prepared"
     ],
     "options_gu": [
-      "બંને methods સારી accuracy આપે છે એટલે બંને વાપરી શકાય",
-      "બંને methodsની accuracy ઓછી છે એટલે નવી method જોઈએ",
-      "Coulometry preferred છે કારણ કે તે quantityનું direct measurement good accuracy સાથે કરે છે",
-      "Colorimetry preferred છે કારણ કે standard solutions તૈયાર કર્યા પછી સરળતાથી કરી શકાય છે"
+      "Both methods have good accuracy so both can be used",
+      "Both have poor accuracy so one needs to look for a new method",
+      "Coulometry is preferred as it involves direct measurement of the quantity with good accuracy",
+      "Colorimetry is preferred as it can be performed easily once standard solutions are prepared"
     ],
     "answer": "C",
     "topic": "Analytical Chemistry - Electroanalytical Methods",
@@ -12316,7 +12322,7 @@
     "subject_code": "03",
     "question_no": 28,
     "question_en": "Which spectrometric technique is best for determining the amount of tin leached (dissolved) into canned foods from the tin-plated steel cans ?",
-    "question_gu": "Tin-plated steel cansમાંથી canned foodsમાં leached (dissolved) tinની માત્રા નક્કી કરવા કઈ spectrometric technique best છે?",
+    "question_gu": "Which spectrometric technique is best for determining the amount of tin leached (dissolved) into canned foods from the tin-plated steel cans ?",
     "options_en": [
       "13C NMR spectroscopy",
       "Infrared spectroscopy",
@@ -12360,7 +12366,7 @@
     "subject_code": "03",
     "question_no": 29,
     "question_en": "The rate constant in the given self-exchange electron transfer reactions at a certain temperature follow :\n[Fe(CN)6]2− + [Fe*(CN)6]3− → [Fe(CN)6]3− + [Fe*(CN)6]2+, rate constant = k11\n[Fe(bpy)3]2+ + [Fe*(bpy)3]3+ → [Fe(bpy)3]3+ + [Fe*(bpy)3]2+, rate constant = k22\n[Fe(NH3)6]2+ + [Fe*(NH3)6]3+ → [Fe(NH3)6]3+ + [Fe*(NH3)6]2+, rate constant = k33\n*indicates a radioactive isotope.\nThe order of the above rate constant is",
-    "question_gu": "આપેલી self-exchange electron-transfer reactions માટે rate constants k11, k22 અને k33નો સાચો order પસંદ કરો. * radioactive isotope દર્શાવે છે.",
+    "question_gu": "The rate constant in the given self-exchange electron transfer reactions at a certain temperature follow :\n[Fe(CN)6]2− + [Fe*(CN)6]3− → [Fe(CN)6]3− + [Fe*(CN)6]2+, rate constant = k11\n[Fe(bpy)3]2+ + [Fe*(bpy)3]3+ → [Fe(bpy)3]3+ + [Fe*(bpy)3]2+, rate constant = k22\n[Fe(NH3)6]2+ + [Fe*(NH3)6]3+ → [Fe(NH3)6]3+ + [Fe*(NH3)6]2+, rate constant = k33\n*indicates a radioactive isotope.\nThe order of the above rate constant is",
     "options_en": [
       "k11 > k22 > k33",
       "k33 > k22 > k11",
@@ -12368,10 +12374,10 @@
       "k22 > k33 > k11"
     ],
     "options_gu": [
-      "આપેલી self-exchange reactions માટે rate constantsનો સાચો order પસંદ કરો.",
       "k11 > k22 > k33",
       "k33 > k22 > k11",
-      "k22 > k11 > k33"
+      "k22 > k11 > k33",
+      "k22 > k33 > k11"
     ],
     "answer": "C",
     "topic": "Inorganic Chemistry - Electron Transfer Kinetics",
@@ -12404,7 +12410,7 @@
     "subject_code": "03",
     "question_no": 30,
     "question_en": "The electronic spectrum of [CrF6]3− shows three bands at 14,900 cm−1, 22,400 cm−1 and 34,800 cm−1. The value of Δo in this case is",
-    "question_gu": "[CrF6]3−ના electronic spectrumમાં 14,900 cm−1, 22,400 cm−1 અને 34,800 cm−1 પર ત્રણ bands મળે છે. આ caseમાં Δo કેટલું છે?",
+    "question_gu": "The electronic spectrum of [CrF6]3− shows three bands at 14,900 cm−1, 22,400 cm−1 and 34,800 cm−1. The value of Δo in this case is",
     "options_en": [
       "5,500 cm−1",
       "34,800 cm−1",
@@ -12448,7 +12454,7 @@
     "subject_code": "03",
     "question_no": 31,
     "question_en": "The uncertainty in the momentum (Δpx) of the particle in the lowest energy state is",
-    "question_gu": "Lowest energy stateમાં particleના momentum (Δpx)ની uncertainty કેટલી છે?",
+    "question_gu": "The uncertainty in the momentum (Δpx) of the particle in the lowest energy state is",
     "options_en": [
       "Δpx = 0",
       "Δpx = h / a",
@@ -12492,7 +12498,7 @@
     "subject_code": "03",
     "question_no": 32,
     "question_en": "If ∇2ψ = − [4π2/λ2].ψ, according to the de-Broglie relation, λ is ; [m = mass, u = velocity]",
-    "question_gu": "જો ∇2ψ = −[4π2/λ2]ψ હોય, તો de-Broglie relation મુજબ λ શું છે? [m=mass, u=velocity]",
+    "question_gu": "If ∇2ψ = − [4π2/λ2].ψ, according to the de-Broglie relation, λ is ; [m = mass, u = velocity]",
     "options_en": [
       "h / m.u",
       "½ mu2",
@@ -12536,7 +12542,7 @@
     "subject_code": "03",
     "question_no": 33,
     "question_en": "If the Compton equation is written as, Δλ = [λ/mc] (1 − cos θ), (Where λ = wavelength of X-rays, m = mass, c = speed of light, θ = Scattering angle).\nFor which scattering angle, θ value, no shift in wavelength is found ?",
-    "question_gu": "Compton equation Δλ=[λ/mc](1−cosθ) હોય તો કયા scattering angle θ માટે wavelengthમાં કોઈ shift મળતો નથી?",
+    "question_gu": "If the Compton equation is written as, Δλ = [λ/mc] (1 − cos θ), (Where λ = wavelength of X-rays, m = mass, c = speed of light, θ = Scattering angle).\nFor which scattering angle, θ value, no shift in wavelength is found ?",
     "options_en": [
       "θ = 180°",
       "θ = 120°",
@@ -12580,7 +12586,7 @@
     "subject_code": "03",
     "question_no": 34,
     "question_en": "The preference of three unpaired electrons in phosphorous in the ground state can be explained well by",
-    "question_gu": "Ground stateમાં phosphorusમાં ત્રણ unpaired electrons હોવાની preference કયા principleથી સારી રીતે સમજાવી શકાય?",
+    "question_gu": "The preference of three unpaired electrons in phosphorous in the ground state can be explained well by",
     "options_en": [
       "Pauli’s exclusion principle",
       "Aufbau principle",
@@ -12624,7 +12630,7 @@
     "subject_code": "03",
     "question_no": 35,
     "question_en": "If ionic strength, Im = ½ Σmi zi2, what is the value of Im for aqueous solution of CaCl2 at 25°C ?",
-    "question_gu": "જો ionic strength Im = ½Σmi zi2 હોય, તો 25°C પર CaCl2ના aqueous solution માટે Im કેટલું થશે?",
+    "question_gu": "If ionic strength, Im = ½ Σmi zi2, what is the value of Im for aqueous solution of CaCl2 at 25°C ?",
     "options_en": [
       "3 mi",
       "6 mi",
@@ -12668,7 +12674,7 @@
     "subject_code": "03",
     "question_no": 36,
     "question_en": "According to Maxwell, dU is",
-    "question_gu": "Maxwell/thermodynamic relation મુજબ dU શું છે?",
+    "question_gu": "According to Maxwell, dU is",
     "options_en": [
       "+ S dT − V dP",
       "+ T dS − V dP",
@@ -12712,7 +12718,7 @@
     "subject_code": "03",
     "question_no": 37,
     "question_en": "Which of the following method is more widely in use for determination of partial molar Gibbs free energy for a binary system ?",
-    "question_gu": "Binary system માટે partial molar Gibbs free energy નક્કી કરવા નીચેની કઈ method વધુ widely used છે?",
+    "question_gu": "Which of the following method is more widely in use for determination of partial molar Gibbs free energy for a binary system ?",
     "options_en": [
       "Direct method",
       "Method of intercept",
@@ -12756,7 +12762,7 @@
     "subject_code": "03",
     "question_no": 38,
     "question_en": "For a binary equilibrium between Solid (B)-Liquid (C) system, the phase diagram is as follows\n\nT*B and T*C are represent as",
-    "question_gu": "Solid (B)-Liquid (C) binary equilibrium માટે આપેલા phase diagramમાં T*B અને T*C શું represent કરે છે?",
+    "question_gu": "For a binary equilibrium between Solid (B)-Liquid (C) system, the phase diagram is as follows\n\nT*B and T*C are represent as",
     "options_en": [
       "Freezing points",
       "Boiling points",
@@ -12803,7 +12809,7 @@
     "subject_code": "03",
     "question_no": 39,
     "question_en": "Hydrogen bonding is maximum in",
-    "question_gu": "Hydrogen bonding maximum કયા compoundમાં છે?",
+    "question_gu": "Hydrogen bonding is maximum in",
     "options_en": [
       "(CH3)3N",
       "CH3Cl",
@@ -12847,7 +12853,7 @@
     "subject_code": "03",
     "question_no": 40,
     "question_en": "Which of the following are the statements for Huckel approximation ?\nI. All overlaps are set to zero\nII. All diagonal terms are set equal to coulomb integral\nIII. All resonance integrals between neighbours are set to zero",
-    "question_gu": "Hückel approximation માટે નીચેના statementsમાંથી કયા સાચા છે?\nI. All overlaps are set to zero\nII. All diagonal terms are set equal to Coulomb integral\nIII. All resonance integrals between neighbours are set to zero",
+    "question_gu": "Which of the following are the statements for Huckel approximation ?\nI. All overlaps are set to zero\nII. All diagonal terms are set equal to coulomb integral\nIII. All resonance integrals between neighbours are set to zero",
     "options_en": [
       "I and II",
       "II and III",
@@ -12855,10 +12861,10 @@
       "I, II and III"
     ],
     "options_gu": [
-      "I અને II",
-      "II અને III",
-      "I અને III",
-      "I, II અને III"
+      "I and II",
+      "II and III",
+      "I and III",
+      "I, II and III"
     ],
     "answer": "A",
     "topic": "Quantum Chemistry - Hückel MO Theory",
@@ -20145,13 +20151,13 @@
     "options_en": [
       "[ICl₄]⁻ and XeOF₄",
       "XeF₄ and XeO₄",
-      "XeOF₃²⁻ and XeOF₂",
+      "XeO₃F₂ and XeO₂F₂",
       "XeF₆ and XeOF₄"
     ],
     "options_gu": [
       "[ICl₄]⁻ and XeOF₄",
       "XeF₄ and XeO₄",
-      "XeOF₃²⁻ and XeOF₂",
+      "XeO₃F₂ and XeO₂F₂",
       "XeF₆ and XeOF₄"
     ],
     "answer": "C",
@@ -20185,8 +20191,8 @@
     "subject_id": "chemical_sciences",
     "subject_code": "03",
     "question_no": 4,
-    "question_en": "The expected bond angles F–N–F, O–N–O and F–N–F in NF₄⁺, NO₂⁻ and NF₃, respectively are",
-    "question_gu": "The expected bond angles F–N–F, O–N–O and F–N–F in NF₄⁺, NO₂⁻ and NF₃, respectively are",
+    "question_en": "The expected bond angles F–N–F, O–N–O and F–N–F in NF₄⁻, NO₂⁻ and NF₃, respectively are",
+    "question_gu": "The expected bond angles F–N–F, O–N–O and F–N–F in NF₄⁻, NO₂⁻ and NF₃, respectively are",
     "options_en": [
       "120°, 109.5°, 104°",
       "109.5°, 120°, 107.2°",
@@ -20278,13 +20284,13 @@
     "question_en": "The reaction between BH₃F⁻ and BF₃H⁻ leads to the formation of",
     "question_gu": "The reaction between BH₃F⁻ and BF₃H⁻ leads to the formation of",
     "options_en": [
-      "BH₄⁻ + BF₄⁻",
+      "BH₄⁺ + BF₄⁻",
       "BH₄⁻ + BF₄⁻",
       "BH₄⁻ + BF₄⁺",
       "[BH₃F]⁻[BF₃H]⁺"
     ],
     "options_gu": [
-      "BH₄⁻ + BF₄⁻",
+      "BH₄⁺ + BF₄⁻",
       "BH₄⁻ + BF₄⁻",
       "BH₄⁻ + BF₄⁺",
       "[BH₃F]⁻[BF₃H]⁺"
@@ -20294,8 +20300,8 @@
     "difficulty": "Medium",
     "explanation_en": "Official GSET final answer: B.",
     "explanation_gu": "Official GSET final answer: B.",
-    "review_flag": true,
-    "review_note": "Options A and B read the same here. The printed page of the official December 2021 paper (dec2103.pdf) is needed.",
+    "review_flag": false,
+    "review_note": "Compared with the official paper (dec2103.pdf) on 29 December 2026. Option A was corrected to the print. Subject 03 official question-paper medium is English.",
     "tip_en": "Use the original question and verify with the official final key.",
     "tip_gu": "Original questionનો ઉપયોગ કરો અને official final key સાથે verify કરો.",
     "source_verified": true,
@@ -20369,15 +20375,15 @@
     "question_gu": "The enthalpies of hydration of Li, Na, K and Rb follow the order as",
     "options_en": [
       "Li < Na < K < Rb",
-      "Na > Li > K > Rb",
+      "Na > Li < K > Rb",
       "Li > Na > K > Rb",
-      "Rb < Na < K < Li"
+      "Rb < Na > K > Li"
     ],
     "options_gu": [
       "Li < Na < K < Rb",
-      "Na > Li > K > Rb",
+      "Na > Li < K > Rb",
       "Li > Na > K > Rb",
-      "Rb < Na < K < Li"
+      "Rb < Na > K > Li"
     ],
     "answer": "C",
     "topic": "Inorganic Chemistry",
@@ -20455,8 +20461,8 @@
     "subject_id": "chemical_sciences",
     "subject_code": "03",
     "question_no": 10,
-    "question_en": "When graphite is reacted with potassium metal at 300°C to give an intercalation compound of composition C₈K, this compound on further heating turns to give 2nd, 3rd, 4th and 5th stage compounds, respectively. Identify the correct sequence.",
-    "question_gu": "When graphite is reacted with potassium metal at 300°C to give an intercalation compound of composition C₈K, this compound on further heating turns to give 2nd, 3rd, 4th and 5th stage compounds, respectively. Identify the correct sequence.",
+    "question_en": "When graphite is reacted with potassium metal at 300°C to give an intercalation compound of composition C₈K. This compound on further heating turns to give 2nd, 3rd, 4th and 5th stage compounds, respectively. Identify the correct sequence.",
+    "question_gu": "When graphite is reacted with potassium metal at 300°C to give an intercalation compound of composition C₈K. This compound on further heating turns to give 2nd, 3rd, 4th and 5th stage compounds, respectively. Identify the correct sequence.",
     "options_en": [
       "C₁₆K, C₃₂K, C₄₈K, C₆₄K",
       "C₂₄K, C₃₆K, C₄₈K, C₆₀K",
@@ -20590,17 +20596,17 @@
     "subject_id": "chemical_sciences",
     "subject_code": "03",
     "question_no": 13,
-    "question_en": "Which statement is NOT true about Turnbull's blue?",
-    "question_gu": "Which statement is NOT true about Turnbull's blue?",
+    "question_en": "Which of the following statement is NOT true about Turnbull's blue?",
+    "question_gu": "Which of the following statement is NOT true about Turnbull's blue?",
     "options_en": [
-      "It is formed on addition of an iron(II) salt to potassium ferricyanide",
-      "Iron(II) ion is first oxidised to iron(III) ion by ferricyanide ion which is reduced to ferrocyanide ion",
+      "It is formed on the addition of an iron(II) salt to potassium ferricyanide",
+      "In this case, iron(II) ion is first oxidised to iron(III) ion by the ferricyanide ion which is reduced to ferrocyanide ion",
       "The compound has less intense colour due to presence of [Fe(CN)₅(H₂O)]²⁻ ion",
       "The composition of Turnbull's blue is the same as Prussian blue"
     ],
     "options_gu": [
-      "It is formed on addition of an iron(II) salt to potassium ferricyanide",
-      "Iron(II) ion is first oxidised to iron(III) ion by ferricyanide ion which is reduced to ferrocyanide ion",
+      "It is formed on the addition of an iron(II) salt to potassium ferricyanide",
+      "In this case, iron(II) ion is first oxidised to iron(III) ion by the ferricyanide ion which is reduced to ferrocyanide ion",
       "The compound has less intense colour due to presence of [Fe(CN)₅(H₂O)]²⁻ ion",
       "The composition of Turnbull's blue is the same as Prussian blue"
     ],
@@ -20635,8 +20641,8 @@
     "subject_id": "chemical_sciences",
     "subject_code": "03",
     "question_no": 14,
-    "question_en": "Predict the correct order of magnetic moment (spin only value) of [TiCl₆]³⁻, [CoCl₆]³⁻, [MnCl₆]³⁻ and [CrCl₆]³⁻.",
-    "question_gu": "Predict the correct order of magnetic moment (spin only value) of [TiCl₆]³⁻, [CoCl₆]³⁻, [MnCl₆]³⁻ and [CrCl₆]³⁻.",
+    "question_en": "Predict the correct order of magnetic moment (spin only value) of the following: I. [TiCl₆]³⁻ II. [CoCl₆]³⁻ III. [MnCl₆]³⁻ IV. [CrCl₆]³⁻",
+    "question_gu": "Predict the correct order of magnetic moment (spin only value) of the following: I. [TiCl₆]³⁻ II. [CoCl₆]³⁻ III. [MnCl₆]³⁻ IV. [CrCl₆]³⁻",
     "options_en": [
       "I < III < IV < II",
       "III < II < IV < I",
@@ -20680,8 +20686,8 @@
     "subject_id": "chemical_sciences",
     "subject_code": "03",
     "question_no": 15,
-    "question_en": "Consider the statements about octahedral [Fe(H₂O)₆]²⁺ and [Cu(H₂O)₆]²⁺: i. d-d transitions at 10000 and 12000 cm⁻¹; ii. Cu complex shows Jahn-Teller distortion while Fe complex does not; iii. ground state levels are ⁵T₂g and ²E_g. The correct statements are",
-    "question_gu": "Consider the statements about octahedral [Fe(H₂O)₆]²⁺ and [Cu(H₂O)₆]²⁺: i. d-d transitions at 10000 and 12000 cm⁻¹; ii. Cu complex shows Jahn-Teller distortion while Fe complex does not; iii. ground state levels are ⁵T₂g and ²E_g. The correct statements are",
+    "question_en": "Consider the following statements about the octahedral complexes [Fe(H₂O)₆]²⁺, [Cu(H₂O)₆]²⁺: i. Their d-d transitions are observed at 10,000 and 12,000 cm⁻¹, respectively. ii. [Cu(H₂O)₆]²⁺ shows Jahn-Teller distortion, while [Fe(H₂O)₆]²⁺ does not. iii. Their ground state energy levels are ⁵T₂g and ²E_g, respectively (as per Orgel diagram). The correct statements are",
+    "question_gu": "Consider the following statements about the octahedral complexes [Fe(H₂O)₆]²⁺, [Cu(H₂O)₆]²⁺: i. Their d-d transitions are observed at 10,000 and 12,000 cm⁻¹, respectively. ii. [Cu(H₂O)₆]²⁺ shows Jahn-Teller distortion, while [Fe(H₂O)₆]²⁺ does not. iii. Their ground state energy levels are ⁵T₂g and ²E_g, respectively (as per Orgel diagram). The correct statements are",
     "options_en": [
       "(i) and (ii)",
       "(i) and (iii)",
@@ -20776,13 +20782,13 @@
       "Lanthanide elements are sometimes used as biological tracers for drugs in humans and animals",
       "β-diketone complexes of Eu³⁺ and Pr³⁺ are used as lanthanide shift reagents in NMR spectroscopy",
       "Ce(IV) is used in oxidation of alcohols, aldehydes and ketones at the α-carbon atom",
-      "Under normal conditions, lanthanide metals form compounds with carbon monoxide more easily than transition metals"
+      "Under normal conditions, lanthanide metal form compounds with carbon monoxide more easily than transition metals"
     ],
     "options_gu": [
       "Lanthanide elements are sometimes used as biological tracers for drugs in humans and animals",
       "β-diketone complexes of Eu³⁺ and Pr³⁺ are used as lanthanide shift reagents in NMR spectroscopy",
       "Ce(IV) is used in oxidation of alcohols, aldehydes and ketones at the α-carbon atom",
-      "Under normal conditions, lanthanide metals form compounds with carbon monoxide more easily than transition metals"
+      "Under normal conditions, lanthanide metal form compounds with carbon monoxide more easily than transition metals"
     ],
     "answer": "D",
     "topic": "Inorganic Chemistry",
@@ -20953,8 +20959,8 @@
     "subject_id": "chemical_sciences",
     "subject_code": "03",
     "question_no": 21,
-    "question_en": "Consider the following statements for mixed carbonyls: I. M–C bond order is lower in [Mo(py)₃(CO)₃] than in Mo(CO)₆, but higher than in [Mo(diene)(CO)₃]. II. Extent of π-back bonding in M–C is more in [Mo(diene)(CO)₃] than in Mo(CO)₆. III. C–O bond order is lower in [Mo(py)₃(CO)₃] than in Mo(CO)₆, but higher than in [Mo(diene)(CO)₃].",
-    "question_gu": "Consider the following statements for mixed carbonyls: I. M–C bond order is lower in [Mo(py)₃(CO)₃] than in Mo(CO)₆, but higher than in [Mo(diene)(CO)₃]. II. Extent of π-back bonding in M–C is more in [Mo(diene)(CO)₃] than in Mo(CO)₆. III. C–O bond order is lower in [Mo(py)₃(CO)₃] than in Mo(CO)₆, but higher than in [Mo(diene)(CO)₃].",
+    "question_en": "Consider the following statements for some mixed carbonyls: Mo(CO)₆, [Mo(py)₃(CO)₃], [Mo(diene)(CO)₃]. I. M–C bond order is lower in [Mo(py)₃(CO)₃] than in Mo(CO)₆ but higher than [Mo(diene)(CO)₃]. II. The extent of π-back bonding in M–C is more in [Mo(diene)(CO)₃] than in Mo(CO)₆. III. C–O bond order is lower in [Mo(py)₃(CO)₃] than in Mo(CO)₆ but higher than [Mo(diene)(CO)₃]. The correct statements are",
+    "question_gu": "Consider the following statements for some mixed carbonyls: Mo(CO)₆, [Mo(py)₃(CO)₃], [Mo(diene)(CO)₃]. I. M–C bond order is lower in [Mo(py)₃(CO)₃] than in Mo(CO)₆ but higher than [Mo(diene)(CO)₃]. II. The extent of π-back bonding in M–C is more in [Mo(diene)(CO)₃] than in Mo(CO)₆. III. C–O bond order is lower in [Mo(py)₃(CO)₃] than in Mo(CO)₆ but higher than [Mo(diene)(CO)₃]. The correct statements are",
     "options_en": [
       "II and III",
       "I and II",
@@ -21136,13 +21142,13 @@
     "question_en": "Identify the INCORRECT statement among the following about Hemocyanin metalloprotein.",
     "question_gu": "Identify the INCORRECT statement among the following about Hemocyanin metalloprotein.",
     "options_en": [
-      "A copper protein responsible for oxygen transport in lower invertebrate organisms",
+      "A copper protein, responsible for oxygen transport in invertebrate lower organisms",
       "Copper in deoxyhemocyanin is bound to 3 amino acid residues",
       "The presence of μ-peroxo bridge is equally bound with 3 copper ions in oxyhemocyanin",
       "Deoxyhemocyanin takes up one O₂ molecule with consequent change in the state of Cu(I) to Cu(II)"
     ],
     "options_gu": [
-      "A copper protein responsible for oxygen transport in lower invertebrate organisms",
+      "A copper protein, responsible for oxygen transport in invertebrate lower organisms",
       "Copper in deoxyhemocyanin is bound to 3 amino acid residues",
       "The presence of μ-peroxo bridge is equally bound with 3 copper ions in oxyhemocyanin",
       "Deoxyhemocyanin takes up one O₂ molecule with consequent change in the state of Cu(I) to Cu(II)"
@@ -21223,8 +21229,8 @@
     "subject_id": "chemical_sciences",
     "subject_code": "03",
     "question_no": 27,
-    "question_en": "The Mössbauer spectra of Fe(CO)₅ and Fe₂(CO)₉ consist of respectively",
-    "question_gu": "The Mössbauer spectra of Fe(CO)₅ and Fe₂(CO)₉ consist of respectively",
+    "question_en": "The Mössbauer spectra of Fe(CO)₅ and Fe₃(CO)₁₂ consist of respectively",
+    "question_gu": "The Mössbauer spectra of Fe(CO)₅ and Fe₃(CO)₁₂ consist of respectively",
     "options_en": [
       "1 and 2 lines",
       "2 and 3 lines",
@@ -21314,8 +21320,8 @@
     "subject_id": "chemical_sciences",
     "subject_code": "03",
     "question_no": 29,
-    "question_en": "The rate of radioactive decay follows −dN/dt = λN. The unit of decay constant, λ is",
-    "question_gu": "The rate of radioactive decay follows −dN/dt = λN. The unit of decay constant, λ is",
+    "question_en": "The rate of radioactive decay follows −dN/dt = λNₜ. The unit of decay constant, λ is",
+    "question_gu": "The rate of radioactive decay follows −dN/dt = λNₜ. The unit of decay constant, λ is",
     "options_en": [
       "second⁻¹",
       "second",
@@ -21362,13 +21368,13 @@
     "question_en": "The correct equation for t₁/₂ for radioactive decay process is (λ = decay constant)",
     "question_gu": "The correct equation for t₁/₂ for radioactive decay process is (λ = decay constant)",
     "options_en": [
-      "t₁/₂ = 2/λ ln 2",
+      "t₁/₂ = 2.303/λ ln 2",
       "t₁/₂ = 2.303 log 2",
       "t₁/₂ = 2.303 log λ",
       "t₁/₂ = 2.303/λ log 2"
     ],
     "options_gu": [
-      "t₁/₂ = 2/λ ln 2",
+      "t₁/₂ = 2.303/λ ln 2",
       "t₁/₂ = 2.303 log 2",
       "t₁/₂ = 2.303 log λ",
       "t₁/₂ = 2.303/λ log 2"
@@ -21635,14 +21641,14 @@
     "options_en": [
       "O₂",
       "O₂⁺",
-      "O₂²⁺",
-      "O₂⁻"
+      "O₂⁻",
+      "O₂²⁻"
     ],
     "options_gu": [
       "O₂",
       "O₂⁺",
-      "O₂²⁺",
-      "O₂⁻"
+      "O₂⁻",
+      "O₂²⁻"
     ],
     "answer": "B",
     "topic": "Quantum Chemistry",
@@ -21723,16 +21729,16 @@
     "question_en": "The possible term symbols for L = 4 and S = 3/2 are",
     "question_gu": "The possible term symbols for L = 4 and S = 3/2 are",
     "options_en": [
-      "⁴G₅/₂ and ⁴G₇/₂",
+      "⁴G₅/₂ and ⁴G₁₁/₂",
       "²P₅/₂ and ²P₉/₂",
-      "⁴D₅/₂ and ⁴D₁/₂",
-      "⁴H₅/₂ and ⁴H₉/₂"
+      "⁴D₅/₂ and ⁴D₁₁/₂",
+      "³H₅/₂ and ³H₉/₂"
     ],
     "options_gu": [
-      "⁴G₅/₂ and ⁴G₇/₂",
+      "⁴G₅/₂ and ⁴G₁₁/₂",
       "²P₅/₂ and ²P₉/₂",
-      "⁴D₅/₂ and ⁴D₁/₂",
-      "⁴H₅/₂ and ⁴H₉/₂"
+      "⁴D₅/₂ and ⁴D₁₁/₂",
+      "³H₅/₂ and ³H₉/₂"
     ],
     "answer": "A",
     "topic": "Spectroscopy",
@@ -21856,19 +21862,19 @@
     "subject_id": "chemical_sciences",
     "subject_code": "03",
     "question_no": 41,
-    "question_en": "Which molecule does not possess the rotation-reflection axis (S₄)?",
-    "question_gu": "Which molecule does not possess the rotation-reflection axis (S₄)?",
+    "question_en": "Which molecule does not possess the rotation reflection axis (Sₙ)?",
+    "question_gu": "Which molecule does not possess the rotation reflection axis (Sₙ)?",
     "options_en": [
       "CH₄",
-      "SF₄",
+      "SF₆",
       "NH₃",
-      "BF₄⁻"
+      "BF₃"
     ],
     "options_gu": [
       "CH₄",
-      "SF₄",
+      "SF₆",
       "NH₃",
-      "BF₄⁻"
+      "BF₃"
     ],
     "answer": "C",
     "topic": "Molecular Symmetry",
@@ -22037,8 +22043,8 @@
     "subject_id": "chemical_sciences",
     "subject_code": "03",
     "question_no": 45,
-    "question_en": "For Raman spectroscopy, which statement is NOT correct?",
-    "question_gu": "For Raman spectroscopy, which statement is NOT correct?",
+    "question_en": "For Raman spectroscopy, which of the following statement is NOT correct?",
+    "question_gu": "For Raman spectroscopy, which of the following statement is NOT correct?",
     "options_en": [
       "It is a scattering method",
       "An intense monochromatic visible radiation is used as incident light",
@@ -22264,8 +22270,8 @@
     "subject_id": "chemical_sciences",
     "subject_code": "03",
     "question_no": 50,
-    "question_en": "For Fermi-Dirac distribution, which statement is NOT true?",
-    "question_gu": "For Fermi-Dirac distribution, which statement is NOT true?",
+    "question_en": "For Fermi-Dirac distribution, which one of the following statement is NOT true?",
+    "question_gu": "For Fermi-Dirac distribution, which one of the following statement is NOT true?",
     "options_en": [
       "Applicable to indistinguishable particles",
       "Restriction on the number of particles in a given quantum state",
@@ -22309,8 +22315,8 @@
     "subject_id": "chemical_sciences",
     "subject_code": "03",
     "question_no": 51,
-    "question_en": "If buffer solution consists of a mixture of weak base and its salt, which is the correct relation?",
-    "question_gu": "If buffer solution consists of a mixture of weak base and its salt, which is the correct relation?",
+    "question_en": "If buffer solution consists of a mixture of weak base and its salt, which of the following is the correct relation?",
+    "question_gu": "If buffer solution consists of a mixture of weak base and its salt, which of the following is the correct relation?",
     "options_en": [
       "pH = pK_w − pK_b + log([Base]/[Salt])",
       "pH = pK_w − pK_b − log([Base]/[Salt])",
@@ -22491,8 +22497,8 @@
     "subject_id": "chemical_sciences",
     "subject_code": "03",
     "question_no": 55,
-    "question_en": "Which is the correct relation between quantum yield (φ) and temperature (T) for any photochemical reaction?",
-    "question_gu": "Which is the correct relation between quantum yield (φ) and temperature (T) for any photochemical reaction?",
+    "question_en": "Which is the correct relation between quantum yield (φ) and temperature (T) for any photochemical reaction? (Where Q = amount of heat evolved, R = gas constant)",
+    "question_gu": "Which is the correct relation between quantum yield (φ) and temperature (T) for any photochemical reaction? (Where Q = amount of heat evolved, R = gas constant)",
     "options_en": [
       "dlogφ/dT = Q/RT²",
       "dlogQ/dT = φ/RT²",
@@ -22632,13 +22638,13 @@
       "Rate of formation is slower than the rate of destruction of radical",
       "Rate of formation is faster than the rate of destruction of radical",
       "Rate of formation and destruction of radical occur at the same rate",
-      "Rate of formation and destruction of radical occur at different rates"
+      "Rate of formation and destruction of radical occur at the different rate"
     ],
     "options_gu": [
       "Rate of formation is slower than the rate of destruction of radical",
       "Rate of formation is faster than the rate of destruction of radical",
       "Rate of formation and destruction of radical occur at the same rate",
-      "Rate of formation and destruction of radical occur at different rates"
+      "Rate of formation and destruction of radical occur at the different rate"
     ],
     "answer": "C",
     "topic": "Polymer Chemistry",
@@ -23033,8 +23039,8 @@
     "subject_id": "chemical_sciences",
     "subject_code": "03",
     "question_no": 67,
-    "question_en": "Which pollutant can inhibit the biosynthesis of heme, leading to anaemia?",
-    "question_gu": "Which pollutant can inhibit the biosynthesis of heme, leading to anaemia?",
+    "question_en": "Which of the following pollutant can inhibit the biosynthesis of heme, leading to anaemia?",
+    "question_gu": "Which of the following pollutant can inhibit the biosynthesis of heme, leading to anaemia?",
     "options_en": [
       "Cd",
       "As",
@@ -23168,8 +23174,8 @@
     "subject_id": "chemical_sciences",
     "subject_code": "03",
     "question_no": 70,
-    "question_en": "Xanthine oxidase contains 2 atoms of Mo, 4Fe₂S₂ and FAD. Predict the route of electron flow.",
-    "question_gu": "Xanthine oxidase contains 2 atoms of Mo, 4Fe₂S₂ and FAD. Predict the route of electron flow.",
+    "question_en": "The enzyme, Xanthine oxidase contains 2 atoms of Mo, 4Fe₂S₂ and FAD (flavin adenine dinucleotide). This enzyme catalyzes the oxidation of Xanthine to uric acid. Predict the route of electron flow among the following trends:",
+    "question_gu": "The enzyme, Xanthine oxidase contains 2 atoms of Mo, 4Fe₂S₂ and FAD (flavin adenine dinucleotide). This enzyme catalyzes the oxidation of Xanthine to uric acid. Predict the route of electron flow among the following trends:",
     "options_en": [
       "Xanthine → 2Fe₂S₂ → Mo → FAD → O₂",
       "Xanthine → FAD → Mo → 2Fe₂S₂ → O₂",
@@ -23339,7 +23345,8 @@
     "syllabus_mapping_note": "Unit 3 (Organic Chemistry) of the official GSET Chemical Sciences syllabus (code 03); topic taken from the official unit text. Checked 2026-12-15.",
     "answer_source": "Official final answer key (GSET December 2021 (January 2022), Chemical Sciences Paper-II)",
     "syllabus_topic": "Principles of stereochemistry",
-    "syllabus_mapping_source": "https://gujaratset.ac.in/assets/syllabus/03.pdf"
+    "syllabus_mapping_source": "https://gujaratset.ac.in/assets/syllabus/03.pdf",
+    "image_asset": "assets/images/chemsrc_dec21_q73.png"
   },
   {
     "id": "chemical_dec21_q74",
@@ -24182,14 +24189,14 @@
     "options_en": [
       "It has two double bonds",
       "It is highly electron rich",
-      "The diene is locked in s-cis conformation",
-      "Cyclopentadiene normally exists as a dimer at room temperature and on heating breaks down into two molecules of monomer"
+      "The diene is locked in s-cisoid conformation",
+      "Cyclopentadiene normally exists as a dimer at room temperature and on heating breaks down into two molecules of cyclopentadiene monomer"
     ],
     "options_gu": [
       "It has two double bonds",
       "It is highly electron rich",
-      "The diene is locked in s-cis conformation",
-      "Cyclopentadiene normally exists as a dimer at room temperature and on heating breaks down into two molecules of monomer"
+      "The diene is locked in s-cisoid conformation",
+      "Cyclopentadiene normally exists as a dimer at room temperature and on heating breaks down into two molecules of cyclopentadiene monomer"
     ],
     "answer": "C",
     "topic": "Organic Chemistry",
@@ -24358,8 +24365,8 @@
     "subject_id": "chemical_sciences",
     "subject_code": "03",
     "question_no": 96,
-    "question_en": "Mostly phenolic esters are converted to 2-hydroxy aryl ketones on treatment with Lewis acids such as AlCl₃ or ZnCl₂. The rearrangement is named",
-    "question_gu": "Mostly phenolic esters are converted to 2-hydroxy aryl ketones on treatment with Lewis acids such as AlCl₃ or ZnCl₂. The rearrangement is named",
+    "question_en": "Mostly the phenolic esters are converted to 2-hydroxy aryl ketones, on treatment with Lewis acids, such as AlCl₃ or ZnCl₂. The rearrangement involved in this reaction is named as",
+    "question_gu": "Mostly the phenolic esters are converted to 2-hydroxy aryl ketones, on treatment with Lewis acids, such as AlCl₃ or ZnCl₂. The rearrangement involved in this reaction is named as",
     "options_en": [
       "Curtius rearrangement",
       "Oxy-Cope rearrangement",
@@ -24454,13 +24461,13 @@
       "Oxidize aldehydes to acids",
       "Oxidize vicinal hydroxyl groups to dialdehydes",
       "Selectively oxidize unsaturated sugars",
-      "Deprotect hydroxyl groups"
+      "Deprotection of hydroxyl groups"
     ],
     "options_gu": [
       "Oxidize aldehydes to acids",
       "Oxidize vicinal hydroxyl groups to dialdehydes",
       "Selectively oxidize unsaturated sugars",
-      "Deprotect hydroxyl groups"
+      "Deprotection of hydroxyl groups"
     ],
     "answer": "B",
     "topic": "Carbohydrate Chemistry",
@@ -24498,13 +24505,13 @@
     "options_en": [
       "Alkyne bond length is less",
       "Protons in alkyne experience a diamagnetic deshielding effect",
-      "Alkynes exhibit negative induction effect",
+      "Alkynes exhibit negative induction effect (Electron Withdrawing Effect)",
       "Protons in alkynes experience a diamagnetic shielding"
     ],
     "options_gu": [
       "Alkyne bond length is less",
       "Protons in alkyne experience a diamagnetic deshielding effect",
-      "Alkynes exhibit negative induction effect",
+      "Alkynes exhibit negative induction effect (Electron Withdrawing Effect)",
       "Protons in alkynes experience a diamagnetic shielding"
     ],
     "answer": "B",
@@ -43024,13 +43031,13 @@
     "question_gu": "The number of possible values for the magnetic quantum number (m) for a f-electron is",
     "options_en": [
       "5",
-      "8",
+      "3",
       "7",
       "1"
     ],
     "options_gu": [
       "5",
-      "8",
+      "3",
       "7",
       "1"
     ],
@@ -43249,13 +43256,13 @@
     "question_gu": "Which of the following is paramagnetic ?",
     "options_en": [
       "[Co(NH3)6]3+",
-      "[Zn(NH3)6]2+",
+      "[Zn(NH3)4]2+",
       "[PdCl4]2−",
       "[Cr(NH3)6]3+"
     ],
     "options_gu": [
       "[Co(NH3)6]3+",
-      "[Zn(NH3)6]2+",
+      "[Zn(NH3)4]2+",
       "[PdCl4]2−",
       "[Cr(NH3)6]3+"
     ],
@@ -43428,13 +43435,13 @@
     "question_en": "IUPAC name of sodium nitroprusside, Na2[Fe(CN)5NO] is",
     "question_gu": "IUPAC name of sodium nitroprusside, Na2[Fe(CN)5NO] is",
     "options_en": [
-      "sodium pentacyanonitrosyl ferrate (I)",
+      "sodium pentacyanonitrosyl ferrate (0)",
       "sodium pentacyanonitrosyl ferrate (II)",
       "sodium pentacyanonitrosyl ferrate (I)",
       "sodium pentacyanonitrosyl ferrate (III)"
     ],
     "options_gu": [
-      "sodium pentacyanonitrosyl ferrate (I)",
+      "sodium pentacyanonitrosyl ferrate (0)",
       "sodium pentacyanonitrosyl ferrate (II)",
       "sodium pentacyanonitrosyl ferrate (I)",
       "sodium pentacyanonitrosyl ferrate (III)"
@@ -43444,8 +43451,8 @@
     "difficulty": "Medium",
     "explanation_en": "Official GSET final answer: B. Question/options are transcribed from the uploaded July 2006 Chemical Sciences Paper-II and checked against the uploaded official final answer key.",
     "explanation_gu": "Official GSET final answer: B. પ્રશ્ન/options uploaded July 2006 Chemical Sciences Paper-IIમાંથી લેવામાં આવ્યા છે અને uploaded official final answer key સાથે check કરવામાં આવ્યા છે.",
-    "review_flag": true,
-    "review_note": "Options A and C read the same here. The printed page of the official July 2006 paper (jy0603.pdf) is needed.",
+    "review_flag": false,
+    "review_note": "Compared with the official paper (jy0603.pdf) on 29 December 2026. Option A was corrected to the print. Subject 03 official question-paper medium is English.",
     "tip_en": "Use the official question and verify the answer against the final GSET key.",
     "tip_gu": "Official question વાપરો અને answerને final GSET final key સાથે verify કરો.",
     "source_verified": true,
@@ -43855,8 +43862,8 @@
     "difficulty": "Medium",
     "explanation_en": "Official GSET final answer: A. Question/options are transcribed from the uploaded July 2006 Chemical Sciences Paper-II and checked against the uploaded official final answer key.",
     "explanation_gu": "Official GSET final answer: A. પ્રશ્ન/options uploaded July 2006 Chemical Sciences Paper-IIમાંથી લેવામાં આવ્યા છે અને uploaded official final answer key સાથે check કરવામાં આવ્યા છે.",
-    "review_flag": true,
-    "review_note": "The printed structure of Y is cut at the top in the figure. The official July 2006 paper (jy0603.pdf) is needed.",
+    "review_flag": false,
+    "review_note": "Compared with the official paper (jy0603.pdf) on 29 December 2026. The figure now shows the whole structure of Y. Subject 03 official question-paper medium is English.",
     "tip_en": "Use the official question and verify the answer against the final GSET key.",
     "tip_gu": "Official question વાપરો અને answerને final GSET final key સાથે verify કરો.",
     "source_verified": true,
@@ -43978,13 +43985,13 @@
     "question_gu": "The reagent required for the following conversion is",
     "options_en": [
       "H₂O₂, H⁺",
-      "CF₃–CO–O–OH",
+      "F₃C–C–O–O–H",
       "OsO₄, Na₂S₂O₃",
       "H₂O₂, NaOH"
     ],
     "options_gu": [
       "H₂O₂, H⁺",
-      "CF₃–CO–O–OH",
+      "F₃C–C–O–O–H",
       "OsO₄, Na₂S₂O₃",
       "H₂O₂, NaOH"
     ],
@@ -44100,7 +44107,8 @@
     "syllabus_mapping_note": "Unit 3 (Organic Chemistry) of the official GSET Chemical Sciences syllabus (code 03); topic taken from the official unit text. Checked 2026-12-15.",
     "answer_source": "Official final answer key (GSET July 2006, Chemical Sciences Paper-II)",
     "syllabus_topic": "Structure determination by IR, UV-Vis, ¹H & ¹³C NMR and mass spectroscopy",
-    "syllabus_mapping_source": "https://gujaratset.ac.in/assets/syllabus/03.pdf"
+    "syllabus_mapping_source": "https://gujaratset.ac.in/assets/syllabus/03.pdf",
+    "image_asset": "assets/images/chemsrc_jul06_q32.png"
   },
   {
     "id": "chemical_jul06_q33",
@@ -44839,13 +44847,13 @@
       "CH4",
       "HCl",
       "CO2",
-      "He"
+      "H2"
     ],
     "options_gu": [
       "CH4",
       "HCl",
       "CO2",
-      "He"
+      "H2"
     ],
     "answer": "D",
     "topic": "Chemical Sciences",
@@ -49853,14 +49861,14 @@
     "options_en": [
       "1, 1.73",
       "2, 2.83",
-      "2, 1.93",
-      "3, 2.83"
+      "2, 1.73",
+      "2, 1.93"
     ],
     "options_gu": [
       "1, 1.73",
       "2, 2.83",
-      "2, 1.93",
-      "3, 2.83"
+      "2, 1.73",
+      "2, 1.93"
     ],
     "answer": "B",
     "topic": "Chemical Sciences",
@@ -49898,13 +49906,13 @@
     "options_en": [
       "dxy",
       "dz²",
-      "dxz",
+      "dzx",
       "dx²−y²"
     ],
     "options_gu": [
       "dxy",
       "dz²",
-      "dxz",
+      "dzx",
       "dx²−y²"
     ],
     "answer": "B",
@@ -50124,13 +50132,13 @@
     "options_en": [
       "Zn-Hg/HCl",
       "H₂/Pd-C/BaSO₄",
-      "NH₂NH₂/KOH",
+      "NH₂-NH₂/KOH",
       "Na/EtOH"
     ],
     "options_gu": [
       "Zn-Hg/HCl",
       "H₂/Pd-C/BaSO₄",
-      "NH₂NH₂/KOH",
+      "NH₂-NH₂/KOH",
       "Na/EtOH"
     ],
     "answer": "C",
@@ -50170,13 +50178,13 @@
       "Aq. H₂SO₄",
       "Aq. HCl",
       "Zn-HCl",
-      "HgSO₄/H₂SO₄ (aq.)"
+      "Hg(SO₄)₂/H₂SO₄ (aq.)"
     ],
     "options_gu": [
       "Aq. H₂SO₄",
       "Aq. HCl",
       "Zn-HCl",
-      "HgSO₄/H₂SO₄ (aq.)"
+      "Hg(SO₄)₂/H₂SO₄ (aq.)"
     ],
     "answer": "D",
     "topic": "Chemical Sciences",
@@ -50525,8 +50533,8 @@
     "subject_id": "chemical_sciences",
     "subject_code": "03",
     "question_no": 25,
-    "question_en": "In IR spectrum the C = N stretching vibration is observed at :",
-    "question_gu": "In IR spectrum the C = N stretching vibration is observed at :",
+    "question_en": "In IR spectrum the C ≡ N stretching vibration is observed at :",
+    "question_gu": "In IR spectrum the C ≡ N stretching vibration is observed at :",
     "options_en": [
       "~ 1100 cm⁻¹",
       "~ 2250 cm⁻¹",
@@ -50754,13 +50762,13 @@
     "question_en": "Inversion of configuration is observed in :",
     "question_gu": "Inversion of configuration is observed in :",
     "options_en": [
-      "S_N^1 reaction",
+      "S_N^i reaction",
       "S_N^1 reaction",
       "S_N² reaction",
       "E₂ reaction"
     ],
     "options_gu": [
-      "S_N^1 reaction",
+      "S_N^i reaction",
       "S_N^1 reaction",
       "S_N² reaction",
       "E₂ reaction"
@@ -50770,8 +50778,8 @@
     "difficulty": "Medium",
     "explanation_en": "Official GSET final answer: C. Question/options are transcribed from the official October 2011 Chemical Sciences Paper-II and checked against the official final answer key.",
     "explanation_gu": "Official GSET final answer: C. પ્રશ્ન/options official GSET October 2011 Chemical Sciences Paper-IIમાંથી લેવામાં આવ્યા છે અને official final answer key સાથે check કરાયા છે.",
-    "review_flag": true,
-    "review_note": "Options A and B read the same here. The printed page of the official October 2011 paper (oct1103.pdf) is needed.",
+    "review_flag": false,
+    "review_note": "Compared with the official paper (oct1103.pdf) on 29 December 2026. Option A was corrected to the print. Subject 03 official question-paper medium is English.",
     "tip_en": "Use the official question and verify the answer against the final GSET key.",
     "tip_gu": "Official question વાપરો અને answerને final GSET final key સાથે verify કરો.",
     "source_verified": true,
@@ -50980,15 +50988,15 @@
     "question_en": "The term symbol for the ground state of nitrogen atom is :",
     "question_gu": "The term symbol for the ground state of nitrogen atom is :",
     "options_en": [
-      "⁴S₃/₂",
+      "⁴P₃/₂",
       "⁴S₁/₂",
-      "⁴S₇/₂",
+      "⁴S₃/₂",
       "¹S₀"
     ],
     "options_gu": [
-      "⁴S₃/₂",
+      "⁴P₃/₂",
       "⁴S₁/₂",
-      "⁴S₇/₂",
+      "⁴S₃/₂",
       "¹S₀"
     ],
     "answer": "C",
@@ -51570,13 +51578,13 @@
     "options_en": [
       "cm⁻¹ mol⁻¹",
       "cm⁻¹ ppm⁻¹",
-      "cm⁻¹ g⁻¹",
+      "cm⁻¹ %⁻¹",
       "dm³ mol⁻¹ cm⁻¹"
     ],
     "options_gu": [
       "cm⁻¹ mol⁻¹",
       "cm⁻¹ ppm⁻¹",
-      "cm⁻¹ g⁻¹",
+      "cm⁻¹ %⁻¹",
       "dm³ mol⁻¹ cm⁻¹"
     ],
     "answer": "B",
