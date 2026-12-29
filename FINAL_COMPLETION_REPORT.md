@@ -12,13 +12,13 @@
 8. **Figures:** all linked files exist; no question marked with a figure lacks it.
 9. **Languages:** 1,394 questions have no Gujarati text and show English. This includes 800 History questions.
 10. **Duplicates:** no duplicate question IDs.
-11. **Tests:** 10 of 10 validators pass on the current data. 21 of 21 app tests passed on `8493a03b`.
-12. **GitHub Actions:** all 7 runs passed on `8493a03b`. The failed Geography run 52220028853 belongs to PR #22; see `reports/AUTOMATED_TEST_REPORT.md`.
-13. **Debug APK:** version 1.66.0 (68) from `8493a03b`, 205,708,381 bytes, SHA-256 `875c5cb6b0b21c4aca454776579a96169ffcd2acc090eb66e1422af32d7230f5`. The build log confirms the version. The previous build was 1.65.0 (67) from `7b2391eb`.
+11. **Tests:** 10 of 10 validators pass on the current data. 21 of 21 app tests passed on `bc8c1c80`.
+12. **GitHub Actions:** all 7 runs passed on `bc8c1c80`. The failed Geography run 52220028853 belongs to PR #22; see `reports/AUTOMATED_TEST_REPORT.md`.
+13. **Debug APK:** version 1.67.0 (69) from `bc8c1c80`, 205,732,989 bytes, SHA-256 `68213fbda7a1ca0073a0e08ee6363b2808bfcca9a7e866d8ec625a19d2f6c671`. The build log confirms the version. The previous build was 1.66.0 (68) from `8493a03b`.
 14. **Signed APK and AAB:** not built.
 15. **Unresolved:** `reports/FINAL_PENDING_WORK.md`.
-16. **Content commit:** `8493a03bd3dbb272af685ccd3e6b7f270330bb92`. Later commits change reports only.
-17. **Artifact:** [debug APK 1.66.0](https://github.com/dhavalkhant3-web/gset-test-series/actions/runs/52475792913/artifacts/18125358024), expires 28 January 2027.
+16. **Content commit:** `bc8c1c8076af2276d2f866784f68db8bdfb29368`. Later commits change reports only.
+17. **Artifact:** [debug APK 1.67.0](https://github.com/dhavalkhant3-web/gset-test-series/actions/runs/52481652585/artifacts/18127299740), expires 28 January 2027.
 
 ## Reports by topic
 
