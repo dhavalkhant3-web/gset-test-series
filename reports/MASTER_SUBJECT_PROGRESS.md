@@ -25,7 +25,7 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 | 13 | Education | 19 | 1,300 | 1,300 | 1,300 | 0 | 0 | 29 | 0 | Partial |
 | 14 | Psychology | 19 | 1,300 | 1,300 | 1,300 | 0 | 1,241 | 22 | 0 | Partial |
 | 15 | Library & Information Science | 19 | 1,300 | 1,300 | 1,300 | 0 | 0 | 29 | 0 | Partial |
-| 16 | Law | 19 | 1,300 | 1,300 | 1,300 | 1,250 | 1,231 | 90 | 0 | Partial |
+| 16 | Law | 19 | 1,300 | 1,300 | 1,300 | 0 | 1,231 | 95 | 0 | Partial |
 | 17 | Commerce | 19 | 1,300 | 1,300 | 1,300 | 0 | 0 | 14 | 0 | Partial |
 | 18 | Management | 9 | 800 | 800 | 800 | 0 | 800 | 3 | 0 | Partial |
 | 19 | Computer Science & Applications | 19 | 1,298 | 1,298 | 0 | 0 | 1,298 | 0 | 0 | Partial |
@@ -39,7 +39,7 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 | 31 | Performing Art - Dance/Drama/Theatre | 3 | 300 | 300 | 300 | 0 | 2 | 0 | 0 | Partial |
 | 32 | Public Administration | 3 | 300 | 300 | 300 | 0 | 0 | 28 | 0 | Partial |
 | 33 | Visual Art | 3 | 300 | 286 | 300 | 0 | 5 | 14 | 0 | Partial |
-|  | **Total** | 426 | 31,084 | 31,070 | 28,950 | 2,844 | 8,349 | 920 | 26 | 0 complete |
+|  | **Total** | 426 | 31,084 | 31,070 | 28,950 | 1,594 | 8,349 | 925 | 26 | 0 complete |
 
 Computer Science & Applications and Philosophy came as finished files from the owner on 28 December 2026. The files say that every answer is the official final key and that the text was read against the papers. That was not checked again here, so 0 is shown under the key.
 

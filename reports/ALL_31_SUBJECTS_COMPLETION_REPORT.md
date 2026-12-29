@@ -19,7 +19,7 @@
 | 13 | Education | 1,300 | 1,224 | 1,300 | 29 | 48 | 0 | 0 | 0 | 0 |
 | 14 | Psychology | 1,300 | 51 | 1,300 | 22 | 79 | 0 | 1,241 | 0 | 0 |
 | 15 | Library & Information Science | 1,300 | 1,091 | 1,300 | 29 | 184 | 0 | 0 | 0 | 0 |
-| 16 | Law | 1,300 | 0 | 1,300 | 90 | 0 | 0 | 1,231 | 69 | 1,250 |
+| 16 | Law | 1,300 | 0 | 1,300 | 95 | 0 | 0 | 1,231 | 69 | 0 |
 | 17 | Commerce | 1,300 | 1,213 | 1,300 | 14 | 69 | 0 | 0 | 6 | 0 |
 | 18 | Management | 800 | 0 | 800 | 3 | 42 | 0 | 800 | 0 | - |
 | 19 | Computer Science & Applications | 1,298 | 0 | not rechecked | 0 | not run | 0 | 1,298 | 0 | - |
@@ -37,6 +37,6 @@
 | 31 | Performing Art - Dance/Drama/Theatre | 300 | 232 | 300 | 0 | 63 | 0 | 2 | 4 | 0 |
 | 32 | Public Administration | 300 | 272 | 300 | 28 | 12 | 0 | 0 | 0 | - |
 | 33 | Visual Art | 300 | 239 | 300 | 14 | 50 | 14 | 5 | 0 | - |
-|  | **Total** | 31,084 | 19,486 | 28,950 | 920 | 1,381 | 14 | 8,349 | 104 | 2,844 |
+|  | **Total** | 31,084 | 19,486 | 28,950 | 925 | 1,381 | 14 | 8,349 | 104 | 1,594 |
 
 Hidden until official papers are supplied: Indian Culture (34), Yoga (35), Statistics (36).

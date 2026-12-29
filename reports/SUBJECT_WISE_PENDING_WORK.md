@@ -123,10 +123,10 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 
 ## Law (16)
 
-- Gujarati text for 1,250 questions. All 18 papers are in hand as page images; no PDF is needed.
 - 47 official keys that look wrong.
-- 29 other notes.
+- 27 other notes.
 - 14 print or scan problems.
+- 7 questions where Gujarati differs or is unclear.
 - 3 doubtful syllabus units.
 - 1,228 syllabus units read by Claude, for an expert to confirm.
 - 69 questions outside the current syllabus: keep or not.

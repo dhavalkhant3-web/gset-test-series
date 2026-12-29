@@ -1,14 +1,14 @@
 # Final release checklist
 
-**Not ready for public release.** State on 29 December 2026, version 1.65.0 (67).
+**Not ready for public release.** State on 29 December 2026, version 1.66.0 (68).
 
 | Gate | State |
 | --- | --- |
 | All 31 subject banks audited | Done |
 | Official papers accounted for | Open: 26 PDFs needed, see `PDFs_PENDING.md`; 3 subjects have none |
 | Answers compared with the official keys | Done: 28,950 match, 136 have no key |
-| Unresolved questions show a review note | Done: 920 |
-| Gujarati text | Open: 2,844 listed as missing |
+| Unresolved questions show a review note | Done: 925 |
+| Gujarati text | Open: 1,594 listed as missing |
 | Syllabus units documented | Done; 8,349 wait for an expert |
 | Validators and app tests | Pass: 10 of 10 and 21 of 21 on `631b60ad` |
 | Combined debug APK built | Done: [run 52291646511](https://github.com/dhavalkhant3-web/gset-test-series/actions/runs/52291646511) |

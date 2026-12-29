@@ -65,7 +65,7 @@ Date: 29 December 2026. Branch `integration/final-31-subject-release`, draft PR 
 
 **Done since the audit:** Gujarati text of {n(sum(p['questions'] for p in added))} questions in {len(added)} papers, copied from the recovered pages and, for Geography and six Physical Education papers, from the PDFs you sent: {', '.join(p['paper'] for p in added)}.
 
-**Spelling exactly as printed (29 December):** the Gujarati of Geography (700), Physical Education (1,300) and Law January 2002 (50) was compared with the pages word by word. Earlier copying had tidied some spellings, such as રાજ્ય for the printed રાજય. They are back to the print. The list is in `reports/audit/gujarati_exact_spelling.json`.
+**Spelling exactly as printed (29 December):** the Gujarati of Geography (700), Physical Education (1,300) and Law (1,300) was compared with the pages word by word. Earlier copying had tidied some spellings, such as રાજ્ય for the printed રાજય. They are back to the print. The list is in `reports/audit/gujarati_exact_spelling.json`.
 
 ## Main results
 
@@ -81,7 +81,7 @@ Date: 29 December 2026. Branch `integration/final-31-subject-release`, draft PR 
 
 | What | Where it was | Use |
 | --- | --- | --- |
-| {pages} page images covering all 2,600 Law and Physical Education questions, both languages | Work space, from the page check of 28 December | Copy the Gujarati text; {n(in_hand)} left |
+| {pages} page images covering all 2,600 Law and Physical Education questions, both languages | Work space, from the page check of 28 December | Gujarati copied; {n(in_hand)} left |
 | Page image of Law December 2019 Q62 | Same place | Settles the doubt: the paper itself prints options A and D alike |
 | Machine readings of the official papers and keys | Check runs of 27 December | Showed that History is bilingual |
 
@@ -94,7 +94,7 @@ One stored build file could not be opened from here: machine-read page data of C
 ## 2. Work already integrated
 
 - All {n(T('q'))} questions, 426 papers and the answers.
-- Law January 2002 Gujarati (50) and Social Work November 2025 Gujarati, with 6 more from December 2024 (106).
+- Law Gujarati, all 1,300 questions from the saved pages, and Social Work November 2025 Gujarati, with 6 more from December 2024 (106).
 - Corrections from the page check of English, Law and Physical Education, and {len(chem['corrected'])} Chemical Sciences corrections.
 - {n(T('pics'))} figures and page crops. Every file they name exists.
 
@@ -112,7 +112,6 @@ One stored build file could not be opened from here: machine-read page data of C
 
 | Work | Questions | What it needs |
 | --- | --- | --- |
-| Copy Gujarati for Law | {n(in_hand)} | Nothing. The pages are in hand |
 | Copy Gujarati for History, Social Work and Hindu Studies | {n(missing - in_hand)} | {PDFS['25'] + PDFS['08'] + PDFS['28']} PDFs |
 | Compare Chemical Sciences text with the print | {n(chem['not_compared_with_a_page_in_this_check'])} | 5 PDFs for the known doubts; the other papers for a full check |
 | Look at the page where the machine could not match the text | {n(T('unread'))} | The page, by eye |
@@ -205,7 +204,7 @@ for c in sorted(R):
 t += f"""
 ## 8. Next steps, in order
 
-1. **Law Gujarati, {n(R['16']['miss'])} left.** Read each saved page by eye and copy question and options, spelled exactly as printed. Unclear words stay flagged. Nothing is translated.
+1. **Law Gujarati: done on 29 December.** All 1,300 questions, spelled as printed.
 2. **When the PDFs arrive:** Social Work, History, then Chemical Sciences, Gujarati and Hindu Studies.
 3. **Unmatched texts, {n(T('unread'))}.** Needs the pages. English, Law and Physical Education are already done.
 4. **Expert sheets** in `reports/expert_review/`: put the returned answers into the app.

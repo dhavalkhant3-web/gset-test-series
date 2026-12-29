@@ -30,10 +30,10 @@ Sheets to fill in: `EXPERT_REVIEW_GUIDE.md`.
 
 | Item | Questions |
 | --- | --- |
-| Copy the printed Gujarati text: Law (1,250) from the recovered pages, the rest once the papers in `PDFs_PENDING.md` arrive | 2,844 |
+| Copy the printed Gujarati text once the papers in `PDFs_PENDING.md` arrive | 1,594 |
 | Compare Chemistry text with the print, same file | 981 |
 | Wording not matched by machine | 1,381 |
-| Gujarati and English differ, or Gujarati is unclear | 88 |
+| Gujarati and English differ, or Gujarati is unclear | 95 |
 | Print, scan or other notes | 79 |
 
 Groups overlap; one question can be in several.

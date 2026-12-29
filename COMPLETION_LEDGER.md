@@ -13,7 +13,7 @@ COMPLETED: done. VERIFIED: done and checked by a test or a source. PENDING: can 
 | All answers that have an official key | VERIFIED | 28,950 of 28,950 |
 | Mathematics without an official key | NEEDS HUMAN REVIEW | 136 investigated, not scored. `reports/MATHEMATICS_136_INVESTIGATION.md` |
 | English text | VERIFIED | All 1,050 open questions compared with the official papers; record in `reports/audit/print_verification.json` |
-| Law text | VERIFIED | All 1,300 questions (19 papers) compared with the official papers; 87 corrected, no answer changed. Printed Gujarati added for January 2002 |
+| Law text | VERIFIED | All 1,300 questions (19 papers) compared with the official papers; 87 corrected, no answer changed. Printed Gujarati added for all 19 papers |
 | Physical Education text | VERIFIED | All 1,300 questions (19 papers) compared with the official papers; 17 corrected, no answer changed |
 | Chemistry text | PENDING | 319 questions compared with the stored page crops, 30 corrected. The other 981 need the official papers, December 2021 and November 2023 first |
 | Visual Art, 14 questions | NEEDS HUMAN REVIEW | Text compared; official key in doubt |
@@ -26,7 +26,7 @@ COMPLETED: done. VERIFIED: done and checked by a test or a source. PENDING: can 
 | Expert-review sheets | COMPLETED | 1,136 questions in `reports/expert_review/`, guide in `reports/EXPERT_REVIEW_GUIDE.md` |
 | Outside the current syllabus | COMPLETED | 104 marked separately |
 | Figures | VERIFIED | Six Chemistry figures and one Psychology figure added; no broken links |
-| Gujarati text | BLOCKED | 2,844 missing. 1,250 (Law) can be copied from recovered page images; for the rest see `reports/PDFs_PENDING.md` |
+| Gujarati text | BLOCKED | 1,594 missing (History 1,000, Social Work 494, Hindu Studies 100). The papers are needed; see `reports/PDFs_PENDING.md` |
 | Three subjects without papers | BLOCKED | Hidden; official papers, keys and syllabus needed |
 | App fixes | VERIFIED | 21 of 21 tests passed on commit `631b60ad` |
 | Paper-reading tool | COMPLETED | `tool/paper_to_json.py`; drafts only |
