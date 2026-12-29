@@ -10,7 +10,7 @@
 6. **Syllabus units:** 22,631 confirmed, 7,895 read in short form by Claude and waiting for an expert, 420 doubtful, 34 missing, 104 outside the syllabus.
 7. **Review flags:** 927 (1,255 on 27 December). Sheets for the experts: `reports/EXPERT_REVIEW_GUIDE.md`.
 8. **Figures:** all linked files exist; no question marked with a figure lacks it.
-9. **Languages:** 644 questions have no Gujarati text and show English. This includes 50 History questions.
+9. **Languages:** 594 questions have no Gujarati text and show English: 494 in Social Work, 100 in Hindu Studies.
 10. **Duplicates:** no duplicate question IDs.
 11. **Tests:** 10 of 10 validators pass on the current data. 21 of 21 app tests passed on `bec1b479`.
 12. **GitHub Actions:** all 8 runs passed on `bec1b479`. The failed Geography run 52220028853 belongs to PR #22; see `reports/AUTOMATED_TEST_REPORT.md`.
@@ -32,7 +32,7 @@
 
 ## Next action
 
-The Gujarati of Geography, Physical Education and Law is copied. For History, 13 of 14 papers are copied. When the last History paper (September 2016) and the Social Work papers arrive, add their Gujarati, then the Chemistry papers of December 2021 and November 2023.
+The Gujarati of Geography, Physical Education, Law and History is copied. When the Social Work papers arrive, add their Gujarati, then the Chemistry papers of December 2021 and November 2023.
 
 ## Paper-reading tool
 

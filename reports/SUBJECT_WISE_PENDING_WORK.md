@@ -27,8 +27,6 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 
 ## History (08)
 
-- Gujarati text for 50 questions. Needs 1 official papers.
-- Look at the printed page for 4 questions whose text the machine could not match.
 - 14 official keys that look wrong.
 - 2 questions where Gujarati differs or is unclear.
 - 2 other notes.

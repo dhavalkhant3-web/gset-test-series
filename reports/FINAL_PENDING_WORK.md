@@ -30,9 +30,9 @@ Sheets to fill in: `EXPERT_REVIEW_GUIDE.md`.
 
 | Item | Questions |
 | --- | --- |
-| Copy the printed Gujarati text once the papers in `PDFs_PENDING.md` arrive | 644 |
+| Copy the printed Gujarati text once the papers in `PDFs_PENDING.md` arrive | 594 |
 | Compare Chemistry text with the print, same file | 981 |
-| Wording not matched by machine | 1,301 |
+| Wording not matched by machine | 1,297 |
 | Gujarati and English differ, or Gujarati is unclear | 167 |
 | Print, scan or other notes | 76 |
 
