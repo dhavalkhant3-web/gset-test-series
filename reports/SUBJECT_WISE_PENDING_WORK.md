@@ -51,7 +51,7 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 
 ## Physical Sciences (02)
 
-- 14 official keys that look wrong.
+- 18 official keys that look wrong.
 - 3 print or scan problems.
 
 ## Chemical Sciences (03)
@@ -63,7 +63,7 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 ## Life Sciences (04)
 
 - Look at the printed page for 48 questions whose text the machine could not match.
-- 7 official keys that look wrong.
+- 9 official keys that look wrong.
 - 21 doubtful syllabus units.
 
 ## Hindi (05)
