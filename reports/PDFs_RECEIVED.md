@@ -96,3 +96,9 @@ Geography (24): 8 question papers, 8 official final keys and the syllabus in Eng
 ## Sent by the owner on 29 December 2026
 
 Physical Education (21): all 19 question papers, 19 official final keys and the syllabus in English and Gujarati. Used for the Gujarati text of the six papers from December 2019 to November 2025, the exact spelling of all 1,300 questions, and a second comparison of all 1,300 answers. The question files (JSON) sent with them hold no Gujarati and nothing the app lacks. The files are not stored in the repository.
+
+Law (16): 20 question files (JSON), successive versions of the same 19 papers and 1,300 questions. All 1,300 answers agree with the app, including the 3 excluded ones. Eight of the files hold a machine-read Gujarati text that they themselves mark as not proofread; it was not used, because some of it sits at the wrong question. The Gujarati in the app was read from the page images.
+
+History (08): the question papers and final keys of December 2002, December 2003, December 2008 and August 2017, and the syllabus in English and Gujarati. Used for the Gujarati text of the 200 questions, a second comparison of the 200 answers (all agree) and 20 English texts the machine could not match. The Paper-III files of the same four sessions were not used.
+
+Geography (24): one question file (JSON) for November 2025. All 100 answers agree with the app; it holds no Gujarati.

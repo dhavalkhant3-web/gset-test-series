@@ -23,7 +23,7 @@ for p in load(ROOT / "reports/official_source_check.json")["papers"]:
     key[p["code"]] += p["answers_matching"]
 added = load(A / "gujarati_text_added.json")["papers"]
 pages = len(load(A / "recovered_page_images.json")["images"])
-PDFS = {"25": 5, "08": 14, "03": 5, "06": 1, "28": 1}
+PDFS = {"25": 5, "08": 10, "03": 5, "06": 1, "28": 1}
 assert all(PDFS[c] == sum(p["code"] == c for p in gu) for c in ("25", "08", "28"))
 
 
@@ -74,7 +74,7 @@ Date: 29 December 2026. Branch `integration/final-31-subject-release`, draft PR 
 - **New on 28 December, supplied by the owner:** {', '.join(f"{o['subject']} ({n(o['questions'])} questions, {o['papers']} papers)" for o in OWNER.values())}. They are in the app data. Their answers and text were not checked again against the official PDFs.
 - No finished question work was lost. Nothing on the 45 other branches is missing from the app data, apart from translations that must not count as official.
 - **Recovered:** page images of all 38 Law and Physical Education papers. 2,550 missing Gujarati texts could be copied from them; {n(in_hand)} are left. An earlier PDF list asked you for these papers by mistake.
-- **New gap:** the 14 History papers are printed in English and Gujarati, but earlier reports treated History as English only. Its 1,000 Gujarati texts are missing. The true total was 4,844, not 3,844. Now {n(missing)}.
+- **New gap:** the 14 History papers are printed in English and Gujarati, but earlier reports treated History as English only. Its 1,000 Gujarati texts were missing; 200 were copied on 29 December from the papers you sent. The true total was 4,844, not 3,844. Now {n(missing)}.
 - **PDFs still needed: {need}**, not 57, plus all papers of the {len(subjects) - len(R)} blocked subjects.
 
 ## 1. Work successfully recovered

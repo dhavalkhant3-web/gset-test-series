@@ -1,10 +1,10 @@
 {
  "questions": 31084,
- "without_open_items": 19486,
+ "without_open_items": 19671,
  "open": {
-  "gujarati_text_missing": 1594,
+  "gujarati_text_missing": 1394,
   "review_flag:dated_answer": 10,
-  "review_flag:gujarati_differs_or_unclear": 166,
+  "review_flag:gujarati_differs_or_unclear": 167,
   "review_flag:independent_review_pending": 163,
   "review_flag:no_official_answer": 136,
   "review_flag:not_evaluated_by_official_key": 2,
@@ -15,10 +15,10 @@
   "syllabus_unit:outside": 104,
   "syllabus_unit:pending": 34,
   "syllabus_unit:provisional": 420,
-  "text_not_machine_matched:codes_or_short_options": 169,
-  "text_not_machine_matched:option_wording": 122,
-  "text_not_machine_matched:stem_not_found": 936,
-  "text_not_machine_matched:stem_partly_read": 154,
+  "text_not_machine_matched:codes_or_short_options": 166,
+  "text_not_machine_matched:option_wording": 121,
+  "text_not_machine_matched:stem_not_found": 924,
+  "text_not_machine_matched:stem_partly_read": 150,
   "text_not_proofread_by_eye": 14
  },
  "subjects": {
@@ -94,17 +94,18 @@
   "08": {
    "subject": "History",
    "questions": 1000,
-   "without_open_items": 0,
+   "without_open_items": 185,
    "open": {
-    "gujarati_text_missing": 1000,
+    "gujarati_text_missing": 800,
+    "review_flag:gujarati_differs_or_unclear": 1,
     "review_flag:official_key_doubtful": 14,
     "review_flag:other_note": 2,
     "syllabus_unit:outside": 25,
     "syllabus_unit:provisional": 24,
-    "text_not_machine_matched:codes_or_short_options": 7,
-    "text_not_machine_matched:option_wording": 3,
-    "text_not_machine_matched:stem_not_found": 65,
-    "text_not_machine_matched:stem_partly_read": 9
+    "text_not_machine_matched:codes_or_short_options": 4,
+    "text_not_machine_matched:option_wording": 2,
+    "text_not_machine_matched:stem_not_found": 53,
+    "text_not_machine_matched:stem_partly_read": 5
    }
   },
   "09": {
