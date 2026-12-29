@@ -476,6 +476,15 @@
    "date": "2026-12-29",
    "questions": 100,
    "printed_differences": {}
+  },
+  {
+   "paper": "law_nov25",
+   "subject": "law",
+   "date": "2026-12-29",
+   "questions": 100,
+   "printed_differences": {
+    "67": "Option (C): English prints \"Valid only if gift of movable property\"; Gujarati prints \"void if the gift is movable property\". The key is (A), so the answer is not affected."
+   }
   }
  ]
 }
