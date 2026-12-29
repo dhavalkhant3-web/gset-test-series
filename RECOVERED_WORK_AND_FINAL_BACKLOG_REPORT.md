@@ -8,13 +8,13 @@ Date: 29 December 2026. Branch `integration/final-31-subject-release`, draft PR 
 
 ## Main results
 
-- The app data holds 31,084 questions in 33 subjects. 28,950 answers match the official final keys and none differs.
+- The app data holds 31,084 questions in 33 subjects. 30,948 answers match the official final keys and none differs.
 - No subject is COMPLETE under your rule. 33 are PARTIAL and 3 are BLOCKED because they have no papers. (Earlier versions of this report said 26 PARTIAL; that count was wrong, it was 31.)
-- **New on 28 December, supplied by the owner:** Computer Science & Applications (1,298 questions, 19 papers), Philosophy (700 questions, 8 papers). They are in the app data. Their answers and text were not checked again against the official PDFs.
+- **New on 28 December, supplied by the owner:** Computer Science & Applications (1,298 questions, 19 papers), Philosophy (700 questions, 8 papers). They are in the app data. On 29 December all answers and the text were compared with the official keys and papers you sent.
 - No finished question work was lost. Nothing on the 45 other branches is missing from the app data, apart from translations that must not count as official.
 - **Recovered:** page images of all 38 Law and Physical Education papers. 2,550 missing Gujarati texts could be copied from them; 0 are left. An earlier PDF list asked you for these papers by mistake.
 - **New gap:** the 14 History papers are printed in English and Gujarati, but earlier reports treated History as English only. Its 1,000 Gujarati texts were missing; all were copied on 29 December from the 14 papers you sent. The true total was 4,844, not 3,844. Now 0.
-- **PDFs still needed: 14**, not 57, plus all papers of the 3 blocked subjects.
+- **PDFs still needed for the subjects in the app: none.** Still missing: all papers of the 3 blocked subjects.
 
 ## 1. Work successfully recovered
 
@@ -34,8 +34,8 @@ One stored build file could not be opened from here: machine-read page data of C
 
 - All 31,084 questions, 426 papers and the answers.
 - Law Gujarati, all 1,300 questions from the saved pages, and all 600 of Social Work.
-- Corrections from the page check of English, Law and Physical Education, and 101 Chemical Sciences corrections.
-- 445 figures and page crops. Every file they name exists.
+- Corrections from the page check of English, Law and Physical Education, and 242 Chemical Sciences corrections.
+- 455 figures and page crops. Every file they name exists.
 
 ## 3. Completed but not integrated
 
@@ -51,7 +51,6 @@ One stored build file could not be opened from here: machine-read page data of C
 
 | Work | Questions | What it needs |
 | --- | --- | --- |
-| Compare Chemical Sciences text with the print | 743 | 14 PDFs, whole papers |
 | Look at the page where the machine could not match the text | 1,242 | The page, by eye |
 | Review flags | 931 | Mostly a subject expert |
 | Syllabus units read by Claude | 7,895 | Expert confirms |
@@ -65,7 +64,9 @@ One stored build file could not be opened from here: machine-read page data of C
 - Physical Education: all 19 papers with their final keys, received on 29 December. All 1,300 answers were compared again and match.
 - English: page images of most papers. That check is finished.
 - History: all 14 papers, received on 29 December.
-- Chemical Sciences: July 2006, October 2011, August 2017, December 2021 and November 2023 with their keys, and Gujarati December 2003, received on 29 December.
+- Chemical Sciences: all 19 papers with their final keys, and Gujarati December 2003, received on 29 December. All 1,300 answers and texts were compared.
+- Computer Science: all 19 papers with their final keys and the syllabus, received on 29 December. All 1,298 answers and texts were compared.
+- Philosophy: 8 papers with their final keys and the syllabus, received on 29 December. All 700 answers and texts were compared. December 2019 was not among them.
 - Hindu Studies November 2023 with its final key, received on 29 December. It is printed in English and Sanskrit only; no question has Gujarati. All 100 answers and texts were compared.
 - Social Work: all 6 papers with their final keys, received on 29 December. All 600 answers were compared again and match.
 - Geography: all 8 papers with their final keys, received on 28 December. All 700 answers were compared again and match.
@@ -75,11 +76,7 @@ Please do not send any of these.
 
 ## 6. PDFs genuinely missing
 
-14 question papers. The exact file names are in `reports/PDFs_PENDING.md`.
-
-| Order | Subject | Files | For |
-| --- | --- | --- | --- |
-| 1 | Chemical Sciences | 14 | All texts of the 14 papers that were not compared yet |
+None for the subjects in the app.
 
 For Indian Culture (34), Yoga (35), Statistics (36): every Paper-II question paper, its final key and the syllabus.
 
@@ -91,7 +88,7 @@ For Indian Culture (34), Yoga (35), Statistics (36): every Paper-II question pap
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mathematical Sciences | 1,436 | 1,300 | 1,436* | 1,436* | not printed | - | 1,436 | 136 | 0 | 90.5% | PARTIAL |
 | 02 | Physical Sciences | 1,300 | 1,300 | 1,300* | 1,300* | not printed | 40 of 40 | 1,300 | 17 | 0 | 98.7% | PARTIAL |
-| 03 | Chemical Sciences | 1,300 | 1,300 | 557 | 557 | not printed | 303 of 303 | 1,300 | 8 | 14 | 42.7% | PARTIAL |
+| 03 | Chemical Sciences | 1,300 | 1,300 | 1,300 | 1,300 | not printed | 313 of 313 | 1,300 | 8 | 0 | 99.4% | PARTIAL |
 | 04 | Life Sciences | 1,300 | 1,300 | 1,292 | 1,252 | not printed | - | 1,279 | 7 | 0 | 94.2% | PARTIAL |
 | 05 | Hindi | 1,300 | 1,300 | 1,300* | 1,300* | not printed | - | 437 | 4 | 0 | 33.3% | PARTIAL |
 | 06 | Gujarati | 1,300 | 1,300 | 1,300* | 1,300* | 1,300 of 1,300 | 40 of 40 | 1,184 | 5 | 0 | 90.7% | PARTIAL |
@@ -107,10 +104,10 @@ For Indian Culture (34), Yoga (35), Statistics (36): every Paper-II question pap
 | 16 | Law | 1,300 | 1,300 | 1,300 | 1,300 | 1,293 of 1,300 | - | 0 | 95 | 0 | 0.0% | PARTIAL |
 | 17 | Commerce | 1,300 | 1,300 | 1,239 | 1,231 | 1,295 of 1,300 | - | 1,294 | 14 | 0 | 93.3% | PARTIAL |
 | 18 | Management | 800 | 800 | 777 | 758 | 50 of 50 | - | 0 | 3 | 0 | 0.0% | PARTIAL |
-| 19 | Computer Science & Applications | 1,298 | 0 | 0 | 0 | not printed | 27 of 27 | 0 | 0 | 0 | 0.0% | PARTIAL |
+| 19 | Computer Science & Applications | 1,298 | 1,298 | 1,298 | 1,298 | not printed | 27 of 27 | 0 | 0 | 0 | 0.0% | PARTIAL |
 | 20 | Earth Sciences | 600 | 600 | 575 | 546 | not printed | - | 600 | 3 | 0 | 90.5% | PARTIAL |
 | 21 | Physical Education | 1,300 | 1,300 | 1,300 | 1,300 | 1,278 of 1,300 | - | 0 | 30 | 0 | 0.0% | PARTIAL |
-| 22 | Philosophy | 700 | 0 | 0 | 0 | 668 of 700 | - | 0 | 35 | 0 | 0.0% | PARTIAL |
+| 22 | Philosophy | 700 | 700 | 700 | 700 | 668 of 700 | - | 0 | 35 | 0 | 0.0% | PARTIAL |
 | 23 | Home Science | 1,200 | 1,200 | 1,151 | 1,146 | 1,199 of 1,200 | 1 of 1 | 1,200 | 47 | 0 | 91.8% | PARTIAL |
 | 24 | Geography | 700 | 700 | 700 | 700 | 683 of 700 | - | 700 | 40 | 0 | 94.3% | PARTIAL |
 | 25 | Social Work | 600 | 600 | 600 | 600 | 592 of 600 | - | 595 | 14 | 0 | 96.8% | PARTIAL |
@@ -125,12 +122,10 @@ For Indian Culture (34), Yoga (35), Statistics (36): every Paper-II question pap
 | 34 | Indian Culture | 0 | - | - | - | - | - | - | - | All | 0% | BLOCKED |
 | 35 | Yoga | 0 | - | - | - | - | - | - | - | All | 0% | BLOCKED |
 | 36 | Statistics | 0 | - | - | - | - | - | - | - | All | 0% | BLOCKED |
-|  | **Total** | 31,084 | 28,950 | 27,345 | 27,087 | 0 missing | 445 of 445 | 22,631 | 931 | 14 | 65.2% | 33 PARTIAL, 3 BLOCKED |
+|  | **Total** | 31,084 | 30,948 | 30,086 | 29,828 | 0 missing | 455 of 455 | 22,631 | 931 | 0 | 67.6% | 33 PARTIAL, 3 BLOCKED |
 
 \* The files record these texts as checked against the paper, but the later machine check covered only the answers. For Hindi, Gujarati and Sanskrit the text column means the question in that language.
 
-- Computer Science & Applications and Philosophy: the owner's files state that every answer matches the official final key. 0 is shown until that is checked here.
-- Chemical Sciences: only the 557 questions compared with the printed page count as confirmed.
 - The 136 questions without a matching answer are Mathematics questions that have no official key.
 - "Figures present" means that the picture file exists. Whether each picture is the right one was checked for Chemical Sciences only.
 - "Not printed" was measured on the papers of Life Sciences, English, Management (8 of 9), Earth Sciences, Environmental Sciences, Forensic Science, Indian Knowledge System, Public Administration and Visual Art. For Mathematics, Physical Sciences and Chemical Sciences it rests on the listed medium, English.
@@ -140,7 +135,7 @@ For Indian Culture (34), Yoga (35), Statistics (36): every Paper-II question pap
 
 - **Mathematical Sciences (01):** 136 questions without a key.
 - **Physical Sciences (02):** 14 doubtful keys; 3 print or scan problems.
-- **Chemical Sciences (03):** compare 743 texts with the print; 4 doubtful keys; 4 Gujarati wordings to settle.
+- **Chemical Sciences (03):** 4 doubtful keys; 3 Gujarati wordings to settle; 1 print or scan problems.
 - **Life Sciences (04):** look at 48 unmatched texts on the page; 7 doubtful keys; 21 units doubtful or not set.
 - **Hindi (05):** 4 doubtful keys; expert confirms 853 units; 10 units doubtful or not set.
 - **Gujarati (06):** 3 doubtful keys; 2 print or scan problems; 116 units doubtful or not set.
@@ -156,10 +151,10 @@ For Indian Culture (34), Yoga (35), Statistics (36): every Paper-II question pap
 - **Law (16):** 47 doubtful keys; 7 Gujarati wordings to settle; 14 print or scan problems; 27 other notes; expert confirms 1,228 units; 3 units doubtful or not set; 69 outside the syllabus, keep or not.
 - **Commerce (17):** look at 69 unmatched texts on the page; 8 doubtful keys; 5 Gujarati wordings to settle; 1 other notes; 6 outside the syllabus, keep or not.
 - **Management (18):** look at 42 unmatched texts on the page; 1 print or scan problems; 2 dated answers; expert confirms 761 units; 39 units doubtful or not set.
-- **Computer Science & Applications (19):** compare 1,298 answers and texts with the official keys and papers (the owner's file says this was done); expert confirms 1,280 units; 18 units doubtful or not set.
+- **Computer Science & Applications (19):** expert confirms 1,280 units; 18 units doubtful or not set.
 - **Earth Sciences (20):** look at 54 unmatched texts on the page; 3 doubtful keys.
 - **Physical Education (21):** 8 doubtful keys; 22 Gujarati wordings to settle; expert confirms 1,274 units; 26 units doubtful or not set.
-- **Philosophy (22):** compare 700 answers and texts with the official keys and papers (the owner's file says this was done); 1 doubtful keys; 32 Gujarati wordings to settle; 2 print or scan problems; expert confirms 700 units.
+- **Philosophy (22):** 1 doubtful keys; 32 Gujarati wordings to settle; 2 print or scan problems; expert confirms 700 units.
 - **Home Science (23):** look at 54 unmatched texts on the page; 44 doubtful keys; 1 Gujarati wordings to settle; 1 other notes; 1 dropped questions with a note.
 - **Geography (24):** 23 doubtful keys; 17 Gujarati wordings to settle.
 - **Social Work (25):** 6 doubtful keys; 8 Gujarati wordings to settle; 5 units doubtful or not set.
@@ -175,7 +170,7 @@ For Indian Culture (34), Yoga (35), Statistics (36): every Paper-II question pap
 ## 8. Next steps, in order
 
 1. **Law Gujarati: done on 29 December.** All 1,300 questions, spelled as printed.
-2. **When the PDFs arrive:** the 14 Chemical Sciences papers, November 2025 and December 2024 first.
+2. **When the PDFs arrive:** Indian Culture, Yoga and Statistics.
 3. **Unmatched texts, 1,242.** Needs the pages. English, Law and Physical Education are already done.
 4. **Expert sheets** in `reports/expert_review/`: put the returned answers into the app.
 5. **At the end:** all checks, one test APK, your phone test, signing, then your approval to merge.

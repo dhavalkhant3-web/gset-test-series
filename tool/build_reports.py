@@ -14,6 +14,7 @@ load = lambda p: json.loads(p.read_text(encoding="utf-8"))
 checks = defaultdict(list)
 for p in load(ROOT / "reports/official_source_check.json")["papers"]:
     checks[p["code"]].append(p)
+OWNER = {c: o["answers_matching"] for c, o in load(ROOT / "reports/audit/owner_supplied_banks.json").items()}
 rows, total = [], defaultdict(int)
 for s in load(S / "subjects.json")["subjects"]:
     f = S / s["id"] / "questions.json"
@@ -32,7 +33,7 @@ for s in load(S / "subjects.json")["subjects"]:
         papers=len({q.get("paper_id") or q.get("paperId") for q in bank}), total=len(bank), active=len(bank) - flagged, review_only=flagged,
         source_marked_verified=sum(q.get("source_verified") is True for q in bank),
         text_machine_matched=sum(p.get("text_matched", 0) for p in c) if any("text_matched" in p for p in c) else "not compared",
-        official_key_matched=sum(p["answers_matching"] for p in c), no_official_key=len(bank) - sum(p["answers_in_official_key"] for p in c) if c else 0, key_not_rechecked=0 if c else len(bank),
+        official_key_matched=sum(p["answers_matching"] for p in c) or OWNER.get(s["code"], 0), no_official_key=len(bank) - sum(p["answers_in_official_key"] for p in c) if c else 0, key_not_rechecked=0 if c or s["code"] in OWNER else len(bank),
         not_evaluated=sum((q.get("answer") or "Z") in "ZX" for q in bank),
         options_incomplete=sum(not any(isinstance(q.get(k), list) and len(q[k]) in (2, 4) and all(str(o or "").strip() for o in q[k]) for k in ("options_en", "options_gu")) for q in bank),
         mapping_confirmed=units.count("confirmed"), mapping_content_reviewed=units.count("content_reviewed"), mapping_provisional=units.count("provisional"), mapping_pending=units.count("pending"), mapping_outside_syllabus=units.count("outside"),

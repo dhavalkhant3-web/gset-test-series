@@ -10,7 +10,7 @@
 | --- | --- |
 | Subjects with questions | 31 |
 | Paper-II questions | 31,084 |
-| Answers that match the official key | 28,950 |
+| Answers that match the official key | 30,948 |
 | No official key exists (not scored) | 136 |
 | Not scored in total | 217 |
 | Review flags | 931 |
@@ -36,7 +36,7 @@
 - 272 Public Administration flags were cleared on evidence (`audit/public_administration_flag_review.json`); 28 stay.
 - 1,050 English, 1,300 Law and 1,300 Physical Education questions were compared with the official papers page by page. 10 English, 87 Law and 17 Physical Education questions were corrected without changing an answer, and the poem missing from five questions of September 2018 was added.
 - 154 more flags were cleared with a recorded reason (`audit/flags_cleared.json`).
-- Chemistry: 557 questions were compared with the printed page (319 with stored crops, the rest with five whole papers sent on 29 December). 101 were corrected, some with a wrong option. Two figures were moved to the right question and two wrong figures were removed (`audit/chemistry_crop_check.json`).
+- Chemistry: all 1,300 questions were compared with the printed page. 242 were corrected, some with a wrong option. Two figures were moved to the right question and two wrong figures were removed (`audit/chemistry_crop_check.json`).
 - 17 new flags: 9 questions that two official keys answer differently, and 8 that need a printed page.
 - Syllabus units: 7,895 questions read in short form, 123 moved to a better unit.
 - Tests: 21 app tests (14 before). The bank validator now also checks unscored Mathematics, unit references, Gujarati script, scanning noise and Paper-I.

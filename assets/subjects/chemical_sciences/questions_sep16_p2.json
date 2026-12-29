@@ -209,8 +209,8 @@
     "paper_id": "chemical_sep16",
     "paperId": "chemical_sep16",
     "question_no": 6,
-    "question_en": "In the reactions (1) and (2): nH₂O + Cl⁻ ⇌ [Cl(H₂O)ₙ]⁻ (1); 6H₂O + Mg²⁺ ⇌ [Mg(H₂O)₆]²⁺ (2), water behaves as :",
-    "question_gu": "In the reactions (1) and (2): nH₂O + Cl⁻ ⇌ [Cl(H₂O)ₙ]⁻ (1); 6H₂O + Mg²⁺ ⇌ [Mg(H₂O)₆]²⁺ (2), water behaves as :",
+    "question_en": "In the reactions (1) and (2): nH₂O + Cl⁻ → [Cl(H₂O)ₙ]⁻ (1); 6H₂O + Mg²⁺ → [Mg(H₂O)₆]²⁺ (2), water behaves as :",
+    "question_gu": "In the reactions (1) and (2): nH₂O + Cl⁻ → [Cl(H₂O)ₙ]⁻ (1); 6H₂O + Mg²⁺ → [Mg(H₂O)₆]²⁺ (2), water behaves as :",
     "options_en": [
       "An acid in both (1) and (2) reactions",
       "An acid in (1) and a base in (2) reaction",
@@ -376,13 +376,13 @@
     "question_en": "Which of the following species is the strongest Brønsted-Lowry base in water ?",
     "question_gu": "Which of the following species is the strongest Brønsted-Lowry base in water ?",
     "options_en": [
-      "NH²⁻",
+      "NH₂⁻",
       "NH₃",
       "CO₃²⁻",
       "F⁻"
     ],
     "options_gu": [
-      "NH²⁻",
+      "NH₂⁻",
       "NH₃",
       "CO₃²⁻",
       "F⁻"
@@ -701,8 +701,8 @@
     "paper_id": "chemical_sep16",
     "paperId": "chemical_sep16",
     "question_no": 18,
-    "question_en": "NaCl dissociates into neutral atoms and also ions, considering the ionization potential of Na to be 5.14 eV, electron affinity of Cl⁻ is 3.65 eV, the energy difference for the two processes is :",
-    "question_gu": "NaCl dissociates into neutral atoms and also ions, considering the ionization potential of Na to be 5.14 eV, electron affinity of Cl⁻ is 3.65 eV, the energy difference for the two processes is :",
+    "question_en": "NaCl dissociates into neutral atoms and also to ions, considering the ionization potential of Na to be 5.14 eV, electron affinity of Cl⁻ is 3.65 eV, the energy difference for the two processes is :",
+    "question_gu": "NaCl dissociates into neutral atoms and also to ions, considering the ionization potential of Na to be 5.14 eV, electron affinity of Cl⁻ is 3.65 eV, the energy difference for the two processes is :",
     "options_en": [
       "5.14 eV",
       "8.79 eV",
@@ -828,13 +828,13 @@
     "question_gu": "The order of the point group represents :",
     "options_en": [
       "The sum of squares of the characters of the irreducible representations",
-      "The sum of squares of the characters of the reducible representation",
+      "The sum of squares of the characters of the reducible representations",
       "The number of reducible representations",
       "The number of irreducible representations"
     ],
     "options_gu": [
       "The sum of squares of the characters of the irreducible representations",
-      "The sum of squares of the characters of the reducible representation",
+      "The sum of squares of the characters of the reducible representations",
       "The number of reducible representations",
       "The number of irreducible representations"
     ],
@@ -1033,13 +1033,13 @@
     "question_gu": "Which of the following gives NMR spectrum ?",
     "options_en": [
       "¹²₆C",
-      "¹⁶₈O",
+      "¹³₆C",
       "¹⁴₆C",
       "²₁H"
     ],
     "options_gu": [
       "¹²₆C",
-      "¹⁶₈O",
+      "¹³₆C",
       "¹⁴₆C",
       "²₁H"
     ],
@@ -1155,16 +1155,16 @@
     "question_en": "Heat capacity Cₚ is defined as :",
     "question_gu": "Heat capacity Cₚ is defined as :",
     "options_en": [
+      "−(∂E/∂T)ₚ",
       "(∂E/∂T)ₚ",
-      "(∂E/∂T)ᵥ",
       "(∂H/∂T)ₚ",
-      "(∂H/∂T)ᵥ"
+      "−(∂H/∂T)ₚ"
     ],
     "options_gu": [
+      "−(∂E/∂T)ₚ",
       "(∂E/∂T)ₚ",
-      "(∂E/∂T)ᵥ",
       "(∂H/∂T)ₚ",
-      "(∂H/∂T)ᵥ"
+      "−(∂H/∂T)ₚ"
     ],
     "answer": "C",
     "topic": "Chemical Sciences",

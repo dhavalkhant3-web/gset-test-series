@@ -1,12 +1,12 @@
 # Final release checklist
 
-**Not ready for public release.** State on 29 December 2026, version 1.72.0 (74).
+**Not ready for public release.** State on 29 December 2026, version 1.73.0 (75).
 
 | Gate | State |
 | --- | --- |
 | All 31 subject banks audited | Done |
-| Official papers accounted for | Open: 14 PDFs needed, see `PDFs_PENDING.md`; 3 subjects have none |
-| Answers compared with the official keys | Done: 28,950 match, 136 have no key |
+| Official papers accounted for | Done for the 33 subjects in the app; 3 subjects have none |
+| Answers compared with the official keys | Done: 30,948 match, 136 have no key |
 | Unresolved questions show a review note | Done: 931 |
 | Gujarati text | Done: none missing; a native reader should sample it |
 | Syllabus units documented | Done; 8,349 wait for an expert |

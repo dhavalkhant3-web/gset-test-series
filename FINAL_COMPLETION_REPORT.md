@@ -1,12 +1,12 @@
 # Final completion report
 
-28 December 2026. **The project is not complete and not ready for public release.**
+29 December 2026. **The project is not complete and not ready for public release.**
 
 1. **Subjects:** 33 integrated, 3 hidden because no official papers are available.
-2. **Unique Paper-II questions:** 31,084, including 1,298 for Computer Science & Applications and 700 for Philosophy, supplied by the owner on 28 December and not checked again against the official PDFs.
+2. **Unique Paper-II questions:** 31,084, including 1,298 for Computer Science & Applications and 700 for Philosophy, supplied by the owner on 28 December and compared with the official papers and keys on 29 December.
 3. **Counts by subject:** `COMPLETION_LEDGER.md`.
-4. **Source verification:** 29,072 are marked as compared with the printed paper, but the mark is not equally strong everywhere. In Chemistry 557 questions were compared again and 101 needed a correction; 743 are still to be compared again. See `reports/MASTER_SUBJECT_PROGRESS.md`. 14 are not: Visual Art, where the official key is in doubt. English (1,050), Law (1,300) and Physical Education (1,300) were completed on 28 December.
-5. **Answer keys:** 28,950 of 28,950 answers match the official key. 136 Mathematics questions have no official key and are not scored; see `reports/MATHEMATICS_136_INVESTIGATION.md`.
+4. **Source verification:** 31,070 are marked as compared with the printed paper, but the mark is not equally strong everywhere. All 1,300 Chemistry questions were compared again with the papers and 242 needed a correction. See `reports/MASTER_SUBJECT_PROGRESS.md`. 14 are not: Visual Art, where the official key is in doubt. English (1,050), Law (1,300) and Physical Education (1,300) were completed on 28 December.
+5. **Answer keys:** 30,948 of 30,948 answers match the official key. 136 Mathematics questions have no official key and are not scored; see `reports/MATHEMATICS_136_INVESTIGATION.md`.
 6. **Syllabus units:** 22,631 confirmed, 7,895 read in short form by Claude and waiting for an expert, 420 doubtful, 34 missing, 104 outside the syllabus.
 7. **Review flags:** 931 (1,255 on 27 December). Sheets for the experts: `reports/EXPERT_REVIEW_GUIDE.md`.
 8. **Figures:** all linked files exist; no question marked with a figure lacks it.
@@ -32,7 +32,7 @@
 
 ## Next action
 
-The Gujarati of Geography, Physical Education, Law, History and Social Work is copied. Next: when they arrive, the other 14 Chemistry papers, November 2025 and December 2024 first.
+The Gujarati is complete, and Chemistry, Computer Science and Philosophy are compared with the papers. Next: the 1,242 texts the machine could not match, the expert sheets, the phone test and signing.
 
 ## Paper-reading tool
 

@@ -1,6 +1,6 @@
 # Completion ledger
 
-Updated 28 December 2026. Question-level records: `reports/audit/completion_ledger.jsonl`.
+Updated 29 December 2026. Question-level records: `reports/audit/completion_ledger.jsonl`.
 
 COMPLETED: done. VERIFIED: done and checked by a test or a source. PENDING: can continue. BLOCKED: needs something from outside. NEEDS HUMAN REVIEW: a person has to judge.
 
@@ -10,12 +10,13 @@ COMPLETED: done. VERIFIED: done and checked by a test or a source. PENDING: can 
 | `pubspec.yaml` and `syllabus_units.json` conflicts | COMPLETED | |
 | Physical Sciences (38) and Chemical Sciences (34) wrong answers | VERIFIED | Compared with the official keys |
 | Gujarati, Sanskrit, History and English empty or unscored answers | VERIFIED | Compared with the official keys |
-| All answers that have an official key | VERIFIED | 28,950 of 28,950 |
+| All answers that have an official key | VERIFIED | 30,948 of 30,948 |
 | Mathematics without an official key | NEEDS HUMAN REVIEW | 136 investigated, not scored. `reports/MATHEMATICS_136_INVESTIGATION.md` |
 | English text | VERIFIED | All 1,050 open questions compared with the official papers; record in `reports/audit/print_verification.json` |
 | Law text | VERIFIED | All 1,300 questions (19 papers) compared with the official papers; 87 corrected, no answer changed. Printed Gujarati added for all 19 papers |
 | Physical Education text | VERIFIED | All 1,300 questions (19 papers) compared with the official papers; 17 corrected, no answer changed |
-| Chemistry text | PENDING | 557 questions compared with the printed page, 101 corrected. The other 743 need the 14 official papers in `reports/PDFs_PENDING.md` |
+| Chemistry text | COMPLETED | All 1,300 questions compared with the printed page, 242 corrected |
+| Computer Science and Philosophy against the official papers and keys | COMPLETED | 1,998 answers agree; Gujarati spelling of 47 Philosophy questions set to the print |
 | Visual Art, 14 questions | NEEDS HUMAN REVIEW | Text compared; official key in doubt |
 | 14 unclear Law questions | NEEDS HUMAN REVIEW | Corrected from the printed page, still flagged |
 | Public Administration flags | COMPLETED | 272 cleared on evidence, 28 kept |

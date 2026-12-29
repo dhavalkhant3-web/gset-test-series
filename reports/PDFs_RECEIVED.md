@@ -110,3 +110,6 @@ Chemical Sciences (03): the question papers and final keys of July 2006, October
 Gujarati (06): the question paper and key of December 2003. All 50 answers agree. The paper itself prints options A and D of Q21 alike, so the note stays.
 
 Geography (24): one question file (JSON) for November 2025. All 100 answers agree with the app; it holds no Gujarati.
+
+
+Chemical Sciences (03): the other 14 question papers with their final keys, 19 papers in all. Computer Science & Applications (19): 19 papers, 19 final keys and the syllabus. Philosophy (22): 8 papers, 8 final keys and the syllabus. Used to compare all 3,298 answers (all agree) and all texts. The files are not stored in the repository.

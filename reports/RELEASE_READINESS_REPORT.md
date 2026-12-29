@@ -5,10 +5,10 @@
 | Gate | State |
 | --- | --- |
 | Build and automated tests | PASS |
-| Answers match official keys | PASS, 28,950 of 28,950 |
+| Answers match official keys | PASS, 30,948 of 30,948 |
 | Questions without a key are not scored | PASS |
 | Law and Physical Education compared with the print | DONE, 2,600 questions |
-| Chemistry text compared with the print | OPEN, 743 questions |
+| Chemistry text compared with the print | PASS, all 1,300 |
 | Visual Art, 14 questions | OPEN, official keys in doubt |
 | Review flags | OPEN, 931 |
 | Syllabus units | OPEN, 420 doubtful, 7,895 to be confirmed; affects unit-wise tests |

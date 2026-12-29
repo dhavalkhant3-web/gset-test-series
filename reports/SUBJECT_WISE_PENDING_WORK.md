@@ -56,9 +56,9 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 
 ## Chemical Sciences (03)
 
-- Compare the text of 743 questions with the printed pages. Start with November 2025 and December 2024.
-- 4 questions where Gujarati differs or is unclear.
 - 4 official keys that look wrong.
+- 3 questions where Gujarati differs or is unclear.
+- 1 print or scan problems.
 
 ## Life Sciences (04)
 
@@ -146,7 +146,6 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 
 ## Computer Science & Applications (19)
 
-- Compare 1,298 answers and texts with the official keys and papers. The owner's file says this was done; it was not checked again here.
 - 18 questions without a syllabus unit.
 - 1,280 syllabus units read by Claude, for an expert to confirm.
 
@@ -164,7 +163,6 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 
 ## Philosophy (22)
 
-- Compare 700 answers and texts with the official keys and papers. The owner's file says this was done; it was not checked again here.
 - 32 questions where Gujarati differs or is unclear.
 - 2 print or scan problems.
 - 1 official keys that look wrong.

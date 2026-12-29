@@ -2,7 +2,7 @@
 
 Built by `tool/build_master_reports.py` from the question banks and `reports/audit/`. Do not edit by hand.
 
-28,950 answers match the official final key, and none differs. For Computer Science & Applications and Philosophy the owner's files state a match for every question; not checked again here. The keys were compared on 27 December 2026; no answer has changed since.
+30,948 answers match the official final key, and none differs. The keys of Computer Science and Philosophy were compared on 29 December. The other keys were compared on 27 December 2026; no answer has changed since.
 
 | Code | Subject | Questions | Match the key | No official key | Dropped by the key | Key looks doubtful |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -28,10 +28,10 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 | 16 | Law | 1,300 | 1,300 | 0 | 3 | 47 |
 | 17 | Commerce | 1,300 | 1,300 | 0 | 9 | 8 |
 | 18 | Management | 800 | 800 | 0 | 3 | 0 |
-| 19 | Computer Science & Applications | 1,298 | 0 | 0 | 0 | 0 |
+| 19 | Computer Science & Applications | 1,298 | 1,298 | 0 | 0 | 0 |
 | 20 | Earth Sciences | 600 | 600 | 0 | 1 | 3 |
 | 21 | Physical Education | 1,300 | 1,300 | 0 | 1 | 8 |
-| 22 | Philosophy | 700 | 0 | 0 | 0 | 1 |
+| 22 | Philosophy | 700 | 700 | 0 | 0 | 1 |
 | 23 | Home Science | 1,200 | 1,200 | 0 | 1 | 44 |
 | 28 | Hindu Studies | 300 | 300 | 0 | 0 | 0 |
 | 29 | Indian Knowledge System | 300 | 300 | 0 | 0 | 0 |

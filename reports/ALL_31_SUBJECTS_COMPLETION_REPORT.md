@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mathematical Sciences | 1,436 | 1,300 | 1,300 | 136 | not run | 0 | 0 | 0 | - |
 | 02 | Physical Sciences | 1,300 | 1,283 | 1,300 | 17 | not run | 0 | 0 | 0 | - |
-| 03 | Chemical Sciences | 1,300 | 1,292 | 1,300 | 8 | not run | 0 | 0 | 0 | - |
+| 03 | Chemical Sciences | 1,300 | 1,292 | 1,300 | 8 | 0 | 0 | 0 | 0 | - |
 | 04 | Life Sciences | 1,300 | 1,225 | 1,300 | 7 | 48 | 0 | 21 | 0 | - |
 | 05 | Hindi | 1,300 | 433 | 1,300 | 4 | not run | 0 | 863 | 0 | - |
 | 06 | Gujarati | 1,300 | 1,179 | 1,300 | 5 | not run | 0 | 116 | 0 | - |
@@ -22,10 +22,10 @@
 | 16 | Law | 1,300 | 0 | 1,300 | 95 | 0 | 0 | 1,231 | 69 | 0 |
 | 17 | Commerce | 1,300 | 1,213 | 1,300 | 14 | 69 | 0 | 0 | 6 | 0 |
 | 18 | Management | 800 | 0 | 800 | 3 | 42 | 0 | 800 | 0 | - |
-| 19 | Computer Science & Applications | 1,298 | 0 | not rechecked | 0 | not run | 0 | 1,298 | 0 | - |
+| 19 | Computer Science & Applications | 1,298 | 0 | 1,298 | 0 | 0 | 0 | 1,298 | 0 | - |
 | 20 | Earth Sciences | 600 | 543 | 600 | 3 | 54 | 0 | 0 | 0 | - |
 | 21 | Physical Education | 1,300 | 0 | 1,300 | 30 | 0 | 0 | 1,300 | 0 | 0 |
-| 22 | Philosophy | 700 | 0 | not rechecked | 35 | not run | 0 | 700 | 0 | 0 |
+| 22 | Philosophy | 700 | 0 | 700 | 35 | 0 | 0 | 700 | 0 | 0 |
 | 23 | Home Science | 1,200 | 1,101 | 1,200 | 47 | 54 | 0 | 0 | 0 | 0 |
 | 24 | Geography | 700 | 660 | 700 | 40 | 0 | 0 | 0 | 0 | 0 |
 | 25 | Social Work | 600 | 581 | 600 | 14 | 0 | 0 | 5 | 0 | 0 |
@@ -37,6 +37,6 @@
 | 31 | Performing Art - Dance/Drama/Theatre | 300 | 232 | 300 | 0 | 63 | 0 | 2 | 4 | 0 |
 | 32 | Public Administration | 300 | 272 | 300 | 28 | 12 | 0 | 0 | 0 | - |
 | 33 | Visual Art | 300 | 239 | 300 | 14 | 50 | 14 | 5 | 0 | - |
-|  | **Total** | 31,084 | 21,001 | 28,950 | 931 | 1,242 | 14 | 8,349 | 104 | 0 |
+|  | **Total** | 31,084 | 21,001 | 30,948 | 931 | 1,242 | 14 | 8,349 | 104 | 0 |
 
 Hidden until official papers are supplied: Indian Culture (34), Yoga (35), Statistics (36).

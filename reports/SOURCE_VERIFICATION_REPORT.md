@@ -23,9 +23,13 @@ Every ID is in `audit/text_match_classes.json`. They are not confirmed errors, a
 
 All 1,050 open English questions (16 papers), all 1,300 Law questions (19 papers) and all 1,300 Physical Education questions (19 papers). Each page of the official PDF was opened and read by Claude, and also read by machine. 10 English, 87 Law and 17 Physical Education questions were corrected. No answer letter was changed. The most serious errors were options that repeated or missed a line, for example Physical Education December 2021 Q28 and December 2019 Q48. Where the paper itself has a clear misprint and the app already showed the right word, the app text was kept and the difference recorded. 15 flags about cut lines were cleared, and the poem missing from September 2018 Q96 to Q100 was added. Record: `audit/print_verification.json`.
 
-## Chemistry: the mark is weaker than it looks
+## Chemistry: all texts compared again
 
-All 1,300 Chemistry questions were marked as compared in an earlier round. On 28 December, 319 of them were compared with the page crops stored in the project, and 30 needed a correction. On 29 December the whole papers of July 2006, October 2011, August 2017, December 2021 and November 2023 were compared: 71 of the texts seen for the first time were corrected. The remaining 743, in 14 papers, may hold similar errors. They keep the mark, but should be compared again when the papers arrive. The Gujarati fields of 106 Chemistry questions held explanations or an unofficial translation and now show the English text; the removed text is in `audit/chemistry_unofficial_gujarati_removed.json`. `MASTER_SUBJECT_PROGRESS.md` explains how strong the mark is for each subject.
+All 1,300 Chemistry questions were marked as compared in an earlier round. On 28 December, 319 of them were compared with the page crops stored in the project, and 30 needed a correction. On 29 December every other question was compared with the 19 papers the owner sent. In all, 242 questions needed a correction; November 2025 Q18, Q19 and Q20 held other questions than the paper and were replaced by the printed ones. No answer changed. The Gujarati fields of 106 Chemistry questions held explanations or an unofficial translation and now show the English text; the removed text is in `audit/chemistry_unofficial_gujarati_removed.json`. `MASTER_SUBJECT_PROGRESS.md` explains how strong the mark is for each subject.
+
+## Computer Science and Philosophy
+
+On 29 December all 1,298 Computer Science and 700 Philosophy questions were compared with the official papers, word by word against a machine reading, and every difference was looked at. Computer Science needed no correction. In 47 Philosophy questions the Gujarati spelling was set back to the print; the list is in `audit/philosophy_exact_spelling.json`.
 
 ## Earlier cleanup and open points
 
