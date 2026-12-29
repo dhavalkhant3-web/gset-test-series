@@ -6,7 +6,7 @@
 | --- | --- |
 | Phone test | `PHONE_TESTING_CHECKLIST.md` |
 | 14 Law questions checked against the print | Compare the images in `evidence/law_unclear` with the app text and confirm |
-| Five hidden subjects | Official papers, final keys and syllabus |
+| Three hidden subjects | Official papers, final keys and syllabus |
 | Signed build | Four secrets, see `ANDROID_RELEASE_GUIDE.md` |
 | Updates of PR #22 | Turn them off in the tool that pushes them |
 | Merge | Your approval of PR #33 |
@@ -17,7 +17,7 @@ Sheets to fill in: `EXPERT_REVIEW_GUIDE.md`.
 
 | Item | Questions |
 | --- | --- |
-| Official key looks doubtful | 370 |
+| Official key looks doubtful | 372 |
 | Mathematics without an official answer | 136 |
 | Second content review: Public Administration 28, Music 126, Hindu Studies 9 | 163 |
 | Syllabus unit doubtful | 420 |
@@ -33,7 +33,7 @@ Sheets to fill in: `EXPERT_REVIEW_GUIDE.md`.
 | Copy the printed Gujarati text once the papers in `PDFs_PENDING.md` arrive | 1,594 |
 | Compare Chemistry text with the print, same file | 981 |
 | Wording not matched by machine | 1,381 |
-| Gujarati and English differ, or Gujarati is unclear | 95 |
-| Print, scan or other notes | 79 |
+| Gujarati and English differ, or Gujarati is unclear | 166 |
+| Print, scan or other notes | 76 |
 
 Groups overlap; one question can be in several.
