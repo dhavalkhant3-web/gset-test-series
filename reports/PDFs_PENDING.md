@@ -11,23 +11,14 @@ Please attach these in the chat. Only question papers are needed. All final keys
 | 3 | Social Work | November 2022 (exam date 6 November 2022) | [nov2225.pdf](https://gujaratset.ac.in/assets/papers/paperII/nov22/nov2225.pdf) | Gujarati text of Q1-Q100 (100) |
 | 4 | Social Work | November 2023 (exam date 26 November 2023) | [nov2325.pdf](https://gujaratset.ac.in/assets/papers/paperII/nov23/nov2325.pdf) | Gujarati text of Q1-Q100 (100) |
 | 5 | Social Work | December 2024 (exam date 1 December 2024) | [dec2425.pdf](https://gujaratset.ac.in/assets/papers/paperII/dec24/dec2425.pdf) | Gujarati text of Q1-Q94 (94) |
-| 6 | History | history_jan02 | [jan0208.pdf](https://gujaratset.ac.in/assets/papers/paperII/jan02/jan0208.pdf) | Gujarati text of Q1-Q50 (50) |
-| 7 | History | history_jul04 | [jy0408.pdf](https://gujaratset.ac.in/assets/papers/paperII/jy04/jy0408.pdf) | Gujarati text of Q1-Q50 (50) |
-| 8 | History | history_jul06 | [jy0608.pdf](https://gujaratset.ac.in/assets/papers/paperII/jy06/jy0608.pdf) | Gujarati text of Q1-Q50 (50) |
-| 9 | History | history_sep16 | [sept1608.pdf](https://gujaratset.ac.in/assets/papers/paperII/sept16/sept1608.pdf) | Gujarati text of Q1-Q50 (50) |
-| 10 | History | history_dec19 | [dec1908.pdf](https://gujaratset.ac.in/assets/papers/paperII/dec19/dec1908.pdf) | Gujarati text of Q1-Q100 (100) |
-| 11 | History | history_dec21 | [dec2108.pdf](https://gujaratset.ac.in/assets/papers/paperII/dec21/dec2108.pdf) | Gujarati text of Q1-Q100 (100) |
-| 12 | History | history_nov22 | [nov2208.pdf](https://gujaratset.ac.in/assets/papers/paperII/nov22/nov2208.pdf) | Gujarati text of Q1-Q100 (100) |
-| 13 | History | history_nov23 | [nov2308.pdf](https://gujaratset.ac.in/assets/papers/paperII/nov23/nov2308.pdf) | Gujarati text of Q1-Q100 (100) |
-| 14 | History | history_dec24 | [dec2408.pdf](https://gujaratset.ac.in/assets/papers/paperII/dec24/dec2408.pdf) | Gujarati text of Q1-Q100 (100) |
-| 15 | History | history_nov25 | [nov2508.pdf](https://gujaratset.ac.in/assets/papers/paperII/nov25/nov2508.pdf) | Gujarati text of Q1-Q100 (100) |
-| 16 | Chemical Sciences | December 2021 | [dec2103.pdf](https://gujaratset.ac.in/assets/papers/paperII/dec21/dec2103.pdf) | whole paper, Q6 first |
-| 17 | Chemical Sciences | November 2023 | [nov2303.pdf](https://gujaratset.ac.in/assets/papers/paperII/nov23/nov2303.pdf) | whole paper, Q73 first |
-| 18 | Chemical Sciences | August 2017 | [aug1703.pdf](https://gujaratset.ac.in/assets/papers/paperII/aug17/aug1703.pdf) | Q44 |
-| 19 | Chemical Sciences | July 2006 | [jy0603.pdf](https://gujaratset.ac.in/assets/papers/paperII/jy06/jy0603.pdf) | Q18 and Q27 |
-| 20 | Chemical Sciences | October 2011 | [oct1103.pdf](https://gujaratset.ac.in/assets/papers/paperII/oct11/oct1103.pdf) | Q30 |
-| 21 | Gujarati | December 2003 | [dec0306.pdf](https://gujaratset.ac.in/assets/papers/paperII/dec03/dec0306.pdf) | Q21 |
-| 22 | Hindu Studies | November 2023 | [nov2328.pdf](https://gujaratset.ac.in/assets/papers/paperII/nov23/nov2328.pdf) | Gujarati text of Q1-Q100 (100) |
+| 6 | History | history_sep16 | [sept1608.pdf](https://gujaratset.ac.in/assets/papers/paperII/sept16/sept1608.pdf) | Gujarati text of Q1-Q50 (50) |
+| 7 | Chemical Sciences | December 2021 | [dec2103.pdf](https://gujaratset.ac.in/assets/papers/paperII/dec21/dec2103.pdf) | whole paper, Q6 first |
+| 8 | Chemical Sciences | November 2023 | [nov2303.pdf](https://gujaratset.ac.in/assets/papers/paperII/nov23/nov2303.pdf) | whole paper, Q73 first |
+| 9 | Chemical Sciences | August 2017 | [aug1703.pdf](https://gujaratset.ac.in/assets/papers/paperII/aug17/aug1703.pdf) | Q44 |
+| 10 | Chemical Sciences | July 2006 | [jy0603.pdf](https://gujaratset.ac.in/assets/papers/paperII/jy06/jy0603.pdf) | Q18 and Q27 |
+| 11 | Chemical Sciences | October 2011 | [oct1103.pdf](https://gujaratset.ac.in/assets/papers/paperII/oct11/oct1103.pdf) | Q30 |
+| 12 | Gujarati | December 2003 | [dec0306.pdf](https://gujaratset.ac.in/assets/papers/paperII/dec03/dec0306.pdf) | Q21 |
+| 13 | Hindu Studies | November 2023 | [nov2328.pdf](https://gujaratset.ac.in/assets/papers/paperII/nov23/nov2328.pdf) | Gujarati text of Q1-Q100 (100) |
 
 Philosophy December 2019: neither the paper nor the key was in the owner's package. Send both if Philosophy was held that year.
 

@@ -1,11 +1,11 @@
 {
- "data_commit": "0244d041607ecbc43b5dbb54e0d8aac10fb74bf6",
+ "data_commit": "3991a127a9252d3df8b203f0a627a101725a3aef",
  "subjects_with_banks": 33,
  "totals": {
   "papers": 426,
   "total": 31084,
-  "active": 30158,
-  "review_only": 926,
+  "active": 30157,
+  "review_only": 927,
   "source_marked_verified": 31070,
   "official_key_matched": 28950,
   "no_official_key": 136,
@@ -18,7 +18,7 @@
   "mapping_pending": 34,
   "mapping_outside_syllabus": 104,
   "text_machine_matched": 19868,
-  "gujarati_text_missing": 1394
+  "gujarati_text_missing": 644
  },
  "subjects": [
   {
@@ -188,8 +188,8 @@
    "medium": "English",
    "papers": 14,
    "total": 1000,
-   "active": 983,
-   "review_only": 17,
+   "active": 982,
+   "review_only": 18,
    "source_marked_verified": 1000,
    "text_machine_matched": 916,
    "official_key_matched": 1000,
@@ -202,7 +202,7 @@
    "mapping_provisional": 24,
    "mapping_pending": 0,
    "mapping_outside_syllabus": 25,
-   "gujarati_text_missing": 800,
+   "gujarati_text_missing": 50,
    "status": "REVIEW_REQUIRED"
   },
   {
