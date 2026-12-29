@@ -12,8 +12,8 @@
 8. **Figures:** all linked files exist; no question marked with a figure lacks it.
 9. **Languages:** every Gujarati text known to be printed in the official papers is in the app. Papers printed without Gujarati, such as Hindu Studies November 2023, show English.
 10. **Duplicates:** no duplicate question IDs.
-11. **Tests:** 10 of 10 validators pass on the current data. 21 of 21 app tests passed on `6518a17f`.
-12. **GitHub Actions:** all 8 runs passed on `6518a17f`. The failed Geography run 52220028853 belongs to PR #22; see `reports/AUTOMATED_TEST_REPORT.md`.
+11. **Tests:** 10 of 10 validators pass on the current data. 21 of 21 app tests passed on `1b90e108`.
+12. **GitHub Actions:** all 8 runs passed on `1b90e108`. The failed Geography run 52220028853 belongs to PR #22; see `reports/AUTOMATED_TEST_REPORT.md`.
 13. **Debug APK:** version 1.73.0 (75) from `1b90e108`, 206,149,407 bytes, SHA-256 `27d85bca1c14423b40849b399e7cd8f45b00e5273e2adec4cffa21565cbc4096`. The build log confirms the version. The previous build was 1.72.0 (74) from `6518a17f`.
 14. **Signed APK and AAB:** not built.
 15. **Unresolved:** `reports/FINAL_PENDING_WORK.md`.
