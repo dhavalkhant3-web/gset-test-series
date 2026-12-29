@@ -1,24 +1,23 @@
 {
  "questions": 31084,
- "without_open_items": 20898,
+ "without_open_items": 20994,
  "open": {
-  "gujarati_text_missing": 100,
   "review_flag:dated_answer": 10,
-  "review_flag:gujarati_differs_or_unclear": 176,
+  "review_flag:gujarati_differs_or_unclear": 173,
   "review_flag:independent_review_pending": 163,
   "review_flag:no_official_answer": 136,
   "review_flag:not_evaluated_by_official_key": 2,
   "review_flag:official_key_doubtful": 375,
   "review_flag:other_note": 33,
-  "review_flag:print_or_scan_problem": 43,
+  "review_flag:print_or_scan_problem": 46,
   "syllabus_unit:content_reviewed": 7895,
   "syllabus_unit:outside": 104,
   "syllabus_unit:pending": 34,
   "syllabus_unit:provisional": 420,
-  "text_not_machine_matched:codes_or_short_options": 161,
-  "text_not_machine_matched:option_wording": 119,
-  "text_not_machine_matched:stem_not_found": 851,
-  "text_not_machine_matched:stem_partly_read": 142,
+  "text_not_machine_matched:codes_or_short_options": 155,
+  "text_not_machine_matched:option_wording": 103,
+  "text_not_machine_matched:stem_not_found": 843,
+  "text_not_machine_matched:stem_partly_read": 141,
   "text_not_proofread_by_eye": 14
  },
  "subjects": {
@@ -349,16 +348,16 @@
   "28": {
    "subject": "Hindu Studies",
    "questions": 300,
-   "without_open_items": 144,
+   "without_open_items": 240,
    "open": {
-    "gujarati_text_missing": 100,
-    "review_flag:gujarati_differs_or_unclear": 21,
+    "review_flag:gujarati_differs_or_unclear": 18,
     "review_flag:independent_review_pending": 9,
+    "review_flag:print_or_scan_problem": 3,
     "syllabus_unit:provisional": 8,
-    "text_not_machine_matched:codes_or_short_options": 16,
-    "text_not_machine_matched:option_wording": 25,
-    "text_not_machine_matched:stem_not_found": 16,
-    "text_not_machine_matched:stem_partly_read": 5
+    "text_not_machine_matched:codes_or_short_options": 10,
+    "text_not_machine_matched:option_wording": 9,
+    "text_not_machine_matched:stem_not_found": 8,
+    "text_not_machine_matched:stem_partly_read": 4
    }
   },
   "29": {

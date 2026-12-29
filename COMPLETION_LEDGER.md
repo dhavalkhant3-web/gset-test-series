@@ -26,7 +26,7 @@ COMPLETED: done. VERIFIED: done and checked by a test or a source. PENDING: can 
 | Expert-review sheets | COMPLETED | 1,136 questions in `reports/expert_review/`, guide in `reports/EXPERT_REVIEW_GUIDE.md` |
 | Outside the current syllabus | COMPLETED | 104 marked separately |
 | Figures | VERIFIED | Six Chemistry figures and one Psychology figure added; no broken links |
-| Gujarati text | BLOCKED | 100 missing (Hindu Studies). The paper is needed; see `reports/PDFs_PENDING.md` |
+| Gujarati text | COMPLETED | None missing. Hindu Studies November 2023 is printed in English and Sanskrit only. A native reader should still sample the text |
 | Three subjects without papers | BLOCKED | Hidden; official papers, keys and syllabus needed |
 | App fixes | VERIFIED | 21 of 21 tests passed on commit `631b60ad` |
 | Paper-reading tool | COMPLETED | `tool/paper_to_json.py`; drafts only |
@@ -66,7 +66,7 @@ COMPLETED: done. VERIFIED: done and checked by a test or a source. PENDING: can 
 | 25 | Social Work | 600 | 581 |
 | 26 | Environmental Sciences | 300 | 257 |
 | 27 | Forensic Science | 300 | 202 |
-| 28 | Hindu Studies | 300 | 144 |
+| 28 | Hindu Studies | 300 | 240 |
 | 29 | Indian Knowledge System | 300 | 262 |
 | 30 | Music | 300 | 125 |
 | 31 | Performing Art - Dance/Drama/Theatre | 300 | 232 |

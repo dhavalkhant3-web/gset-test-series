@@ -181,10 +181,10 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 
 ## Hindu Studies (28)
 
-- Gujarati text for 100 questions. Needs 1 official papers.
-- Look at the printed page for 62 questions whose text the machine could not match.
-- 21 questions where Gujarati differs or is unclear.
+- Look at the printed page for 31 questions whose text the machine could not match.
+- 18 questions where Gujarati differs or is unclear.
 - 9 questions waiting for a second content review.
+- 3 print or scan problems.
 - 8 doubtful syllabus units.
 
 ## Indian Knowledge System (29)

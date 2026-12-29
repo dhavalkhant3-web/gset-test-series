@@ -7,10 +7,10 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 | Reason | Questions |
 | --- | --- |
 | Official keys that look wrong | 375 |
-| Questions where Gujarati differs or is unclear | 176 |
+| Questions where Gujarati differs or is unclear | 173 |
 | Questions waiting for a second content review | 163 |
 | Questions without an official answer | 136 |
-| Print or scan problems | 43 |
+| Print or scan problems | 46 |
 | Other notes | 33 |
 | Answers that changed since the exam | 10 |
 | Questions the key drops, with a note | 2 |

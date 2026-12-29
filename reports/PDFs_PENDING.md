@@ -12,11 +12,8 @@ Please attach these in the chat. Only question papers are needed. All final keys
 | 4 | Chemical Sciences | July 2006 | [jy0603.pdf](https://gujaratset.ac.in/assets/papers/paperII/jy06/jy0603.pdf) | Q18 and Q27 |
 | 5 | Chemical Sciences | October 2011 | [oct1103.pdf](https://gujaratset.ac.in/assets/papers/paperII/oct11/oct1103.pdf) | Q30 |
 | 6 | Gujarati | December 2003 | [dec0306.pdf](https://gujaratset.ac.in/assets/papers/paperII/dec03/dec0306.pdf) | Q21 |
-| 7 | Hindu Studies | November 2023 | [nov2328.pdf](https://gujaratset.ac.in/assets/papers/paperII/nov23/nov2328.pdf) | Gujarati text of Q1-Q100 (100) |
 
 Philosophy December 2019: neither the paper nor the key was in the owner's package. Send both if Philosophy was held that year.
-
-Hindu Studies November 2023 may be an English-only paper. One look at any question page settles it.
 
 ## Do not send: already recovered
 

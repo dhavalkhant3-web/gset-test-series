@@ -103,4 +103,6 @@ History (08): the question papers and final keys of December 2002, December 2003
 
 Social Work (25): all 6 question papers, December 2019 to November 2025, with their final keys. Used for the Gujarati text of 494 questions, a second comparison of all 600 answers (all agree) and 25 English texts compared by eye. November 2023 Q30 had lost its list of four names and was corrected; four other English texts were brought to the exact print. Three official keys look doubtful and carry a note: November 2022 Q36, November 2023 Q2 and December 2024 Q73. The official answers were kept.
 
+Hindu Studies (28): the question paper of November 2023 and its final key. The questions are printed in English and Sanskrit only, so there is no Gujarati to copy. All 100 answers agree. All 100 texts were compared by eye; the verses of Q28 to Q30, which the app only pointed to, were added in full, and 10 other texts were brought to the exact print.
+
 Geography (24): one question file (JSON) for November 2025. All 100 answers agree with the app; it holds no Gujarati.

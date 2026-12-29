@@ -10,7 +10,7 @@
 6. **Syllabus units:** 22,631 confirmed, 7,895 read in short form by Claude and waiting for an expert, 420 doubtful, 34 missing, 104 outside the syllabus.
 7. **Review flags:** 938 (1,255 on 27 December). Sheets for the experts: `reports/EXPERT_REVIEW_GUIDE.md`.
 8. **Figures:** all linked files exist; no question marked with a figure lacks it.
-9. **Languages:** 100 questions have no Gujarati text and show English, all in Hindu Studies November 2023.
+9. **Languages:** every Gujarati text known to be printed in the official papers is in the app. Papers printed without Gujarati, such as Hindu Studies November 2023, show English.
 10. **Duplicates:** no duplicate question IDs.
 11. **Tests:** 10 of 10 validators pass on the current data. 21 of 21 app tests passed on `964fe9ab`.
 12. **GitHub Actions:** all 8 runs passed on `964fe9ab`. The failed Geography run 52220028853 belongs to PR #22; see `reports/AUTOMATED_TEST_REPORT.md`.
@@ -32,7 +32,7 @@
 
 ## Next action
 
-The Gujarati of Geography, Physical Education, Law, History and Social Work is copied. When the Hindu Studies paper of November 2023 arrives, see whether it prints Gujarati; then the Chemistry papers of December 2021 and November 2023.
+The Gujarati of Geography, Physical Education, Law, History and Social Work is copied. Next: when they arrive, the Chemistry papers of December 2021 and November 2023.
 
 ## Paper-reading tool
 

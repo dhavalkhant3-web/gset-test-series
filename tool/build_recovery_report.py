@@ -23,8 +23,8 @@ for p in load(ROOT / "reports/official_source_check.json")["papers"]:
     key[p["code"]] += p["answers_matching"]
 added = load(A / "gujarati_text_added.json")["papers"]
 pages = len(load(A / "recovered_page_images.json")["images"])
-PDFS = {"03": 5, "06": 1, "28": 1}
-assert all(PDFS[c] == sum(p["code"] == c for p in gu) for c in ("28",))
+PDFS = {"03": 5, "06": 1}
+assert not gu
 
 
 def bank(c):
@@ -112,7 +112,6 @@ One stored build file could not be opened from here: machine-read page data of C
 
 | Work | Questions | What it needs |
 | --- | --- | --- |
-| Copy Gujarati for Hindu Studies, if the paper prints it | {n(missing - in_hand)} | {PDFS['28']} PDF |
 | Compare Chemical Sciences text with the print | {n(chem['not_compared_with_a_page_in_this_check'])} | 5 PDFs for the known doubts; the other papers for a full check |
 | Look at the page where the machine could not match the text | {n(T('unread'))} | The page, by eye |
 | Review flags | {n(T('flags'))} | Mostly a subject expert |
@@ -127,6 +126,7 @@ One stored build file could not be opened from here: machine-read page data of C
 - Physical Education: all 19 papers with their final keys, received on 29 December. All 1,300 answers were compared again and match.
 - English: page images of most papers. That check is finished.
 - History: all 14 papers, received on 29 December.
+- Hindu Studies November 2023 with its final key, received on 29 December. It is printed in English and Sanskrit only; no question has Gujarati. All 100 answers and texts were compared.
 - Social Work: all 6 papers with their final keys, received on 29 December. All 600 answers were compared again and match.
 - Geography: all 8 papers with their final keys, received on 28 December. All 700 answers were compared again and match.
 - Paper-I: the PDFs in the repository.
@@ -141,7 +141,7 @@ Please do not send any of these.
 | --- | --- | --- | --- |
 """
 W = {"03": "December 2021 and November 2023 in full; August 2017 Q44; July 2006 Q18 and Q27; October 2011 Q30",
-     "06": "December 2003 Q21", "28": "November 2023: only to see whether Gujarati is printed (100 questions)"}
+     "06": "December 2003 Q21"}
 for i, c in enumerate(PDFS, 1):
     t += f"| {i} | {subjects[c]['name_en']} | {PDFS[c]} | {W[c]} |\n"
 blocked = [c for c in subjects if c not in R]
@@ -207,7 +207,7 @@ t += f"""
 ## 8. Next steps, in order
 
 1. **Law Gujarati: done on 29 December.** All 1,300 questions, spelled as printed.
-2. **When the PDFs arrive:** Chemical Sciences, Gujarati and Hindu Studies.
+2. **When the PDFs arrive:** Chemical Sciences and Gujarati.
 3. **Unmatched texts, {n(T('unread'))}.** Needs the pages. English, Law and Physical Education are already done.
 4. **Expert sheets** in `reports/expert_review/`: put the returned answers into the app.
 5. **At the end:** all checks, one test APK, your phone test, signing, then your approval to merge.
