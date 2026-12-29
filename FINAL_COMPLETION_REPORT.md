@@ -8,9 +8,9 @@
 4. **Source verification:** 29,072 are marked as compared with the printed paper, but the mark is not equally strong everywhere. In Chemistry 319 questions were compared again and 30 needed a correction; 981 are still to be compared again. See `reports/MASTER_SUBJECT_PROGRESS.md`. 14 are not: Visual Art, where the official key is in doubt. English (1,050), Law (1,300) and Physical Education (1,300) were completed on 28 December.
 5. **Answer keys:** 28,950 of 28,950 answers match the official key. 136 Mathematics questions have no official key and are not scored; see `reports/MATHEMATICS_136_INVESTIGATION.md`.
 6. **Syllabus units:** 22,631 confirmed, 7,895 read in short form by Claude and waiting for an expert, 420 doubtful, 34 missing, 104 outside the syllabus.
-7. **Review flags:** 925 (1,255 on 27 December). Sheets for the experts: `reports/EXPERT_REVIEW_GUIDE.md`.
+7. **Review flags:** 926 (1,255 on 27 December). Sheets for the experts: `reports/EXPERT_REVIEW_GUIDE.md`.
 8. **Figures:** all linked files exist; no question marked with a figure lacks it.
-9. **Languages:** 1,594 questions have no Gujarati text and show English. This includes 1,000 History questions that earlier reports missed.
+9. **Languages:** 1,394 questions have no Gujarati text and show English. This includes 800 History questions.
 10. **Duplicates:** no duplicate question IDs.
 11. **Tests:** 10 of 10 validators pass on the current data. 21 of 21 app tests passed on `8493a03b`.
 12. **GitHub Actions:** all 7 runs passed on `8493a03b`. The failed Geography run 52220028853 belongs to PR #22; see `reports/AUTOMATED_TEST_REPORT.md`.
@@ -32,7 +32,7 @@
 
 ## Next action
 
-The Gujarati of Geography, Physical Education and Law is copied. When the History and Social Work papers arrive, add their Gujarati, then the Chemistry papers of December 2021 and November 2023.
+The Gujarati of Geography, Physical Education and Law is copied. For History, 4 of 14 papers are copied. When the other History papers and the Social Work papers arrive, add their Gujarati, then the Chemistry papers of December 2021 and November 2023.
 
 ## Paper-reading tool
 
