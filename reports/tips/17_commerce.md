@@ -15284,15 +15284,15 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: C
-- Tip / Hint: The key gives management: grievances bring low output, absence and strife.
-- Concept to remember: Settle them early.
+- Tip / Hint: The worker who carries the grievance suffers first: his mind, work and pay all go down.
+- Concept to remember: Then output falls too.
 
 **Q40**
 
 - Question language: Gujarati
 - Correct answer: C
-- Tip / Hint: કી સંચાલન આપે છે: ફરિયાદથી ઉત્પાદન ઘટે, ગેરહાજરી અને ઝઘડા વધે.
-- Concept to remember: વહેલું નિરાકરણ.
+- Tip / Hint: ફરિયાદ જેના મનમાં હોય તે કર્મચારીને પહેલી અસર: મન, કામ અને કમાણી ઘટે.
+- Concept to remember: પછી ઉત્પાદન પણ ઘટે.
 
 **Q41**
 

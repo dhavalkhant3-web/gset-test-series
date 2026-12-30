@@ -14245,15 +14245,15 @@ The answer is the official final answer key. Tips are study notes written for th
 **Q16**
 
 - Question language: English
-- Correct answer: C (under review)
-- Tip / Hint: The key gives Community, but a group joined freely and formally is an association, so the key is doubtful.
+- Correct answer: C
+- Tip / Hint: A group joined freely and formally, with rules and an aim, is an association.
 - Concept to remember: Community: born into; association: joined.
 
 **Q16**
 
 - Question language: Gujarati
-- Correct answer: C (under review)
-- Tip / Hint: કી સમુદાય આપે છે, પણ સ્વેચ્છાએ અને ઔપચારિક રીતે જોડાય તે મંડળ છે; કી શંકાસ્પદ છે.
+- Correct answer: C
+- Tip / Hint: સ્વેચ્છાએ અને ઔપચારિક રીતે, નિયમ અને હેતુ સાથે જોડાઈએ તે મંડળ.
 - Concept to remember: સમુદાયમાં જન્મીએ, મંડળમાં જોડાઈએ.
 
 **Q17**

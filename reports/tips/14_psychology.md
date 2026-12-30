@@ -4710,14 +4710,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: B (under review)
-- Tip / Hint: The key gives blind spot, but the small centre with cones and no rods is the fovea (option A), so the key is doubtful.
+- Tip / Hint: The key gives pupil, but the pupil is the opening in the iris; the small centre with cones and no rods is the fovea (option A), so the key is doubtful.
 - Concept to remember: Blind spot has neither rods nor cones.
 
 **Q36**
 
 - Question language: Gujarati
 - Correct answer: B (under review)
-- Tip / Hint: કી અંધબિંદુ આપે છે, પણ મધ્યનો શંકુવાળો, દંડ વિનાનો ભાગ ફોવિયા (વિકલ્પ A) છે, એટલે કી શંકાસ્પદ છે.
+- Tip / Hint: કી કીકી (pupil) આપે છે, પણ તે આંખમાં પ્રકાશ જવાનું છિદ્ર છે; મધ્યનો શંકુવાળો, દંડ વિનાનો ભાગ ફોવિયા (વિકલ્પ A) છે, એટલે કી શંકાસ્પદ છે.
 - Concept to remember: અંધબિંદુમાં દંડ-શંકુ બંને નથી.
 
 **Q37**

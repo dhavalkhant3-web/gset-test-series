@@ -17837,15 +17837,15 @@ The answer is the official final answer key. Tips are study notes written for th
 **Q72**
 
 - Question language: English
-- Correct answer: A (under review)
-- Tip / Hint: The key gives Australia, but the first open university is generally said to be the Open University of the UK (1969), so the key is doubtful.
+- Correct answer: A
+- Tip / Hint: The Open University of the UK, 1969, is generally counted as the first.
 - Concept to remember: India's first: Hyderabad, 1982.
 
 **Q72**
 
 - Question language: Gujarati
-- Correct answer: A (under review)
-- Tip / Hint: કી ઓસ્ટ્રેલિયા આપે છે, પણ પહેલી મુક્ત યુનિવર્સિટી સામાન્ય રીતે યુકેની Open University (1969) ગણાય છે, એટલે કી શંકાસ્પદ છે.
+- Correct answer: A
+- Tip / Hint: યુકેની Open University, 1969, સામાન્ય રીતે પહેલી મુક્ત યુનિવર્સિટી ગણાય છે.
 - Concept to remember: ભારતની પહેલી: હૈદરાબાદ, 1982.
 
 **Q73**

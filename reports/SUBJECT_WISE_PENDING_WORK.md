@@ -77,7 +77,7 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 ## Sociology (09)
 
 - Look at the printed page for 97 questions whose text the machine could not match.
-- 49 official keys that look wrong.
+- 48 official keys that look wrong.
 - 12 questions where Gujarati differs or is unclear.
 - 1 questions the key drops, with a note.
 
@@ -105,7 +105,7 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 ## Education (13)
 
 - Look at the printed page for 48 questions whose text the machine could not match.
-- 40 official keys that look wrong.
+- 39 official keys that look wrong.
 
 ## Psychology (14)
 
@@ -141,7 +141,7 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 ## Management (18)
 
 - Look at the printed page for 42 questions whose text the machine could not match.
-- 28 official keys that look wrong.
+- 27 official keys that look wrong.
 - 2 answers that changed since the exam.
 - 1 print or scan problems.
 - 39 doubtful syllabus units.
@@ -159,8 +159,8 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 
 ## Physical Education (21)
 
+- 64 official keys that look wrong.
 - 22 questions where Gujarati differs or is unclear.
-- 8 official keys that look wrong.
 - 26 doubtful syllabus units.
 - 1,274 syllabus units read by Claude, for an expert to confirm.
 

@@ -766,8 +766,8 @@ The answer is the official final answer key. Tips are study notes written for th
 **Q59**
 
 - Question language: English
-- Correct answer: B (under review)
-- Tip / Hint: EIS is made for top management. The key gives managerial, so it looks doubtful.
+- Correct answer: B
+- Tip / Hint: Executive information system (EIS) is made for top management.
 - Concept to remember: TPS: clerks. MIS: middle. DSS: decisions. EIS: top.
 
 **Q60**

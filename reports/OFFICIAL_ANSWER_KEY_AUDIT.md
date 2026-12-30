@@ -18,19 +18,19 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 | 03 | Chemical Sciences | 1,300 | 1,300 | 0 | 7 | 4 |
 | 04 | Life Sciences | 1,300 | 1,300 | 0 | 1 | 9 |
 | 05 | Hindi | 1,300 | 1,300 | 0 | 2 | 20 |
-| 09 | Sociology | 1,300 | 1,300 | 0 | 2 | 49 |
+| 09 | Sociology | 1,300 | 1,300 | 0 | 2 | 48 |
 | 10 | Economics | 1,300 | 1,300 | 0 | 6 | 54 |
 | 11 | Political Science | 1,300 | 1,300 | 0 | 0 | 14 |
 | 12 | English | 1,300 | 1,300 | 0 | 12 | 25 |
-| 13 | Education | 1,300 | 1,300 | 0 | 2 | 40 |
+| 13 | Education | 1,300 | 1,300 | 0 | 2 | 39 |
 | 14 | Psychology | 1,300 | 1,300 | 0 | 0 | 62 |
 | 15 | Library & Information Science | 1,300 | 1,300 | 0 | 1 | 44 |
 | 16 | Law | 1,300 | 1,300 | 0 | 3 | 73 |
 | 17 | Commerce | 1,300 | 1,300 | 0 | 9 | 31 |
-| 18 | Management | 800 | 800 | 0 | 3 | 28 |
+| 18 | Management | 800 | 800 | 0 | 3 | 27 |
 | 19 | Computer Science & Applications | 1,298 | 1,298 | 0 | 0 | 0 |
 | 20 | Earth Sciences | 600 | 600 | 0 | 1 | 3 |
-| 21 | Physical Education | 1,300 | 1,300 | 0 | 1 | 8 |
+| 21 | Physical Education | 1,300 | 1,300 | 0 | 1 | 64 |
 | 22 | Philosophy | 700 | 700 | 0 | 0 | 14 |
 | 23 | Home Science | 1,200 | 1,200 | 0 | 1 | 53 |
 | 28 | Hindu Studies | 300 | 300 | 0 | 0 | 5 |
