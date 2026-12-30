@@ -167,8 +167,8 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 ## Philosophy (22)
 
 - 32 questions where Gujarati differs or is unclear.
+- 14 official keys that look wrong.
 - 2 print or scan problems.
-- 1 official keys that look wrong.
 - 700 syllabus units read by Claude, for an expert to confirm.
 
 ## Home Science (23)

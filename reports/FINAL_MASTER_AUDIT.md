@@ -13,7 +13,7 @@
 | Answers that match the official key | 30,948 |
 | No official key exists (not scored) | 136 |
 | Not scored in total | 217 |
-| Review flags | 1005 |
+| Review flags | 1018 |
 | Questions with no open item at all | 20,959 |
 | Marked as proofread against the printed paper | 29,072 |
 | Syllabus unit confirmed | 22,631 |
