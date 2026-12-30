@@ -52,7 +52,7 @@ One stored build file could not be opened from here: machine-read page data of C
 | Work | Questions | What it needs |
 | --- | --- | --- |
 | Look at the page where the machine could not match the text | 1,242 | The page, by eye |
-| Review flags | 1,036 | Mostly a subject expert |
+| Review flags | 1,050 | Mostly a subject expert |
 | Syllabus units read by Claude | 7,895 | Expert confirms |
 | Syllabus units doubtful or not set | 1,732 | Someone reads each question against the unit list; an expert decides the doubtful ones |
 | Mathematics questions without an official key | 136 | An official key, if one exists |
@@ -93,7 +93,7 @@ For Indian Culture (34), Yoga (35), Statistics (36): every Paper-II question pap
 | 05 | Hindi | 1,300 | 1,300 | 1,300* | 1,300* | not printed | - | 437 | 4 | 0 | 33.3% | PARTIAL |
 | 06 | Gujarati | 1,300 | 1,300 | 1,300* | 1,300* | 1,300 of 1,300 | 40 of 40 | 1,184 | 5 | 0 | 90.7% | PARTIAL |
 | 07 | Sanskrit | 850 | 850 | 850* | 850* | not printed | - | 850 | 19 | 0 | 97.8% | PARTIAL |
-| 08 | History | 1,000 | 1,000 | 1,000 | 1,000 | 998 of 1,000 | - | 951 | 18 | 0 | 93.5% | PARTIAL |
+| 08 | History | 1,000 | 1,000 | 1,000 | 1,000 | 998 of 1,000 | - | 951 | 32 | 0 | 92.3% | PARTIAL |
 | 09 | Sociology | 1,300 | 1,300 | 1,205 | 1,203 | 1,288 of 1,300 | 3 of 3 | 1,300 | 52 | 0 | 88.8% | PARTIAL |
 | 10 | Economics | 1,300 | 1,300 | 1,234 | 1,216 | 1,300 of 1,300 | - | 1,300 | 37 | 0 | 90.8% | PARTIAL |
 | 11 | Political Science | 1,300 | 1,300 | 1,152 | 1,145 | 1,297 of 1,300 | - | 1,300 | 27 | 0 | 86.2% | PARTIAL |
@@ -122,7 +122,7 @@ For Indian Culture (34), Yoga (35), Statistics (36): every Paper-II question pap
 | 34 | Indian Culture | 0 | - | - | - | - | - | - | - | All | 0% | BLOCKED |
 | 35 | Yoga | 0 | - | - | - | - | - | - | - | All | 0% | BLOCKED |
 | 36 | Statistics | 0 | - | - | - | - | - | - | - | All | 0% | BLOCKED |
-|  | **Total** | 31,084 | 30,948 | 30,086 | 29,828 | 0 missing | 455 of 455 | 22,631 | 1036 | 0 | 67.4% | 33 PARTIAL, 3 BLOCKED |
+|  | **Total** | 31,084 | 30,948 | 30,086 | 29,828 | 0 missing | 455 of 455 | 22,631 | 1050 | 0 | 67.3% | 33 PARTIAL, 3 BLOCKED |
 
 \* The files record these texts as checked against the paper, but the later machine check covered only the answers. For Hindi, Gujarati and Sanskrit the text column means the question in that language.
 
@@ -140,7 +140,7 @@ For Indian Culture (34), Yoga (35), Statistics (36): every Paper-II question pap
 - **Hindi (05):** 4 doubtful keys; expert confirms 853 units; 10 units doubtful or not set.
 - **Gujarati (06):** 3 doubtful keys; 2 print or scan problems; 116 units doubtful or not set.
 - **Sanskrit (07):** 18 doubtful keys; 1 other notes.
-- **History (08):** 14 doubtful keys; 2 Gujarati wordings to settle; 2 other notes; 24 units doubtful or not set; 25 outside the syllabus, keep or not.
+- **History (08):** 28 doubtful keys; 2 Gujarati wordings to settle; 2 other notes; 24 units doubtful or not set; 25 outside the syllabus, keep or not.
 - **Sociology (09):** look at 97 unmatched texts on the page; 39 doubtful keys; 12 Gujarati wordings to settle; 1 dropped questions with a note.
 - **Economics (10):** look at 84 unmatched texts on the page; 37 doubtful keys.
 - **Political Science (11):** look at 155 unmatched texts on the page; 14 doubtful keys; 3 Gujarati wordings to settle; 2 print or scan problems; 8 dated answers.

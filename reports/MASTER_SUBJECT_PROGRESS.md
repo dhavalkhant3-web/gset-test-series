@@ -10,7 +10,7 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 | 25 | Social Work | 6 | 600 | 600 | 600 | 0 | 5 | 31 | 0 | Partial |
 | 07 | Sanskrit | 11 | 850 | 850 | 850 | 0 | 0 | 19 | 0 | Partial |
 | 06 | Gujarati | 19 | 1,300 | 1,300 | 1,300 | 0 | 116 | 5 | 0 | Partial |
-| 08 | History | 14 | 1,000 | 1,000 | 1,000 | 0 | 24 | 18 | 0 | Partial |
+| 08 | History | 14 | 1,000 | 1,000 | 1,000 | 0 | 24 | 32 | 0 | Partial |
 | 27 | Forensic Science | 3 | 300 | 300 | 300 | 0 | 94 | 9 | 0 | Partial |
 | 26 | Environmental Sciences | 3 | 300 | 300 | 300 | 0 | 3 | 11 | 0 | Partial |
 | 01 | Mathematical Sciences | 19 | 1,436 | 1,436 | 1,300 | 0 | 0 | 136 | 0 | Partial |
@@ -39,7 +39,7 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 | 31 | Performing Art - Dance/Drama/Theatre | 3 | 300 | 300 | 300 | 0 | 2 | 0 | 0 | Partial |
 | 32 | Public Administration | 3 | 300 | 300 | 300 | 0 | 0 | 28 | 0 | Partial |
 | 33 | Visual Art | 3 | 300 | 286 | 300 | 0 | 5 | 14 | 0 | Partial |
-|  | **Total** | 426 | 31,084 | 31,070 | 30,948 | 0 | 8,349 | 1,036 | 0 | 0 complete |
+|  | **Total** | 426 | 31,084 | 31,070 | 30,948 | 0 | 8,349 | 1,050 | 0 | 0 complete |
 
 Computer Science & Applications and Philosophy came as finished files from the owner on 28 December 2026. On 29 December the owner sent the official papers and final keys. All 1,998 answers agree, and the text was compared with the papers.
 

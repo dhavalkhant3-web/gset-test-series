@@ -27,7 +27,7 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 
 ## History (08)
 
-- 14 official keys that look wrong.
+- 28 official keys that look wrong.
 - 2 questions where Gujarati differs or is unclear.
 - 2 other notes.
 - 24 doubtful syllabus units.
