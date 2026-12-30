@@ -21,7 +21,7 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 
 ## Gujarati (06)
 
-- 3 official keys that look wrong.
+- 17 official keys that look wrong.
 - 2 print or scan problems.
 - 116 doubtful syllabus units.
 

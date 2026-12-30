@@ -13,7 +13,7 @@ Rules: the official key stays the scored answer unless GSET itself corrects it. 
 | 03 | Chemical Sciences | 8 | 4 | 4 | 0 | 0 |
 | 04 | Life Sciences | 30 | 9 | 0 | 21 | 0 |
 | 05 | Hindi | 30 | 20 | 0 | 10 | 853 |
-| 06 | Gujarati | 121 | 3 | 2 | 116 | 0 |
+| 06 | Gujarati | 133 | 17 | 2 | 116 | 0 |
 | 07 | Sanskrit | 19 | 18 | 1 | 0 | 0 |
 | 08 | History | 54 | 28 | 4 | 24 | 0 |
 | 09 | Sociology | 52 | 39 | 13 | 0 | 0 |
@@ -41,6 +41,6 @@ Rules: the official key stays the scored answer unless GSET itself corrects it. 
 | 31 | Performing Art - Dance/Drama/Theatre | 2 | 0 | 0 | 2 | 0 |
 | 32 | Public Administration | 28 | 0 | 28 | 0 | 0 |
 | 33 | Visual Art | 19 | 14 | 0 | 5 | 0 |
-| | **Total** | **1,381** | **518** | **558** | **454** | **7,895** |
+| | **Total** | **1,393** | **532** | **558** | **454** | **7,895** |
 
 One row can count in two columns. Created by `tool/build_expert_review.py`.
