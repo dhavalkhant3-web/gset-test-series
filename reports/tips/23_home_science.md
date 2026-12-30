@@ -10176,15 +10176,15 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: D
-- Tip / Hint: The full name has the year in it.
-- Concept to remember: It came into force on 26 October 2006, as books note.
+- Tip / Hint: The key asks for the year of the Act, and the full name has it.
+- Concept to remember: The Act is of 2005; it was enforced from 26 October 2006, a year not in the options.
 
 **Q76**
 
 - Question language: Gujarati
 - Correct answer: D
-- Tip / Hint: પૂરા નામમાં જ વર્ષ છે.
-- Concept to remember: અમલ 26 ઓક્ટોબર 2006થી થયો એમ પુસ્તકો નોંધે છે.
+- Tip / Hint: કી કાયદાનું વર્ષ પૂછે છે, જે પૂરા નામમાં જ છે.
+- Concept to remember: કાયદો 2005નો છે; અમલ 26 ઓક્ટોબર 2006થી થયો, જે વર્ષ વિકલ્પમાં નથી.
 
 **Q77**
 
@@ -13586,14 +13586,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: B
-- Tip / Hint: The suiting brand was his after Sean Connery and Pierce Brosnan.
+- Tip / Hint: He was the face of this suiting brand after Pierce Brosnan.
 - Concept to remember: Learn it as a past ad fact.
 
 **Q19**
 
 - Question language: Gujarati
 - Correct answer: B
-- Tip / Hint: શોન કોનરી અને પિયર્સ બ્રોસ્નન પછી આ સૂટિંગ બ્રાન્ડ તેમની હતી.
+- Tip / Hint: પિયર્સ બ્રોસ્નન પછી તે આ સૂટિંગ બ્રાન્ડનો ચહેરો હતા.
 - Concept to remember: જૂની જાહેરાતની હકીકત તરીકે યાદ રાખો.
 
 **Q20**
@@ -15468,14 +15468,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: A
-- Tip / Hint: Maize starch is broken by enzymes into these simple sugars.
+- Tip / Hint: Maize starch is broken into glucose, and an enzyme turns part of it into fructose.
 - Concept to remember: Lactose is only in milk.
 
 **Q3**
 
 - Question language: Gujarati
 - Correct answer: A
-- Tip / Hint: મકાઈનો સ્ટાર્ચ ઉત્સેચકથી આ સાદી શર્કરામાં તૂટે.
+- Tip / Hint: મકાઈનો સ્ટાર્ચ ગ્લુકોઝમાં તૂટે છે, અને ઉત્સેચક તેનો થોડો ભાગ ફ્રુક્ટોઝમાં ફેરવે છે.
 - Concept to remember: લેક્ટોઝ ફક્ત દૂધમાં.
 
 **Q4**
