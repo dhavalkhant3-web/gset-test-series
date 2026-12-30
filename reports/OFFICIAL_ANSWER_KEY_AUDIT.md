@@ -19,7 +19,7 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 | 04 | Life Sciences | 1,300 | 1,300 | 0 | 1 | 9 |
 | 05 | Hindi | 1,300 | 1,300 | 0 | 2 | 20 |
 | 09 | Sociology | 1,300 | 1,300 | 0 | 2 | 49 |
-| 10 | Economics | 1,300 | 1,300 | 0 | 6 | 37 |
+| 10 | Economics | 1,300 | 1,300 | 0 | 6 | 54 |
 | 11 | Political Science | 1,300 | 1,300 | 0 | 0 | 14 |
 | 12 | English | 1,300 | 1,300 | 0 | 12 | 9 |
 | 13 | Education | 1,300 | 1,300 | 0 | 2 | 29 |

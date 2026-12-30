@@ -15,7 +15,7 @@ Tips are study notes written for this app by Claude. They do not come from the o
 | 07 | Sanskrit | 850 | 850 | 0 | 0 | 0 |
 | 08 | History | 1,000 | 1,000 | 0 | 0 | 0 |
 | 09 | Sociology | 1,300 | 1,300 | 0 | 0 | 0 |
-| 10 | Economics | 1,300 | 0 | 0 | 0 | 1,300 |
+| 10 | Economics | 1,300 | 1,300 | 0 | 0 | 0 |
 | 11 | Political Science | 1,300 | 0 | 13 | 1,287 | 0 |
 | 12 | English | 1,300 | 0 | 0 | 0 | 1,300 |
 | 13 | Education | 1,300 | 0 | 0 | 0 | 1,300 |
@@ -39,4 +39,4 @@ Tips are study notes written for this app by Claude. They do not come from the o
 | 31 | Performing Art - Dance/Drama/Theatre | 300 | 0 | 13 | 287 | 0 |
 | 32 | Public Administration | 300 | 0 | 8 | 292 | 0 |
 | 33 | Visual Art | 300 | 0 | 14 | 286 | 0 |
-|  | **Total** | 31,084 | 10,650 | 1,380 | 7,218 | 11,836 |
+|  | **Total** | 31,084 | 11,950 | 1,380 | 7,218 | 10,536 |

@@ -84,7 +84,7 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 ## Economics (10)
 
 - Look at the printed page for 84 questions whose text the machine could not match.
-- 37 official keys that look wrong.
+- 54 official keys that look wrong.
 
 ## Political Science (11)
 
