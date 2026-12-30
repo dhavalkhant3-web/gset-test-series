@@ -473,7 +473,7 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: D
-- Tip / Hint: It depends.
+- Tip / Hint: No single best way means that it depends on the situation.
 - Concept to remember: Contingency: size, technology, environment.
 
 **Q18**
@@ -739,7 +739,7 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: C
-- Tip / Hint: Compare both.
+- Tip / Hint: The two words benefit and cost are in the question itself.
 - Concept to remember: Accept if benefits are more than cost.
 
 **Q56**
@@ -816,7 +816,7 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: B
-- Tip / Hint: Put x = 0: y = 0.
+- Tip / Hint: If c is zero, then x = 0 gives y = 0, which is the origin.
 - Concept to remember: c is the intercept on the Y axis.
 
 **Q67**
@@ -900,7 +900,7 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: B
-- Tip / Hint: Inclusion helps.
+- Tip / Hint: Inclusion gives a unit access to finance, so it cannot make it sick.
 - Concept to remember: Causes: finance, power, old machines, marketing.
 
 **Q79**
@@ -928,7 +928,7 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: B
-- Tip / Hint: Lasting traits.
+- Tip / Hint: Lasting inner traits of a person make up personality.
 - Concept to remember: Brand personality: sincerity, excitement, competence.
 
 **Q83**
@@ -1084,7 +1084,7 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: B
-- Tip / Hint: 1985 book.
+- Tip / Hint: Peter Drucker wrote it in 1985.
 - Concept to remember: Drucker also gave MBO.
 
 **Q5**
@@ -1105,7 +1105,7 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: B
-- Tip / Hint: Already spent.
+- Tip / Hint: Money already spent does not change with the new decision.
 - Concept to remember: Count opportunity cost, never sunk cost.
 
 **Q8**
@@ -1140,7 +1140,7 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: D
-- Tip / Hint: 12 − 2P = 3 + P.
+- Tip / Hint: Put demand equal to supply: 12 − 2P = 3 + P.
 - Concept to remember: P = 3, Q = 6.
 
 **Q13**
@@ -1560,7 +1560,7 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: C
-- Tip / Hint: Price taker.
+- Tip / Hint: Each firm must accept the market price, so its line is flat.
 - Concept to remember: Firm's demand is flat; market's demand slopes down.
 
 **Q73**
@@ -1623,21 +1623,21 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: C
-- Tip / Hint: (40 + 50)/15 = 6.
+- Tip / Hint: Total is 40 + 50 = 90 for 15 items.
 - Concept to remember: Weighted mean by number of items.
 
 **Q82**
 
 - Question language: English
 - Correct answer: B
-- Tip / Hint: 1963, Boston.
+- Tip / Hint: Bruce Henderson started it at Boston in 1963.
 - Concept to remember: He also gave the experience curve.
 
 **Q83**
 
 - Question language: English
 - Correct answer: C
-- Tip / Hint: Children depend.
+- Tip / Hint: Children depend on others; a mature person does not.
 - Concept to remember: Argyris: seven changes from immaturity to maturity.
 
 **Q84**
@@ -1714,7 +1714,7 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: D
-- Tip / Hint: Contribution/EBT.
+- Tip / Hint: Total leverage is one effect multiplied by the other.
 - Concept to remember: DTL = DOL × DFL.
 
 **Q95**
@@ -1735,7 +1735,7 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: D
-- Tip / Hint: Hawthorne.
+- Tip / Hint: Mayo is known for the Hawthorne studies on human relations.
 - Concept to remember: Social man, informal group.
 
 **Q98**
@@ -1749,7 +1749,7 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: B
-- Tip / Hint: Many groups.
+- Tip / Hint: Plural means many groups, each with its own interest.
 - Concept to remember: Conflict is normal and can be useful.
 
 **Q100**
@@ -1800,7 +1800,7 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: D
-- Tip / Hint: Outside world.
+- Tip / Hint: Strategic management looks more at the outside world.
 - Concept to remember: Policy looks inside.
 
 **Q7**
@@ -1821,7 +1821,7 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: B
-- Tip / Hint: Factor endowment.
+- Tip / Hint: Factor endowment is the base of Heckscher and Ohlin's theory.
 - Concept to remember: Heckscher and Ohlin.
 
 **Q10**
@@ -1835,7 +1835,7 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: D
-- Tip / Hint: New creation.
+- Tip / Hint: Creating something new and useful is innovation.
 - Concept to remember: Idea + use = innovation.
 
 **Q12**
@@ -1947,7 +1947,7 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: C
-- Tip / Hint: Pictures.
+- Tip / Hint: Collage and drawings show thoughts in pictures.
 - Concept to remember: Laddering: ask why again and again.
 
 **Q28**
@@ -1968,7 +1968,7 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: A
-- Tip / Hint: Written plan.
+- Tip / Hint: Written document on all sides of a venture is the clue.
 - Concept to remember: It is a road map and also for investors.
 
 **Q31**
@@ -2024,7 +2024,7 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: B
-- Tip / Hint: Cartel.
+- Tip / Hint: To collude is to agree in secret, as a cartel does.
 - Concept to remember: OPEC is an example.
 
 **Q39**
@@ -2045,7 +2045,7 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: D
-- Tip / Hint: Product itself.
+- Tip / Hint: Appeal of the product is the clue in the question.
 - Concept to remember: Desirability and demand.
 
 **Q42**
@@ -2094,7 +2094,7 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: A
-- Tip / Hint: Large groups.
+- Tip / Hint: Large groups and societies are studied by sociology.
 - Concept to remember: Psychology: individual.
 
 **Q49**
@@ -2108,14 +2108,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: B
-- Tip / Hint: Hindsight.
+- Tip / Hint: After success we like to say that we planned it.
 - Concept to remember: After success we say we planned it.
 
 **Q51**
 
 - Question language: English
 - Correct answer: A
-- Tip / Hint: Short term.
+- Tip / Hint: Short-term dues are paid from liquid assets.
 - Concept to remember: Current ratio, quick ratio.
 
 **Q52**
@@ -2150,14 +2150,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: D
-- Tip / Hint: Some change.
+- Tip / Hint: Some change, not a new purchase, means modified rebuy.
 - Concept to remember: Between straight rebuy and new task.
 
 **Q57**
 
 - Question language: English
 - Correct answer: C
-- Tip / Hint: Carrier signs.
+- Tip / Hint: The carrier signs it when goods are loaded.
 - Concept to remember: Receipt, contract and title of goods.
 
 **Q58**
@@ -2206,7 +2206,7 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: C
-- Tip / Hint: Two sides.
+- Tip / Hint: Each entry has two sides, a debit and an equal credit.
 - Concept to remember: Luca Pacioli, 1494.
 
 **Q65**
@@ -2220,7 +2220,7 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: D
-- Tip / Hint: Limited budget.
+- Tip / Hint: When money is limited, choose by benefit per rupee.
 - Concept to remember: Highest PI first.
 
 **Q67**
@@ -2269,7 +2269,7 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: C
-- Tip / Hint: Paper gold.
+- Tip / Hint: SDR is called paper gold, as it adds to the reserves of countries.
 - Concept to remember: Basket: dollar, euro, yuan, yen, pound.
 
 **Q74**
@@ -2283,7 +2283,7 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: A
-- Tip / Hint: Look around.
+- Tip / Hint: Scanning means looking all around the firm.
 - Concept to remember: SWOT comes from it.
 
 **Q76**
@@ -2304,7 +2304,7 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: B
-- Tip / Hint: M = E × I × V.
+- Tip / Hint: Vroom multiplies expectancy, instrumentality and valence.
 - Concept to remember: 1964.
 
 **Q79**
@@ -2346,7 +2346,7 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: D
-- Tip / Hint: Purpose first.
+- Tip / Hint: Start with why the firm exists, then aims, then the way.
 - Concept to remember: Mission, objectives, strategies, policies.
 
 **Q85**
@@ -2395,7 +2395,7 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: B
-- Tip / Hint: Added value.
+- Tip / Hint: Equity here is the extra value that a name gives.
 - Concept to remember: Aaker and Keller.
 
 **Q92**
@@ -2537,7 +2537,7 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: A
-- Tip / Hint: RAND Corporation.
+- Tip / Hint: Two men of the RAND Corporation developed it.
 - Concept to remember: Experts answer in rounds without meeting.
 
 **Q12**
@@ -2699,7 +2699,7 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: C
-- Tip / Hint: Web + log.
+- Tip / Hint: The word comes from web and log, a diary on the web.
 - Concept to remember: Podcast: audio.
 
 **Q35**
@@ -2713,7 +2713,7 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: B
-- Tip / Hint: Second level.
+- Tip / Hint: The small unit is the middle of three levels: 5, 50 and 250 crore.
 - Concept to remember: From July 2020: micro 5, small 50, medium 250 crore.
 
 **Q37**
@@ -2811,7 +2811,7 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: B
-- Tip / Hint: Lowest cost.
+- Tip / Hint: Under-pricing rivals is possible only with the lowest cost.
 - Concept to remember: Examples: Walmart, low-cost airlines.
 
 **Q51**
@@ -2881,7 +2881,7 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: D
-- Tip / Hint: O and E.
+- Tip / Hint: The test compares observed with expected frequencies.
 - Concept to remember: Σ(O − E)²/E.
 
 **Q61**
@@ -2909,7 +2909,7 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: C
-- Tip / Hint: Right decision.
+- Tip / Hint: A false null hypothesis was rejected, so the decision is right.
 - Concept to remember: Correct rejection is the power of the test.
 
 **Q65**
@@ -3000,7 +3000,7 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: D
-- Tip / Hint: Remember 2.718.
+- Tip / Hint: The base of natural logarithms begins 2.718.
 - Concept to remember: e is the base of natural log.
 
 **Q78**
@@ -3056,7 +3056,7 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: A
-- Tip / Hint: Long-term paper.
+- Tip / Hint: The money market is for paper of up to one year; bonds run longer.
 - Concept to remember: Money market: up to one year.
 
 **Q86**
@@ -3070,14 +3070,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: D
-- Tip / Hint: 16 × 0.85 = 13.6.
+- Tip / Hint: Multiply n by p: 16 × 0.85.
 - Concept to remember: Mean = np.
 
 **Q88**
 
 - Question language: English
 - Correct answer: B
-- Tip / Hint: Vienna doctor.
+- Tip / Hint: Id, ego and superego were named by the Vienna doctor Freud.
 - Concept to remember: Id: want. Ego: real. Superego: moral.
 
 **Q89**
@@ -3219,14 +3219,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: C
-- Tip / Hint: n and p.
+- Tip / Hint: In B(n, p) the first letter counts trials and the second gives the chance.
 - Concept to remember: Variance = np(1 − p).
 
 **Q9**
 
 - Question language: English
 - Correct answer: B
-- Tip / Hint: Similar taste.
+- Tip / Hint: Linder said that countries with similar income and taste trade more.
 - Concept to remember: It explains trade among rich countries.
 
 **Q10**
@@ -3394,7 +3394,7 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: C
-- Tip / Hint: Home-made dividend.
+- Tip / Hint: A holder can sell a few shares to make his own dividend.
 - Concept to remember: He sells some shares when he needs cash.
 
 **Q34**
@@ -3408,7 +3408,7 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: C
-- Tip / Hint: Positive sign.
+- Tip / Hint: A positive sign means that both move together, so they are substitutes.
 - Concept to remember: Plus: substitutes. Minus: complements.
 
 **Q36**
@@ -3478,7 +3478,7 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: C
-- Tip / Hint: After Enron.
+- Tip / Hint: The Act came in 2002 after the Enron fraud.
 - Concept to remember: USA, 2002; CEO and CFO sign accounts.
 
 **Q46**
@@ -3513,7 +3513,7 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: C
-- Tip / Hint: Reject here.
+- Tip / Hint: If the test value falls in this region, we reject the null hypothesis.
 - Concept to remember: Its size is α.
 
 **Q51**
@@ -3534,7 +3534,7 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: C
-- Tip / Hint: Three activities.
+- Tip / Hint: Its three parts are operating, investing and financing activities.
 - Concept to remember: AS-3 or Ind AS 7.
 
 **Q54**
@@ -3562,7 +3562,7 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: D
-- Tip / Hint: LPC scale.
+- Tip / Hint: The LPC scale and the contingency model are both by Fiedler.
 - Concept to remember: Woodward: technology and structure.
 
 **Q58**
@@ -3653,7 +3653,7 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: B
-- Tip / Hint: Society.
+- Tip / Hint: Socio means society: people in relation to one another.
 - Concept to remember: Gives OB: group, power, conflict.
 
 **Q71**
@@ -3674,7 +3674,7 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: C
-- Tip / Hint: No pattern.
+- Tip / Hint: A part with no pattern is called erratic.
 - Concept to remember: Trend, cycle, season, erratic.
 
 **Q74**
@@ -3702,7 +3702,7 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: A
-- Tip / Hint: First hand.
+- Tip / Hint: Talking to people yourself gives first-hand information.
 - Concept to remember: Secondary: already collected.
 
 **Q78**
@@ -3856,7 +3856,7 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: A
-- Tip / Hint: Spare time.
+- Tip / Hint: Slack is spare time that does not delay the project.
 - Concept to remember: LS − ES.
 
 **Q100**
@@ -3879,7 +3879,7 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: B
-- Tip / Hint: Whole organisation.
+- Tip / Hint: Organisation-wide decisions belong to the top level.
 - Concept to remember: Middle: turn plans into action.
 
 **Q3**
@@ -3907,7 +3907,7 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: A
-- Tip / Hint: Direct reports.
+- Tip / Hint: Count the people who report straight to one manager.
 - Concept to remember: Wide span: flat. Narrow span: tall.
 
 **Q7**
@@ -3921,7 +3921,7 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: A
-- Tip / Hint: About population.
+- Tip / Hint: Demo means people; age, gender and race describe a population.
 - Concept to remember: PESTEL and demography.
 
 **Q9**
@@ -3991,7 +3991,7 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: B
-- Tip / Hint: Vision.
+- Tip / Hint: Such a leader moves people by a vision, not by reward and punishment.
 - Concept to remember: Four I's: influence, motivation, stimulation, consideration.
 
 **Q19**
@@ -4012,7 +4012,7 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: B
-- Tip / Hint: If, then.
+- Tip / Hint: If the situation changes, then the style must change.
 - Concept to remember: No one best way.
 
 **Q22**
@@ -4082,7 +4082,7 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: D
-- Tip / Hint: Outside person.
+- Tip / Hint: In his model HR has four roles inside the firm; a regulator is outside.
 - Concept to remember: Fourth role is change agent.
 
 **Q32**
@@ -4117,7 +4117,7 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: B
-- Tip / Hint: VRIN.
+- Tip / Hint: Look for the words valuable, rare and hard to copy.
 - Concept to remember: Jay Barney, 1991.
 
 **Q37**
@@ -4131,7 +4131,7 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: B
-- Tip / Hint: Four views.
+- Tip / Hint: It has four views, and finance is only one of them.
 - Concept to remember: Kaplan and Norton, 1992.
 
 **Q39**
@@ -4152,14 +4152,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: B
-- Tip / Hint: Together.
+- Tip / Hint: Collective means that workers bargain together.
 - Concept to remember: Trade union speaks for them.
 
 **Q42**
 
 - Question language: English
 - Correct answer: B
-- Tip / Hint: Across borders.
+- Tip / Hint: Global mobility means moving skilled people across countries.
 - Concept to remember: Expats, short visits, virtual work.
 
 **Q43**
@@ -4194,7 +4194,7 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: B
-- Tip / Hint: Stern Stewart.
+- Tip / Hint: EV is economic value; the measure was made popular by Stern Stewart.
 - Concept to remember: EVA = NOPAT − WACC × capital.
 
 **Q48**
@@ -4236,21 +4236,21 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: C
-- Tip / Hint: DOL × DFL.
+- Tip / Hint: Multiply the two degrees: DOL × DFL.
 - Concept to remember: Contribution/EBT.
 
 **Q54**
 
 - Question language: English
 - Correct answer: D
-- Tip / Hint: Scarce funds.
+- Tip / Hint: When funds are scarce, rank projects by return per rupee.
 - Concept to remember: PI ranks per rupee.
 
 **Q55**
 
 - Question language: English
 - Correct answer: B
-- Tip / Hint: g = b × ROE.
+- Tip / Hint: Profit kept back times what it earns gives growth.
 - Concept to remember: Growth from retained profit.
 
 **Q56**
@@ -4306,7 +4306,7 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: B
-- Tip / Hint: Unique.
+- Tip / Hint: Being unique in the market is differentiation.
 - Concept to remember: Buyers pay more for it.
 
 **Q64**
@@ -4320,7 +4320,7 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: C
-- Tip / Hint: No link.
+- Tip / Hint: With no link to the present business it is conglomerate.
 - Concept to remember: Concentric: some link.
 
 **Q66**
@@ -4334,7 +4334,7 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: C
-- Tip / Hint: Learning together.
+- Tip / Hint: They call it the collective learning of the organisation.
 - Concept to remember: 1990 HBR article.
 
 **Q68**
@@ -4348,7 +4348,7 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: B
-- Tip / Hint: Whole life.
+- Tip / Hint: Lifetime means the profit over the whole relation, not one sale.
 - Concept to remember: Present value of future profits.
 
 **Q70**
@@ -4411,7 +4411,7 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: B
-- Tip / Hint: Same level.
+- Tip / Hint: Two retailers are at the same level, so horizontal.
 - Concept to remember: Vertical: maker and dealer.
 
 **Q79**
@@ -4495,7 +4495,7 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: A
-- Tip / Hint: PDCA.
+- Tip / Hint: Learn the letters PDCA in order.
 - Concept to remember: Also called Shewhart cycle.
 
 **Q91**
@@ -4509,7 +4509,7 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: C
-- Tip / Hint: Who decides?
+- Tip / Hint: Ask where decisions are taken: at home or spread among units.
 - Concept to remember: MNE: from home. Transnational: spread among units.
 
 **Q93**
@@ -4530,7 +4530,7 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: B
-- Tip / Hint: Stephen Hymer.
+- Tip / Hint: Stephen Hymer said that a firm goes abroad to use an advantage others lack.
 - Concept to remember: Firm uses its special advantage abroad.
 
 **Q96**
@@ -4544,7 +4544,7 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: D
-- Tip / Hint: CRC.
+- Tip / Hint: CRC is added to a frame and checked by the receiver.
 - Concept to remember: Hamming code can also correct errors.
 
 **Q98**
@@ -5401,7 +5401,7 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: D
-- Tip / Hint: Subtract: 6.5 − 3.0.
+- Tip / Hint: Real rate is nominal rate minus inflation: 6.5 − 3.0.
 - Concept to remember: Fisher: nominal ≈ real + inflation.
 
 **Q19**
@@ -5590,7 +5590,7 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: A
-- Tip / Hint: Add both: 150 × 0.30.
+- Tip / Hint: Add both non-cash charges and take 30%: 150 × 0.30.
 - Concept to remember: Tax shield = non-cash expense × tax rate.
 
 **Q46**
@@ -5941,7 +5941,7 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: D
-- Tip / Hint: Many rivals.
+- Tip / Hint: Promotion cost rises when many rivals fight for the same buyers.
 - Concept to remember: Rivalry raises cost and lowers price.
 
 **Q96**

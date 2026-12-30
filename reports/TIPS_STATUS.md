@@ -29,7 +29,7 @@ Tips are study notes written for this app by Claude. They do not come from the o
 | 21 | Physical Education | 1,300 | 0 | 0 | 0 | 1,300 |
 | 22 | Philosophy | 700 | 700 | 0 | 0 | 0 |
 | 23 | Home Science | 1,200 | 0 | 0 | 0 | 1,200 |
-| 24 | Geography | 700 | 0 | 0 | 0 | 700 |
+| 24 | Geography | 700 | 700 | 0 | 0 | 0 |
 | 25 | Social Work | 600 | 600 | 0 | 0 | 0 |
 | 26 | Environmental Sciences | 300 | 300 | 0 | 0 | 0 |
 | 27 | Forensic Science | 300 | 300 | 0 | 0 | 0 |
@@ -39,4 +39,4 @@ Tips are study notes written for this app by Claude. They do not come from the o
 | 31 | Performing Art - Dance/Drama/Theatre | 300 | 0 | 13 | 287 | 0 |
 | 32 | Public Administration | 300 | 0 | 8 | 292 | 0 |
 | 33 | Visual Art | 300 | 0 | 14 | 286 | 0 |
-|  | **Total** | 31,084 | 3,000 | 1,380 | 7,218 | 19,486 |
+|  | **Total** | 31,084 | 3,700 | 1,380 | 7,218 | 18,786 |

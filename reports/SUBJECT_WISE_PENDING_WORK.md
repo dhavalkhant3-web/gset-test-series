@@ -4,7 +4,7 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 
 ## Geography (24)
 
-- 23 official keys that look wrong.
+- 37 official keys that look wrong.
 - 17 questions where Gujarati differs or is unclear.
 
 ## Social Work (25)

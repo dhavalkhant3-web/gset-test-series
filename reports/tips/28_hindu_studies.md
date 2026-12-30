@@ -638,7 +638,7 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: C
-- Tip / Hint: Beautiful Nanda.
+- Tip / Hint: The name of the half-brother, Nanda, is in the title.
 - Concept to remember: Saundarananda by Aśvaghoṣa has 18 cantos.
 
 **Q92**
@@ -1277,7 +1277,7 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: B
-- Tip / Hint: From Geneva.
+- Tip / Hint: Structural linguistics began with this teacher from Geneva.
 - Concept to remember: Saussure: sign = signifier + signified; langue and parole.
 
 **Q83**
@@ -2754,14 +2754,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: A (under review)
-- Tip / Hint: Three jewels.
+- Tip / Hint: Ratna means jewel, and there are three of them here.
 - Concept to remember: Jain path: right faith, right knowledge, right conduct (Tattvārthasūtra 1.1).
 
 **Q96**
 
 - Question language: Gujarati
 - Correct answer: A (under review)
-- Tip / Hint: ત્રણ રત્ન.
+- Tip / Hint: રત્ન એટલે મણિ, અને અહીં ત્રણ છે.
 - Concept to remember: જૈન મોક્ષમાર્ગ: સમ્યક્ દર્શન, જ્ઞાન, ચારિત્ર (તત્ત્વાર્થસૂત્ર 1.1).
 
 **Q97**

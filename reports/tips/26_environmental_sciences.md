@@ -1998,7 +1998,7 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: B
-- Tip / Hint: People first.
+- Tip / Hint: Drinking water for people comes before all other uses.
 - Concept to remember: Order in the 2002 policy: drinking water, irrigation, hydropower, ecology, industry, navigation.
 
 **Q80**

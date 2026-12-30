@@ -204,14 +204,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: D
-- Tip / Hint: Tabula rasa.
+- Tip / Hint: The one who called the mind a blank tablet must deny innate ideas.
 - Concept to remember: Children and idiots do not know such ideas.
 
 **Q15**
 
 - Question language: Gujarati
 - Correct answer: D
-- Tip / Hint: કોરી પાટી.
+- Tip / Hint: મનને કોરી પાટી કહેનાર જન્મજાત વિચારો નકારે જ.
 - Concept to remember: Essay, પ્રથમ ગ્રંથ: બાળકોમાં આવા વિચાર નથી.
 
 **Q16**
@@ -246,14 +246,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: B
-- Tip / Hint: Tipiṭaka.
+- Tip / Hint: The Tipiṭaka was written down in this language in Sri Lanka.
 - Concept to remember: Jain Āgamas: Ardhamāgadhī.
 
 **Q18**
 
 - Question language: Gujarati
 - Correct answer: B
-- Tip / Hint: ત્રિપિટક.
+- Tip / Hint: ત્રિપિટક શ્રીલંકામાં આ ભાષામાં લખાયું.
 - Concept to remember: જૈન આગમ: અર્ધમાગધી.
 
 **Q19**
@@ -302,14 +302,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: B
-- Tip / Hint: Three boons.
+- Tip / Hint: Yama gives Naciketas three boons in this Upaniṣad.
 - Concept to remember: The chariot image is also in Kaṭha.
 
 **Q22**
 
 - Question language: Gujarati
 - Correct answer: B
-- Tip / Hint: ત્રણ વરદાન.
+- Tip / Hint: આ ઉપનિષદમાં યમ નચિકેતાને ત્રણ વરદાન આપે છે.
 - Concept to remember: રથનું રૂપક પણ કઠમાં.
 
 **Q23**
@@ -372,14 +372,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: A
-- Tip / Hint: Always together.
+- Tip / Hint: Two things that always go together, without exception.
 - Concept to remember: Where smoke, there fire.
 
 **Q27**
 
 - Question language: Gujarati
 - Correct answer: A
-- Tip / Hint: હંમેશાં સાથે.
+- Tip / Hint: બે બાબતો હંમેશાં, અપવાદ વગર, સાથે રહે.
 - Concept to remember: જ્યાં ધૂમ ત્યાં અગ્નિ.
 
 **Q28**
@@ -442,14 +442,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: C
-- Tip / Hint: Practical Vedānta.
+- Tip / Hint: He called his teaching Practical Vedānta.
 - Concept to remember: Serve man as God.
 
 **Q32**
 
 - Question language: Gujarati
 - Correct answer: C
-- Tip / Hint: વ્યવહારુ વેદાંત.
+- Tip / Hint: તેમણે પોતાના ઉપદેશને વ્યવહારુ વેદાંત કહ્યો.
 - Concept to remember: નરસેવા એ નારાયણસેવા.
 
 **Q33**
@@ -470,14 +470,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: D
-- Tip / Hint: A sophist.
+- Tip / Hint: It is the best known line of the sophist Protagoras.
 - Concept to remember: Relativism: what seems true to each is true.
 
 **Q34**
 
 - Question language: Gujarati
 - Correct answer: D
-- Tip / Hint: સોફિસ્ટ વિચારક.
+- Tip / Hint: સોફિસ્ટ પ્રોટાગોરસનું આ સૌથી જાણીતું વાક્ય છે.
 - Concept to remember: સાપેક્ષવાદ.
 
 **Q35**
@@ -666,42 +666,42 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: C
-- Tip / Hint: White paper.
+- Tip / Hint: Tabula rasa, the white paper, is always Locke.
 - Concept to remember: Essay, 1690.
 
 **Q48**
 
 - Question language: Gujarati
 - Correct answer: C
-- Tip / Hint: કોરો કાગળ.
+- Tip / Hint: Tabula rasa, કોરો કાગળ, હંમેશાં લૉક.
 - Concept to remember: Essay, 1690.
 
 **Q49**
 
 - Question language: English
 - Correct answer: C
-- Tip / Hint: Nothing stays.
+- Tip / Hint: He said that nothing stays the same, as in a river.
 - Concept to remember: All flows; strife is father of all.
 
 **Q49**
 
 - Question language: Gujarati
 - Correct answer: C
-- Tip / Hint: કશું ટકતું નથી.
+- Tip / Hint: તેમણે કહ્યું કે નદીની જેમ કશું સ્થિર નથી.
 - Concept to remember: બધું વહે છે; સંઘર્ષ સૌનો પિતા.
 
 **Q50**
 
 - Question language: English
 - Correct answer: C
-- Tip / Hint: Miletus.
+- Tip / Hint: The first philosopher of Miletus took water as the source.
 - Concept to remember: Anaximander: apeiron. Anaximenes: air.
 
 **Q50**
 
 - Question language: Gujarati
 - Correct answer: C
-- Tip / Hint: માઇલેટસ.
+- Tip / Hint: માઇલેટસના પહેલા તત્ત્વજ્ઞે પાણીને મૂળ માન્યું.
 - Concept to remember: એનેક્ઝિમેન્ડર: અપેઇરોન. એનેક્ઝિમેનીઝ: વાયુ.
 
 ## philosophy_dec21
@@ -906,14 +906,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: B
-- Tip / Hint: Yogasūtra 1.6.
+- Tip / Hint: Yogasūtra 1.6 lists them; count the names below.
 - Concept to remember: Pramāṇa, viparyaya, vikalpa, nidrā, smṛti.
 
 **Q15**
 
 - Question language: Gujarati
 - Correct answer: B
-- Tip / Hint: યોગસૂત્ર 1.6.
+- Tip / Hint: યોગસૂત્ર 1.6 માં યાદી છે; નીચેનાં નામ ગણો.
 - Concept to remember: પ્રમાણ, વિપર્યય, વિકલ્પ, નિદ્રા, સ્મૃતિ.
 
 **Q16**
@@ -1116,14 +1116,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: C
-- Tip / Hint: No if.
+- Tip / Hint: A categorical command has no if in it.
 - Concept to remember: Hypothetical: if you want X, do Y.
 
 **Q30**
 
 - Question language: Gujarati
 - Correct answer: C
-- Tip / Hint: જો વગરનો આદેશ.
+- Tip / Hint: નિરપેક્ષ આદેશમાં જો શબ્દ નથી.
 - Concept to remember: સાપેક્ષ: X જોઈએ તો Y કરો.
 
 **Q31**
@@ -1368,14 +1368,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: A
-- Tip / Hint: Mind's eye.
+- Tip / Hint: Ideas are seen by the mind's eye, not by the senses.
 - Concept to remember: Allegory of the cave.
 
 **Q48**
 
 - Question language: Gujarati
 - Correct answer: A
-- Tip / Hint: બુદ્ધિની આંખ.
+- Tip / Hint: પ્રત્યય બુદ્ધિની આંખે દેખાય, ઇન્દ્રિયોથી નહીં.
 - Concept to remember: ગુફાનું રૂપક.
 
 **Q49**
@@ -1452,14 +1452,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: A
-- Tip / Hint: Res cogitans.
+- Tip / Hint: He calls the mind res cogitans, a thing that thinks.
 - Concept to remember: Res extensa: body.
 
 **Q54**
 
 - Question language: Gujarati
 - Correct answer: A
-- Tip / Hint: વિચારતું દ્રવ્ય.
+- Tip / Hint: તે મનને res cogitans, વિચારતું દ્રવ્ય, કહે છે.
 - Concept to remember: વિસ્તારવાળું: શરીર.
 
 **Q55**
@@ -1508,14 +1508,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: A
-- Tip / Hint: Irish bishop.
+- Tip / Hint: Esse est percipi is the motto of the Irish bishop Berkeley.
 - Concept to remember: 1710, Principles.
 
 **Q58**
 
 - Question language: Gujarati
 - Correct answer: A
-- Tip / Hint: આઇરિશ બિશપ.
+- Tip / Hint: Esse est percipi આઇરિશ બિશપ બર્કલીનું સૂત્ર છે.
 - Concept to remember: 1710, Principles.
 
 **Q59**
@@ -1536,14 +1536,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: C
-- Tip / Hint: Three laws.
+- Tip / Hint: One idea calls another by three laws; nearness is one.
 - Concept to remember: Likeness, nearness, cause and effect.
 
 **Q60**
 
 - Question language: Gujarati
 - Correct answer: C
-- Tip / Hint: ત્રણ નિયમ.
+- Tip / Hint: એક ખ્યાલ બીજાને ત્રણ નિયમથી બોલાવે; સાંનિધ્ય તેમાંનો એક.
 - Concept to remember: સામ્ય, સાંનિધ્ય, કારણ-કાર્ય.
 
 **Q61**
@@ -1564,14 +1564,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: A
-- Tip / Hint: Endless number.
+- Tip / Hint: Monads are countless centres of force.
 - Concept to remember: Force, not extension, is real.
 
 **Q62**
 
 - Question language: Gujarati
 - Correct answer: A
-- Tip / Hint: અનંત સંખ્યા.
+- Tip / Hint: ચિદણુ શક્તિનાં અસંખ્ય કેન્દ્ર છે.
 - Concept to remember: શક્તિ સાચી, વિસ્તાર નહીં.
 
 **Q63**
@@ -1592,14 +1592,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: B
-- Tip / Hint: Absolute idealism.
+- Tip / Hint: The Absolute is the main word of Hegel's idealism.
 - Concept to remember: The True is the whole.
 
 **Q64**
 
 - Question language: Gujarati
 - Correct answer: B
-- Tip / Hint: નિરપેક્ષ વિજ્ઞાનવાદ.
+- Tip / Hint: નિરપેક્ષ તત્ત્વ હેગલના વિજ્ઞાનવાદનો મુખ્ય શબ્દ છે.
 - Concept to remember: સત્ય એ સમગ્ર છે.
 
 **Q65**
@@ -1634,28 +1634,28 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: A
-- Tip / Hint: A is A.
+- Tip / Hint: Identity means that a thing is itself: A is A.
 - Concept to remember: p ⊃ p.
 
 **Q67**
 
 - Question language: Gujarati
 - Correct answer: A
-- Tip / Hint: A એ A છે.
+- Tip / Hint: તાદાત્મ્ય એટલે વસ્તુ પોતે જ પોતે: A એ A છે.
 - Concept to remember: p ⊃ p.
 
 **Q68**
 
 - Question language: English
 - Correct answer: A
-- Tip / Hint: T then F.
+- Tip / Hint: If the first part is true and the second false, the promise is broken.
 - Concept to remember: The only false row.
 
 **Q68**
 
 - Question language: Gujarati
 - Correct answer: A
-- Tip / Hint: પહેલું સાચું, પછી ખોટું.
+- Tip / Hint: પહેલું સાચું અને બીજું ખોટું હોય તો શરત તૂટે.
 - Concept to remember: એક જ ખોટી હાર.
 
 **Q69**
@@ -1718,14 +1718,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: C
-- Tip / Hint: Atom: simplest.
+- Tip / Hint: An atom is the simplest part, here the simplest fact.
 - Concept to remember: Russell, 1918.
 
 **Q73**
 
 - Question language: Gujarati
 - Correct answer: C
-- Tip / Hint: અણુ: સૌથી સરળ.
+- Tip / Hint: અણુ એટલે સૌથી સરળ ભાગ, અહીં સૌથી સરળ તથ્ય.
 - Concept to remember: રસેલ, 1918.
 
 **Q74**
@@ -2068,14 +2068,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: C
-- Tip / Hint: Trust.
+- Tip / Hint: All medical ethics rests on trust between two people.
 - Concept to remember: Consent and secrecy.
 
 **Q98**
 
 - Question language: Gujarati
 - Correct answer: C
-- Tip / Hint: વિશ્વાસ.
+- Tip / Hint: તબીબી નીતિ બે વ્યક્તિ વચ્ચેના વિશ્વાસ પર ઊભી છે.
 - Concept to remember: સંમતિ અને ગુપ્તતા.
 
 **Q99**
@@ -2210,14 +2210,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: C
-- Tip / Hint: Kāla.
+- Tip / Hint: Time has no body spread in space, so it is anastikāya.
 - Concept to remember: It is anastikāya.
 
 **Q8**
 
 - Question language: Gujarati
 - Correct answer: C
-- Tip / Hint: કાળ.
+- Tip / Hint: કાળ જગ્યામાં ફેલાતો નથી, તેથી અનસ્તિકાય.
 - Concept to remember: તે અનસ્તિકાય.
 
 **Q9**
@@ -2392,42 +2392,42 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: A
-- Tip / Hint: Dialectic.
+- Tip / Hint: Plato's dialogue is dialectic, thinking through concepts.
 - Concept to remember: Highest study for the philosopher king.
 
 **Q21**
 
 - Question language: Gujarati
 - Correct answer: A
-- Tip / Hint: દ્વંદ્વાત્મક પદ્ધતિ.
+- Tip / Hint: પ્લેટોનો સંવાદ એટલે ખ્યાલો દ્વારા વિચાર, દ્વંદ્વાત્મક પદ્ધતિ.
 - Concept to remember: તત્ત્વજ્ઞ રાજાનો સર્વોચ્ચ અભ્યાસ.
 
 **Q22**
 
 - Question language: English
 - Correct answer: B
-- Tip / Hint: Privation: absence.
+- Tip / Hint: Evil is not a thing but a lack of good.
 - Concept to remember: Like darkness.
 
 **Q22**
 
 - Question language: Gujarati
 - Correct answer: B
-- Tip / Hint: અભાવ.
+- Tip / Hint: અશુભ કોઈ વસ્તુ નથી, શુભનો અભાવ છે.
 - Concept to remember: અંધકાર જેવું.
 
 **Q23**
 
 - Question language: English
 - Correct answer: A
-- Tip / Hint: Hume's fork.
+- Tip / Hint: This division is known as Hume's fork.
 - Concept to remember: Mathematics and experience.
 
 **Q23**
 
 - Question language: Gujarati
 - Correct answer: A
-- Tip / Hint: હ્યુમનો કાંટો.
+- Tip / Hint: આ વિભાગ હ્યુમના કાંટા તરીકે ઓળખાય છે.
 - Concept to remember: ગણિત અને અનુભવ.
 
 **Q24**
@@ -2476,28 +2476,28 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: C
-- Tip / Hint: G. W. F. Hegel.
+- Tip / Hint: Reason and being are one for G. W. F. Hegel.
 - Concept to remember: The rational is real.
 
 **Q27**
 
 - Question language: Gujarati
 - Correct answer: C
-- Tip / Hint: જી. ડબલ્યુ. એફ. હેગલ.
+- Tip / Hint: હેગલ માટે બુદ્ધિ અને સત્ એક છે.
 - Concept to remember: તર્કયુક્ત એ જ સત્.
 
 **Q28**
 
 - Question language: English
 - Correct answer: C
-- Tip / Hint: Onto: being.
+- Tip / Hint: Ontological argument starts from the idea of God, as Anselm did.
 - Concept to remember: Proslogion, 1078.
 
 **Q28**
 
 - Question language: Gujarati
 - Correct answer: C
-- Tip / Hint: ઓન્ટો: સત્.
+- Tip / Hint: સત્તામૂલક દલીલ ઈશ્વરના ખ્યાલથી શરૂ થાય, જેમ એન્સેલ્મે કર્યું.
 - Concept to remember: Proslogion, 1078.
 
 **Q29**
@@ -2588,28 +2588,28 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: C
-- Tip / Hint: It holds.
+- Tip / Hint: Dharma is what holds society together.
 - Concept to remember: Dhṛ: to hold.
 
 **Q35**
 
 - Question language: Gujarati
 - Correct answer: C
-- Tip / Hint: ધારણ કરે તે.
+- Tip / Hint: સમાજને ધારણ કરે તે ધર્મ.
 - Concept to remember: ધૃ ધાતુ.
 
 **Q36**
 
 - Question language: English
 - Correct answer: D
-- Tip / Hint: A-dṛṣṭa.
+- Tip / Hint: A-dṛṣṭa means not seen, and the question says unseen.
 - Concept to remember: Mīmāṃsā: apūrva.
 
 **Q36**
 
 - Question language: Gujarati
 - Correct answer: D
-- Tip / Hint: અ-દૃષ્ટ.
+- Tip / Hint: અ-દૃષ્ટ એટલે ન દેખાય તે; પ્રશ્નમાં પણ અદૃશ્ય છે.
 - Concept to remember: મીમાંસા: અપૂર્વ.
 
 **Q37**
@@ -2728,14 +2728,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: A
-- Tip / Hint: Emotion.
+- Tip / Hint: Likes and dislikes are emotions.
 - Concept to remember: Not true or false.
 
 **Q45**
 
 - Question language: Gujarati
 - Correct answer: A
-- Tip / Hint: લાગણી.
+- Tip / Hint: ગમો અને અણગમો લાગણી છે.
 - Concept to remember: સાચું કે ખોટું નહીં.
 
 **Q46**
@@ -2756,14 +2756,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: C
-- Tip / Hint: Calculus counts.
+- Tip / Hint: A calculus is for counting, here for counting pleasure.
 - Concept to remember: Intensity, duration, certainty, nearness, fecundity, purity, extent.
 
 **Q47**
 
 - Question language: Gujarati
 - Correct answer: C
-- Tip / Hint: ગણતરી.
+- Tip / Hint: Calculus એટલે ગણતરી, અહીં સુખની ગણતરી.
 - Concept to remember: તીવ્રતા, સમય, નિશ્ચિતતા, નિકટતા, ફળદ્રુપતા, શુદ્ધતા, વ્યાપ.
 
 **Q48**
@@ -2784,14 +2784,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: D
-- Tip / Hint: Summum bonum.
+- Tip / Hint: The highest good is wanted only for itself.
 - Concept to remember: Wanted for itself.
 
 **Q49**
 
 - Question language: Gujarati
 - Correct answer: D
-- Tip / Hint: પરમ શુભ.
+- Tip / Hint: પરમ શુભ માત્ર પોતાના ખાતર ઇચ્છાય.
 - Concept to remember: પોતાના ખાતર ઇચ્છાય.
 
 **Q50**
@@ -2896,28 +2896,28 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: D
-- Tip / Hint: Kerala.
+- Tip / Hint: This is the message of the reformer from Kerala.
 - Concept to remember: Aruvippuram, 1888.
 
 **Q57**
 
 - Question language: Gujarati
 - Correct answer: D
-- Tip / Hint: કેરળ.
+- Tip / Hint: કેરળના સમાજસુધારકનો આ સંદેશ છે.
 - Concept to remember: અરુવિપ્પુરમ, 1888.
 
 **Q58**
 
 - Question language: English
 - Correct answer: B
-- Tip / Hint: Pūrṇa yoga.
+- Tip / Hint: Pūrṇa Yoga was taught at Pondicherry.
 - Concept to remember: Pondicherry.
 
 **Q58**
 
 - Question language: Gujarati
 - Correct answer: B
-- Tip / Hint: પૂર્ણયોગ.
+- Tip / Hint: પૂર્ણયોગ પુદુચેરીમાં શીખવાયો.
 - Concept to remember: પુદુચેરી.
 
 **Q59**
@@ -2966,14 +2966,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: A
-- Tip / Hint: Physical realism.
+- Tip / Hint: He keeps God out and explains man by nature.
 - Concept to remember: He was a Marxist before.
 
 **Q62**
 
 - Question language: Gujarati
 - Correct answer: A
-- Tip / Hint: ભૌતિક વાસ્તવવાદ.
+- Tip / Hint: તે ઈશ્વરને બહાર રાખી માણસને પ્રકૃતિથી સમજાવે છે.
 - Concept to remember: પહેલાં માર્ક્સવાદી.
 
 **Q63**
@@ -3092,14 +3092,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: D
-- Tip / Hint: Tractatus 1.1.
+- Tip / Hint: It is the first page of his Tractatus.
 - Concept to remember: Fact: how things stand.
 
 **Q71**
 
 - Question language: Gujarati
 - Correct answer: D
-- Tip / Hint: Tractatus 1.1.
+- Tip / Hint: Tractatus ના પહેલા પાનાનું વાક્ય છે.
 - Concept to remember: તથ્ય: વસ્તુઓનો સંબંધ.
 
 **Q72**
@@ -3274,28 +3274,28 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: C
-- Tip / Hint: Oldest: 1792.
+- Tip / Hint: Go by date: Wollstonecraft wrote it in 1792.
 - Concept to remember: Subjection 1869, Second Sex 1949.
 
 **Q84**
 
 - Question language: Gujarati
 - Correct answer: C
-- Tip / Hint: સૌથી જૂનું: 1792.
+- Tip / Hint: સમય જુઓ: વોલ્સ્ટનક્રાફ્ટે 1792માં લખ્યું.
 - Concept to remember: Subjection 1869, Second Sex 1949.
 
 **Q85**
 
 - Question language: English
 - Correct answer: A
-- Tip / Hint: Socialist view.
+- Tip / Hint: Socialist feminism follows Marx and looks at class.
 - Concept to remember: Engels: private property.
 
 **Q85**
 
 - Question language: Gujarati
 - Correct answer: A
-- Tip / Hint: સમાજવાદી દૃષ્ટિ.
+- Tip / Hint: સમાજવાદી નારીવાદ માર્ક્સને અનુસરી વર્ગ જુએ છે.
 - Concept to remember: એંગલ્સ: ખાનગી મિલકત.
 
 **Q86**
@@ -3344,14 +3344,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: A
-- Tip / Hint: Free exchange.
+- Tip / Hint: He supports free exchange with a small State.
 - Concept to remember: Anarchy, State, and Utopia; he defends a small State.
 
 **Q89**
 
 - Question language: Gujarati
 - Correct answer: A
-- Tip / Hint: મુક્ત વિનિમય.
+- Tip / Hint: તે નાના રાજ્ય સાથે મુક્ત વિનિમયના પક્ષમાં છે.
 - Concept to remember: Anarchy, State, and Utopia; લઘુતમ રાજ્ય.
 
 **Q90**
@@ -3470,14 +3470,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: C
-- Tip / Hint: Deep ecology.
+- Tip / Hint: Deep ecology says that nature has value of its own.
 - Concept to remember: Arne Naess.
 
 **Q98**
 
 - Question language: Gujarati
 - Correct answer: C
-- Tip / Hint: ગહન પરિસ્થિતિવિદ્યા.
+- Tip / Hint: ગહન પરિસ્થિતિવિદ્યા: કુદરતનું પોતાનું મૂલ્ય છે.
 - Concept to remember: આર્ને નેસ.
 
 **Q99**
@@ -3556,14 +3556,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: A
-- Tip / Hint: A by-product.
+- Tip / Hint: Consciousness is only a by-product of matter for them.
 - Concept to remember: Matter first.
 
 **Q4**
 
 - Question language: Gujarati
 - Correct answer: A
-- Tip / Hint: આડપેદાશ.
+- Tip / Hint: તેમના મતે ચેતના જડની આડપેદાશ છે.
 - Concept to remember: પહેલાં જડ.
 
 **Q5**
@@ -3822,14 +3822,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: B
-- Tip / Hint: Mā phaleṣu.
+- Tip / Hint: Mā phaleṣu kadācana: do not act for the fruit.
 - Concept to remember: Lokasaṅgraha.
 
 **Q23**
 
 - Question language: Gujarati
 - Correct answer: B
-- Tip / Hint: મા ફલેષુ.
+- Tip / Hint: મા ફલેષુ કદાચન: ફળ માટે કર્મ ન કરો.
 - Concept to remember: લોકસંગ્રહ.
 
 **Q24**
@@ -3892,42 +3892,42 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: D
-- Tip / Hint: Self-realisation.
+- Tip / Hint: Idealists such as Green call the good self-realisation.
 - Concept to remember: Green, Bradley.
 
 **Q28**
 
 - Question language: Gujarati
 - Correct answer: D
-- Tip / Hint: આત્મસિદ્ધિ.
+- Tip / Hint: ગ્રીન જેવા વિજ્ઞાનવાદી આત્મસિદ્ધિને શુભ કહે છે.
 - Concept to remember: ગ્રીન, બ્રેડલી.
 
 **Q29**
 
 - Question language: English
 - Correct answer: C
-- Tip / Hint: Plato's four.
+- Tip / Hint: They come from Plato: wisdom, courage, temperance, justice.
 - Concept to remember: Wisdom, courage, temperance, justice.
 
 **Q29**
 
 - Question language: Gujarati
 - Correct answer: C
-- Tip / Hint: પ્લેટોના ચાર.
+- Tip / Hint: પ્લેટો પરથી: પ્રજ્ઞા, શૌર્ય, સંયમ, ન્યાય.
 - Concept to remember: પ્રજ્ઞા, શૌર્ય, સંયમ, ન્યાય.
 
 **Q30**
 
 - Question language: English
 - Correct answer: B
-- Tip / Hint: Ego is I.
+- Tip / Hint: Ego means I: my own pleasure is the standard.
 - Concept to remember: Altruism: others.
 
 **Q30**
 
 - Question language: Gujarati
 - Correct answer: B
-- Tip / Hint: ઇગો એટલે હું.
+- Tip / Hint: ઇગો એટલે હું: મારું સુખ એ જ માપદંડ.
 - Concept to remember: પરાર્થવાદ: બીજા.
 
 **Q31**
@@ -4004,14 +4004,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: B
-- Tip / Hint: No walls.
+- Tip / Hint: His religion has no walls of sect or tribe.
 - Concept to remember: Humanity itself.
 
 **Q36**
 
 - Question language: Gujarati
 - Correct answer: B
-- Tip / Hint: દીવાલો નહીં.
+- Tip / Hint: તેમના ધર્મમાં સંપ્રદાય કે જાતિની દીવાલ નથી.
 - Concept to remember: માનવતા પોતે.
 
 **Q37**
@@ -4214,28 +4214,28 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: A
-- Tip / Hint: Closed mind.
+- Tip / Hint: Dogmatism means a closed mind; the others are good qualities.
 - Concept to remember: Others do good.
 
 **Q51**
 
 - Question language: Gujarati
 - Correct answer: A
-- Tip / Hint: બંધ મન.
+- Tip / Hint: જડમતવાદ એટલે બંધ મન; બીજા સારા ગુણ છે.
 - Concept to remember: બીજા સારા ગુણ છે.
 
 **Q52**
 
 - Question language: English
 - Correct answer: B
-- Tip / Hint: Know thyself.
+- Tip / Hint: The Upaniṣads say: know the Self.
 - Concept to remember: Parā and aparā vidyā.
 
 **Q52**
 
 - Question language: Gujarati
 - Correct answer: B
-- Tip / Hint: પોતાને જાણો.
+- Tip / Hint: ઉપનિષદ કહે છે: આત્માને જાણો.
 - Concept to remember: પરા અને અપરા વિદ્યા.
 
 **Q53**
@@ -4256,14 +4256,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: D
-- Tip / Hint: Three classes.
+- Tip / Hint: In his Republic three classes each do their own work.
 - Concept to remember: Ruler, soldier, worker.
 
 **Q54**
 
 - Question language: Gujarati
 - Correct answer: D
-- Tip / Hint: ત્રણ વર્ગ.
+- Tip / Hint: Republic માં ત્રણ વર્ગ પોતપોતાનું કાર્ય કરે છે.
 - Concept to remember: શાસક, સૈનિક, ઉત્પાદક.
 
 **Q55**
@@ -4312,14 +4312,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: A
-- Tip / Hint: Communist Manifesto.
+- Tip / Hint: This is the opening idea of the Communist Manifesto.
 - Concept to remember: 1848, Marx and Engels.
 
 **Q58**
 
 - Question language: Gujarati
 - Correct answer: A
-- Tip / Hint: સામ્યવાદી ઘોષણાપત્ર.
+- Tip / Hint: આ સામ્યવાદી ઘોષણાપત્રની શરૂઆતનો વિચાર છે.
 - Concept to remember: 1848, માર્ક્સ અને એંગલ્સ.
 
 **Q59**
@@ -4452,14 +4452,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: C
-- Tip / Hint: 1781.
+- Tip / Hint: It came in 1781 and began his three critiques.
 - Concept to remember: Three critiques: pure, practical, judgement.
 
 **Q68**
 
 - Question language: Gujarati
 - Correct answer: C
-- Tip / Hint: 1781.
+- Tip / Hint: 1781માં આવ્યું; તેમની ત્રણ મીમાંસામાં પહેલું.
 - Concept to remember: ત્રણ મીમાંસા: શુદ્ધ, વ્યવહારુ, નિર્ણય.
 
 **Q69**
@@ -4606,14 +4606,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: D
-- Tip / Hint: A and E.
+- Tip / Hint: A says all, and its contrary says none (E).
 - Concept to remember: Both may be false.
 
 **Q79**
 
 - Question language: Gujarati
 - Correct answer: D
-- Tip / Hint: A અને E.
+- Tip / Hint: A કહે બધા, તેનું વિરોધી કહે કોઈ નહીં (E).
 - Concept to remember: બંને ખોટાં હોઈ શકે.
 
 **Q80**
@@ -4676,14 +4676,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: C
-- Tip / Hint: Finds causes.
+- Tip / Hint: Mill's methods find causes from cases, which is induction.
 - Concept to remember: Agreement, difference, joint, residues, variation.
 
 **Q84**
 
 - Question language: Gujarati
 - Correct answer: C
-- Tip / Hint: કારણ શોધે.
+- Tip / Hint: મિલની પદ્ધતિઓ ઉદાહરણોથી કારણ શોધે, એ આગમન.
 - Concept to remember: અન્વય, વ્યતિરેક, સંયુક્ત, અવશેષ, સહચારી પરિવર્તન.
 
 **Q85**
@@ -4816,14 +4816,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: C
-- Tip / Hint: Project method.
+- Tip / Hint: Learning by doing is the idea of Dewey's project method.
 - Concept to remember: Experience and Education.
 
 **Q94**
 
 - Question language: Gujarati
 - Correct answer: C
-- Tip / Hint: પ્રોજેક્ટ પદ્ધતિ.
+- Tip / Hint: કરીને શીખવું ડ્યૂઈની પ્રોજેક્ટ પદ્ધતિનો વિચાર છે.
 - Concept to remember: Experience and Education.
 
 **Q95**
@@ -4858,14 +4858,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: A
-- Tip / Hint: Widest name.
+- Tip / Hint: The question gives the general meaning, so take the general name.
 - Concept to remember: The others are parts.
 
 **Q97**
 
 - Question language: Gujarati
 - Correct answer: A
-- Tip / Hint: સૌથી વ્યાપક નામ.
+- Tip / Hint: પ્રશ્ન સામાન્ય અર્થ આપે છે, તેથી વ્યાપક નામ લો.
 - Concept to remember: બીજા તેના ભાગ.
 
 **Q98**
@@ -4900,14 +4900,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: B
-- Tip / Hint: Against autonomy.
+- Tip / Hint: To treat a person who says no breaks autonomy.
 - Concept to remember: Fourth pillar: justice.
 
 **Q100**
 
 - Question language: Gujarati
 - Correct answer: B
-- Tip / Hint: સ્વાયત્તતાની વિરુદ્ધ.
+- Tip / Hint: ના પાડનારની સારવાર કરવી સ્વાયત્તતાનો ભંગ છે.
 - Concept to remember: ચોથો સ્તંભ: ન્યાય.
 
 ## philosophy_nov23
@@ -5000,14 +5000,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: B
-- Tip / Hint: Real change.
+- Tip / Hint: Sāṃkhya says that the cause really changes into the effect.
 - Concept to remember: Vivarta: Advaita.
 
 **Q7**
 
 - Question language: Gujarati
 - Correct answer: B
-- Tip / Hint: વાસ્તવિક પરિવર્તન.
+- Tip / Hint: સાંખ્ય પ્રમાણે કારણ ખરેખર કાર્યમાં બદલાય છે.
 - Concept to remember: વિવર્ત: અદ્વૈત.
 
 **Q8**
@@ -5392,14 +5392,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: D
-- Tip / Hint: Gītā 4.13.
+- Tip / Hint: Gītā 4.13 says guṇa-karma-vibhāgaśaḥ.
 - Concept to remember: Not by birth here.
 
 **Q35**
 
 - Question language: Gujarati
 - Correct answer: D
-- Tip / Hint: ગીતા 4.13.
+- Tip / Hint: ગીતા 4.13: ગુણકર્મવિભાગશઃ.
 - Concept to remember: અહીં જન્મથી નહીં.
 
 **Q36**
@@ -5462,14 +5462,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: B
-- Tip / Hint: Brahmavihāra.
+- Tip / Hint: They are two of the four brahmavihāras taught by the Buddha.
 - Concept to remember: Also muditā, upekṣā.
 
 **Q40**
 
 - Question language: Gujarati
 - Correct answer: B
-- Tip / Hint: બ્રહ્મવિહાર.
+- Tip / Hint: બુદ્ધે શીખવેલા ચાર બ્રહ્મવિહારમાંના બે.
 - Concept to remember: મુદિતા, ઉપેક્ષા પણ.
 
 **Q41**
@@ -5490,14 +5490,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: A
-- Tip / Hint: Gītā 3.20.
+- Tip / Hint: Gītā 3.20 asks the wise to work for the good of the world.
 - Concept to remember: Like King Janaka.
 
 **Q42**
 
 - Question language: Gujarati
 - Correct answer: A
-- Tip / Hint: ગીતા 3.20.
+- Tip / Hint: ગીતા 3.20: જ્ઞાનીએ લોકોના કલ્યાણ માટે કર્મ કરવું.
 - Concept to remember: રાજા જનકની જેમ.
 
 **Q43**
@@ -5546,14 +5546,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: A
-- Tip / Hint: Fellow feeling.
+- Tip / Hint: Mill trusts our natural fellow feeling for others.
 - Concept to remember: External and internal sanctions.
 
 **Q46**
 
 - Question language: Gujarati
 - Correct answer: A
-- Tip / Hint: સહાનુભૂતિ.
+- Tip / Hint: મિલ બીજા પ્રત્યેની સહજ લાગણી પર આધાર રાખે છે.
 - Concept to remember: બાહ્ય અને આંતરિક અંકુશ.
 
 **Q47**
@@ -5602,14 +5602,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: A
-- Tip / Hint: Own pleasure.
+- Tip / Hint: Ego and hedone: my own pleasure is the standard.
 - Concept to remember: Aristippus, Epicurus.
 
 **Q50**
 
 - Question language: Gujarati
 - Correct answer: A
-- Tip / Hint: પોતાનું સુખ.
+- Tip / Hint: ઇગો અને હેડોન: મારું પોતાનું સુખ માપદંડ.
 - Concept to remember: એરિસ્ટિપસ, એપિક્યુરસ.
 
 **Q51**
@@ -5756,14 +5756,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: B
-- Tip / Hint: Not force.
+- Tip / Hint: It wins the wrong-doer by self-suffering, not by force.
 - Concept to remember: Suffer yourself.
 
 **Q61**
 
 - Question language: Gujarati
 - Correct answer: B
-- Tip / Hint: દબાણ નહીં.
+- Tip / Hint: દબાણથી નહીં, પોતે કષ્ટ સહીને સામાનું હૃદય જીતે.
 - Concept to remember: પોતે કષ્ટ સહેવું.
 
 **Q62**
@@ -5882,28 +5882,28 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: B
-- Tip / Hint: Everyday use.
+- Tip / Hint: Later he turned from ideal language to everyday language.
 - Concept to remember: Ideal language was the early dream.
 
 **Q70**
 
 - Question language: Gujarati
 - Correct answer: B
-- Tip / Hint: રોજનો ઉપયોગ.
+- Tip / Hint: પાછળથી તે આદર્શ ભાષા છોડી રોજની ભાષા તરફ વળ્યા.
 - Concept to remember: આદર્શ ભાષા પહેલાંનો વિચાર.
 
 **Q71**
 
 - Question language: English
 - Correct answer: A
-- Tip / Hint: Ryle's term.
+- Tip / Hint: Category mistake is Ryle's own term.
 - Concept to remember: A thing put in the wrong type.
 
 **Q71**
 
 - Question language: Gujarati
 - Correct answer: A
-- Tip / Hint: રાઇલનો શબ્દ.
+- Tip / Hint: કોટિદોષ રાઇલનો પોતાનો શબ્દ છે.
 - Concept to remember: ખોટી કોટિમાં મૂકવું.
 
 **Q72**
@@ -5980,14 +5980,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: A
-- Tip / Hint: Saptāṅga.
+- Tip / Hint: The theory is called Saptāṅga, and sapta is seven.
 - Concept to remember: King, minister, land, fort, treasury, army, ally.
 
 **Q77**
 
 - Question language: Gujarati
 - Correct answer: A
-- Tip / Hint: સપ્તાંગ.
+- Tip / Hint: સિદ્ધાંતનું નામ સપ્તાંગ, સપ્ત એટલે સાત.
 - Concept to remember: સ્વામી, અમાત્ય, જનપદ, દુર્ગ, કોશ, દંડ, મિત્ર.
 
 **Q78**
@@ -6022,14 +6022,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: A
-- Tip / Hint: Bihar, 1974.
+- Tip / Hint: He gave this call at Patna in 1974.
 - Concept to remember: Seven revolutions in one.
 
 **Q80**
 
 - Question language: Gujarati
 - Correct answer: A
-- Tip / Hint: બિહાર, 1974.
+- Tip / Hint: તેમણે 1974માં પટનામાં આ હાકલ કરી.
 - Concept to remember: સાત ક્રાંતિ એકમાં.
 
 **Q81**
@@ -6078,14 +6078,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: D
-- Tip / Hint: 1869.
+- Tip / Hint: The book came in 1869 from the author of On Liberty.
 - Concept to remember: With Harriet Taylor's influence.
 
 **Q84**
 
 - Question language: Gujarati
 - Correct answer: D
-- Tip / Hint: 1869.
+- Tip / Hint: 1869નું પુસ્તક, લેખક On Liberty ના જ.
 - Concept to remember: હેરિયેટ ટેલરનો પ્રભાવ.
 
 **Q85**
@@ -6106,14 +6106,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: B
-- Tip / Hint: 1971.
+- Tip / Hint: Rawls and A Theory of Justice, 1971, go together.
 - Concept to remember: Second Sex: Beauvoir.
 
 **Q86**
 
 - Question language: Gujarati
 - Correct answer: B
-- Tip / Hint: 1971.
+- Tip / Hint: રૉલ્સ અને A Theory of Justice, 1971, સાથે યાદ રાખો.
 - Concept to remember: Second Sex: બુવાર.
 
 **Q87**
@@ -6134,42 +6134,42 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: B
-- Tip / Hint: Minimal State.
+- Tip / Hint: He wants a minimal State that only protects.
 - Concept to remember: Tax on earnings is like forced labour.
 
 **Q88**
 
 - Question language: Gujarati
 - Correct answer: B
-- Tip / Hint: લઘુતમ રાજ્ય.
+- Tip / Hint: તેમને માત્ર રક્ષણ કરતું લઘુતમ રાજ્ય જોઈએ.
 - Concept to remember: કમાણી પર કર વેઠ જેવો.
 
 **Q89**
 
 - Question language: English
 - Correct answer: C
-- Tip / Hint: Just holding.
+- Tip / Hint: What I got justly is mine; I am entitled to it.
 - Concept to remember: Acquisition, transfer, rectification.
 
 **Q89**
 
 - Question language: Gujarati
 - Correct answer: C
-- Tip / Hint: ન્યાયી માલિકી.
+- Tip / Hint: જે ન્યાયી રીતે મળ્યું તે મારું; તેના પર મારો હક.
 - Concept to remember: પ્રાપ્તિ, હસ્તાંતરણ, સુધારણા.
 
 **Q90**
 
 - Question language: English
 - Correct answer: B
-- Tip / Hint: Two classes.
+- Tip / Hint: Owners and workers stand against each other as classes.
 - Concept to remember: Owners and workers.
 
 **Q90**
 
 - Question language: Gujarati
 - Correct answer: B
-- Tip / Hint: બે વર્ગ.
+- Tip / Hint: માલિક અને શ્રમિક બે વર્ગ તરીકે સામસામે છે.
 - Concept to remember: માલિક અને શ્રમિક.
 
 **Q91**
@@ -6218,14 +6218,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: D (under review)
-- Tip / Hint: A and not-A.
+- Tip / Hint: A thing cannot be intelligent and not intelligent together.
 - Concept to remember: False by form.
 
 **Q94**
 
 - Question language: Gujarati
 - Correct answer: D (under review)
-- Tip / Hint: A અને A નહીં.
+- Tip / Hint: એક જ વસ્તુ બુદ્ધિશાળી અને અબુદ્ધિશાળી સાથે ન હોય.
 - Concept to remember: આકારથી જ ખોટું.
 
 **Q95**
@@ -6274,14 +6274,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: D
-- Tip / Hint: Practical problem.
+- Tip / Hint: Practical problem is the clue for applied philosophy.
 - Concept to remember: Applied ethics of nature.
 
 **Q98**
 
 - Question language: Gujarati
 - Correct answer: D
-- Tip / Hint: વ્યવહારુ સમસ્યા.
+- Tip / Hint: વ્યવહારુ સમસ્યા શબ્દ પ્રયુક્ત તત્ત્વજ્ઞાનની ચાવી છે.
 - Concept to remember: પર્યાવરણનું પ્રયુક્ત નીતિશાસ્ત્ર.
 
 **Q99**
@@ -6696,14 +6696,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: C
-- Tip / Hint: Codanā.
+- Tip / Hint: Dharma is what a Vedic command (codanā) asks.
 - Concept to remember: Nitya, naimittika, kāmya, niṣiddha.
 
 **Q28**
 
 - Question language: Gujarati
 - Correct answer: C
-- Tip / Hint: ચોદના.
+- Tip / Hint: વેદની આજ્ઞા (ચોદના) જે કહે તે ધર્મ.
 - Concept to remember: નિત્ય, નૈમિત્તિક, કામ્ય, નિષિદ્ધ.
 
 **Q29**
@@ -6766,14 +6766,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: B
-- Tip / Hint: Above nature.
+- Tip / Hint: Super means above: morals come from above nature.
 - Concept to remember: Divine command.
 
 **Q33**
 
 - Question language: Gujarati
 - Correct answer: B
-- Tip / Hint: કુદરતથી ઉપર.
+- Tip / Hint: સુપર એટલે ઉપર: નીતિ કુદરતથી ઉપરથી આવે.
 - Concept to remember: દૈવી આજ્ઞા.
 
 **Q34**
@@ -7060,14 +7060,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: A
-- Tip / Hint: Satyashodhak Samaj.
+- Tip / Hint: He founded the Satyashodhak Samaj against caste.
 - Concept to remember: 1873; Gulamgiri.
 
 **Q54**
 
 - Question language: Gujarati
 - Correct answer: A
-- Tip / Hint: સત્યશોધક સમાજ.
+- Tip / Hint: જ્ઞાતિભેદ સામે તેમણે સત્યશોધક સમાજ સ્થાપ્યો.
 - Concept to remember: 1873; ગુલામગીરી.
 
 **Q55**
@@ -7088,14 +7088,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: D
-- Tip / Hint: Begriffsschrift, 1879.
+- Tip / Hint: Begriffsschrift, 1879, is a script for pure logic.
 - Concept to remember: Start of modern logic.
 
 **Q56**
 
 - Question language: Gujarati
 - Correct answer: D
-- Tip / Hint: Begriffsschrift, 1879.
+- Tip / Hint: Begriffsschrift, 1879, શુદ્ધ તર્ક માટેની લિપિ છે.
 - Concept to remember: આધુનિક તર્કશાસ્ત્રની શરૂઆત.
 
 **Q57**
@@ -7144,14 +7144,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: B
-- Tip / Hint: Tractatus 5.6.
+- Tip / Hint: Tractatus 5.6 says this about my world.
 - Concept to remember: What cannot be said must be passed over in silence.
 
 **Q60**
 
 - Question language: Gujarati
 - Correct answer: B
-- Tip / Hint: Tractatus 5.6.
+- Tip / Hint: Tractatus 5.6 મારા જગતની વાત કરે છે.
 - Concept to remember: જે કહી ન શકાય ત્યાં મૌન.
 
 **Q61**
@@ -7326,14 +7326,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: B
-- Tip / Hint: King's duty.
+- Tip / Hint: Rājadharma means the duty of a king, not his power.
 - Concept to remember: Protection of subjects.
 
 **Q73**
 
 - Question language: Gujarati
 - Correct answer: B
-- Tip / Hint: રાજાની ફરજ.
+- Tip / Hint: રાજધર્મ એટલે રાજાની ફરજ, સત્તા નહીં.
 - Concept to remember: પ્રજાનું રક્ષણ.
 
 **Q74**
@@ -7452,14 +7452,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: C
-- Tip / Hint: Four sides.
+- Tip / Hint: He names four: product, work, self and other people.
 - Concept to remember: Manuscripts of 1844.
 
 **Q82**
 
 - Question language: Gujarati
 - Correct answer: C
-- Tip / Hint: ચાર બાજુ.
+- Tip / Hint: ચાર પ્રકાર: ઉત્પાદન, કાર્ય, પોતે અને બીજા લોકો.
 - Concept to remember: 1844ની હસ્તપ્રતો.
 
 **Q83**
@@ -7606,14 +7606,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: B
-- Tip / Hint: Not both.
+- Tip / Hint: A thing cannot both be and not be: no contradiction.
 - Concept to remember: ~(p · ~p).
 
 **Q93**
 
 - Question language: Gujarati
 - Correct answer: B
-- Tip / Hint: બંને નહીં.
+- Tip / Hint: વસ્તુ હોય અને ન હોય બંને સાથે ન બને: વ્યાઘાત નહીં.
 - Concept to remember: ~(p · ~p).
 
 **Q94**
@@ -7648,14 +7648,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: D
-- Tip / Hint: Could become.
+- Tip / Hint: Potential means that the fetus could become a person.
 - Concept to remember: Critic: an acorn is not an oak.
 
 **Q96**
 
 - Question language: Gujarati
 - Correct answer: D
-- Tip / Hint: બની શકે.
+- Tip / Hint: Potential એટલે ગર્ભ વ્યક્તિ બની શકે છે.
 - Concept to remember: ટીકા: બીજ વૃક્ષ નથી.
 
 **Q97**
@@ -8084,14 +8084,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: D
-- Tip / Hint: Śūnyavāda.
+- Tip / Hint: The Mādhyamika school teaches śūnyavāda, that all is empty.
 - Concept to remember: Vaibhāṣika: seen directly. Sautrāntika: inferred. Yogācāra: only mind. Mādhyamika: void.
 
 **Q27**
 
 - Question language: Gujarati
 - Correct answer: D
-- Tip / Hint: શૂન્યવાદ.
+- Tip / Hint: માધ્યમિક શાખા શૂન્યવાદ શીખવે છે, બધું શૂન્ય.
 - Concept to remember: વૈભાષિક: પ્રત્યક્ષ. સૌત્રાંતિક: અનુમેય. યોગાચાર: વિજ્ઞાન. માધ્યમિક: શૂન્ય.
 
 **Q28**
@@ -8506,14 +8506,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: A
-- Tip / Hint: Picture theory.
+- Tip / Hint: One-to-one relation is the picture theory of his early book.
 - Concept to remember: 1921; seven main propositions.
 
 **Q7**
 
 - Question language: Gujarati
 - Correct answer: A
-- Tip / Hint: ચિત્ર સિદ્ધાંત.
+- Tip / Hint: એક-એકનો સંબંધ તેમના પહેલા પુસ્તકનો ચિત્ર સિદ્ધાંત છે.
 - Concept to remember: 1921; સાત મુખ્ય વિધાન.
 
 **Q8**
@@ -8534,14 +8534,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: B
-- Tip / Hint: Later work.
+- Tip / Hint: Meaning as use belongs to the later work of the same man who gave the picture theory.
 - Concept to remember: Ask not for meaning, ask for use.
 
 **Q9**
 
 - Question language: Gujarati
 - Correct answer: B
-- Tip / Hint: પાછળનું કાર્ય.
+- Tip / Hint: ઉપયોગ એ અર્થ, ચિત્ર સિદ્ધાંત આપનારનું જ પાછળનું કાર્ય.
 - Concept to remember: અર્થ નહીં, ઉપયોગ પૂછો.
 
 **Q10**
@@ -8758,14 +8758,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: D
-- Tip / Hint: About 600 BC.
+- Tip / Hint: Greek philosophy starts with Thales, about 600 BC.
 - Concept to remember: Father of Western philosophy.
 
 **Q25**
 
 - Question language: Gujarati
 - Correct answer: D
-- Tip / Hint: આશરે ઈ.પૂ. 600.
+- Tip / Hint: ગ્રીક તત્ત્વજ્ઞાન થેલ્સથી શરૂ થાય, આશરે ઈ.પૂ. 600.
 - Concept to remember: પશ્ચિમી તત્ત્વજ્ઞાનના પિતા.
 
 **Q26**
@@ -8898,14 +8898,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: B
-- Tip / Hint: Four elements.
+- Tip / Hint: For them everything comes from four material elements.
 - Concept to remember: Ends with the body.
 
 **Q35**
 
 - Question language: Gujarati
 - Correct answer: B
-- Tip / Hint: ચાર ભૂત.
+- Tip / Hint: તેમના મતે બધું ચાર જડ ભૂતોમાંથી બને.
 - Concept to remember: દેહ સાથે અંત.
 
 **Q36**
@@ -9038,28 +9038,28 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: B
-- Tip / Hint: Yogasūtra 2.3.
+- Tip / Hint: The five kleśas are listed in Yogasūtra 2.3, and part 2 is Sādhana.
 - Concept to remember: Avidyā, asmitā, rāga, dveṣa, abhiniveśa.
 
 **Q45**
 
 - Question language: Gujarati
 - Correct answer: B
-- Tip / Hint: યોગસૂત્ર 2.3.
+- Tip / Hint: પાંચ ક્લેશ યોગસૂત્ર 2.3 માં છે; બીજો પાદ સાધનપાદ.
 - Concept to remember: અવિદ્યા, અસ્મિતા, રાગ, દ્વેષ, અભિનિવેશ.
 
 **Q46**
 
 - Question language: English
 - Correct answer: C
-- Tip / Hint: Athāto dharmajijñāsā.
+- Tip / Hint: His first sūtra is athāto dharmajijñāsā.
 - Concept to remember: Śabara wrote the Bhāṣya.
 
 **Q46**
 
 - Question language: Gujarati
 - Correct answer: C
-- Tip / Hint: અથાતો ધર્મજિજ્ઞાસા.
+- Tip / Hint: તેમનું પહેલું સૂત્ર: અથાતો ધર્મજિજ્ઞાસા.
 - Concept to remember: શબરે ભાષ્ય લખ્યું.
 
 **Q47**
@@ -9220,14 +9220,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: A
-- Tip / Hint: I and O.
+- Tip / Hint: Some are and some are not (I and O) can both be true.
 - Concept to remember: Contrary: can both be false, not both true.
 
 **Q58**
 
 - Question language: Gujarati
 - Correct answer: A
-- Tip / Hint: I અને O.
+- Tip / Hint: કેટલાક છે અને કેટલાક નથી (I અને O) બંને સાચાં હોઈ શકે.
 - Concept to remember: અંશવિરોધ (contrary): બંને ખોટાં હોય, બંને સાચાં નહીં.
 
 **Q59**
@@ -9402,28 +9402,28 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: A
-- Tip / Hint: Pūrṇa Advaita.
+- Tip / Hint: He speaks of Pūrṇa Advaita, a non-dualism that keeps the world real.
 - Concept to remember: Matter and spirit are both real.
 
 **Q71**
 
 - Question language: Gujarati
 - Correct answer: A
-- Tip / Hint: પૂર્ણ અદ્વૈત.
+- Tip / Hint: તેઓ પૂર્ણ અદ્વૈત કહે છે, જેમાં જગત પણ સત્ય છે.
 - Concept to remember: જડ અને ચેતન બંને સત્ય.
 
 **Q72**
 
 - Question language: English
 - Correct answer: C
-- Tip / Hint: Telos: end.
+- Tip / Hint: Telos means end or result in Greek.
 - Concept to remember: Deon: duty.
 
 **Q72**
 
 - Question language: Gujarati
 - Correct answer: C
-- Tip / Hint: ટેલોસ: ધ્યેય.
+- Tip / Hint: ગ્રીકમાં ટેલોસ એટલે ધ્યેય કે પરિણામ.
 - Concept to remember: ડિઓન: ફરજ.
 
 **Q73**
@@ -9598,14 +9598,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: A
-- Tip / Hint: Many monads.
+- Tip / Hint: Leibniz believes in many eternal monads.
 - Concept to remember: Pluralism; Spinoza: one.
 
 **Q85**
 
 - Question language: Gujarati
 - Correct answer: A
-- Tip / Hint: અનેક ચિદણુ.
+- Tip / Hint: લાઇબ્નિત્ઝ અનેક શાશ્વત ચિદણુ માને છે.
 - Concept to remember: બહુતત્ત્વવાદ; સ્પિનોઝા: એક.
 
 **Q86**

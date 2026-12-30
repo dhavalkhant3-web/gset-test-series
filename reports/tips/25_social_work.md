@@ -1072,14 +1072,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: C
-- Tip / Hint: Directive Principles.
+- Tip / Hint: Social and economic justice is the aim of the Directive Principles in Part IV.
 - Concept to remember: Articles 38, 39, 41, 43, 46.
 
 **Q77**
 
 - Question language: Gujarati
 - Correct answer: C
-- Tip / Hint: રાજ્યનીતિના નિર્દેશક સિદ્ધાંતો.
+- Tip / Hint: સામાજિક અને આર્થિક ન્યાય ભાગ IV ના નિર્દેશક સિદ્ધાંતોનું લક્ષ્ય છે.
 - Concept to remember: અનુચ્છેદ 38, 39, 41, 43, 46.
 
 **Q78**
@@ -1816,14 +1816,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: B
-- Tip / Hint: Article 21.
+- Tip / Hint: The Supreme Court read privacy into Article 21.
 - Concept to remember: Puttaswamy case, 2017.
 
 **Q30**
 
 - Question language: Gujarati
 - Correct answer: B
-- Tip / Hint: અનુચ્છેદ 21.
+- Tip / Hint: સુપ્રીમ કોર્ટે ગોપનીયતાને અનુચ્છેદ 21 નો ભાગ ગણી.
 - Concept to remember: પુટ્ટાસ્વામી કેસ, 2017.
 
 **Q31**
@@ -1984,14 +1984,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: A
-- Tip / Hint: Article 23.
+- Tip / Hint: Article 23 stops traffic in persons and forced labour.
 - Concept to remember: Article 24: no child labour in hazardous work.
 
 **Q42**
 
 - Question language: Gujarati
 - Correct answer: A
-- Tip / Hint: અનુચ્છેદ 23.
+- Tip / Hint: અનુચ્છેદ 23 માનવવેપાર અને વેઠ રોકે છે.
 - Concept to remember: અનુચ્છેદ 24: જોખમી કામમાં બાળમજૂરી નહીં.
 
 **Q43**
@@ -2040,14 +2040,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: C
-- Tip / Hint: Article 26.
+- Tip / Hint: Article 26 lets religious groups run their institutions.
 - Concept to remember: State schools cannot give religious teaching (Article 28).
 
 **Q46**
 
 - Question language: Gujarati
 - Correct answer: C
-- Tip / Hint: અનુચ્છેદ 26.
+- Tip / Hint: અનુચ્છેદ 26 ધાર્મિક જૂથોને સંસ્થા ચલાવવા દે છે.
 - Concept to remember: સરકારી શાળામાં ધાર્મિક શિક્ષણ નહીં (અનુચ્છેદ 28).
 
 **Q47**
@@ -2096,14 +2096,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: C
-- Tip / Hint: 36 to 51.
+- Tip / Hint: Articles 36 to 51 make up this Part.
 - Concept to remember: Taken from the Irish Constitution.
 
 **Q50**
 
 - Question language: Gujarati
 - Correct answer: C
-- Tip / Hint: અનુચ્છેદ 36 થી 51.
+- Tip / Hint: અનુચ્છેદ 36 થી 51 આ ભાગમાં છે.
 - Concept to remember: આયર્લૅન્ડના બંધારણમાંથી.
 
 **Q51**
@@ -2544,14 +2544,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: B
-- Tip / Hint: Goal 3.
+- Tip / Hint: A disease is a matter of health, which is Goal 3.
 - Concept to remember: 17 goals, 169 targets, 2015 to 2030.
 
 **Q82**
 
 - Question language: Gujarati
 - Correct answer: B
-- Tip / Hint: ધ્યેય 3.
+- Tip / Hint: રોગ આરોગ્યનો વિષય છે, જે ધ્યેય 3 છે.
 - Concept to remember: 17 ધ્યેય, 169 લક્ષ્યાંક, 2015 થી 2030.
 
 **Q83**
@@ -2840,14 +2840,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: A
-- Tip / Hint: 1828, Calcutta.
+- Tip / Hint: Ram Mohan Roy began this society at Calcutta to worship one God.
 - Concept to remember: Arya Samaj 1875, Ramakrishna Mission 1897.
 
 **Q3**
 
 - Question language: Gujarati
 - Correct answer: A
-- Tip / Hint: 1828, કલકત્તા.
+- Tip / Hint: રામમોહન રાયે એક ઈશ્વરની ઉપાસના માટે કલકત્તામાં સ્થાપી.
 - Concept to remember: આર્ય સમાજ 1875, રામકૃષ્ણ મિશન 1897.
 
 **Q4**
@@ -3078,14 +3078,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: C
-- Tip / Hint: False agreement.
+- Tip / Hint: We falsely think that others agree with us.
 - Concept to remember: Ross, 1977.
 
 **Q20**
 
 - Question language: Gujarati
 - Correct answer: C
-- Tip / Hint: ખોટી સર્વસંમતિ.
+- Tip / Hint: આપણે ખોટી રીતે માનીએ કે બીજા સહમત છે.
 - Concept to remember: રૉસ, 1977.
 
 **Q21**
@@ -3134,14 +3134,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: C
-- Tip / Hint: It decides.
+- Tip / Hint: A chief executive takes decisions, and so does the ego.
 - Concept to remember: It keeps balance of id, superego and reality.
 
 **Q24**
 
 - Question language: Gujarati
 - Correct answer: C
-- Tip / Hint: તે નિર્ણય લે છે.
+- Tip / Hint: મુખ્ય અધિકારી નિર્ણય લે, અહમ્ પણ તે જ કરે.
 - Concept to remember: ઇદમ્, પરાહમ્ અને વાસ્તવિકતાનું સંતુલન.
 
 **Q25**
@@ -3162,14 +3162,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: B
-- Tip / Hint: Primary group.
+- Tip / Hint: He gave the idea of the primary group.
 - Concept to remember: Social Organization, 1909.
 
 **Q26**
 
 - Question language: Gujarati
 - Correct answer: B
-- Tip / Hint: પ્રાથમિક જૂથ.
+- Tip / Hint: તેમણે પ્રાથમિક જૂથનો ખ્યાલ આપ્યો.
 - Concept to remember: Social Organization, 1909.
 
 **Q27**
@@ -3246,14 +3246,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: C
-- Tip / Hint: 43 Elizabeth.
+- Tip / Hint: The law is called 43 Elizabeth: 1558 plus 43.
 - Concept to remember: Parish gave relief from the poor tax.
 
 **Q32**
 
 - Question language: Gujarati
 - Correct answer: C
-- Tip / Hint: 43 એલિઝાબેથ.
+- Tip / Hint: કાયદાનું નામ 43 Elizabeth: 1558 માં 43 ઉમેરો.
 - Concept to remember: પેરિશ ગરીબ-કરમાંથી રાહત આપતી.
 
 **Q33**
@@ -3302,14 +3302,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: A
-- Tip / Hint: Village life.
+- Tip / Hint: Tagore wanted new life in the villages.
 - Concept to remember: Farm, craft, health, education.
 
 **Q36**
 
 - Question language: Gujarati
 - Correct answer: A
-- Tip / Hint: ગ્રામજીવન.
+- Tip / Hint: ટાગોર ગામડાંમાં નવું જીવન લાવવા માગતા હતા.
 - Concept to remember: ખેતી, હસ્તકલા, આરોગ્ય, શિક્ષણ.
 
 **Q37**
@@ -3428,14 +3428,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: C
-- Tip / Hint: Describe.
+- Tip / Hint: Descriptive means to describe, not to test.
 - Concept to remember: Mean, SD, tables, graphs.
 
 **Q45**
 
 - Question language: Gujarati
 - Correct answer: C
-- Tip / Hint: વર્ણન કરવું.
+- Tip / Hint: વર્ણનાત્મક એટલે વર્ણન કરવું, ચકાસવું નહીં.
 - Concept to remember: મધ્યક, પ્રમાણિત વિચલન, કોષ્ટક, આલેખ.
 
 **Q46**
@@ -3568,14 +3568,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: B
-- Tip / Hint: People first.
+- Tip / Hint: Investment in people means health and education, the social side.
 - Concept to remember: Health, education, skill.
 
 **Q55**
 
 - Question language: Gujarati
 - Correct answer: B
-- Tip / Hint: પહેલાં માણસ.
+- Tip / Hint: માણસમાં રોકાણ એટલે આરોગ્ય અને શિક્ષણ, સામાજિક બાજુ.
 - Concept to remember: આરોગ્ય, શિક્ષણ, કૌશલ્ય.
 
 **Q56**
@@ -3666,14 +3666,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: C
-- Tip / Hint: Learn 1869.
+- Tip / Hint: London COS came in 1869, eight years before Buffalo in the USA.
 - Concept to remember: Octavia Hill and Charles Loch.
 
 **Q62**
 
 - Question language: Gujarati
 - Correct answer: C
-- Tip / Hint: 1869 યાદ રાખો.
+- Tip / Hint: લંડન COS 1869માં, અમેરિકાના બફેલોથી આઠ વર્ષ પહેલાં.
 - Concept to remember: ઑક્ટેવિયા હિલ અને ચાર્લ્સ લૉક.
 
 **Q63**
@@ -3890,14 +3890,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: B
-- Tip / Hint: 21A, 45 and 51A(k).
+- Tip / Hint: Look at 21A, 45 and 51A(k): all three speak of education.
 - Concept to remember: 86th Amendment, 2002.
 
 **Q78**
 
 - Question language: Gujarati
 - Correct answer: B
-- Tip / Hint: 21A, 45 અને 51A(k).
+- Tip / Hint: 21A, 45 અને 51A(k) જુઓ: ત્રણે શિક્ષણ વિશે.
 - Concept to remember: 86મો સુધારો, 2002.
 
 **Q79**
@@ -3918,14 +3918,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: B
-- Tip / Hint: Directive Principles.
+- Tip / Hint: Economic and social justice points to the Directive Principles.
 - Concept to remember: Articles 38 and 39.
 
 **Q80**
 
 - Question language: Gujarati
 - Correct answer: B
-- Tip / Hint: નિર્દેશક સિદ્ધાંતો.
+- Tip / Hint: આર્થિક અને સામાજિક ન્યાય એટલે નિર્દેશક સિદ્ધાંતો.
 - Concept to remember: અનુચ્છેદ 38 અને 39.
 
 **Q81**
@@ -4002,14 +4002,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: A
-- Tip / Hint: A pyramid.
+- Tip / Hint: The pyramid of needs is always Maslow's.
 - Concept to remember: Five levels, 1943.
 
 **Q86**
 
 - Question language: Gujarati
 - Correct answer: A
-- Tip / Hint: પિરામિડ.
+- Tip / Hint: જરૂરિયાતનો પિરામિડ હંમેશાં મેસ્લોનો.
 - Concept to remember: પાંચ સ્તર, 1943.
 
 **Q87**
@@ -4030,14 +4030,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: B
-- Tip / Hint: One third.
+- Tip / Hint: The amendment says not less than one third.
 - Concept to remember: Many States now give 50%, Gujarat too.
 
 **Q88**
 
 - Question language: Gujarati
 - Correct answer: B
-- Tip / Hint: એક તૃતીયાંશ.
+- Tip / Hint: સુધારામાં ઓછામાં ઓછી એક તૃતીયાંશ બેઠકો છે.
 - Concept to remember: ઘણાં રાજ્યોમાં 50%, ગુજરાતમાં પણ.
 
 **Q89**
@@ -4270,14 +4270,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: A
-- Tip / Hint: Three verbs.
+- Tip / Hint: Learn the three verbs in order; learning comes first.
 - Concept to remember: Learn, unite, struggle.
 
 **Q5**
 
 - Question language: Gujarati
 - Correct answer: A
-- Tip / Hint: ત્રણ ક્રિયાપદ.
+- Tip / Hint: ત્રણ ક્રિયાપદ ક્રમમાં યાદ રાખો; શિક્ષણ પહેલું.
 - Concept to remember: શિક્ષિત બનો, સંગઠિત થાઓ, સંઘર્ષ કરો.
 
 **Q6**
@@ -4760,14 +4760,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: A
-- Tip / Hint: Article 23.
+- Tip / Hint: Article 23 is about buying and selling of persons and begar.
 - Concept to remember: State can ask for compulsory public service.
 
 **Q40**
 
 - Question language: Gujarati
 - Correct answer: A
-- Tip / Hint: અનુચ્છેદ 23.
+- Tip / Hint: અનુચ્છેદ 23 માણસોના વેપાર અને વેઠ વિશે છે.
 - Concept to remember: જાહેર હેતુ માટે રાજ્ય ફરજિયાત સેવા લઈ શકે.
 
 **Q41**
@@ -4914,14 +4914,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: A
-- Tip / Hint: 1776 and 1789.
+- Tip / Hint: America in 1776 and France in 1789 declared the rights of man.
 - Concept to remember: Declaration of Independence; Rights of Man and Citizen.
 
 **Q51**
 
 - Question language: Gujarati
 - Correct answer: A
-- Tip / Hint: 1776 અને 1789.
+- Tip / Hint: અમેરિકાએ 1776માં અને ફ્રાન્સે 1789માં માનવ અધિકાર જાહેર કર્યા.
 - Concept to remember: સ્વતંત્રતાની ઘોષણા; માણસ અને નાગરિકના અધિકારની ઘોષણા.
 
 **Q52**
@@ -4998,14 +4998,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: C
-- Tip / Hint: Below 18.
+- Tip / Hint: A child is every person below this age, Article 1.
 - Concept to remember: UNCRC 1989; India joined in 1992.
 
 **Q57**
 
 - Question language: Gujarati
 - Correct answer: C
-- Tip / Hint: 18થી નીચે.
+- Tip / Hint: આ ઉંમરથી નીચેની દરેક વ્યક્તિ બાળક, અનુચ્છેદ 1.
 - Concept to remember: UNCRC 1989; ભારત 1992માં જોડાયું.
 
 **Q58**
@@ -5082,14 +5082,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: A
-- Tip / Hint: Home safety.
+- Tip / Hint: Internal safety is with the Home Ministry, and so is disaster work.
 - Concept to remember: PM is the chairperson.
 
 **Q63**
 
 - Question language: Gujarati
 - Correct answer: A
-- Tip / Hint: ઘરની સલામતી.
+- Tip / Hint: આંતરિક સલામતી ગૃહમંત્રાલય પાસે છે, આપત્તિ કાર્ય પણ.
 - Concept to remember: વડાપ્રધાન અધ્યક્ષ.
 
 **Q64**
@@ -5166,14 +5166,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: C
-- Tip / Hint: Office crime.
+- Tip / Hint: Crime done in office work by an educated person is white collar crime.
 - Concept to remember: Edwin Sutherland, 1939.
 
 **Q69**
 
 - Question language: Gujarati
 - Correct answer: C
-- Tip / Hint: ઑફિસનો ગુનો.
+- Tip / Hint: શિક્ષિત વ્યક્તિ ઑફિસના કામમાં કરે તે વ્હાઇટ કૉલર ગુનો.
 - Concept to remember: એડવિન સધરલૅન્ડ, 1939.
 
 **Q70**
@@ -5432,14 +5432,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: C
-- Tip / Hint: Doubts everyone.
+- Tip / Hint: Distrust of everyone is the mark of paranoia.
 - Concept to remember: Schizoid: alone. Antisocial: breaks rules.
 
 **Q88**
 
 - Question language: Gujarati
 - Correct answer: C
-- Tip / Hint: સૌ પર શંકા.
+- Tip / Hint: સૌ પર અવિશ્વાસ પેરાનોઇયાની નિશાની છે.
 - Concept to remember: સ્કિઝોઇડ: એકલતા. સમાજવિરોધી: નિયમ તોડે.
 
 **Q89**
@@ -5544,14 +5544,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: A
-- Tip / Hint: Entry 14 and 28.
+- Tip / Hint: Farming (entry 14) and markets (entry 28) are run by States.
 - Concept to remember: Farm is of State; trade in foodstuffs is concurrent.
 
 **Q96**
 
 - Question language: Gujarati
 - Correct answer: A
-- Tip / Hint: પ્રવિષ્ટિ 14 અને 28.
+- Tip / Hint: ખેતી (પ્રવિષ્ટિ 14) અને બજારો (પ્રવિષ્ટિ 28) રાજ્ય સંભાળે છે.
 - Concept to remember: ખેતી રાજ્યનો વિષય; અનાજનો વેપાર સમવર્તી.
 
 **Q97**
@@ -5840,14 +5840,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: C
-- Tip / Hint: Ask people.
+- Tip / Hint: An attitude is inside a person, so we must ask.
 - Concept to remember: Likert, Thurstone, Bogardus scales.
 
 **Q17**
 
 - Question language: Gujarati
 - Correct answer: C
-- Tip / Hint: લોકોને પૂછો.
+- Tip / Hint: વલણ વ્યક્તિની અંદર હોય, તેથી પૂછવું પડે.
 - Concept to remember: લિકર્ટ, થર્સ્ટન, બોગાર્ડસ માપદંડ.
 
 **Q18**
@@ -5910,14 +5910,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: C
-- Tip / Hint: Pleasure principle.
+- Tip / Hint: The id works on the pleasure principle and wants all at once.
 - Concept to remember: Ego: reality. Superego: morality.
 
 **Q22**
 
 - Question language: Gujarati
 - Correct answer: C
-- Tip / Hint: સુખનો સિદ્ધાંત.
+- Tip / Hint: ઇદમ્ સુખના સિદ્ધાંત પર ચાલે અને બધું તરત માગે.
 - Concept to remember: અહમ્: વાસ્તવિકતા. પરાહમ્: નૈતિકતા.
 
 **Q23**
@@ -6008,28 +6008,28 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: C
-- Tip / Hint: Four P's.
+- Tip / Hint: Person, Problem, Place and Process are the four P's of Perlman.
 - Concept to remember: Later added: professional person and provision.
 
 **Q29**
 
 - Question language: Gujarati
 - Correct answer: C
-- Tip / Hint: ચાર P.
+- Tip / Hint: Person, Problem, Place, Process પર્લમેનના ચાર P છે.
 - Concept to remember: પછી ઉમેરાયાં: Professional person, Provision.
 
 **Q30**
 
 - Question language: English
 - Correct answer: A
-- Tip / Hint: Pennsylvania School.
+- Tip / Hint: Taft and Robinson taught at the Pennsylvania School.
 - Concept to remember: Hollis: psychosocial approach.
 
 **Q30**
 
 - Question language: Gujarati
 - Correct answer: A
-- Tip / Hint: પેન્સિલ્વેનિયા શાળા.
+- Tip / Hint: ટાફ્ટ અને રોબિન્સન પેન્સિલ્વેનિયા શાળામાં ભણાવતાં.
 - Concept to remember: હોલિસ: મનોસામાજિક અભિગમ.
 
 **Q31**
@@ -6064,14 +6064,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: C
-- Tip / Hint: Near Santiniketan.
+- Tip / Hint: Sriniketan is beside Santiniketan, so think of its founder.
 - Concept to remember: 1922, with Leonard Elmhirst. Brayne: Gurgaon. Mayer: Etawah.
 
 **Q33**
 
 - Question language: Gujarati
 - Correct answer: C
-- Tip / Hint: શાંતિનિકેતન પાસે.
+- Tip / Hint: શ્રીનિકેતન શાંતિનિકેતન પાસે છે, તેથી તેના સ્થાપક યાદ કરો.
 - Concept to remember: 1922, એલ્મહર્સ્ટ સાથે. બ્રેઇન: ગુડગાંવ. મેયર: ઇટાવા.
 
 **Q34**
@@ -6106,14 +6106,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: C
-- Tip / Hint: Critical awareness.
+- Tip / Hint: Conscientisation means making people critically aware, Freire's word.
 - Concept to remember: Dialogue, not banking education.
 
 **Q36**
 
 - Question language: Gujarati
 - Correct answer: C
-- Tip / Hint: વિવેચનાત્મક જાગૃતિ.
+- Tip / Hint: લોકોને વિવેચનાત્મક રીતે જાગૃત કરવા, ફ્રેરેનો શબ્દ.
 - Concept to remember: સંવાદ, બૅન્કિંગ શિક્ષણ નહીં.
 
 **Q37**
@@ -6260,14 +6260,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: D
-- Tip / Hint: 68, 95, 99.7.
+- Tip / Hint: Learn 68, 95 and 99.7 for one, two and three SD.
 - Concept to remember: One, two, three SD.
 
 **Q47**
 
 - Question language: Gujarati
 - Correct answer: D
-- Tip / Hint: 68, 95, 99.7.
+- Tip / Hint: 68, 95 અને 99.7: એક, બે અને ત્રણ પ્રમાણિત વિચલન.
 - Concept to remember: એક, બે, ત્રણ પ્રમાણિત વિચલન.
 
 **Q48**
@@ -6428,14 +6428,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: A
-- Tip / Hint: Arthashastra.
+- Tip / Hint: The Arthashastra asks the king to care for the helpless.
 - Concept to remember: King must care for orphans, aged and helpless.
 
 **Q59**
 
 - Question language: Gujarati
 - Correct answer: A
-- Tip / Hint: અર્થશાસ્ત્ર.
+- Tip / Hint: અર્થશાસ્ત્ર રાજાને નિરાધારની સંભાળ લેવા કહે છે.
 - Concept to remember: રાજાએ અનાથ, વૃદ્ધ અને નિરાધારને પોષવા.
 
 **Q60**
@@ -6596,14 +6596,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: D
-- Tip / Hint: Article 39(d).
+- Tip / Hint: It is in Article 39(d), and 36 to 51 are Directive Principles.
 - Concept to remember: Not a Fundamental Right by itself.
 
 **Q71**
 
 - Question language: Gujarati
 - Correct answer: D
-- Tip / Hint: અનુચ્છેદ 39(d).
+- Tip / Hint: તે અનુચ્છેદ 39(d) માં છે; 36 થી 51 નિર્દેશક સિદ્ધાંતો.
 - Concept to remember: પોતે મૂળભૂત અધિકાર નથી.
 
 **Q72**
@@ -6708,14 +6708,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: B
-- Tip / Hint: Vienna.
+- Tip / Hint: The Vienna Conference of 1993 was on human rights.
 - Concept to remember: Beijing 1995: women. Cairo 1994: population.
 
 **Q79**
 
 - Question language: Gujarati
 - Correct answer: B
-- Tip / Hint: વિયેના.
+- Tip / Hint: 1993ની વિયેના પરિષદ માનવ અધિકાર પર હતી.
 - Concept to remember: બેઇજિંગ 1995: મહિલા. કેરો 1994: વસ્તી.
 
 **Q80**
@@ -6820,14 +6820,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: B
-- Tip / Hint: Goal first.
+- Tip / Hint: People are planned only after the goals are clear.
 - Concept to remember: Then job analysis, planning, budget.
 
 **Q87**
 
 - Question language: Gujarati
 - Correct answer: B
-- Tip / Hint: પહેલાં ધ્યેય.
+- Tip / Hint: ધ્યેય સ્પષ્ટ થાય પછી જ માનવબળનું આયોજન થાય.
 - Concept to remember: પછી કાર્યવિશ્લેષણ, આયોજન, અંદાજપત્ર.
 
 **Q88**
@@ -6932,14 +6932,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: A
-- Tip / Hint: Olson.
+- Tip / Hint: These three words belong to Olson's family model.
 - Concept to remember: McMaster has six dimensions.
 
 **Q95**
 
 - Question language: Gujarati
 - Correct answer: A
-- Tip / Hint: ઓલ્સન.
+- Tip / Hint: આ ત્રણ શબ્દ ઓલ્સનના કુટુંબ મોડેલના છે.
 - Concept to remember: મૅકમાસ્ટરમાં છ પાસાં છે.
 
 **Q96**
@@ -7186,14 +7186,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: C
-- Tip / Hint: Class struggle.
+- Tip / Hint: Conflict in society means class struggle for him.
 - Concept to remember: Bourgeois and proletariat.
 
 **Q13**
 
 - Question language: Gujarati
 - Correct answer: C
-- Tip / Hint: વર્ગસંઘર્ષ.
+- Tip / Hint: તેમના માટે સમાજનો સંઘર્ષ એટલે વર્ગસંઘર્ષ.
 - Concept to remember: મૂડીપતિ અને શ્રમજીવી.
 
 **Q14**
@@ -7368,14 +7368,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: D
-- Tip / Hint: Three only.
+- Tip / Hint: Perlman gave only three types; static is not one.
 - Concept to remember: Dynamic: now. Clinical: type. Etiological: origin.
 
 **Q26**
 
 - Question language: Gujarati
 - Correct answer: D
-- Tip / Hint: ત્રણ જ છે.
+- Tip / Hint: પર્લમેને ત્રણ જ પ્રકાર આપ્યા; સ્થિર તેમાં નથી.
 - Concept to remember: ગત્યાત્મક: હાલનું. ક્લિનિકલ: પ્રકાર. કારણલક્ષી: મૂળ.
 
 **Q27**
@@ -7662,14 +7662,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: B
-- Tip / Hint: Lived experience.
+- Tip / Hint: Lived experience is the key word of phenomenology.
 - Concept to remember: Husserl, Heidegger.
 
 **Q47**
 
 - Question language: Gujarati
 - Correct answer: B
-- Tip / Hint: જીવંત અનુભવ.
+- Tip / Hint: જીવંત અનુભવ એ ઘટનાવિજ્ઞાનનો મુખ્ય શબ્દ છે.
 - Concept to remember: હુસેર્લ, હાઇડેગર.
 
 **Q48**
@@ -7788,14 +7788,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: B
-- Tip / Hint: Entry 6.
+- Tip / Hint: Public health is entry 6 of the State List.
 - Concept to remember: Education is concurrent.
 
 **Q56**
 
 - Question language: Gujarati
 - Correct answer: B
-- Tip / Hint: પ્રવિષ્ટિ 6.
+- Tip / Hint: જાહેર આરોગ્ય રાજ્ય યાદીની પ્રવિષ્ટિ 6 છે.
 - Concept to remember: શિક્ષણ સમવર્તી.
 
 **Q57**
@@ -8082,14 +8082,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: A
-- Tip / Hint: Article 32.
+- Tip / Hint: He said this about Article 32, by which one can go to the Supreme Court.
 - Concept to remember: Heart and soul.
 
 **Q77**
 
 - Question language: Gujarati
 - Correct answer: A
-- Tip / Hint: અનુચ્છેદ 32.
+- Tip / Hint: સુપ્રીમ કોર્ટમાં જવાનો હક આપતા અનુચ્છેદ 32 વિશે કહ્યું.
 - Concept to remember: હૃદય અને આત્મા.
 
 **Q78**
@@ -8250,14 +8250,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: C
-- Tip / Hint: Attention first.
+- Tip / Hint: A is attention and H is hyperactivity.
 - Concept to remember: Shown before 12 years.
 
 **Q89**
 
 - Question language: Gujarati
 - Correct answer: C
-- Tip / Hint: પહેલો શબ્દ Attention.
+- Tip / Hint: A એટલે Attention, H એટલે Hyperactivity.
 - Concept to remember: 12 વર્ષ પહેલાં દેખાય.
 
 **Q90**
@@ -8390,14 +8390,14 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: B
-- Tip / Hint: Section 28.
+- Tip / Hint: Section 28 gives special courts so that cases move fast.
 - Concept to remember: No time limit for reporting.
 
 **Q99**
 
 - Question language: Gujarati
 - Correct answer: B
-- Tip / Hint: કલમ 28.
+- Tip / Hint: કલમ 28 ઝડપી કાર્યવાહી માટે વિશેષ અદાલત આપે છે.
 - Concept to remember: ફરિયાદ માટે સમયમર્યાદા નથી.
 
 **Q100**
