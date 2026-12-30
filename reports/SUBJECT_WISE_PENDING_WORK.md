@@ -105,7 +105,7 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 ## Education (13)
 
 - Look at the printed page for 48 questions whose text the machine could not match.
-- 29 official keys that look wrong.
+- 40 official keys that look wrong.
 
 ## Psychology (14)
 
