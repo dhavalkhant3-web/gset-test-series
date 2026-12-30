@@ -316,8 +316,8 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: A
-- Tip / Hint: 1 / (1 - 0.75) = 4.
-- Concept to remember: Work it out: k = 1 / MPS.
+- Tip / Hint: Work it out: 1 / (1 - 0.75) = 4.
+- Concept to remember: k = 1 / MPS.
 
 **Q23**
 
@@ -2226,8 +2226,8 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: C
-- Tip / Hint: 1 / (1 - 0.75) = 4.
-- Concept to remember: Work it out: k = 1 / MPS.
+- Tip / Hint: Work it out: 1 / (1 - 0.75) = 4.
+- Concept to remember: k = 1 / MPS.
 
 **Q9**
 
@@ -8368,8 +8368,8 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: B
-- Tip / Hint: t = r√(n - 2) / √(1 - r²).
-- Concept to remember: Work it out: df = n - 2.
+- Tip / Hint: Work it out: t = r√(n - 2) / √(1 - r²).
+- Concept to remember: df = n - 2.
 
 **Q47**
 
@@ -8396,8 +8396,8 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: C
-- Tip / Hint: (4 - 1) × (4 - 1) = 9.
-- Concept to remember: Work it out: df = (rows - 1)(columns - 1).
+- Tip / Hint: Work it out: (4 - 1) × (4 - 1) = 9.
+- Concept to remember: df = (rows - 1)(columns - 1).
 
 **Q49**
 
@@ -8552,8 +8552,8 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: A
-- Tip / Hint: k = 1 / 0.2 = 5.
-- Concept to remember: Work it out: Multiplier = 1 / MPS.
+- Tip / Hint: Work it out: k = 1 / 0.2 = 5.
+- Concept to remember: Multiplier = 1 / MPS.
 
 **Q10**
 
@@ -12226,8 +12226,8 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: C
-- Tip / Hint: CV = 60 / 400 × 100 = 15%.
-- Concept to remember: Work it out: Coefficient of variation = SD / mean × 100.
+- Tip / Hint: Work it out: CV = 60 / 400 × 100 = 15%.
+- Concept to remember: Coefficient of variation = SD / mean × 100.
 
 **Q22**
 
@@ -13516,8 +13516,8 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: C
-- Tip / Hint: 1 / (0.3 + 0.15) = 1 / 0.45 = 2.22.
-- Concept to remember: Work it out: Add both leakages, then turn over.
+- Tip / Hint: Work it out: 1 / (0.3 + 0.15) = 1 / 0.45 = 2.22.
+- Concept to remember: Add both leakages, then turn over.
 
 **Q14**
 
@@ -14512,8 +14512,8 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: A
-- Tip / Hint: (30 - 0) / (1 - 0.5) = 60%.
-- Concept to remember: Work it out: ERP = (nominal - share × input tariff) / (1 - share).
+- Tip / Hint: Work it out: (30 - 0) / (1 - 0.5) = 60%.
+- Concept to remember: ERP = (nominal - share × input tariff) / (1 - share).
 
 **Q35**
 
@@ -14666,8 +14666,8 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: C
-- Tip / Hint: np = 100 × 0.5 = 50.
-- Concept to remember: Work it out: Variance = npq = 25.
+- Tip / Hint: Work it out: np = 100 × 0.5 = 50.
+- Concept to remember: Variance = npq = 25.
 
 **Q46**
 
@@ -14708,8 +14708,8 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: C
-- Tip / Hint: r = √(0.8 × 0.2) = √0.16 = 0.4.
-- Concept to remember: Work it out: r is the geometric mean of the two regression coefficients.
+- Tip / Hint: Work it out: r = √(0.8 × 0.2) = √0.16 = 0.4.
+- Concept to remember: r is the geometric mean of the two regression coefficients.
 
 **Q49**
 
@@ -15354,8 +15354,8 @@ The answer is the official final answer key. Tips are study notes written for th
 
 - Question language: English
 - Correct answer: B
-- Tip / Hint: 0.6 × 0.3 + 0.4 × 0.7 = 0.18 + 0.28 = 0.46.
-- Concept to remember: Work it out: One tells the truth while the other lies.
+- Tip / Hint: Work it out: 0.6 × 0.3 + 0.4 × 0.7 = 0.18 + 0.28 = 0.46.
+- Concept to remember: One tells the truth while the other lies.
 
 **Q45**
 
