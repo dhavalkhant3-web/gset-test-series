@@ -30,7 +30,7 @@ Sheets to fill in: `EXPERT_REVIEW_GUIDE.md`.
 
 | Item | Questions |
 | --- | --- |
-| Questions without an exam tip, see `TIPS_STATUS.md` | 20,186 |
+| Questions without an exam tip, see `TIPS_STATUS.md` | 19,486 |
 | Wording not matched by machine | 1,242 |
 | Gujarati and English differ, or Gujarati is unclear | 167 |
 | Print, scan or other notes | 76 |
