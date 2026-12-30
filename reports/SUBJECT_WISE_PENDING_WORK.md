@@ -122,7 +122,7 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 
 ## Law (16)
 
-- 47 official keys that look wrong.
+- 73 official keys that look wrong.
 - 27 other notes.
 - 14 print or scan problems.
 - 7 questions where Gujarati differs or is unclear.

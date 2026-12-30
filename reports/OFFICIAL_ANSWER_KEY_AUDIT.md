@@ -25,7 +25,7 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 | 13 | Education | 1,300 | 1,300 | 0 | 2 | 40 |
 | 14 | Psychology | 1,300 | 1,300 | 0 | 0 | 62 |
 | 15 | Library & Information Science | 1,300 | 1,300 | 0 | 1 | 44 |
-| 16 | Law | 1,300 | 1,300 | 0 | 3 | 47 |
+| 16 | Law | 1,300 | 1,300 | 0 | 3 | 73 |
 | 17 | Commerce | 1,300 | 1,300 | 0 | 9 | 8 |
 | 18 | Management | 800 | 800 | 0 | 3 | 28 |
 | 19 | Computer Science & Applications | 1,298 | 1,298 | 0 | 0 | 0 |
