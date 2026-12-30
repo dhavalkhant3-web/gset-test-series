@@ -97,7 +97,7 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 ## English (12)
 
 - Look at the printed page for 13 questions whose text the machine could not match.
-- 9 official keys that look wrong.
+- 25 official keys that look wrong.
 - 8 print or scan problems.
 - 17 doubtful syllabus units.
 - 483 syllabus units read by Claude, for an expert to confirm.
