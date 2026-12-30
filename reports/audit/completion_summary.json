@@ -1,15 +1,15 @@
 {
  "questions": 31084,
- "without_open_items": 20976,
+ "without_open_items": 20959,
  "open": {
   "review_flag:dated_answer": 10,
   "review_flag:gujarati_differs_or_unclear": 171,
   "review_flag:independent_review_pending": 163,
   "review_flag:no_official_answer": 136,
   "review_flag:not_evaluated_by_official_key": 2,
-  "review_flag:official_key_doubtful": 432,
+  "review_flag:official_key_doubtful": 448,
   "review_flag:other_note": 33,
-  "review_flag:print_or_scan_problem": 41,
+  "review_flag:print_or_scan_problem": 42,
   "syllabus_unit:content_reviewed": 7895,
   "syllabus_unit:outside": 104,
   "syllabus_unit:pending": 34,
@@ -312,10 +312,11 @@
   "25": {
    "subject": "Social Work",
    "questions": 600,
-   "without_open_items": 581,
+   "without_open_items": 564,
    "open": {
     "review_flag:gujarati_differs_or_unclear": 8,
-    "review_flag:official_key_doubtful": 6,
+    "review_flag:official_key_doubtful": 22,
+    "review_flag:print_or_scan_problem": 1,
     "syllabus_unit:provisional": 5
    }
   },

@@ -9,8 +9,9 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 
 ## Social Work (25)
 
+- 22 official keys that look wrong.
 - 8 questions where Gujarati differs or is unclear.
-- 6 official keys that look wrong.
+- 1 print or scan problems.
 - 5 doubtful syllabus units.
 
 ## Sanskrit (07)

@@ -7,7 +7,7 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 | Code | Subject | Questions | Match the key | No official key | Dropped by the key | Key looks doubtful |
 | --- | --- | --- | --- | --- | --- | --- |
 | 24 | Geography | 700 | 700 | 0 | 0 | 23 |
-| 25 | Social Work | 600 | 600 | 0 | 0 | 6 |
+| 25 | Social Work | 600 | 600 | 0 | 0 | 22 |
 | 07 | Sanskrit | 850 | 850 | 0 | 2 | 14 |
 | 06 | Gujarati | 1,300 | 1,300 | 0 | 3 | 3 |
 | 08 | History | 1,000 | 1,000 | 0 | 1 | 14 |

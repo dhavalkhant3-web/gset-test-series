@@ -2,15 +2,15 @@
 
 Built by `tool/build_master_reports.py` from the question banks and `reports/audit/`. Do not edit by hand.
 
-988 questions carry a review flag. The app shows the note with the question. The sheets to fill in are in `reports/expert_review/`, one per subject, with the guide in `EXPERT_REVIEW_GUIDE.md`.
+1,005 questions carry a review flag. The app shows the note with the question. The sheets to fill in are in `reports/expert_review/`, one per subject, with the guide in `EXPERT_REVIEW_GUIDE.md`.
 
 | Reason | Questions |
 | --- | --- |
-| Official keys that look wrong | 432 |
+| Official keys that look wrong | 448 |
 | Questions where Gujarati differs or is unclear | 171 |
 | Questions waiting for a second content review | 163 |
 | Questions without an official answer | 136 |
-| Print or scan problems | 41 |
+| Print or scan problems | 42 |
 | Other notes | 33 |
 | Answers that changed since the exam | 10 |
 | Questions the key drops, with a note | 2 |
@@ -18,7 +18,7 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 | Code | Subject | Flags | Units to settle | Units to confirm |
 | --- | --- | --- | --- | --- |
 | 24 | Geography | 40 | 0 | 0 |
-| 25 | Social Work | 14 | 5 | 0 |
+| 25 | Social Work | 31 | 5 | 0 |
 | 07 | Sanskrit | 15 | 0 | 0 |
 | 06 | Gujarati | 5 | 116 | 0 |
 | 08 | History | 18 | 24 | 0 |

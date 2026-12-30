@@ -7,7 +7,7 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 | Code | Subject | Papers | Questions | Marked compared with print | Answers matching the key | Gujarati missing | Units open | Flags | PDFs needed | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 24 | Geography | 8 | 700 | 700 | 700 | 0 | 0 | 40 | 0 | Partial |
-| 25 | Social Work | 6 | 600 | 600 | 600 | 0 | 5 | 14 | 0 | Partial |
+| 25 | Social Work | 6 | 600 | 600 | 600 | 0 | 5 | 31 | 0 | Partial |
 | 07 | Sanskrit | 11 | 850 | 850 | 850 | 0 | 0 | 15 | 0 | Partial |
 | 06 | Gujarati | 19 | 1,300 | 1,300 | 1,300 | 0 | 116 | 5 | 0 | Partial |
 | 08 | History | 14 | 1,000 | 1,000 | 1,000 | 0 | 24 | 18 | 0 | Partial |
@@ -39,7 +39,7 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 | 31 | Performing Art - Dance/Drama/Theatre | 3 | 300 | 300 | 300 | 0 | 2 | 0 | 0 | Partial |
 | 32 | Public Administration | 3 | 300 | 300 | 300 | 0 | 0 | 28 | 0 | Partial |
 | 33 | Visual Art | 3 | 300 | 286 | 300 | 0 | 5 | 14 | 0 | Partial |
-|  | **Total** | 426 | 31,084 | 31,070 | 30,948 | 0 | 8,349 | 988 | 0 | 0 complete |
+|  | **Total** | 426 | 31,084 | 31,070 | 30,948 | 0 | 8,349 | 1,005 | 0 | 0 complete |
 
 Computer Science & Applications and Philosophy came as finished files from the owner on 28 December 2026. On 29 December the owner sent the official papers and final keys. All 1,998 answers agree, and the text was compared with the papers.
 
