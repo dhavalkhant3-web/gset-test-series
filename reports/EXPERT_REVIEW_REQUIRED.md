@@ -2,11 +2,11 @@
 
 Built by `tool/build_master_reports.py` from the question banks and `reports/audit/`. Do not edit by hand.
 
-955 questions carry a review flag. The app shows the note with the question. The sheets to fill in are in `reports/expert_review/`, one per subject, with the guide in `EXPERT_REVIEW_GUIDE.md`.
+988 questions carry a review flag. The app shows the note with the question. The sheets to fill in are in `reports/expert_review/`, one per subject, with the guide in `EXPERT_REVIEW_GUIDE.md`.
 
 | Reason | Questions |
 | --- | --- |
-| Official keys that look wrong | 399 |
+| Official keys that look wrong | 432 |
 | Questions where Gujarati differs or is unclear | 171 |
 | Questions waiting for a second content review | 163 |
 | Questions without an official answer | 136 |
@@ -38,13 +38,13 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 | 15 | Library & Information Science | 29 | 0 | 0 |
 | 16 | Law | 95 | 3 | 1,228 |
 | 17 | Commerce | 14 | 0 | 0 |
-| 18 | Management | 3 | 39 | 761 |
+| 18 | Management | 31 | 39 | 761 |
 | 19 | Computer Science & Applications | 0 | 18 | 1,280 |
 | 20 | Earth Sciences | 3 | 0 | 0 |
 | 21 | Physical Education | 30 | 26 | 1,274 |
 | 22 | Philosophy | 35 | 0 | 700 |
 | 23 | Home Science | 47 | 0 | 0 |
-| 28 | Hindu Studies | 30 | 8 | 0 |
+| 28 | Hindu Studies | 35 | 8 | 0 |
 | 30 | Music | 153 | 137 | 1 |
 | 31 | Performing Art - Dance/Drama/Theatre | 0 | 2 | 0 |
 | 32 | Public Administration | 28 | 0 | 0 |

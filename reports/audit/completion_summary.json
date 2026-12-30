@@ -1,13 +1,13 @@
 {
  "questions": 31084,
- "without_open_items": 20980,
+ "without_open_items": 20976,
  "open": {
   "review_flag:dated_answer": 10,
   "review_flag:gujarati_differs_or_unclear": 171,
   "review_flag:independent_review_pending": 163,
   "review_flag:no_official_answer": 136,
   "review_flag:not_evaluated_by_official_key": 2,
-  "review_flag:official_key_doubtful": 399,
+  "review_flag:official_key_doubtful": 432,
   "review_flag:other_note": 33,
   "review_flag:print_or_scan_problem": 41,
   "syllabus_unit:content_reviewed": 7895,
@@ -232,6 +232,7 @@
    "without_open_items": 0,
    "open": {
     "review_flag:dated_answer": 2,
+    "review_flag:official_key_doubtful": 28,
     "review_flag:print_or_scan_problem": 1,
     "syllabus_unit:content_reviewed": 761,
     "syllabus_unit:provisional": 39,
@@ -349,10 +350,11 @@
   "28": {
    "subject": "Hindu Studies",
    "questions": 300,
-   "without_open_items": 240,
+   "without_open_items": 236,
    "open": {
     "review_flag:gujarati_differs_or_unclear": 18,
     "review_flag:independent_review_pending": 9,
+    "review_flag:official_key_doubtful": 5,
     "review_flag:print_or_scan_problem": 3,
     "syllabus_unit:provisional": 8,
     "text_not_machine_matched:codes_or_short_options": 10,

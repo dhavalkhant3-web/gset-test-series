@@ -140,6 +140,7 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 ## Management (18)
 
 - Look at the printed page for 42 questions whose text the machine could not match.
+- 28 official keys that look wrong.
 - 2 answers that changed since the exam.
 - 1 print or scan problems.
 - 39 doubtful syllabus units.
@@ -182,6 +183,7 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 - Look at the printed page for 31 questions whose text the machine could not match.
 - 18 questions where Gujarati differs or is unclear.
 - 9 questions waiting for a second content review.
+- 5 official keys that look wrong.
 - 3 print or scan problems.
 - 8 doubtful syllabus units.
 

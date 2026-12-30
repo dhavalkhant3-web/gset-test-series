@@ -25,7 +25,7 @@ Rules: the official key stays the scored answer unless GSET itself corrects it. 
 | 15 | Library & Information Science | 29 | 29 | 0 | 0 | 0 |
 | 16 | Law | 97 | 47 | 48 | 3 | 1,228 |
 | 17 | Commerce | 14 | 8 | 6 | 0 | 0 |
-| 18 | Management | 42 | 0 | 3 | 39 | 761 |
+| 18 | Management | 70 | 28 | 3 | 39 | 761 |
 | 19 | Computer Science & Applications | 18 | 0 | 0 | 18 | 1,280 |
 | 20 | Earth Sciences | 3 | 3 | 0 | 0 | 0 |
 | 21 | Physical Education | 55 | 8 | 22 | 26 | 1,274 |
@@ -35,12 +35,12 @@ Rules: the official key stays the scored answer unless GSET itself corrects it. 
 | 25 | Social Work | 19 | 6 | 8 | 5 | 0 |
 | 26 | Environmental Sciences | 14 | 10 | 1 | 3 | 0 |
 | 27 | Forensic Science | 14 | 9 | 0 | 5 | 89 |
-| 28 | Hindu Studies | 30 | 0 | 30 | 8 | 0 |
+| 28 | Hindu Studies | 35 | 5 | 30 | 8 | 0 |
 | 29 | Indian Knowledge System | 0 | 0 | 0 | 0 | 0 |
 | 30 | Music | 153 | 0 | 153 | 137 | 1 |
 | 31 | Performing Art - Dance/Drama/Theatre | 2 | 0 | 0 | 2 | 0 |
 | 32 | Public Administration | 28 | 0 | 28 | 0 | 0 |
 | 33 | Visual Art | 19 | 14 | 0 | 5 | 0 |
-| | **Total** | **1,262** | **399** | **556** | **454** | **7,895** |
+| | **Total** | **1,295** | **432** | **556** | **454** | **7,895** |
 
 One row can count in two columns. Created by `tool/build_expert_review.py`.
