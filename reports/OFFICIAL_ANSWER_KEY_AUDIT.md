@@ -8,7 +8,7 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 | --- | --- | --- | --- | --- | --- | --- |
 | 24 | Geography | 700 | 700 | 0 | 0 | 37 |
 | 25 | Social Work | 600 | 600 | 0 | 0 | 22 |
-| 07 | Sanskrit | 850 | 850 | 0 | 2 | 14 |
+| 07 | Sanskrit | 850 | 850 | 0 | 2 | 18 |
 | 06 | Gujarati | 1,300 | 1,300 | 0 | 3 | 3 |
 | 08 | History | 1,000 | 1,000 | 0 | 1 | 14 |
 | 27 | Forensic Science | 300 | 300 | 0 | 0 | 9 |

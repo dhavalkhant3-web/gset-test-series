@@ -16,7 +16,7 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 
 ## Sanskrit (07)
 
-- 14 official keys that look wrong.
+- 18 official keys that look wrong.
 - 1 other notes.
 
 ## Gujarati (06)

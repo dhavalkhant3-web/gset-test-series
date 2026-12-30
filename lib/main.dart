@@ -2360,7 +2360,9 @@ String _qText(Map<String, dynamic> q, bool gu, String field) {
 String _tipText(Map<String, dynamic> q, bool gu, String oldLabel) {
   final tip = _qText(q, gu, 'tip'), concept = _qText(q, gu, 'concept'), trick = _qText(q, gu, 'trick');
   if (concept.isEmpty) return '$oldLabel$tip';
-  final labels = RegExp(r'[\u0A80-\u0AFF]').hasMatch(tip)
+  final labels = q['language'] == 'sa'
+      ? ('सङ्केतः', 'स्मरणीयम्', 'स्मरणोपायः')
+      : RegExp(r'[\u0A80-\u0AFF]').hasMatch(tip)
       ? ('ટિપ', 'યાદ રાખો', 'યાદ રાખવાની રીત')
       : RegExp(r'[\u0900-\u097F]').hasMatch(tip)
           ? ('सुझाव', 'याद रखें', 'याद रखने का तरीका')
