@@ -70,7 +70,7 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 
 ## Hindi (05)
 
-- 4 official keys that look wrong.
+- 20 official keys that look wrong.
 - 10 doubtful syllabus units.
 - 853 syllabus units read by Claude, for an expert to confirm.
 

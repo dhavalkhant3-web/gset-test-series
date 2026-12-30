@@ -17,7 +17,7 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 | 02 | Physical Sciences | 19 | 1,300 | 1,300 | 1,300 | 0 | 0 | 21 | 0 | Partial |
 | 03 | Chemical Sciences | 19 | 1,300 | 1,300 | 1,300 | 0 | 0 | 8 | 0 | Partial |
 | 04 | Life Sciences | 19 | 1,300 | 1,300 | 1,300 | 0 | 21 | 9 | 0 | Partial |
-| 05 | Hindi | 19 | 1,300 | 1,300 | 1,300 | 0 | 863 | 4 | 0 | Partial |
+| 05 | Hindi | 19 | 1,300 | 1,300 | 1,300 | 0 | 863 | 20 | 0 | Partial |
 | 09 | Sociology | 19 | 1,300 | 1,300 | 1,300 | 0 | 0 | 52 | 0 | Partial |
 | 10 | Economics | 19 | 1,300 | 1,300 | 1,300 | 0 | 0 | 37 | 0 | Partial |
 | 11 | Political Science | 19 | 1,300 | 1,300 | 1,300 | 0 | 0 | 27 | 0 | Partial |
@@ -39,7 +39,7 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 | 31 | Performing Art - Dance/Drama/Theatre | 3 | 300 | 300 | 300 | 0 | 2 | 0 | 0 | Partial |
 | 32 | Public Administration | 3 | 300 | 300 | 300 | 0 | 0 | 28 | 0 | Partial |
 | 33 | Visual Art | 3 | 300 | 286 | 300 | 0 | 5 | 14 | 0 | Partial |
-|  | **Total** | 426 | 31,084 | 31,070 | 30,948 | 0 | 8,349 | 1,060 | 0 | 0 complete |
+|  | **Total** | 426 | 31,084 | 31,070 | 30,948 | 0 | 8,349 | 1,076 | 0 | 0 complete |
 
 Computer Science & Applications and Philosophy came as finished files from the owner on 28 December 2026. On 29 December the owner sent the official papers and final keys. All 1,998 answers agree, and the text was compared with the papers.
 

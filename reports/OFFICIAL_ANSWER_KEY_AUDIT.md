@@ -17,7 +17,7 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 | 02 | Physical Sciences | 1,300 | 1,300 | 0 | 13 | 18 |
 | 03 | Chemical Sciences | 1,300 | 1,300 | 0 | 7 | 4 |
 | 04 | Life Sciences | 1,300 | 1,300 | 0 | 1 | 9 |
-| 05 | Hindi | 1,300 | 1,300 | 0 | 2 | 4 |
+| 05 | Hindi | 1,300 | 1,300 | 0 | 2 | 20 |
 | 09 | Sociology | 1,300 | 1,300 | 0 | 2 | 39 |
 | 10 | Economics | 1,300 | 1,300 | 0 | 6 | 37 |
 | 11 | Political Science | 1,300 | 1,300 | 0 | 0 | 14 |

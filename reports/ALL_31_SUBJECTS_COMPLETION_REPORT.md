@@ -8,7 +8,7 @@
 | 02 | Physical Sciences | 1,300 | 1,279 | 1,300 | 21 | not run | 0 | 0 | 0 | - |
 | 03 | Chemical Sciences | 1,300 | 1,292 | 1,300 | 8 | 0 | 0 | 0 | 0 | - |
 | 04 | Life Sciences | 1,300 | 1,223 | 1,300 | 9 | 48 | 0 | 21 | 0 | - |
-| 05 | Hindi | 1,300 | 433 | 1,300 | 4 | not run | 0 | 863 | 0 | - |
+| 05 | Hindi | 1,300 | 429 | 1,300 | 20 | not run | 0 | 863 | 0 | - |
 | 06 | Gujarati | 1,300 | 1,179 | 1,300 | 5 | not run | 0 | 116 | 0 | - |
 | 07 | Sanskrit | 850 | 831 | 850 | 19 | not run | 0 | 0 | 0 | - |
 | 08 | History | 1,000 | 923 | 1,000 | 32 | 0 | 0 | 24 | 25 | 0 |
@@ -37,6 +37,6 @@
 | 31 | Performing Art - Dance/Drama/Theatre | 300 | 232 | 300 | 0 | 63 | 0 | 2 | 4 | 0 |
 | 32 | Public Administration | 300 | 272 | 300 | 28 | 12 | 0 | 0 | 0 | - |
 | 33 | Visual Art | 300 | 239 | 300 | 14 | 50 | 14 | 5 | 0 | - |
-|  | **Total** | 31,084 | 20,920 | 30,948 | 1060 | 1,242 | 14 | 8,349 | 104 | 0 |
+|  | **Total** | 31,084 | 20,916 | 30,948 | 1076 | 1,242 | 14 | 8,349 | 104 | 0 |
 
 Hidden until official papers are supplied: Indian Culture (34), Yoga (35), Statistics (36).
