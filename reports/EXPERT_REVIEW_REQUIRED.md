@@ -2,11 +2,11 @@
 
 Built by `tool/build_master_reports.py` from the question banks and `reports/audit/`. Do not edit by hand.
 
-1,090 questions carry a review flag. The app shows the note with the question. The sheets to fill in are in `reports/expert_review/`, one per subject, with the guide in `EXPERT_REVIEW_GUIDE.md`.
+1,100 questions carry a review flag. The app shows the note with the question. The sheets to fill in are in `reports/expert_review/`, one per subject, with the guide in `EXPERT_REVIEW_GUIDE.md`.
 
 | Reason | Questions |
 | --- | --- |
-| Official keys that look wrong | 532 |
+| Official keys that look wrong | 542 |
 | Questions where Gujarati differs or is unclear | 171 |
 | Questions waiting for a second content review | 163 |
 | Questions without an official answer | 136 |
@@ -29,7 +29,7 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 | 03 | Chemical Sciences | 8 | 0 | 0 |
 | 04 | Life Sciences | 9 | 21 | 0 |
 | 05 | Hindi | 20 | 10 | 853 |
-| 09 | Sociology | 52 | 0 | 0 |
+| 09 | Sociology | 62 | 0 | 0 |
 | 10 | Economics | 37 | 0 | 0 |
 | 11 | Political Science | 27 | 0 | 0 |
 | 12 | English | 17 | 17 | 483 |

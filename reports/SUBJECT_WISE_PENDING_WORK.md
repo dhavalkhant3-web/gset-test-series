@@ -77,7 +77,7 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 ## Sociology (09)
 
 - Look at the printed page for 97 questions whose text the machine could not match.
-- 39 official keys that look wrong.
+- 49 official keys that look wrong.
 - 12 questions where Gujarati differs or is unclear.
 - 1 questions the key drops, with a note.
 
