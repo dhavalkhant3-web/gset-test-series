@@ -32,7 +32,7 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 | 20 | Earth Sciences | 600 | 600 | 0 | 1 | 3 |
 | 21 | Physical Education | 1,300 | 1,300 | 0 | 1 | 8 |
 | 22 | Philosophy | 700 | 700 | 0 | 0 | 14 |
-| 23 | Home Science | 1,200 | 1,200 | 0 | 1 | 44 |
+| 23 | Home Science | 1,200 | 1,200 | 0 | 1 | 53 |
 | 28 | Hindu Studies | 300 | 300 | 0 | 0 | 5 |
 | 29 | Indian Knowledge System | 300 | 300 | 0 | 0 | 0 |
 | 30 | Music | 300 | 300 | 0 | 0 | 0 |

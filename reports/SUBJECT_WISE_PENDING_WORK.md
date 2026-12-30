@@ -174,10 +174,11 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 ## Home Science (23)
 
 - Look at the printed page for 54 questions whose text the machine could not match.
-- 44 official keys that look wrong.
+- 53 official keys that look wrong.
 - 1 questions where Gujarati differs or is unclear.
 - 1 questions the key drops, with a note.
 - 1 other notes.
+- 1 print or scan problems.
 
 ## Hindu Studies (28)
 
