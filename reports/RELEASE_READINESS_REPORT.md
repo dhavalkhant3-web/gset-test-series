@@ -21,12 +21,12 @@
 
 | Item | Value |
 | --- | --- |
-| Version | 1.86.0+88 |
-| Commit | `c2a5737a583bdd93985c62c0b0949c64746204cb` |
-| Build run | [52776179980](https://github.com/dhavalkhant3-web/gset-test-series/actions/runs/52776179980) |
-| Download | [gset-test-series-debug-apk](https://github.com/dhavalkhant3-web/gset-test-series/actions/runs/52776179980/artifacts/18249949920) (128 MB zip, GitHub sign-in needed) |
-| APK size | 207,612,343 bytes |
-| SHA-256 | `e497a6e7c08736aa24fd4e0ab6284808acfd1b9b9df18963f929ecff6d346481` |
+| Version | 1.87.0+89 |
+| Commit | `dc735017bc3c15876915dfded54d93bf127ff20d` |
+| Build run | [52784618094](https://github.com/dhavalkhant3-web/gset-test-series/actions/runs/52784618094) |
+| Download | [gset-test-series-debug-apk](https://github.com/dhavalkhant3-web/gset-test-series/actions/runs/52784618094/artifacts/18255542619) (128 MB zip, GitHub sign-in needed) |
+| APK size | 207,771,043 bytes |
+| SHA-256 | `d5192d0efd06b6901709ba732acd2e12997b08a3943ef9132aa51d156d8d5759` |
 | Expires | 29 January 2027 |
 
 This APK holds all question corrections up to 28 December. Later commits change reports only.
