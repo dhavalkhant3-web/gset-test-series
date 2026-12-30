@@ -57,7 +57,7 @@ for s in load(S / "subjects.json")["subjects"]:
             tip = str(x.get("tip_" + lang) or "").strip()
             if not tip:
                 continue
-            r += f"\n**Q{x['question_no']}**\n\n- Question language: {{'sa': 'Sanskrit', 'hi': 'Hindi'}.get(x.get('language')) or language(str(x.get('question_' + lang) or x['question_en']))}\n- Correct answer: {x['answer'] if x['answer'] not in ('X', 'Z', None) else 'not evaluated by the official key'}{' (under review)' if x.get('review_flag') else ''}\n- Tip / Hint: {tip}\n- Concept to remember: {x['concept_' + lang]}\n"
+            r += f"\n**Q{x['question_no']}**\n\n- Question language: {({'sa': 'Sanskrit', 'hi': 'Hindi'}).get(x.get('language')) or language(str(x.get('question_' + lang) or x['question_en']))}\n- Correct answer: {x['answer'] if x['answer'] not in ('X', 'Z', None) else 'not evaluated by the official key'}{' (under review)' if x.get('review_flag') else ''}\n- Tip / Hint: {tip}\n- Concept to remember: {x['concept_' + lang]}\n"
             if x.get("trick_" + lang):
                 r += f"- Shortcut / Memory trick: {x['trick_' + lang]}\n"
     (OUT / f"{s['code']}_{s['id']}.md").write_text(r, encoding="utf-8")
