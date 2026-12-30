@@ -118,7 +118,7 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 ## Library & Information Science (15)
 
 - Look at the printed page for 184 questions whose text the machine could not match.
-- 29 official keys that look wrong.
+- 44 official keys that look wrong.
 
 ## Law (16)
 
