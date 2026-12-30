@@ -133,7 +133,7 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 ## Commerce (17)
 
 - Look at the printed page for 69 questions whose text the machine could not match.
-- 8 official keys that look wrong.
+- 31 official keys that look wrong.
 - 5 questions where Gujarati differs or is unclear.
 - 1 other notes.
 - 6 questions outside the current syllabus: keep or not.
