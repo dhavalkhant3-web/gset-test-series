@@ -110,8 +110,8 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 ## Psychology (14)
 
 - Look at the printed page for 79 questions whose text the machine could not match.
+- 62 official keys that look wrong.
 - 19 questions where Gujarati differs or is unclear.
-- 3 official keys that look wrong.
 - 15 doubtful syllabus units.
 - 1,226 syllabus units read by Claude, for an expert to confirm.
 

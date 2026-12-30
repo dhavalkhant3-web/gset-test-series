@@ -17,7 +17,7 @@ Sheets to fill in: `EXPERT_REVIEW_GUIDE.md`.
 
 | Item | Questions |
 | --- | --- |
-| Official key looks doubtful | 586 |
+| Official key looks doubtful | 645 |
 | Mathematics without an official answer | 136 |
 | Second content review: Public Administration 28, Music 126, Hindu Studies 9 | 163 |
 | Syllabus unit doubtful | 420 |
@@ -30,7 +30,7 @@ Sheets to fill in: `EXPERT_REVIEW_GUIDE.md`.
 
 | Item | Questions |
 | --- | --- |
-| Questions without an exam tip, see `TIPS_STATUS.md` | 7,936 |
+| Questions without an exam tip, see `TIPS_STATUS.md` | 6,636 |
 | Wording not matched by machine | 1,242 |
 | Gujarati and English differ, or Gujarati is unclear | 167 |
 | Print, scan or other notes | 76 |

@@ -21,7 +21,7 @@ Rules: the official key stays the scored answer unless GSET itself corrects it. 
 | 11 | Political Science | 27 | 14 | 13 | 0 | 0 |
 | 12 | English | 50 | 25 | 8 | 17 | 483 |
 | 13 | Education | 40 | 40 | 0 | 0 | 0 |
-| 14 | Psychology | 37 | 3 | 19 | 15 | 1,226 |
+| 14 | Psychology | 96 | 62 | 19 | 15 | 1,226 |
 | 15 | Library & Information Science | 29 | 29 | 0 | 0 | 0 |
 | 16 | Law | 97 | 47 | 48 | 3 | 1,228 |
 | 17 | Commerce | 14 | 8 | 6 | 0 | 0 |
@@ -41,6 +41,6 @@ Rules: the official key stays the scored answer unless GSET itself corrects it. 
 | 31 | Performing Art - Dance/Drama/Theatre | 2 | 0 | 0 | 2 | 0 |
 | 32 | Public Administration | 28 | 0 | 28 | 0 | 0 |
 | 33 | Visual Art | 19 | 14 | 0 | 5 | 0 |
-| | **Total** | **1,447** | **586** | **558** | **454** | **7,895** |
+| | **Total** | **1,506** | **645** | **558** | **454** | **7,895** |
 
 One row can count in two columns. Created by `tool/build_expert_review.py`.

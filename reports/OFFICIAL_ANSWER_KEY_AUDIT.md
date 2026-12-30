@@ -23,7 +23,7 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 | 11 | Political Science | 1,300 | 1,300 | 0 | 0 | 14 |
 | 12 | English | 1,300 | 1,300 | 0 | 12 | 25 |
 | 13 | Education | 1,300 | 1,300 | 0 | 2 | 40 |
-| 14 | Psychology | 1,300 | 1,300 | 0 | 0 | 3 |
+| 14 | Psychology | 1,300 | 1,300 | 0 | 0 | 62 |
 | 15 | Library & Information Science | 1,300 | 1,300 | 0 | 1 | 29 |
 | 16 | Law | 1,300 | 1,300 | 0 | 3 | 47 |
 | 17 | Commerce | 1,300 | 1,300 | 0 | 9 | 8 |

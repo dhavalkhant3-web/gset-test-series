@@ -19,7 +19,7 @@ Tips are study notes written for this app by Claude. They do not come from the o
 | 11 | Political Science | 1,300 | 0 | 13 | 1,287 | 0 |
 | 12 | English | 1,300 | 1,300 | 0 | 0 | 0 |
 | 13 | Education | 1,300 | 1,300 | 0 | 0 | 0 |
-| 14 | Psychology | 1,300 | 0 | 0 | 0 | 1,300 |
+| 14 | Psychology | 1,300 | 1,300 | 0 | 0 | 0 |
 | 15 | Library & Information Science | 1,300 | 0 | 0 | 0 | 1,300 |
 | 16 | Law | 1,300 | 0 | 0 | 0 | 1,300 |
 | 17 | Commerce | 1,300 | 0 | 0 | 0 | 1,300 |
@@ -39,4 +39,4 @@ Tips are study notes written for this app by Claude. They do not come from the o
 | 31 | Performing Art - Dance/Drama/Theatre | 300 | 0 | 13 | 287 | 0 |
 | 32 | Public Administration | 300 | 0 | 8 | 292 | 0 |
 | 33 | Visual Art | 300 | 0 | 14 | 286 | 0 |
-|  | **Total** | 31,084 | 14,550 | 1,380 | 7,218 | 7,936 |
+|  | **Total** | 31,084 | 15,850 | 1,380 | 7,218 | 6,636 |
