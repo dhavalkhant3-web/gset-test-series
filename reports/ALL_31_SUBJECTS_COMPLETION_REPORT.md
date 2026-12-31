@@ -4,7 +4,7 @@
 
 | Code | Subject | Questions | Clean | Key matched | Flags | Text to compare | Not proofread by eye | Unit open | Outside syllabus | Gujarati missing |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Mathematical Sciences | 1,436 | 1,300 | 1,300 | 136 | not run | 0 | 0 | 0 | - |
+| 01 | Mathematical Sciences | 1,436 | 1,224 | 1,300 | 212 | not run | 0 | 0 | 0 | - |
 | 02 | Physical Sciences | 1,300 | 1,279 | 1,300 | 21 | not run | 0 | 0 | 0 | - |
 | 03 | Chemical Sciences | 1,300 | 1,292 | 1,300 | 8 | 0 | 0 | 0 | 0 | - |
 | 04 | Life Sciences | 1,300 | 1,223 | 1,300 | 9 | 48 | 0 | 21 | 0 | - |
@@ -37,6 +37,6 @@
 | 31 | Performing Art - Dance/Drama/Theatre | 300 | 232 | 300 | 0 | 63 | 0 | 2 | 4 | 0 |
 | 32 | Public Administration | 300 | 272 | 300 | 28 | 12 | 0 | 0 | 0 | - |
 | 33 | Visual Art | 300 | 239 | 300 | 14 | 50 | 14 | 5 | 0 | - |
-|  | **Total** | 31,084 | 20,829 | 30,948 | 1320 | 1,242 | 14 | 8,349 | 104 | 0 |
+|  | **Total** | 31,084 | 20,753 | 30,948 | 1396 | 1,242 | 14 | 8,349 | 104 | 0 |
 
 Hidden until official papers are supplied: Indian Culture (34), Yoga (35), Statistics (36).

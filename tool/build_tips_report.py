@@ -35,6 +35,7 @@ for s in load(S / "subjects.json")["subjects"]:
     q = q if isinstance(q, list) else q["questions"]
     if s["code"] == "03":
         q = q + load(S / s["id"] / "questions_sep16_p2.json")
+    no = lambda x: int(x["question_no"] if "question_no" in x else x["question_number"])
     text = lambda x, k: str(x.get(k + "_en") or x.get(k + "_gu") or "").strip()
     seen = Counter(text(x, "tip") for x in q)
     kind = Counter()
@@ -48,7 +49,7 @@ for s in load(S / "subjects.json")["subjects"]:
         continue
     r = f"# {s['name_en']} ({s['code']})\n\nThe answer is the official final answer key. Tips are study notes written for this app.\n"
     paper = None
-    for x in sorted(q, key=lambda x: (str(x.get("paper_id") or x.get("paperId")), int(x["question_no"]))):
+    for x in sorted(q, key=lambda x: (str(x.get("paper_id") or x.get("paperId")), no(x))):
         p = str(x.get("paper_id") or x.get("paperId"))
         if p != paper:
             paper = p
@@ -57,7 +58,7 @@ for s in load(S / "subjects.json")["subjects"]:
             tip = str(x.get("tip_" + lang) or "").strip()
             if not tip:
                 continue
-            r += f"\n**Q{x['question_no']}**\n\n- Question language: {({'sa': 'Sanskrit', 'hi': 'Hindi'}).get(x.get('language')) or language(str(x.get('question_' + lang) or x['question_en']))}\n- Correct answer: {x['answer'] if x['answer'] not in ('X', 'Z', None) else 'not evaluated by the official key'}{' (under review)' if x.get('review_flag') else ''}\n- Tip / Hint: {tip}\n- Concept to remember: {x['concept_' + lang]}\n"
+            r += f"\n**Q{no(x)}**\n\n- Question language: {({'sa': 'Sanskrit', 'hi': 'Hindi'}).get(x.get('language')) or language(str(x.get('question_' + lang) or x['question_en']))}\n- Correct answer: {x['answer'] if x['answer'] not in ('X', 'Z', None) else 'no official answer held' if 'covers only' in str(x.get('explanation_en')) else 'not evaluated by the official key'}{' (under review)' if x.get('review_flag') else ''}\n- Tip / Hint: {tip}\n- Concept to remember: {x['concept_' + lang]}\n"
             if x.get("trick_" + lang):
                 r += f"- Shortcut / Memory trick: {x['trick_' + lang]}\n"
     (OUT / f"{s['code']}_{s['id']}.md").write_text(r, encoding="utf-8")

@@ -8,7 +8,7 @@ Rules: the official key stays the scored answer unless GSET itself corrects it. 
 
 | Code | Subject | Rows in sheet | Doubtful official keys | Other flags | Unit to choose | Units to sample |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Mathematical Sciences | 136 | 0 | 136 | 0 | 0 |
+| 01 | Mathematical Sciences | 212 | 76 | 136 | 0 | 0 |
 | 02 | Physical Sciences | 21 | 18 | 3 | 0 | 0 |
 | 03 | Chemical Sciences | 8 | 4 | 4 | 0 | 0 |
 | 04 | Life Sciences | 30 | 9 | 0 | 21 | 0 |
@@ -41,6 +41,6 @@ Rules: the official key stays the scored answer unless GSET itself corrects it. 
 | 31 | Performing Art - Dance/Drama/Theatre | 2 | 0 | 0 | 2 | 0 |
 | 32 | Public Administration | 28 | 0 | 28 | 0 | 0 |
 | 33 | Visual Art | 19 | 14 | 0 | 5 | 0 |
-| | **Total** | **1,622** | **762** | **558** | **454** | **7,895** |
+| | **Total** | **1,698** | **838** | **558** | **454** | **7,895** |
 
 One row can count in two columns. Created by `tool/build_expert_review.py`.

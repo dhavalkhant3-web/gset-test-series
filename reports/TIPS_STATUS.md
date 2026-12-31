@@ -6,7 +6,7 @@ Tips are study notes written for this app by Claude. They do not come from the o
 
 | Code | Subject | Questions | Complete | Tip only | General | No tip |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Mathematical Sciences | 1,436 | 0 | 0 | 0 | 1,436 |
+| 01 | Mathematical Sciences | 1,436 | 1,436 | 0 | 0 | 0 |
 | 02 | Physical Sciences | 1,300 | 0 | 227 | 1,073 | 0 |
 | 03 | Chemical Sciences | 1,300 | 0 | 80 | 1,220 | 0 |
 | 04 | Life Sciences | 1,300 | 0 | 79 | 1,221 | 0 |
@@ -39,4 +39,4 @@ Tips are study notes written for this app by Claude. They do not come from the o
 | 31 | Performing Art - Dance/Drama/Theatre | 300 | 0 | 13 | 287 | 0 |
 | 32 | Public Administration | 300 | 0 | 8 | 292 | 0 |
 | 33 | Visual Art | 300 | 0 | 14 | 286 | 0 |
-|  | **Total** | 31,084 | 21,050 | 1,380 | 7,218 | 1,436 |
+|  | **Total** | 31,084 | 22,486 | 1,380 | 7,218 | 0 |

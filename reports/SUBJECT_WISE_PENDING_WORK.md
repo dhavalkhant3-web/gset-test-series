@@ -50,6 +50,7 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 ## Mathematical Sciences (01)
 
 - 136 questions without an official answer.
+- 76 official keys that look wrong.
 
 ## Physical Sciences (02)
 
