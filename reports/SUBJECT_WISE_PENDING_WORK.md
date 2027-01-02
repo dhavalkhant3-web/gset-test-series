@@ -203,7 +203,6 @@ Nothing open.
 
 ## Performing Art - Dance/Drama/Theatre (31)
 
-- Look at the printed page for 63 questions whose text the machine could not match.
 - 2 questions without a syllabus unit.
 - 4 questions outside the current syllabus: keep or not.
 

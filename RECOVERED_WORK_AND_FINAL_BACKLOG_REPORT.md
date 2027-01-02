@@ -51,7 +51,7 @@ One stored build file could not be opened from here: machine-read page data of C
 
 | Work | Questions | What it needs |
 | --- | --- | --- |
-| Look at the page where the machine could not match the text | 547 | The page, by eye |
+| Look at the page where the machine could not match the text | 484 | The page, by eye |
 | Review flags | 1,395 | Mostly a subject expert |
 | Syllabus units read by Claude | 7,895 | Expert confirms |
 | Syllabus units doubtful or not set | 1,732 | Someone reads each question against the unit list; an expert decides the doubtful ones |
@@ -116,13 +116,13 @@ For Indian Culture (34), Yoga (35), Statistics (36): every Paper-II question pap
 | 28 | Hindu Studies | 300 | 300 | 300 | 300 | 82 of 100 | - | 292 | 35 | 0 | 88.3% | PARTIAL |
 | 29 | Indian Knowledge System | 300 | 300 | 300 | 300 | not printed | - | 300 | 0 | 0 | 100.0% | COMPLETE |
 | 30 | Music | 300 | 300 | 300 | 300 | 278 of 300 | - | 162 | 153 | 0 | 49.0% | PARTIAL |
-| 31 | Performing Art - Dance/Drama/Theatre | 300 | 300 | 238 | 237 | 300 of 300 | - | 294 | 0 | 0 | 77.3% | PARTIAL |
+| 31 | Performing Art - Dance/Drama/Theatre | 300 | 300 | 300 | 300 | 300 of 300 | - | 294 | 0 | 0 | 98.0% | PARTIAL |
 | 32 | Public Administration | 300 | 300 | 300 | 300 | not printed | - | 300 | 28 | 0 | 90.7% | PARTIAL |
 | 33 | Visual Art | 300 | 300 | 286 | 286 | not printed | 30 of 30 | 295 | 14 | 0 | 93.7% | PARTIAL |
 | 34 | Indian Culture | 0 | - | - | - | - | - | - | - | All | 0% | BLOCKED |
 | 35 | Yoga | 0 | - | - | - | - | - | - | - | All | 0% | BLOCKED |
 | 36 | Statistics | 0 | - | - | - | - | - | - | - | All | 0% | BLOCKED |
-|  | **Total** | 31,084 | 30,948 | 30,645 | 30,523 | 0 missing | 455 of 455 | 22,631 | 1395 | 0 | 68.6% | 1 COMPLETE, 32 PARTIAL, 3 BLOCKED |
+|  | **Total** | 31,084 | 30,948 | 30,707 | 30,586 | 0 missing | 455 of 455 | 22,631 | 1395 | 0 | 68.8% | 1 COMPLETE, 32 PARTIAL, 3 BLOCKED |
 
 \* The files record these texts as checked against the paper, but the later machine check covered only the answers. For Hindi, Gujarati and Sanskrit the text column means the question in that language.
 
@@ -163,7 +163,7 @@ For Indian Culture (34), Yoga (35), Statistics (36): every Paper-II question pap
 - **Hindu Studies (28):** 5 doubtful keys; 9 second content reviews; 18 Gujarati wordings to settle; 3 print or scan problems; 8 units doubtful or not set.
 - **Indian Knowledge System (29):** nothing open.
 - **Music (30):** 126 second content reviews; 22 Gujarati wordings to settle; 5 print or scan problems; expert confirms 1 units; 137 units doubtful or not set.
-- **Performing Art - Dance/Drama/Theatre (31):** look at 63 unmatched texts on the page; 2 units doubtful or not set; 4 outside the syllabus, keep or not.
+- **Performing Art - Dance/Drama/Theatre (31):** 2 units doubtful or not set; 4 outside the syllabus, keep or not.
 - **Public Administration (32):** 28 second content reviews.
 - **Visual Art (33):** 14 questions not marked as compared; 14 doubtful keys; 5 units doubtful or not set.
 
@@ -171,7 +171,7 @@ For Indian Culture (34), Yoga (35), Statistics (36): every Paper-II question pap
 
 1. **Law Gujarati: done on 29 December.** All 1,300 questions, spelled as printed.
 2. **When the PDFs arrive:** Indian Culture, Yoga and Statistics.
-3. **Unmatched texts, 547.** Needs the pages. English, Law and Physical Education are already done.
+3. **Unmatched texts, 484.** Needs the pages. English, Law and Physical Education are already done.
 4. **Expert sheets** in `reports/expert_review/`: put the returned answers into the app.
 5. **At the end:** all checks, one test APK, your phone test, signing, then your approval to merge.
 

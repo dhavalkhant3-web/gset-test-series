@@ -32,7 +32,7 @@ SESSION_META = {
     "December 2024": ("DEC24", "performing_arts_dec24"),
     "November 2025": ("NOV25", "performing_arts_nov25"),
 }
-Q57_TEXT = "‘Sangeet Natak Akademi’ has organized which ‘music, dance and drama’ festivals for the young artists in ‘Amrit Kaal’ all over India?"
+Q57_TEXT = '‘Sangeet Natak Akademi’ has organized which ‘music, dance and drama’ festivals for the young artists in “Amrit Kaal” all over the India ?'
 Q57_OPTIONS = ["Kala Utsav", "Kala Ghoda Utsav", "Kala Sadhana Utsava", "Kalotsava"]
 
 
