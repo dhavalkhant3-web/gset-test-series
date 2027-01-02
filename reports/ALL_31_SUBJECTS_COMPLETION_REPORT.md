@@ -21,7 +21,7 @@
 | 15 | Library & Information Science | 1,300 | 1,227 | 1,300 | 44 | 31 | 0 | 0 | 0 | 0 |
 | 16 | Law | 1,300 | 0 | 1,300 | 121 | 0 | 0 | 1,231 | 69 | 0 |
 | 17 | Commerce | 1,300 | 1,241 | 1,300 | 37 | 16 | 0 | 0 | 6 | 0 |
-| 18 | Management | 800 | 0 | 800 | 29 | 15 | 0 | 800 | 0 | - |
+| 18 | Management | 800 | 0 | 800 | 29 | 10 | 0 | 800 | 0 | - |
 | 19 | Computer Science & Applications | 1,298 | 0 | 1,298 | 0 | 0 | 0 | 1,298 | 0 | - |
 | 20 | Earth Sciences | 600 | 588 | 600 | 3 | 9 | 0 | 0 | 0 | - |
 | 21 | Physical Education | 1,300 | 0 | 1,300 | 86 | 0 | 0 | 1,300 | 0 | 0 |
@@ -37,6 +37,6 @@
 | 31 | Performing Art - Dance/Drama/Theatre | 300 | 294 | 300 | 0 | 0 | 0 | 2 | 4 | 0 |
 | 32 | Public Administration | 300 | 272 | 300 | 28 | 0 | 0 | 0 | 0 | - |
 | 33 | Visual Art | 300 | 281 | 300 | 14 | 0 | 14 | 5 | 0 | - |
-|  | **Total** | 31,084 | 21,540 | 30,948 | 1395 | 302 | 14 | 8,349 | 104 | 0 |
+|  | **Total** | 31,084 | 21,540 | 30,948 | 1395 | 297 | 14 | 8,349 | 104 | 0 |
 
 Hidden until official papers are supplied: Indian Culture (34), Yoga (35), Statistics (36).

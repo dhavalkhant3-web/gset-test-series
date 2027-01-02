@@ -140,7 +140,7 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 
 ## Management (18)
 
-- Look at the printed page for 15 questions whose text the machine could not match.
+- Look at the printed page for 10 questions whose text the machine could not match.
 - 26 official keys that look wrong.
 - 2 answers that changed since the exam.
 - 1 print or scan problems.
