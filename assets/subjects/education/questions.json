@@ -37595,16 +37595,16 @@
   "question_en": "The formula for z-score is",
   "question_gu": "z-score નું સૂત્ર ______ છે.",
   "options_en": [
-   "(X + M)\nSD",
-   "(X − 2M)\nSD",
-   "(X − 2M)\n√SD",
-   "(X − M)\nSD"
+   "(X + M) / SD",
+   "(X − 2M) / SD",
+   "(X − 2M) / √SD",
+   "(X − M) / SD"
   ],
   "options_gu": [
-   "(X + M)\nSD",
-   "(X − 2M)\nSD",
-   "(X − 2M)\n√SD",
-   "(X − M)\nSD"
+   "(X + M) / SD",
+   "(X − 2M) / SD",
+   "(X − 2M) / √SD",
+   "(X − M) / SD"
   ],
   "answer": "D",
   "official_answer": "D",
@@ -37646,16 +37646,16 @@
   "question_en": "Which formula is used to calculate standard error of mean ?",
   "question_gu": "સરાસરીની પ્રમાણભૂલ શોધવા માટે કયા સૂત્રનો ઉપયોગ કરશો?",
   "options_en": [
-   "ΣX\n√n",
-   "ΣX²\nn",
-   "SD\nn",
-   "SD\n√n"
+   "ΣX / √n",
+   "ΣX² / n",
+   "SD / n",
+   "SD / √n"
   ],
   "options_gu": [
-   "ΣX\n√n",
-   "ΣX²\nn",
-   "SD\nn",
-   "SD\n√n"
+   "ΣX / √n",
+   "ΣX² / n",
+   "SD / n",
+   "SD / √n"
   ],
   "answer": "D",
   "official_answer": "D",
@@ -40145,16 +40145,16 @@
   "question_en": "The formula for Z-score is",
   "question_gu": "Z-score નું સૂત્ર ______ છે.",
   "options_en": [
-   "(X − M)\nSD",
-   "(X + M)\nSD",
-   "(X − 2M)\nSD",
-   "(X − M)\n√SD"
+   "(X − M) / SD",
+   "(X + M) / SD",
+   "(X − 2M) / SD",
+   "(X − M) / √SD"
   ],
   "options_gu": [
-   "(X − M)\nSD",
-   "(X + M)\nSD",
-   "(X − 2M)\nSD",
-   "(X − M)\n√SD"
+   "(X − M) / SD",
+   "(X + M) / SD",
+   "(X − 2M) / SD",
+   "(X − M) / √SD"
   ],
   "answer": "A",
   "official_answer": "A",
@@ -40196,16 +40196,16 @@
   "question_en": "Which formula is used to calculate standard error of mean ?",
   "question_gu": "સરાસરીની પ્રમાણભૂલ શોધવા માટે કયા સૂત્રનો ઉપયોગ કરશો ?",
   "options_en": [
-   "ΣX\n√n",
-   "ΣX²\nn",
-   "SD\nn",
-   "SD\n√n"
+   "ΣX / √n",
+   "ΣX² / n",
+   "SD / n",
+   "SD / √n"
   ],
   "options_gu": [
-   "ΣX\n√n",
-   "ΣX²\nn",
-   "SD\nn",
-   "SD\n√n"
+   "ΣX / √n",
+   "ΣX² / n",
+   "SD / n",
+   "SD / √n"
   ],
   "answer": "D",
   "official_answer": "D",

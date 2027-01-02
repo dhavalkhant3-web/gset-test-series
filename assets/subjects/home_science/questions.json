@@ -10616,16 +10616,16 @@
   "question_en": "Net Protein Utilization (NPU) is defined as",
   "question_gu": "નેટ પ્રોટીન યુટિલાઈઝેશન (NPU) ને ______ તરીકે વ્યાખ્યાયિત કરવામાં આવે છે.",
   "options_en": [
-   "N retained\nN intake × 100",
-   "N absorbed\nN retained × 100",
-   "N intake\nN retained × 100",
-   "N retained\nN absorbed × 100"
+   "(N retained / N intake) × 100",
+   "(N absorbed / N retained) × 100",
+   "(N intake / N retained) × 100",
+   "(N retained / N absorbed) × 100"
   ],
   "options_gu": [
-   "N રિટેઇન્ડ\nN ઇન્ટેક x 100",
-   "N એબર્સોબ્ડ\nN રીટેઇન્ડ x 100",
-   "N ઇન્ટેક\nN રીટેઇન્ડ x 100",
-   "N રીટેઇન્ડ\nN એબર્સોબ્ડ x 100"
+   "N રિટેઇન્ડ / N ઇન્ટેક x 100",
+   "N એબર્સોબ્ડ / N રીટેઇન્ડ x 100",
+   "N ઇન્ટેક / N રીટેઇન્ડ x 100",
+   "N રીટેઇન્ડ / N એબર્સોબ્ડ x 100"
   ],
   "answer": "A",
   "official_answer": "A",

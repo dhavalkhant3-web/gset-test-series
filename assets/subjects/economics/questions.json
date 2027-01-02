@@ -720,7 +720,7 @@
   "paper_type": "Paper-II",
   "question_no": 15,
   "question_en": "Amount of investment needed to increase the economy by a particular percentage is",
-  "question_gu": "અર્થતંત્રને ચોક્કસ ટકાવારીથી વધારવા માટે જરૂરી રોકાણની રકમ :",
+  "question_gu": "અર્થતંત્રને ચોક્કસ ટકાવારીથી વધારવા માટે જરૂરી રોકાણની રકમ",
   "options_en": [
    "ICOR × ΔY",
    "ICOR/ΔY",
@@ -1739,8 +1739,8 @@
   "paperId": "economics_nov2510",
   "paper_type": "Paper-II",
   "question_no": 35,
-  "question_en": "Which of the following is an upper triangular matrix ? (rows are separated by semicolons)",
-  "question_gu": "નીચેનામાંથી કયો ઉપલા ત્રિકોણાકાર શ્રેણીક છે ? (હાર અર્ધવિરામથી અલગ દર્શાવી છે)",
+  "question_en": "Which of the following is a upper triangular matrix ? (rows are separated by semicolons)",
+  "question_gu": "નિચેનામાંથી કયો ઉપલા ત્રિકોણાકાર શ્રેણીક છે ? (હાર અર્ધવિરામથી અલગ દર્શાવી છે)",
   "options_en": [
    "[1 0 0 ; 3 4 0 ; 2 3 6]",
    "[8 4 2 ; 0 6 5 ; 0 0 7]",
@@ -1790,7 +1790,7 @@
   "paperId": "economics_nov2510",
   "paper_type": "Paper-II",
   "question_no": 36,
-  "question_en": "Conditions for maximum value of function, y = f(x)",
+  "question_en": "Conditions for maximum value of a function, y = f(x)",
   "question_gu": "વિધેયના મહત્તમ મૂલ્ય માટેની શરત, y = f(x)",
   "options_en": [
    "dy/dx = 0, d²y/dx² > 0",
@@ -1892,7 +1892,7 @@
   "paperId": "economics_nov2510",
   "paper_type": "Paper-II",
   "question_no": 38,
-  "question_en": "Identify the equation related to input-output model.",
+  "question_en": "Identify the equation related input-output model.",
   "question_gu": "સાધન-ઉત્પાદન મોડેલ સંબંધિત સમીકરણ ઓળખો.",
   "options_en": [
    "∫p dq – p·q",
@@ -2815,11 +2815,11 @@
   "options_en": [
    "Law of Increasing State Activities – Wagner",
    "Principle of Maximum Social Advantage – Dalton",
-   "Canons of Public Expenditure – Shirras",
+   "Cannons of Public Expenditure – Shirras",
    "Principle of Maximum Aggregate Welfare – R. Musgrave"
   ],
   "options_gu": [
-   "રાજ્ય પ્રવૃત્તિઓ વધારવાનો કાયદો – વેગ્નર",
+   "રાજ્ય પ્રવૃતિઓ વધારવાનો કાયદો – વેગ્નર",
    "મહત્તમ સામાજિક લાભનો સિદ્ધાંત – ડાલ્ટન",
    "જાહેર ખર્ચના નિયમો – શિરાસ",
    "મહત્તમ કુલ કલ્યાણનો સિદ્ધાંત – આર. મસગ્રેવ"
@@ -4595,8 +4595,8 @@
   "paperId": "economics_nov2510",
   "paper_type": "Paper-II",
   "question_no": 91,
-  "question_en": "Which of the following five year plans has achieved its growth targets ?",
-  "question_gu": "નીચેનામાંથી કઈ પંચવર્ષીય યોજનાએ તેના વૃદ્ધિ લક્ષ્યાંકો પ્રાપ્ત કર્યા હતા ?",
+  "question_en": "Which of the following five year plan has achieved its growth targets ?",
+  "question_gu": "નીચેનામાંથી કઈ પંચવર્ષીય યોજનાએ તેના વૃદ્ધિ લક્ષ્યાંકો પ્રાપ્ત કર્યા હતા.",
   "options_en": [
    "7th plan",
    "8th plan",
@@ -5208,12 +5208,12 @@
   "paper_type": "Paper-II",
   "question_no": 3,
   "question_en": "Cochrane-Orcutt method is used to solve which econometric problem of linear regression ?",
-  "question_gu": "કોકરન-ઓરકટ પદ્ધતિનો ઉપયોગ સુરેખ નિયતસંબંધની કઈ અર્થમિતિશાસ્ત્રની સમસ્યાના ઉકેલ માટે થાય છે ?",
+  "question_gu": "કોકરન-ઓરકટ પધ્ધતિનો ઉપયોગ સુરેખ નિયતસંબંધની કઈ અર્થમિતિ શાસ્ત્રની સમસ્યાનો ઉકેલ માટે થાય છે ?",
   "options_en": [
    "Auto correlation",
    "Heteroscedasticity",
    "Multicollinearity",
-   "Unbiasedness"
+   "Unbiasness"
   ],
   "options_gu": [
    "સ્વસહસંબંધ",
@@ -5871,7 +5871,7 @@
   "paper_type": "Paper-II",
   "question_no": 16,
   "question_en": "Government’s budget constraint equation can be written as",
-  "question_gu": "સરકારના બજેટ મર્યાદા સમીકરણને આ રીતે લખી શકાશે :",
+  "question_gu": "સરકારના બજેટ મર્યાદા સમીકરણને આ રીતે લખી શકાશે",
   "options_en": [
    "B + T + ΔG + ΔM",
    "G = T + ΔB + ΔM",
@@ -6125,7 +6125,7 @@
   "paperId": "economics_dec2410",
   "paper_type": "Paper-II",
   "question_no": 21,
-  "question_en": "Fill the right number in the column.\nUnit : 1, 2, 3, 4, 5\nTU : 5, 10, 18, 18, 15\nMU : 5, 5, –, 0, –3\nAU : 5, 5, –, 4.5, 3",
+  "question_en": "Fill the right number in the blank column.\nUnit : 1, 2, 3, 4, 5\nTU : 5, 10, 18, 18, 15\nMU : 5, 5, –, 0, –3\nAU : 5, 5, –, 4.5, 3",
   "question_gu": "ખાલી કોલમમાં સાચો શબ્દ મૂકો.\nએકમ : 1, 2, 3, 4, 5\nTU : 5, 10, 18, 18, 15\nMU : 5, 5, –, 0, –3\nAU : 5, 5, –, 4.5, 3",
   "options_en": [
    "MU = 0, AU = 5",
@@ -6381,12 +6381,12 @@
   "paper_type": "Paper-II",
   "question_no": 26,
   "question_en": "Who advocated levying of expenditure tax in both the developed and developing countries ?",
-  "question_gu": "વિકસિત અને વિકાસશીલ દેશો માટે ખર્ચ વેરો લાદવાની ભલામણ કોણે કરી હતી ?",
+  "question_gu": "વિકસિત અન વિકાશીલ દેશો માટે ખર્ચ વેરો લાદવાની ભલામણ કોને કરી હતી.",
   "options_en": [
    "Nicholas Kaldor",
-   "Dalton",
+   "Daldon",
    "Fisher",
-   "Wagner"
+   "Wegnor"
   ],
   "options_gu": [
    "નિકોલસ કાલ્ડોર",
@@ -6686,8 +6686,8 @@
   "paperId": "economics_dec2410",
   "paper_type": "Paper-II",
   "question_no": 32,
-  "question_en": "The Keynesian consumption function can be expressed in",
-  "question_gu": "કેઈન્સના ઉપભોગ વિધેયને દર્શાવી શકાય :",
+  "question_en": "The Keynes consumption function can be expressed in",
+  "question_gu": "કેઈન્સના ઉપભોગ વિધેયને દર્શાવી શકાય",
   "options_en": [
    "C = a + bY(d)",
    "C = b + aY(c)",
@@ -7199,16 +7199,16 @@
   "question_en": "In Tobin “q” theory of Investment, Tobin writes its “q” ratio as under",
   "question_gu": "ટોબિનના મૂડીરોકાણના “q” સિદ્ધાંતમાં ટોબિન “q” ને કયાં ગુણોત્તર તરીકે લખે છે ?",
   "options_en": [
-   "q = Market value of the firm’s capital stock\nReplacement cost of the capital stock",
-   "q = Market value of the firm’s expenditure\nReplacement cost of the capital stock",
-   "q = Market value of the firm’s saving\nMarket value of the current stock",
-   "q = Total market cost\nTotal saving"
+   "q = (Market value of the firm’s capital stock) / (Replacement cost of the capital stock)",
+   "q = (Market value of the firm’s expenditure) / (Replacement cost of the capital stock)",
+   "q = (Market value of the firm’s saving) / (Market value of the current stock)",
+   "q = (Total market cost) / (Total saving)"
   ],
   "options_gu": [
-   "q = પેઢીના મૂડી સ્ટોકનું બજાર મૂલ્ય\nમૂડી સ્ટોકનું પ્રતિસ્થાપન ખર્ચ",
-   "q = પેઢીના ખર્ચનું બજાર મૂલ્ય\nમૂડી સ્ટોકનું પ્રતિસ્થાપન ખર્ચ",
-   "q = પેઢીની બચતનું બજાર મૂલ્ય\nચાલુ સ્ટોકનું બજારમૂલ્ય",
-   "q = કુલ બજાર ખર્ચ\nકુલ બચત"
+   "q = (પેઢીના મૂડી સ્ટોકનું બજાર મૂલ્ય) / (મૂડી સ્ટોકનું પ્રતિસ્થાપન ખર્ચ)",
+   "q = (પેઢીના ખર્ચનું બજાર મૂલ્ય) / (મૂડી સ્ટોકનું પ્રતિસ્થાપન ખર્ચ)",
+   "q = (પેઢીની બચતનું બજાર મૂલ્ય) / (ચાલુ સ્ટોકનું બજાર મૂલ્ય)",
+   "q = (કુલ બજાર ખર્ચ) / (કુલ બચત)"
   ],
   "answer": "A",
   "official_answer": "A",
@@ -8165,8 +8165,8 @@
   "paperId": "economics_dec2410",
   "paper_type": "Paper-II",
   "question_no": 61,
-  "question_en": "Which of these formulae is correct for marginal cost ?",
-  "question_gu": "સીમાંત ખર્ચ માટે આપેલમાંથી કયું સૂત્ર સાચું છે ?",
+  "question_en": "Which of these formula is correct for marginal cost ?",
+  "question_gu": "સીમાંત ખર્ચ માટે આપેલમાંથી ક્યું સૂત્ર સાચું છે ?",
   "options_en": [
    "MC = ΔQ/ΔC",
    "MC = ΔC/ΔQ",
@@ -9288,7 +9288,7 @@
   "paper_type": "Paper-II",
   "question_no": 83,
   "question_en": "Skewness will be negative for Binomial distribution, if (p – q) is",
-  "question_gu": "દ્વિ-પદી વિતરણ માટે વિષમતા નકારાત્મક હોય, તો (p – q) ______ છે.",
+  "question_gu": "દ્વિ-પદી વિતરણ માટે વિષમતા નકારાત્મક હોય, તો (p – q) છે",
   "options_en": [
    "> 0",
    "< 0",
@@ -10053,17 +10053,17 @@
   "paper_type": "Paper-II",
   "question_no": 98,
   "question_en": "The concept of “knife edge point” in the equilibrium growth path is the contribution of",
-  "question_gu": "વૃદ્ધિ પથની સમતુલામાં ‘ચપ્પુની ધારનું બિંદુ’ નો ખ્યાલ એ કોનો ફાળો છે ?",
+  "question_gu": "વૃધ્ધિ પથની સમતુલામાં ‘ચપ્પુની ધારનું બિંદુ’ નો ખ્યાલ એ કોનો ફાળો છે",
   "options_en": [
    "W. W. Rostow",
    "Harrod-Domar",
-   "Vakil-Brahmananda",
+   "Vokil – Brahamanda",
    "W. W. Leontief"
   ],
   "options_gu": [
    "ડબલ્યુ. ડબલ્યુ. રોસ્ટોવ",
    "હેરોડ-ડોમર",
-   "વકીલ-બ્રહ્માનંદા",
+   "વોકીલ-બ્રહ્માનંદા",
    "ડબલ્યુ. ડબલ્યુ. લિયોન્ટીફ"
   ],
   "answer": "B",
@@ -21377,13 +21377,13 @@
   "question_en": "Who has introduced the concept of multiplier in employment ?",
   "question_gu": "રોજગારીમાં ગુણકના ખ્યાલનો સમાવેશ કોણે કર્યો હતો ?",
   "options_en": [
-   "R. F. Kahn",
+   "R. F. Khan",
    "Lord Keynes",
    "Prof. Hawtrey",
    "Prof. A. C. Pigou"
   ],
   "options_gu": [
-   "આર. એફ. કાહ્ન",
+   "આર. એફ. ખાન",
    "લોર્ડ કેઇન્સ",
    "પ્રો. હોટ્રે",
    "પ્રો. એ.સી. પીગુ"
@@ -23823,7 +23823,7 @@
   "paper_type": "Paper-II",
   "question_no": 68,
   "question_en": "The Golden Age Equilibrium in the Mrs. Joan Robinson’s model indicates",
-  "question_gu": "શ્રીમતી જોઆન રોબીન્સનના મોડેલમાં, ‘ગોલ્ડન એઇજ ઇક્વીલીબ્રીયમ’ ______ દર્શાવે છે.",
+  "question_gu": "શ્રીમતી જોઆન રોબીસનના મોડેલમાં, ‘ગોલ્ડન એઇજ ઇક્વીલીબ્રીયમ’ ______ દર્શાવે છે.",
   "options_en": [
    "ΔN/N = ΔK/K",
    "N/ΔN = K/ΔK",
@@ -24132,13 +24132,13 @@
   "question_gu": "“આરોગ્ય એ સંપૂર્ણ શારિરીક, માનસિક અને સામાજીક સુખાકારીની અવસ્થા છે, નહીં કે ફક્ત રોગ અને અક્ષમતાની ગેરહાજરી” આ વ્યાખ્યા ______ દ્વારા આપવામાં આવી છે.",
   "options_en": [
    "ICMR",
-   "UNESCO",
+   "UNSCO",
    "UNDP",
    "WHO"
   ],
   "options_gu": [
    "ICMR",
-   "UNESCO",
+   "UNSCO",
    "UNDP",
    "WHO"
   ],
@@ -25356,13 +25356,13 @@
   "question_gu": "ભારતમાં સ્ટોક એક્ષચેન્જીસ (શેર બજારો) ના કાર્યોના નિયમન અને દેખરેખ રાખવાની સત્તા જે સંસ્થા પાસે છે, તે ______ છે.",
   "options_en": [
    "IRDA",
-   "NASDAQ",
+   "NASDAG",
    "RBI",
    "SEBI"
   ],
   "options_gu": [
    "IRDA",
-   "NASDAQ",
+   "NASDAG",
    "RBI",
    "SEBI"
   ],
@@ -27341,16 +27341,16 @@
   "paperId": "economics_dec1910",
   "paper_type": "Paper-II",
   "question_no": 37,
-  "question_en": "The formula for compounding is given as V = P(1 + r)^t, where P is the principal, V-final value, r is the rate of growth and t stands for time. As the frequency of compounding tends to ∞ then :",
+  "question_en": "The formula for compounding is given as V = P(1 + r)^t, where P is the principal, V-final value, r is the rate of growth and t stands for time. As the frequency of compounding tends to α then :",
   "question_gu": "ચક્રવૃદ્ધિ ગણત્રી માટેનું સૂત્ર V = P(1 + r)^t છે, જેમાં P મૂડી, V અંતિમ કિંમત, r વૃદ્ધિનો દર અને t સમય દર્શાવે છે. જેમ ચક્રવૃદ્ધિ ગણત્રી કરવાની આવૃત્તિ અનંત તરફ જાય ત્યારે :",
   "options_en": [
-   "V = P(1 + r)^(∞t)",
+   "V = P(1 + r)^(αt)",
    "V = Pe^(rt)",
    "V = e^(Prt)",
    "V = P/(1 + r)^t"
   ],
   "options_gu": [
-   "V = P(1 + r)^(∞t)",
+   "V = P(1 + r)^(αt)",
    "V = Pe^(rt)",
    "V = e^(Prt)",
    "V = P/(1 + r)^t"
@@ -27698,7 +27698,7 @@
   "paperId": "economics_dec1910",
   "paper_type": "Paper-II",
   "question_no": 44,
-  "question_en": "A tariff",
+  "question_en": "A tariff ______",
   "question_gu": "જકાત :",
   "options_en": [
    "Increases the volume of trade",
@@ -27708,7 +27708,7 @@
   ],
   "options_gu": [
    "વ્યાપારનું કદ વધારે છે",
-   "વ્યાપારનું કદ ઘટાડે છે",
+   "વ્યપારનું કદ ઘટાડે છે",
    "વ્યાપારના કદને અસર કરતી નથી",
    "(A) અને (C) બંને"
   ],
@@ -42440,14 +42440,14 @@
   "question_en": "Net Barter Terms of Trade is defined as :",
   "question_gu": "વસ્તુ વિનિમયની ચોખ્ખી વ્યાપારી શરતો કેવી રીતે વ્યાખ્યાયીત થશે ?",
   "options_en": [
-   "(Export Price Index\nImport Price Index) × 100",
-   "(Import Price Index\nExport Price Index) × 100",
+   "(Export Price Index / Import Price Index) × 100",
+   "(Import Price Index / Export Price Index) × 100",
    "Export Price Index – Import Price Index",
    "Export Price Index × Import Price Index"
   ],
   "options_gu": [
-   "(નિકાસ ભાવાંક\nઆયાત ભાવાંક) × 100",
-   "(આયાત ભાવાંક\nનિકાસ ભાવાંક) × 100",
+   "(નિકાસ ભાવાંક / આયાત ભાવાંક) × 100",
+   "(આયાત ભાવાંક / નિકાસ ભાવાંક) × 100",
    "નિકાસ ભાવાંક – આયાત ભાવાંક",
    "નિકાસ ભાવાંક × આયાત ભાવાંક"
   ],
@@ -45551,15 +45551,15 @@
   "question_en": "The coefficient of variation is calculated as :",
   "question_gu": "વિચલાંકની ગણત્રી ______ દ્વારા થઈ શકે.",
   "options_en": [
-   "(σ\nX̄) × 100",
-   "(σ\nM) × 100",
-   "cov(X, Y)\n(σx · σy)",
+   "(σ / X̄) × 100",
+   "(σ / M) × 100",
+   "cov(X, Y) / (σx · σy)",
    "√[(1/n) Σ (Xi – X̄)²]"
   ],
   "options_gu": [
-   "(σ\nX̄) × 100",
-   "(σ\nM) × 100",
-   "cov(X, Y)\n(σx · σy)",
+   "(σ / X̄) × 100",
+   "(σ / M) × 100",
+   "cov(X, Y) / (σx · σy)",
    "√[(1/n) Σ (Xi – X̄)²]"
   ],
   "answer": "A",
@@ -47438,16 +47438,16 @@
   "question_en": "Gross Barter Terms of Trade is defined as :",
   "question_gu": "સકળ વસ્તુવિનિમય વ્યાપાર શરતોની વ્યાખ્યા ______ છે.",
   "options_en": [
-   "(Mq\nXq) · 100",
-   "(Xq\nMq) · 100",
-   "(Xp\nMp) · 100",
-   "(Xq · Mq)\nMp"
+   "(Mq / Xq) · 100",
+   "(Xq / Mq) · 100",
+   "(Xp / Mp) · 100",
+   "(Xq · Mq) / Mp"
   ],
   "options_gu": [
-   "(Mq\nXq) · 100",
-   "(Xq\nMq) · 100",
-   "(Xp\nMp) · 100",
-   "(Xq · Mq)\nMp"
+   "(Mq / Xq) · 100",
+   "(Xq / Mq) · 100",
+   "(Xp / Mp) · 100",
+   "(Xq · Mq) / Mp"
   ],
   "answer": "A",
   "official_answer": "A",
@@ -48050,15 +48050,15 @@
   "question_en": "If X̄₁ and X̄₂ are the means of two samples having sizes n₁ and n₂ respectively, the combined mean will be given by :",
   "question_gu": "જો X̄₁ અને X̄₂ અનુક્રમે n₁ તથા n₂ જેટલા કદ ધરાવતા બે નિર્દેશોના મધ્યકો હોય તો, સંયુક્ત મધ્યક ______ થશે.",
   "options_en": [
-   "(X̄₁ + X̄₂)\n2",
-   "(X̄₁ + X̄₂)\n(n₁ + n₂)",
-   "(n₁X̄₁ + n₂X̄₂)\n(n₁ + n₂)",
+   "(X̄₁ + X̄₂) / 2",
+   "(X̄₁ + X̄₂) / (n₁ + n₂)",
+   "(n₁X̄₁ + n₂X̄₂) / (n₁ + n₂)",
    "X̄₁ + X̄₂"
   ],
   "options_gu": [
-   "(X̄₁ + X̄₂)\n2",
-   "(X̄₁ + X̄₂)\n(n₁ + n₂)",
-   "(n₁X̄₁ + n₂X̄₂)\n(n₁ + n₂)",
+   "(X̄₁ + X̄₂) / 2",
+   "(X̄₁ + X̄₂) / (n₁ + n₂)",
+   "(n₁X̄₁ + n₂X̄₂) / (n₁ + n₂)",
    "X̄₁ + X̄₂"
   ],
   "answer": "C",
@@ -53305,13 +53305,13 @@
   "options_en": [
    "geometric mean of Laspeyre and Paasche price index",
    "arithmetic mean of Laspeyre and Paasche price index",
-   "[Σp₁(q₀ + q₁)\nΣp₀(q₀ + q₁)] · 100",
+   "[Σp₁(q₀ + q₁) / Σp₀(q₀ + q₁)] · 100",
    "None of the above"
   ],
   "options_gu": [
    "લાસ્પેરે અને પાશે સૂચક આંકોનો ગુણોત્તર મધ્યક",
    "લાસ્પેરે અને પાશે સૂચક આંકોનો મધ્યક",
-   "[Σp₁(q₀ + q₁)\nΣp₀(q₀ + q₁)] · 100",
+   "[Σp₁(q₀ + q₁) / Σp₀(q₀ + q₁)] · 100",
    "ઉપરનામાંથી કોઈ નહીં"
   ],
   "answer": "A",
@@ -55037,10 +55037,10 @@
   "question_en": "Gross Barter Terms of Trade is defined as :",
   "question_gu": "વ્યાપારની સકળ વસ્તુવિનિમય શરતની વ્યાખ્યા :",
   "options_en": [
-   "Import Quantity Index\nExport Quantity Index",
-   "Export Quantity Index\nImport Quantity Index",
-   "Export Price Index\nImport Price Index",
-   "(Export Quantity Index × Export Price Index)\nImport Price Index"
+   "Import Quantity Index / Export Quantity Index",
+   "Export Quantity Index / Import Quantity Index",
+   "Export Price Index / Import Price Index",
+   "(Export Quantity Index × Export Price Index) / Import Price Index"
   ],
   "options_gu": [
    "આયાત જથ્થા સૂચક આંક ÷ નિકાસ જથ્થા સૂચક આંક",
@@ -57791,16 +57791,16 @@
   "question_en": "The gross barter terms of trade is defined as :",
   "question_gu": "સકળ વસ્તુ વિનિમય વ્યાપારની શરતોની વ્યાખ્યા ______ દ્વારા અપાય છે.",
   "options_en": [
-   "(Import Quantity Index\nExport Quantity Index) × 100",
-   "(Export Quantity Index\nImport Quantity Index) × 100",
-   "(Export Price Index\nImport Price Index) × 100",
-   "(Import Price Index\nExport Price Index) × 100"
+   "(Import Quantity Index / Export Quantity Index) × 100",
+   "(Export Quantity Index / Import Quantity Index) × 100",
+   "(Export Price Index / Import Price Index) × 100",
+   "(Import Price Index / Export Price Index) × 100"
   ],
   "options_gu": [
-   "(આયાતનાં જથ્થાનો આંક\nનિકાસનાં જથ્થાનો આંક) × 100",
-   "(નિકાસનાં જથ્થાનો આંક\nઆયાતનાં જથ્થાનો આંક) × 100",
-   "(નિકાસ કિંમતનો આંક\nઆયાત કિંમતનો આંક) × 100",
-   "(આયાત કિંમતનો આંક\nનિકાસ કિંમતનો આંક) × 100"
+   "(આયાતનાં જથ્થાનો આંક / નિકાસનાં જથ્થાનો આંક) × 100",
+   "(નિકાસનાં જથ્થાનો આંક / આયાતનાં જથ્થાનો આંક) × 100",
+   "(નિકાસ કિંમતનો આંક / આયાત કિંમતનો આંક) × 100",
+   "(આયાત કિંમતનો આંક / નિકાસ કિંમતનો આંક) × 100"
   ],
   "answer": "A",
   "official_answer": "A",
@@ -64073,7 +64073,7 @@
    "MRS^A(X,Y) = MRS^B(X,Y)",
    "MRS^A(X,Y) = MRTS^X(L,K) = MRTS^Y(L,K)",
    "MRTS^X(L,K) = MRTS^Y(L,K)",
-   "MRS^A(X,Y) = MRS^B(X,Y); MRTS^X(L,K) = MRTS^Y(L,K) અને MRPT(X,Y) = MRS^A(X,Y) = MRS^B(X,Y)"
+   "MRS^A(X,Y) = MRS^B(X,Y); MRTS^X(L,K) = MRTS^Y(L,K) and MRPT(X,Y) = MRS^A(X,Y) = MRS^B(X,Y)"
   ],
   "answer": "D",
   "official_answer": "D",
@@ -66053,16 +66053,16 @@
   "question_en": "The coefficient of variation of X is : (Note : σ = Standard deviation)",
   "question_gu": "X નો ભિન્નતા ગુણાંક (Coefficient of variation of X) : (નોંધ : σ = Standard deviation)",
   "options_en": [
-   "(σx\nX̄) · 100",
-   "Σ(Xi – X̄)²\nn",
-   "[(σx\nX̄) · 100]²",
-   "σx · X̄"
+   "σₓ/X̄ · 100",
+   "Σ(Xᵢ – X̄)²/n",
+   "((σₓ/X̄) · 100)²",
+   "σₓ · X̄"
   ],
   "options_gu": [
-   "(σx\nX̄) · 100",
-   "Σ(Xi – X̄)²\nn",
-   "[(σx\nX̄) · 100]²",
-   "σx · X̄"
+   "σₓ/X̄ · 100",
+   "Σ(Xᵢ – X̄)²/n",
+   "((σₓ/X̄) · 100)²",
+   "σₓ · X̄"
   ],
   "answer": "A",
   "official_answer": "A",
@@ -66110,10 +66110,10 @@
    "–1 to 0"
   ],
   "options_gu": [
-   "0 થી +1",
+   "0 થી +૧",
    "0 થી ∞",
-   "–1 થી +1",
-   "–1 થી 0"
+   "–૧ થી +૧",
+   "–૧ થી 0"
   ],
   "answer": "C",
   "official_answer": "C",
@@ -66155,16 +66155,16 @@
   "question_en": "Paasche’s Index number is :",
   "question_gu": "પાશ્ચેનો સૂચક અંક છે :",
   "options_en": [
-   "(Σp₁q₁\nΣp₀q₁) · 100",
-   "(Σp₁q₀\nΣp₀q₀) · 100",
-   "[Σp₁(q₀ + q₁)\nΣp₀(q₀ + q₁)] · 100",
-   "√[(Σp₁q₁\nΣp₀q₁) · (Σp₁q₀\nΣp₀q₁)] · 100"
+   "(Σp₁q₁ / Σp₀q₁) · 100",
+   "(Σp₁q₀ / Σp₀q₀) · 100",
+   "[Σp₁(q₀ + q₁) / Σp₀(q₀ + q₁)] · 100",
+   "√[(Σp₁q₁ / Σp₀q₁) · (Σp₁q₀ / Σp₀q₁)] · 100"
   ],
   "options_gu": [
-   "(Σp₁q₁\nΣp₀q₁) · 100",
-   "(Σp₁q₀\nΣp₀q₀) · 100",
-   "[Σp₁(q₀ + q₁)\nΣp₀(q₀ + q₁)] · 100",
-   "√[(Σp₁q₁\nΣp₀q₁) · (Σp₁q₀\nΣp₀q₁)] · 100"
+   "(Σp₁q₁ / Σp₀q₁) · 100",
+   "(Σp₁q₀ / Σp₀q₀) · 100",
+   "[Σp₁(q₀ + q₁) / Σp₀(q₀ + q₁)] · 100",
+   "√[(Σp₁q₁ / Σp₀q₁) · (Σp₁q₀ / Σp₀q₁)] · 100"
   ],
   "answer": "A",
   "official_answer": "A",
