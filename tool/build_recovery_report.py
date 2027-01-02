@@ -49,7 +49,7 @@ for c in sorted(summary):
     if c == "03":
         done &= set(chem["compared_ids"])
     gd = g("review_flag:gujarati_differs_or_unclear")
-    R[c] = dict(q=len(q), key=key[c], text=chem["compared"] if c == "03" else len(q) - g(m + "stem_not_found") - g(m + "stem_partly_read") - eye,
+    R[c] = dict(q=len(q), key=key[c], text=chem["compared"] if c == "03" else len(q) - g(m + "stem_not_found") - g(m + "stem_partly_read") - g(m + "blank_missing") - eye,
                 opt=chem["compared"] if c == "03" else len(q) - unread - eye, miss=miss, gu=None if not (miss or have) or c in ("02", "03") else (have - gd, have + miss),
                 pics=len(pics), pok=sum((ROOT / p).exists() for p in pics), unit=len(q) - units, flags=sum(v for k, v in o.items() if k.startswith("review_flag")),
                 units=units, unread=unread, eye=eye, done=len(done), o=o)

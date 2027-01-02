@@ -6,7 +6,8 @@
 "stem_partly_read": "80-91% of the stem was read",
 "codes_or_short_options": "Stem matched; only answer codes, symbols or short options were unreadable",
 "options_out_of_place": "Stem matched; options found elsewhere on the page",
-"option_wording": "Stem matched; one or more options read differently"
+"option_wording": "Stem matched; one or more options read differently",
+"blank_missing": "No blank in the app text although the sentence contains an option; the printed line must be read"
 },
 "items": {
 "GSET-LIFE04-AUG2017-Q002": [
@@ -6936,6 +6937,22 @@
 "visual_art_nov25_q77": [
 "stem_not_found",
 77
+],
+"management_nov25_q2": [
+"blank_missing",
+100
+],
+"management_nov25_q30": [
+"blank_missing",
+100
+],
+"management_nov25_q35": [
+"blank_missing",
+100
+],
+"management_nov25_q75": [
+"blank_missing",
+100
 ]
 }
 }
