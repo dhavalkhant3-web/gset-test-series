@@ -118,7 +118,7 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 
 ## Library & Information Science (15)
 
-- Look at the printed page for 184 questions whose text the machine could not match.
+- Look at the printed page for 58 questions whose text the machine could not match.
 - 44 official keys that look wrong.
 
 ## Law (16)
@@ -133,7 +133,7 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 
 ## Commerce (17)
 
-- Look at the printed page for 69 questions whose text the machine could not match.
+- Look at the printed page for 35 questions whose text the machine could not match.
 - 31 official keys that look wrong.
 - 5 questions where Gujarati differs or is unclear.
 - 1 other notes.
@@ -141,8 +141,8 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 
 ## Management (18)
 
-- Look at the printed page for 42 questions whose text the machine could not match.
-- 27 official keys that look wrong.
+- Look at the printed page for 17 questions whose text the machine could not match.
+- 26 official keys that look wrong.
 - 2 answers that changed since the exam.
 - 1 print or scan problems.
 - 39 doubtful syllabus units.
@@ -174,7 +174,7 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 
 ## Home Science (23)
 
-- Look at the printed page for 54 questions whose text the machine could not match.
+- Look at the printed page for 17 questions whose text the machine could not match.
 - 53 official keys that look wrong.
 - 1 questions where Gujarati differs or is unclear.
 - 1 questions the key drops, with a note.

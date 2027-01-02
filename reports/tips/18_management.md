@@ -5323,8 +5323,8 @@ The answer is the official final answer key. Tips are study notes written for th
 **Q7**
 
 - Question language: English
-- Correct answer: D (under review)
-- Tip / Hint: A basic feasible solution needs m + n − 1 allocations. The key gives min(m, n), so it looks doubtful.
+- Correct answer: D
+- Tip / Hint: A basic feasible solution needs m + n − 1 allocations.
 - Concept to remember: Fewer than m + n − 1: degenerate.
 
 **Q8**

@@ -1065,7 +1065,7 @@ The answer is the official final answer key. Tips are study notes written for th
 
 **Q26**
 
-- Question language: Gujarati
+- Question language: English
 - Correct answer: B
 - Tip / Hint: Incunabula: 1500 સુધીનાં પારણાનાં પુસ્તક (iii-a); Unix: OS (iv-b).
 - Concept to remember: Cybernetics: નિયંત્રણ.
@@ -1107,7 +1107,7 @@ The answer is the official final answer key. Tips are study notes written for th
 
 **Q29**
 
-- Question language: Gujarati
+- Question language: English
 - Correct answer: A
 - Tip / Hint: બ્રેડફર્ડ: Documentation (iii-a); રંગનાથન: Headings and Canons (ii-c).
 - Concept to remember: ગુહા: Documentation and Information.
@@ -1177,7 +1177,7 @@ The answer is the official final answer key. Tips are study notes written for th
 
 **Q34**
 
-- Question language: Gujarati
+- Question language: English
 - Correct answer: D
 - Tip / Hint: ગારફિલ્ડ: citation (iv-b); ટૌબ: uniterm (iii-c).
 - Concept to remember: ઓસ્ટિન: PRECIS. ભટ્ટાચાર્ય: POPSI.

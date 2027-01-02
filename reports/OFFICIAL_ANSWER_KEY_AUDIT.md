@@ -27,7 +27,7 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 | 15 | Library & Information Science | 1,300 | 1,300 | 0 | 1 | 44 |
 | 16 | Law | 1,300 | 1,300 | 0 | 3 | 73 |
 | 17 | Commerce | 1,300 | 1,300 | 0 | 9 | 31 |
-| 18 | Management | 800 | 800 | 0 | 3 | 27 |
+| 18 | Management | 800 | 800 | 0 | 3 | 26 |
 | 19 | Computer Science & Applications | 1,298 | 1,298 | 0 | 0 | 0 |
 | 20 | Earth Sciences | 600 | 600 | 0 | 1 | 3 |
 | 21 | Physical Education | 1,300 | 1,300 | 0 | 1 | 64 |
