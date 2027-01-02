@@ -51,7 +51,7 @@ One stored build file could not be opened from here: machine-read page data of C
 
 | Work | Questions | What it needs |
 | --- | --- | --- |
-| Look at the page where the machine could not match the text | 308 | The page, by eye |
+| Look at the page where the machine could not match the text | 302 | The page, by eye |
 | Review flags | 1,395 | Mostly a subject expert |
 | Syllabus units read by Claude | 7,895 | Expert confirms |
 | Syllabus units doubtful or not set | 1,732 | Someone reads each question against the unit list; an expert decides the doubtful ones |
@@ -112,7 +112,7 @@ For Indian Culture (34), Yoga (35), Statistics (36): every Paper-II question pap
 | 24 | Geography | 700 | 700 | 700 | 700 | 683 of 700 | - | 700 | 54 | 0 | 92.3% | PARTIAL |
 | 25 | Social Work | 600 | 600 | 600 | 600 | 592 of 600 | - | 595 | 31 | 0 | 94.0% | PARTIAL |
 | 26 | Environmental Sciences | 300 | 300 | 300 | 300 | not printed | - | 297 | 11 | 0 | 95.3% | PARTIAL |
-| 27 | Forensic Science | 300 | 300 | 295 | 290 | not printed | - | 206 | 9 | 0 | 65.3% | PARTIAL |
+| 27 | Forensic Science | 300 | 300 | 299 | 296 | not printed | - | 206 | 9 | 0 | 65.3% | PARTIAL |
 | 28 | Hindu Studies | 300 | 300 | 300 | 300 | 82 of 100 | - | 292 | 35 | 0 | 88.3% | PARTIAL |
 | 29 | Indian Knowledge System | 300 | 300 | 300 | 300 | not printed | - | 300 | 0 | 0 | 100.0% | COMPLETE |
 | 30 | Music | 300 | 300 | 300 | 300 | 278 of 300 | - | 162 | 153 | 0 | 49.0% | PARTIAL |
@@ -122,7 +122,7 @@ For Indian Culture (34), Yoga (35), Statistics (36): every Paper-II question pap
 | 34 | Indian Culture | 0 | - | - | - | - | - | - | - | All | 0% | BLOCKED |
 | 35 | Yoga | 0 | - | - | - | - | - | - | - | All | 0% | BLOCKED |
 | 36 | Statistics | 0 | - | - | - | - | - | - | - | All | 0% | BLOCKED |
-|  | **Total** | 31,084 | 30,948 | 30,856 | 30,762 | 0 missing | 455 of 455 | 22,631 | 1395 | 0 | 69.3% | 1 COMPLETE, 32 PARTIAL, 3 BLOCKED |
+|  | **Total** | 31,084 | 30,948 | 30,860 | 30,768 | 0 missing | 455 of 455 | 22,631 | 1395 | 0 | 69.3% | 1 COMPLETE, 32 PARTIAL, 3 BLOCKED |
 
 \* The files record these texts as checked against the paper, but the later machine check covered only the answers. For Hindi, Gujarati and Sanskrit the text column means the question in that language.
 
@@ -159,7 +159,7 @@ For Indian Culture (34), Yoga (35), Statistics (36): every Paper-II question pap
 - **Geography (24):** 37 doubtful keys; 17 Gujarati wordings to settle.
 - **Social Work (25):** 22 doubtful keys; 8 Gujarati wordings to settle; 1 print or scan problems; 5 units doubtful or not set.
 - **Environmental Sciences (26):** 10 doubtful keys; 1 other notes; 3 units doubtful or not set.
-- **Forensic Science (27):** look at 10 unmatched texts on the page; 9 doubtful keys; expert confirms 89 units; 5 units doubtful or not set.
+- **Forensic Science (27):** look at 4 unmatched texts on the page; 9 doubtful keys; expert confirms 89 units; 5 units doubtful or not set.
 - **Hindu Studies (28):** 5 doubtful keys; 9 second content reviews; 18 Gujarati wordings to settle; 3 print or scan problems; 8 units doubtful or not set.
 - **Indian Knowledge System (29):** nothing open.
 - **Music (30):** 126 second content reviews; 22 Gujarati wordings to settle; 5 print or scan problems; expert confirms 1 units; 137 units doubtful or not set.
@@ -171,7 +171,7 @@ For Indian Culture (34), Yoga (35), Statistics (36): every Paper-II question pap
 
 1. **Law Gujarati: done on 29 December.** All 1,300 questions, spelled as printed.
 2. **When the PDFs arrive:** Indian Culture, Yoga and Statistics.
-3. **Unmatched texts, 308.** Needs the pages. English, Law and Physical Education are already done.
+3. **Unmatched texts, 302.** Needs the pages. English, Law and Physical Education are already done.
 4. **Expert sheets** in `reports/expert_review/`: put the returned answers into the app.
 5. **At the end:** all checks, one test APK, your phone test, signing, then your approval to merge.
 
