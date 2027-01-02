@@ -14,7 +14,7 @@
 | No official key exists (not scored) | 136 |
 | Not scored in total | 217 |
 | Review flags | 1395 |
-| Questions with no open item at all | 21,425 |
+| Questions with no open item at all | 21,433 |
 | Marked as proofread against the printed paper | 29,072 |
 | Syllabus unit confirmed | 22,631 |
 | Syllabus unit read by Claude, waiting for an expert | 7,895 |
