@@ -18,7 +18,7 @@
 14. **Signed APK and AAB:** not built.
 15. **Unresolved:** `reports/FINAL_PENDING_WORK.md`.
 16. **Content commit:** `46f0bca55ba93ce7dd75ebd431e1b9a917f7cc37`. Later commits change reports only.
-17. **Artifact:** [debug APK 1.93.0](https://github.com/dhavalkhant3-web/gset-test-series/actions/runs/53250153593/artifacts/18446243215), expires 29 January 2027.
+17. **Artifact:** [debug APK 1.93.0](https://github.com/dhavalkhant3-web/gset-test-series/actions/runs/53250153593/artifacts/18446243215), expires 1 February 2027.
 
 ## Reports by topic
 

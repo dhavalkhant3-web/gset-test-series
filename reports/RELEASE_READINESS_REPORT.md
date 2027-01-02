@@ -27,7 +27,7 @@
 | Download | [gset-test-series-debug-apk](https://github.com/dhavalkhant3-web/gset-test-series/actions/runs/53250153593/artifacts/18446243215) (128 MB zip, GitHub sign-in needed) |
 | APK size | 208,624,283 bytes |
 | SHA-256 | `e64f04505cd2160702b9d92f154fff72153300d3d643b3c489887e77c44623c2` |
-| Expires | 29 January 2027 |
+| Expires | 1 February 2027 |
 
 This APK holds all question corrections up to 28 December. Later commits change reports only.
 
