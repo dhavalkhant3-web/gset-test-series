@@ -34,12 +34,12 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 | 22 | Philosophy | 8 | 700 | 700 | 700 | 0 | 700 | 48 | 0 | Partial |
 | 23 | Home Science | 17 | 1,200 | 1,200 | 1,200 | 0 | 0 | 57 | 0 | Partial |
 | 28 | Hindu Studies | 3 | 300 | 300 | 300 | 0 | 8 | 35 | 0 | Partial |
-| 29 | Indian Knowledge System | 3 | 300 | 300 | 300 | 0 | 0 | 0 | 0 | Partial |
+| 29 | Indian Knowledge System | 3 | 300 | 300 | 300 | 0 | 0 | 0 | 0 | Complete |
 | 30 | Music | 3 | 300 | 300 | 300 | 0 | 138 | 153 | 0 | Partial |
 | 31 | Performing Art - Dance/Drama/Theatre | 3 | 300 | 300 | 300 | 0 | 2 | 0 | 0 | Partial |
 | 32 | Public Administration | 3 | 300 | 300 | 300 | 0 | 0 | 28 | 0 | Partial |
 | 33 | Visual Art | 3 | 300 | 286 | 300 | 0 | 5 | 14 | 0 | Partial |
-|  | **Total** | 426 | 31,084 | 31,070 | 30,948 | 0 | 8,349 | 1,395 | 0 | 0 complete |
+|  | **Total** | 426 | 31,084 | 31,070 | 30,948 | 0 | 8,349 | 1,395 | 0 | 1 complete |
 
 Computer Science & Applications and Philosophy came as finished files from the owner on 28 December 2026. On 29 December the owner sent the official papers and final keys. All 1,998 answers agree, and the text was compared with the papers.
 
@@ -53,4 +53,4 @@ The mark comes from several rounds of work and is not equally strong.
 - Chemical Sciences: all 1,300 questions were compared with the printed page, on whole papers sent by the owner and on stored crops. 242 needed a correction, some with a wrong option or a different question.
 - Computer Science and Philosophy: every word was compared with a machine reading of the official papers, and every difference was looked at.
 - Mathematics, Physics, Hindi, Gujarati and Sanskrit (6,186 questions): a machine compared the answers with the keys, but not the question text.
-- The other subjects: the text was also matched by machine with the scans; 718 questions could not be matched, which is not a confirmed error.
+- The other subjects: the text was also matched by machine with the scans; 547 questions could not be matched, which is not a confirmed error.

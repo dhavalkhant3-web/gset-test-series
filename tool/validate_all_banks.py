@@ -11,7 +11,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 # The official paper itself prints options A and C alike.
-PRINTED_TWICE = {"chemical_jul06_q34"}
+PRINTED_TWICE = {"chemical_jul06_q34", "GSET_30_DEC24_071"}
+GUJARATI = re.compile("[\u0a80-\u0aff]")
 S = ROOT / "assets/subjects"
 errors, notes = [], []
 
@@ -94,6 +95,11 @@ def main():
             texts = [str(x).strip() for x in shown or []]
             if answer in ("A", "B", "C", "D") and len(set(texts)) < len(texts) and q.get("review_flag") is not True and qid not in PRINTED_TWICE:
                 errors.append(f"{where}: {qid} shows two identical options without a review flag")
+            # An English-only question may carry its English text a second time; the app shows that copy in Gujarati mode.
+            copy_q, copy_o = str(q.get("question_gu") or ""), q.get("options_gu") or []
+            if copy_q and q.get("question_en") and not GUJARATI.search(copy_q + str(copy_o)):
+                if copy_q != q["question_en"] or (copy_o and copy_o != q.get("options_en")):
+                    errors.append(f"{where}: {qid} the second English copy differs from the corrected text")
             image = q.get("image_asset")
             figure = image or (f"assets/images/{qid}.png" if sid == "chemical_sciences" else "")
             if any("(see figure)" in x for x in texts) and not (figure and (ROOT / str(figure)).is_file()) and q.get("review_flag") is not True:

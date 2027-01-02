@@ -190,11 +190,10 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 
 ## Indian Knowledge System (29)
 
-- Look at the printed page for 38 questions whose text the machine could not match.
+Nothing open.
 
 ## Music (30)
 
-- Look at the printed page for 71 questions whose text the machine could not match.
 - 126 questions waiting for a second content review.
 - 22 questions where Gujarati differs or is unclear.
 - 5 print or scan problems.
@@ -210,12 +209,10 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 
 ## Public Administration (32)
 
-- Look at the printed page for 12 questions whose text the machine could not match.
 - 28 questions waiting for a second content review.
 
 ## Visual Art (33)
 
-- Look at the printed page for 50 questions whose text the machine could not match.
 - 14 official keys that look wrong.
 - 5 doubtful syllabus units.
 - 14 questions not marked as compared, because the official key is in doubt.

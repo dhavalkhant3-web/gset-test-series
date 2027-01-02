@@ -9,7 +9,7 @@ Date: 29 December 2026. Branch `integration/final-31-subject-release`, draft PR 
 ## Main results
 
 - The app data holds 31,084 questions in 33 subjects. 30,948 answers match the official final keys and none differs.
-- No subject is COMPLETE under your rule. 33 are PARTIAL and 3 are BLOCKED because they have no papers. (Earlier versions of this report said 26 PARTIAL; that count was wrong, it was 31.)
+- Indian Knowledge System is COMPLETE under your rule. 32 are PARTIAL and 3 are BLOCKED because they have no papers. (Earlier versions of this report said 26 PARTIAL; that count was wrong, it was 31.)
 - **New on 28 December, supplied by the owner:** Computer Science & Applications (1,298 questions, 19 papers), Philosophy (700 questions, 8 papers). They are in the app data. On 29 December all answers and the text were compared with the official keys and papers you sent.
 - No finished question work was lost. Nothing on the 45 other branches is missing from the app data, apart from translations that must not count as official.
 - **Recovered:** page images of all 38 Law and Physical Education papers. 2,550 missing Gujarati texts could be copied from them; 0 are left. An earlier PDF list asked you for these papers by mistake.
@@ -51,7 +51,7 @@ One stored build file could not be opened from here: machine-read page data of C
 
 | Work | Questions | What it needs |
 | --- | --- | --- |
-| Look at the page where the machine could not match the text | 718 | The page, by eye |
+| Look at the page where the machine could not match the text | 547 | The page, by eye |
 | Review flags | 1,395 | Mostly a subject expert |
 | Syllabus units read by Claude | 7,895 | Expert confirms |
 | Syllabus units doubtful or not set | 1,732 | Someone reads each question against the unit list; an expert decides the doubtful ones |
@@ -114,22 +114,22 @@ For Indian Culture (34), Yoga (35), Statistics (36): every Paper-II question pap
 | 26 | Environmental Sciences | 300 | 300 | 300 | 300 | not printed | - | 297 | 11 | 0 | 95.3% | PARTIAL |
 | 27 | Forensic Science | 300 | 300 | 295 | 290 | not printed | - | 206 | 9 | 0 | 65.3% | PARTIAL |
 | 28 | Hindu Studies | 300 | 300 | 300 | 300 | 82 of 100 | - | 292 | 35 | 0 | 88.3% | PARTIAL |
-| 29 | Indian Knowledge System | 300 | 300 | 283 | 262 | not printed | - | 300 | 0 | 0 | 87.3% | PARTIAL |
-| 30 | Music | 300 | 300 | 230 | 229 | 278 of 300 | - | 162 | 153 | 0 | 41.7% | PARTIAL |
+| 29 | Indian Knowledge System | 300 | 300 | 300 | 300 | not printed | - | 300 | 0 | 0 | 100.0% | COMPLETE |
+| 30 | Music | 300 | 300 | 300 | 300 | 278 of 300 | - | 162 | 153 | 0 | 49.0% | PARTIAL |
 | 31 | Performing Art - Dance/Drama/Theatre | 300 | 300 | 238 | 237 | 300 of 300 | - | 294 | 0 | 0 | 77.3% | PARTIAL |
-| 32 | Public Administration | 300 | 300 | 290 | 288 | not printed | - | 300 | 28 | 0 | 90.7% | PARTIAL |
-| 33 | Visual Art | 300 | 300 | 243 | 236 | not printed | 30 of 30 | 295 | 14 | 0 | 79.7% | PARTIAL |
+| 32 | Public Administration | 300 | 300 | 300 | 300 | not printed | - | 300 | 28 | 0 | 90.7% | PARTIAL |
+| 33 | Visual Art | 300 | 300 | 286 | 286 | not printed | 30 of 30 | 295 | 14 | 0 | 93.7% | PARTIAL |
 | 34 | Indian Culture | 0 | - | - | - | - | - | - | - | All | 0% | BLOCKED |
 | 35 | Yoga | 0 | - | - | - | - | - | - | - | All | 0% | BLOCKED |
 | 36 | Statistics | 0 | - | - | - | - | - | - | - | All | 0% | BLOCKED |
-|  | **Total** | 31,084 | 30,948 | 30,505 | 30,352 | 0 missing | 455 of 455 | 22,631 | 1395 | 0 | 68.3% | 33 PARTIAL, 3 BLOCKED |
+|  | **Total** | 31,084 | 30,948 | 30,645 | 30,523 | 0 missing | 455 of 455 | 22,631 | 1395 | 0 | 68.6% | 1 COMPLETE, 32 PARTIAL, 3 BLOCKED |
 
 \* The files record these texts as checked against the paper, but the later machine check covered only the answers. For Hindi, Gujarati and Sanskrit the text column means the question in that language.
 
 - The 136 questions without a matching answer are Mathematics questions that have no official key.
 - "Figures present" means that the picture file exists. Whether each picture is the right one was checked for Chemical Sciences only.
 - "Not printed" was measured on the papers of Life Sciences, English, Management (8 of 9), Earth Sciences, Environmental Sciences, Forensic Science, Indian Knowledge System, Public Administration and Visual Art. For Mathematics, Physical Sciences and Chemical Sciences it rests on the listed medium, English.
-- Indian Knowledge System was called complete in earlier reports. It has no flag, but the machine could not match 38 of its texts, so it is PARTIAL here.
+- Indian Knowledge System was called complete in earlier reports. It has no flag, and the 38 texts that the machine could not match were read on the official pages on 2 January 2027 and corrected, so nothing is open.
 
 ### Pending by subject
 
@@ -161,17 +161,17 @@ For Indian Culture (34), Yoga (35), Statistics (36): every Paper-II question pap
 - **Environmental Sciences (26):** 10 doubtful keys; 1 other notes; 3 units doubtful or not set.
 - **Forensic Science (27):** look at 10 unmatched texts on the page; 9 doubtful keys; expert confirms 89 units; 5 units doubtful or not set.
 - **Hindu Studies (28):** 5 doubtful keys; 9 second content reviews; 18 Gujarati wordings to settle; 3 print or scan problems; 8 units doubtful or not set.
-- **Indian Knowledge System (29):** look at 38 unmatched texts on the page.
-- **Music (30):** look at 71 unmatched texts on the page; 126 second content reviews; 22 Gujarati wordings to settle; 5 print or scan problems; expert confirms 1 units; 137 units doubtful or not set.
+- **Indian Knowledge System (29):** nothing open.
+- **Music (30):** 126 second content reviews; 22 Gujarati wordings to settle; 5 print or scan problems; expert confirms 1 units; 137 units doubtful or not set.
 - **Performing Art - Dance/Drama/Theatre (31):** look at 63 unmatched texts on the page; 2 units doubtful or not set; 4 outside the syllabus, keep or not.
-- **Public Administration (32):** look at 12 unmatched texts on the page; 28 second content reviews.
-- **Visual Art (33):** look at 50 unmatched texts on the page; 14 questions not marked as compared; 14 doubtful keys; 5 units doubtful or not set.
+- **Public Administration (32):** 28 second content reviews.
+- **Visual Art (33):** 14 questions not marked as compared; 14 doubtful keys; 5 units doubtful or not set.
 
 ## 8. Next steps, in order
 
 1. **Law Gujarati: done on 29 December.** All 1,300 questions, spelled as printed.
 2. **When the PDFs arrive:** Indian Culture, Yoga and Statistics.
-3. **Unmatched texts, 718.** Needs the pages. English, Law and Physical Education are already done.
+3. **Unmatched texts, 547.** Needs the pages. English, Law and Physical Education are already done.
 4. **Expert sheets** in `reports/expert_review/`: put the returned answers into the app.
 5. **At the end:** all checks, one test APK, your phone test, signing, then your approval to merge.
 

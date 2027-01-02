@@ -7463,8 +7463,8 @@
     ],
     "options_gu": [
       "0 to 2",
+      "1 to 4",
       "2 to 3",
-      "1 to 3",
       "1 to 3"
     ],
     "answer": "D",
@@ -8030,7 +8030,7 @@
     "subject_code": "03",
     "question_no": 31,
     "question_en": "Which of the following ion has both a centre of inversion and an S4 axis ?",
-    "question_gu": "Which of the following ion has both a C3 axis and an S4 axis?",
+    "question_gu": "Which of the following ion has both a centre of inversion and an S4 axis ?",
     "options_en": [
       "BF4−",
       "CO3^2−",
@@ -8170,10 +8170,10 @@
       "⁶H5/2 and 5.91"
     ],
     "options_gu": [
-      "^6H15/2 and 1.65",
-      "^6H15/2 and 5.91",
-      "^6H5/2 and 6.23",
-      "^6H5/2 and 5.91"
+      "⁶H15/2 and 10.65",
+      "⁶H15/2 and 5.91",
+      "⁶H5/2 and 6.23",
+      "⁶H5/2 and 5.91"
     ],
     "answer": "A",
     "topic": "Chemical Sciences - GSET Paper-II",
@@ -8302,10 +8302,10 @@
       "qtrans = (lx/h)(2πmkT)^(1/3)"
     ],
     "options_gu": [
-      "(2πmkT)^(1/2)l/h",
-      "(2πmkT)^(1/2)l/h",
-      "(2πmRT)^(1/3)l/h",
-      "(2πmkT)^(1/3)l/h"
+      "qtrans = (lx/h)(2πmRT)^(1/2)",
+      "qtrans = (lx/h)(2πmRT)^(1/3)",
+      "qtrans = (lx/h)(2πmkT)^(1/2)",
+      "qtrans = (lx/h)(2πmkT)^(1/3)"
     ],
     "answer": "C",
     "topic": "Chemical Sciences - GSET Paper-II",
@@ -8478,10 +8478,10 @@
       "x · m = k/P^(1/n)"
     ],
     "options_gu": [
-      "x/m = k·P^(1/n)",
-      "x/m = k·P^n",
-      "x/m = k/P^n",
-      "x/m = k/P^(1/n)"
+      "x/m = k · P^(1/n)",
+      "x · m = k · P^(1/n)",
+      "x/m = k · P^n",
+      "x · m = k/P^(1/n)"
     ],
     "answer": "A",
     "topic": "Chemical Sciences - GSET Paper-II",
@@ -8786,9 +8786,9 @@
       "Inversely proportional to intensity of absorbed light"
     ],
     "options_gu": [
-      "Equal to intensity of absorbed light",
+      "Equal to zero",
       "Equal to [HI]",
-      "Inversely proportional to intensity of absorbed light",
+      "Equal to intensity of absorbed light",
       "Inversely proportional to intensity of absorbed light"
     ],
     "answer": "C",
@@ -8954,7 +8954,7 @@
     "subject_code": "03",
     "question_no": 52,
     "question_en": "A zinc rod is placed in 0.1 M solution of ZnSO4 at 25°C. Assuming that the salt is dissociated to the extent of 95% at this dilution. What is the cell potential at this temperature ? (Given : E°Zn2+, Zn = −0.76 V)",
-    "question_gu": "The E° of the reaction at 25°C is calculated from the given data. Assuming that the salt is dissociated to the extent of 95% at this temperature, what is the cell potential at the stated concentration?",
+    "question_gu": "A zinc rod is placed in 0.1 M solution of ZnSO4 at 25°C. Assuming that the salt is dissociated to the extent of 95% at this dilution. What is the cell potential at this temperature ? (Given : E°Zn2+, Zn = −0.76 V)",
     "options_en": [
       "−0.76 V",
       "−0.79 V",
@@ -8964,8 +8964,8 @@
     "options_gu": [
       "−0.76 V",
       "−0.79 V",
-      "−0.76 V",
-      "−0.79 V"
+      "+0.79 V",
+      "+0.76 V"
     ],
     "answer": "B",
     "topic": "Chemical Sciences - GSET Paper-II",
@@ -9006,10 +9006,10 @@
       "0.004 mol·kg⁻¹"
     ],
     "options_gu": [
-      "0.003 mol kg−1",
-      "0.009 mol kg−1",
-      "0.001 mol kg−1",
-      "0.004 mol kg−1"
+      "0.006 mol·kg⁻¹",
+      "0.009 mol·kg⁻¹",
+      "0.003 mol·kg⁻¹",
+      "0.004 mol·kg⁻¹"
     ],
     "answer": "A",
     "topic": "Chemical Sciences - GSET Paper-II",
@@ -9096,7 +9096,7 @@
     "options_gu": [
       "(2 3 3)",
       "(2 3̄ 3̄)",
-      "(3 2 2̄)",
+      "(3 2̄ 2̄)",
       "(2̄ 3 3)"
     ],
     "answer": "C",
@@ -9138,10 +9138,10 @@
       "a/2"
     ],
     "options_gu": [
-      "a/2",
+      "a/√2",
       "a/√3",
-      "a/2",
-      "a/√2"
+      "a/(2√3)",
+      "a/2"
     ],
     "answer": "C",
     "topic": "Chemical Sciences - GSET Paper-II",
@@ -10718,10 +10718,10 @@
       "(CH3)3COH"
     ],
     "options_gu": [
-      "MTBE",
-      "OH",
-      "CH3CH2–O–C(CH3)3",
-      "tert-butanol"
+      "CH3–O–C(CH3)3",
+      "CH3CH2OH",
+      "CH3–CH2–O–C(CH3)3",
+      "(CH3)3COH"
     ],
     "answer": "D",
     "topic": "Chemical Sciences - GSET Paper-II",
@@ -10940,10 +10940,10 @@
       "1 – iv; 2 – iii; 3 – ii; 4 – i"
     ],
     "options_gu": [
-      "1-iv; 2-iv; 3-i; 4-ii",
-      "1-ii; 2-iv; 3-iii; 4-i",
-      "1-ii; 2-iv; 3-ii; 4-i",
-      "1-iv; 2-ii; 3-i; 4-iii"
+      "1 – ii; 2 – iv; 3 – i; 4 – iii",
+      "1 – iv; 2 – i; 3 – iii; 4 – ii",
+      "1 – ii; 2 – iii; 3 – iv; 4 – i",
+      "1 – iv; 2 – iii; 3 – ii; 4 – i"
     ],
     "answer": "A",
     "topic": "Chemical Sciences - GSET Paper-II",

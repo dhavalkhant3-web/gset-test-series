@@ -1,6 +1,6 @@
 {
  "questions": 31084,
- "without_open_items": 21216,
+ "without_open_items": 21318,
  "open": {
   "review_flag:dated_answer": 10,
   "review_flag:gujarati_differs_or_unclear": 171,
@@ -14,10 +14,10 @@
   "syllabus_unit:outside": 104,
   "syllabus_unit:pending": 34,
   "syllabus_unit:provisional": 420,
-  "text_not_machine_matched:codes_or_short_options": 105,
-  "text_not_machine_matched:option_wording": 48,
-  "text_not_machine_matched:stem_not_found": 472,
-  "text_not_machine_matched:stem_partly_read": 93,
+  "text_not_machine_matched:codes_or_short_options": 84,
+  "text_not_machine_matched:option_wording": 38,
+  "text_not_machine_matched:stem_not_found": 352,
+  "text_not_machine_matched:stem_partly_read": 73,
   "text_not_proofread_by_eye": 14
  },
  "subjects": {
@@ -355,28 +355,20 @@
   "29": {
    "subject": "Indian Knowledge System",
    "questions": 300,
-   "without_open_items": 262,
-   "open": {
-    "text_not_machine_matched:codes_or_short_options": 15,
-    "text_not_machine_matched:option_wording": 6,
-    "text_not_machine_matched:stem_not_found": 6,
-    "text_not_machine_matched:stem_partly_read": 11
-   }
+   "without_open_items": 300,
+   "open": {}
   },
   "30": {
    "subject": "Music",
    "questions": 300,
-   "without_open_items": 125,
+   "without_open_items": 147,
    "open": {
     "review_flag:gujarati_differs_or_unclear": 22,
     "review_flag:independent_review_pending": 126,
     "review_flag:print_or_scan_problem": 5,
     "syllabus_unit:content_reviewed": 1,
     "syllabus_unit:pending": 14,
-    "syllabus_unit:provisional": 123,
-    "text_not_machine_matched:codes_or_short_options": 1,
-    "text_not_machine_matched:stem_not_found": 68,
-    "text_not_machine_matched:stem_partly_read": 2
+    "syllabus_unit:provisional": 123
    }
   },
   "31": {
@@ -396,23 +388,16 @@
    "questions": 300,
    "without_open_items": 272,
    "open": {
-    "review_flag:independent_review_pending": 28,
-    "text_not_machine_matched:codes_or_short_options": 2,
-    "text_not_machine_matched:stem_not_found": 8,
-    "text_not_machine_matched:stem_partly_read": 2
+    "review_flag:independent_review_pending": 28
    }
   },
   "33": {
    "subject": "Visual Art",
    "questions": 300,
-   "without_open_items": 239,
+   "without_open_items": 281,
    "open": {
     "review_flag:official_key_doubtful": 14,
     "syllabus_unit:provisional": 5,
-    "text_not_machine_matched:codes_or_short_options": 3,
-    "text_not_machine_matched:option_wording": 4,
-    "text_not_machine_matched:stem_not_found": 38,
-    "text_not_machine_matched:stem_partly_read": 5,
     "text_not_proofread_by_eye": 14
    }
   }

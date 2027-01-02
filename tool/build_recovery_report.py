@@ -70,7 +70,7 @@ Date: 29 December 2026. Branch `integration/final-31-subject-release`, draft PR 
 ## Main results
 
 - The app data holds {n(T('q'))} questions in {len(R)} subjects. {n(T('key'))} answers match the official final keys and none differs.
-- No subject is COMPLETE under your rule. {len(R)} are PARTIAL and {len(subjects) - len(R)} are BLOCKED because they have no papers. (Earlier versions of this report said 26 PARTIAL; that count was wrong, it was 31.)
+- {', '.join(subjects[c]['name_en'] for c in sorted(R) if R[c]['done'] == R[c]['q']) or 'No subject'} is COMPLETE under your rule. {sum(r['done'] != r['q'] for r in R.values())} are PARTIAL and {len(subjects) - len(R)} are BLOCKED because they have no papers. (Earlier versions of this report said 26 PARTIAL; that count was wrong, it was 31.)
 - **New on 28 December, supplied by the owner:** {', '.join(f"{o['subject']} ({n(o['questions'])} questions, {o['papers']} papers)" for o in OWNER.values())}. They are in the app data. On 29 December all answers and the text were compared with the official keys and papers you sent.
 - No finished question work was lost. Nothing on the 45 other branches is missing from the app data, apart from translations that must not count as official.
 - **Recovered:** page images of all 38 Law and Physical Education papers. 2,550 missing Gujarati texts could be copied from them; {n(in_hand)} are left. An earlier PDF list asked you for these papers by mistake.
@@ -160,17 +160,16 @@ for c in sorted(subjects):
     r = R[c]
     star = "*" if c in RECORD_ONLY else ""
     full = r["done"] == r["q"]
-    assert not full
     t += (f"| {c} | {s['name_en']} | {n(r['q'])} | {n(r['key'])} | {n(r['text'])}{star} | {n(r['opt'])}{star} | {'not printed' if r['gu'] is None else n(r['gu'][0]) + ' of ' + n(r['gu'][1])} | "
-          f"{str(r['pok']) + ' of ' + str(r['pics']) if r['pics'] else '-'} | {n(r['unit'])} | {r['flags']} | {PDFS.get(c, 0)} | {pct(r['done'], r['q'])} | PARTIAL |\n")
-t += f"|  | **Total** | {n(T('q'))} | {n(T('key'))} | {n(T('text'))} | {n(T('opt'))} | {n(missing)} missing | {T('pok')} of {T('pics')} | {n(T('unit'))} | {T('flags')} | {need} | {pct(T('done'), T('q'))} | {len(R)} PARTIAL, {len(subjects) - len(R)} BLOCKED |\n"
+          f"{str(r['pok']) + ' of ' + str(r['pics']) if r['pics'] else '-'} | {n(r['unit'])} | {r['flags']} | {PDFS.get(c, 0)} | {pct(r['done'], r['q'])} | {'COMPLETE' if full else 'PARTIAL'} |\n")
+t += f"|  | **Total** | {n(T('q'))} | {n(T('key'))} | {n(T('text'))} | {n(T('opt'))} | {n(missing)} missing | {T('pok')} of {T('pics')} | {n(T('unit'))} | {T('flags')} | {need} | {pct(T('done'), T('q'))} | {sum(r['done'] == r['q'] for r in R.values())} COMPLETE, {sum(r['done'] != r['q'] for r in R.values())} PARTIAL, {len(subjects) - len(R)} BLOCKED |\n"
 t += f"""
 \\* The files record these texts as checked against the paper, but the later machine check covered only the answers. For Hindi, Gujarati and Sanskrit the text column means the question in that language.
 
 - The 136 questions without a matching answer are Mathematics questions that have no official key.
 - "Figures present" means that the picture file exists. Whether each picture is the right one was checked for Chemical Sciences only.
 - "Not printed" was measured on the papers of Life Sciences, English, Management (8 of 9), Earth Sciences, Environmental Sciences, Forensic Science, Indian Knowledge System, Public Administration and Visual Art. For Mathematics, Physical Sciences and Chemical Sciences it rests on the listed medium, English.
-- Indian Knowledge System was called complete in earlier reports. It has no flag, but the machine could not match 38 of its texts, so it is PARTIAL here.
+- Indian Knowledge System was called complete in earlier reports. It has no flag, and the 38 texts that the machine could not match were read on the official pages on 2 January 2027 and corrected, so nothing is open.
 
 ### Pending by subject
 
@@ -194,7 +193,7 @@ for c in sorted(R):
         k.append(f"{x} units doubtful or not set")
     if o.get("syllabus_unit:outside"):
         k.append(f"{o['syllabus_unit:outside']} outside the syllabus, keep or not")
-    t += f"- **{subjects[c]['name_en']} ({c}):** " + "; ".join(k) + ".\n"
+    t += f"- **{subjects[c]['name_en']} ({c}):** " + ("; ".join(k) or "nothing open") + ".\n"
 t += f"""
 ## 8. Next steps, in order
 
