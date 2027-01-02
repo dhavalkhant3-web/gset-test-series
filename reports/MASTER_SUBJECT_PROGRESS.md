@@ -53,4 +53,4 @@ The mark comes from several rounds of work and is not equally strong.
 - Chemical Sciences: all 1,300 questions were compared with the printed page, on whole papers sent by the owner and on stored crops. 242 needed a correction, some with a wrong option or a different question.
 - Computer Science and Philosophy: every word was compared with a machine reading of the official papers, and every difference was looked at.
 - Mathematics, Physics, Hindi, Gujarati and Sanskrit (6,186 questions): a machine compared the answers with the keys, but not the question text.
-- The other subjects: the text was also matched by machine with the scans; 484 questions could not be matched, which is not a confirmed error.
+- The other subjects: the text was also matched by machine with the scans; 439 questions could not be matched, which is not a confirmed error.

@@ -51,7 +51,7 @@ One stored build file could not be opened from here: machine-read page data of C
 
 | Work | Questions | What it needs |
 | --- | --- | --- |
-| Look at the page where the machine could not match the text | 484 | The page, by eye |
+| Look at the page where the machine could not match the text | 439 | The page, by eye |
 | Review flags | 1,395 | Mostly a subject expert |
 | Syllabus units read by Claude | 7,895 | Expert confirms |
 | Syllabus units doubtful or not set | 1,732 | Someone reads each question against the unit list; an expert decides the doubtful ones |
@@ -105,7 +105,7 @@ For Indian Culture (34), Yoga (35), Statistics (36): every Paper-II question pap
 | 17 | Commerce | 1,300 | 1,300 | 1,270 | 1,265 | 1,295 of 1,300 | - | 1,294 | 37 | 0 | 94.1% | PARTIAL |
 | 18 | Management | 800 | 800 | 790 | 783 | 50 of 50 | - | 0 | 29 | 0 | 0.0% | PARTIAL |
 | 19 | Computer Science & Applications | 1,298 | 1,298 | 1,298 | 1,298 | not printed | 27 of 27 | 0 | 0 | 0 | 0.0% | PARTIAL |
-| 20 | Earth Sciences | 600 | 600 | 575 | 546 | not printed | - | 600 | 3 | 0 | 90.5% | PARTIAL |
+| 20 | Earth Sciences | 600 | 600 | 600 | 591 | not printed | - | 600 | 3 | 0 | 98.0% | PARTIAL |
 | 21 | Physical Education | 1,300 | 1,300 | 1,300 | 1,300 | 1,278 of 1,300 | - | 0 | 86 | 0 | 0.0% | PARTIAL |
 | 22 | Philosophy | 700 | 700 | 700 | 700 | 668 of 700 | - | 0 | 48 | 0 | 0.0% | PARTIAL |
 | 23 | Home Science | 1,200 | 1,200 | 1,186 | 1,183 | 1,199 of 1,200 | 1 of 1 | 1,200 | 57 | 0 | 93.9% | PARTIAL |
@@ -122,7 +122,7 @@ For Indian Culture (34), Yoga (35), Statistics (36): every Paper-II question pap
 | 34 | Indian Culture | 0 | - | - | - | - | - | - | - | All | 0% | BLOCKED |
 | 35 | Yoga | 0 | - | - | - | - | - | - | - | All | 0% | BLOCKED |
 | 36 | Statistics | 0 | - | - | - | - | - | - | - | All | 0% | BLOCKED |
-|  | **Total** | 31,084 | 30,948 | 30,707 | 30,586 | 0 missing | 455 of 455 | 22,631 | 1395 | 0 | 68.8% | 1 COMPLETE, 32 PARTIAL, 3 BLOCKED |
+|  | **Total** | 31,084 | 30,948 | 30,732 | 30,631 | 0 missing | 455 of 455 | 22,631 | 1395 | 0 | 68.9% | 1 COMPLETE, 32 PARTIAL, 3 BLOCKED |
 
 \* The files record these texts as checked against the paper, but the later machine check covered only the answers. For Hindi, Gujarati and Sanskrit the text column means the question in that language.
 
@@ -152,7 +152,7 @@ For Indian Culture (34), Yoga (35), Statistics (36): every Paper-II question pap
 - **Commerce (17):** look at 35 unmatched texts on the page; 31 doubtful keys; 5 Gujarati wordings to settle; 1 other notes; 6 outside the syllabus, keep or not.
 - **Management (18):** look at 17 unmatched texts on the page; 26 doubtful keys; 1 print or scan problems; 2 dated answers; expert confirms 761 units; 39 units doubtful or not set.
 - **Computer Science & Applications (19):** expert confirms 1,280 units; 18 units doubtful or not set.
-- **Earth Sciences (20):** look at 54 unmatched texts on the page; 3 doubtful keys.
+- **Earth Sciences (20):** look at 9 unmatched texts on the page; 3 doubtful keys.
 - **Physical Education (21):** 64 doubtful keys; 22 Gujarati wordings to settle; expert confirms 1,274 units; 26 units doubtful or not set.
 - **Philosophy (22):** 14 doubtful keys; 32 Gujarati wordings to settle; 2 print or scan problems; expert confirms 700 units.
 - **Home Science (23):** look at 17 unmatched texts on the page; 53 doubtful keys; 1 Gujarati wordings to settle; 1 print or scan problems; 1 other notes; 1 dropped questions with a note.
@@ -171,7 +171,7 @@ For Indian Culture (34), Yoga (35), Statistics (36): every Paper-II question pap
 
 1. **Law Gujarati: done on 29 December.** All 1,300 questions, spelled as printed.
 2. **When the PDFs arrive:** Indian Culture, Yoga and Statistics.
-3. **Unmatched texts, 484.** Needs the pages. English, Law and Physical Education are already done.
+3. **Unmatched texts, 439.** Needs the pages. English, Law and Physical Education are already done.
 4. **Expert sheets** in `reports/expert_review/`: put the returned answers into the app.
 5. **At the end:** all checks, one test APK, your phone test, signing, then your approval to merge.
 

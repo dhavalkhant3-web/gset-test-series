@@ -154,7 +154,7 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 
 ## Earth Sciences (20)
 
-- Look at the printed page for 54 questions whose text the machine could not match.
+- Look at the printed page for 9 questions whose text the machine could not match.
 - 3 official keys that look wrong.
 
 ## Physical Education (21)
