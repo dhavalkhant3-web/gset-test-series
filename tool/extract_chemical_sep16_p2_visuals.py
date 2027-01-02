@@ -4,7 +4,7 @@ from __future__ import annotations
 import argparse, hashlib, pathlib, subprocess
 import fitz
 
-SOURCE_URL = "https://www.gujaratset.ac.in/assets/papers/paperII/sept16/sept1603.pdf"
+SOURCE_URL = "https://gujaratset.ac.in/assets/papers/paperII/sept16/sept1603.pdf"
 EXPECTED_SHA256 = "abc5987bbad88e748dea7bc127ff03f0f7111714cb8dbbffec9c8c5a3bf55738"
 
 # (question_no, zero_based_pdf_page_index, top_fraction, bottom_fraction)

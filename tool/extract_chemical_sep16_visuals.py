@@ -17,7 +17,7 @@ import socket
 import fitz
 
 
-SOURCE_URL = "https://www.gujaratset.ac.in/assets/papers/paperIII/sept16/sept16p303.pdf"
+SOURCE_URL = "https://gujaratset.ac.in/assets/papers/paperIII/sept16/sept16p303.pdf"
 EXPECTED_SHA256 = "727eebe36e25cc51b80dade0ceffa1495daec681b3f79932ab6c524a2a81a20e"
 
 # (question_no, zero_based_pdf_page_index, top_fraction, bottom_fraction)

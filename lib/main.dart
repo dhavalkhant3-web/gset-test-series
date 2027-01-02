@@ -60,7 +60,10 @@ class GsetApp extends StatelessWidget {
 }
 
 class FirebaseSync {
-  static User? get user => FirebaseAuth.instance.currentUser;
+  static User? get user {
+    // "Firebase not ready" is treated like signed-out: results stay on the phone.
+    try { return FirebaseAuth.instance.currentUser; } catch (_) { return null; }
+  }
 
   static Future<void> pullAndMerge(SharedPreferences prefs) async {
     final u = user;
@@ -210,6 +213,7 @@ class SubjectHubPage extends StatefulWidget {
 
 class _SubjectHubPageState extends State<SubjectHubPage> {
   List<Map<String, dynamic>> subjects = [];
+  bool loading = true;
   String query = '';
   String category = 'All';
 
@@ -229,8 +233,10 @@ class _SubjectHubPageState extends State<SubjectHubPage> {
     try {
       final raw = jsonDecode(await rootBundle.loadString('assets/subjects/subjects.json')) as Map;
       final list = (raw['subjects'] as List).map((e) => Map<String, dynamic>.from(e as Map)).toList();
-      if (mounted) setState(() => subjects = list);
-    } catch (_) { if (mounted) setState(() => subjects = []); }
+      // Subjects without any official paper stay in the registry but are not shown.
+      final ready = list.where((e) => ((e['questions_loaded'] as num?) ?? 0) > 0).toList();
+      if (mounted) setState(() { subjects = ready; loading = false; });
+    } catch (_) { if (mounted) setState(() { subjects = []; loading = false; }); }
   }
 
   List<String> get categories {
@@ -263,10 +269,10 @@ class _SubjectHubPageState extends State<SubjectHubPage> {
         actions: [Padding(padding: const EdgeInsets.only(right: 12), child: Center(child: Container(
           padding: const EdgeInsets.symmetric(horizontal: 11, vertical: 7),
           decoration: BoxDecoration(color: const Color(0xFFEDE9FE), borderRadius: BorderRadius.circular(20)),
-          child: const Text('36 Subjects', style: TextStyle(fontSize: 11, fontWeight: FontWeight.w900, color: Color(0xFF5B21B6))),
+          child: Text('${subjects.length} Subjects', style: const TextStyle(fontSize: 11, fontWeight: FontWeight.w900, color: Color(0xFF5B21B6))),
         )))],
       ),
-      body: subjects.isEmpty ? const Center(child: CircularProgressIndicator()) : RefreshIndicator(
+      body: loading ? const Center(child: CircularProgressIndicator()) : subjects.isEmpty ? Center(child: Padding(padding: const EdgeInsets.all(24), child: Text(widget.gu ? 'વિષયોની યાદી ખૂલી નથી. App બંધ કરીને ફરી ખોલો.' : 'The subject list could not be opened. Close the app and open it again.', textAlign: TextAlign.center))) : RefreshIndicator(
         onRefresh: _loadSubjects,
         child: ListView(
           padding: const EdgeInsets.fromLTRB(14, 6, 14, 90),
@@ -284,7 +290,7 @@ class _SubjectHubPageState extends State<SubjectHubPage> {
                 Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                   Text(widget.gu ? 'તમારો Subject પસંદ કરો' : 'Choose Your Subject', style: const TextStyle(color: Colors.white, fontSize: 21, fontWeight: FontWeight.w900)),
                   const SizedBox(height: 5),
-                  Text(widget.gu ? '36 વિષય • Previous Papers • Tests • Practice' : '36 Subjects • Previous Papers • Tests • Practice', style: const TextStyle(color: Colors.white70, fontSize: 12, fontWeight: FontWeight.w600)),
+                  Text(widget.gu ? '${subjects.length} વિષય • Previous Papers • Tests • Practice' : '${subjects.length} Subjects • Previous Papers • Tests • Practice', style: const TextStyle(color: Colors.white70, fontSize: 12, fontWeight: FontWeight.w600)),
                 ])),
               ]),
             ),
@@ -302,6 +308,7 @@ class _SubjectHubPageState extends State<SubjectHubPage> {
               },
             )),
             const SizedBox(height: 13),
+            if (shown.isEmpty) Padding(padding: const EdgeInsets.all(24), child: Text(widget.gu ? 'કોઈ વિષય મળ્યો નથી.' : 'No subject found.', textAlign: TextAlign.center)),
             LayoutBuilder(builder: (_, constraints) {
               final columns = constraints.maxWidth >= 900 ? 3 : (constraints.maxWidth >= 560 ? 2 : 1);
               return GridView.builder(
@@ -356,51 +363,8 @@ class PaperIIDataService {
       } else if (decoded is Map && decoded['questions'] is List) {
         loaded.addAll((decoded['questions'] as List).map((e) => Map<String, dynamic>.from(e as Map)));
       }
-      // Paper-specific verified archives can be stored separately so a large
-      // subject question bank does not need to be rewritten for every paper.
-      if (subjectId == 'physical_sciences') {
-        for (final archive in [
-          'assets/subjects/physical_sciences/questions_sep16_p2.json',
-          'assets/subjects/physical_sciences/questions_sep16_p3.json',
-        ]) {
-          try {
-            final extra = jsonDecode(await rootBundle.loadString(archive));
-            if (extra is List) {
-              loaded.addAll(extra.map((e) => Map<String, dynamic>.from(e as Map)));
-            }
-          } catch (_) {}
-        }
-        // Source-verified Dec 2024 additions are kept separately until
-        // the full paper audit is complete; this avoids risky edits to the
-        // large historical question bank.
-        try {
-          final extra = jsonDecode(await rootBundle.loadString(
-            'assets/subjects/physical_sciences/questions_dec24_verified_additions.json',
-          ));
-          if (extra is List) {
-            loaded.addAll(extra.map((e) => Map<String, dynamic>.from(e as Map)));
-          }
-        } catch (_) {}
-        // Keep official-key corrections as a small overlay so the large
-        // historical question bank does not need a risky full-file rewrite.
-        try {
-          final corrections = jsonDecode(await rootBundle.loadString(
-            'assets/subjects/physical_sciences/dec24_answer_corrections.json',
-          ));
-          if (corrections is List) {
-            for (final correction in corrections) {
-              final c = Map<String, dynamic>.from(correction as Map);
-              final id = c['id'];
-              final index = loaded.indexWhere((q) => q['id'] == id);
-              if (index >= 0) {
-                loaded[index]['answer'] = c['answer'];
-                loaded[index]['explanation_en'] = c['explanation_en'];
-                loaded[index]['explanation_gu'] = c['explanation_gu'];
-              }
-            }
-          }
-        } catch (_) {}
-      }
+      // Physical Sciences: all Paper-II records (Sep 2016 and Dec 2024 included) live in questions.json;
+      // Paper-III (Sep 2016) is in questions_paper_iii_archive.json and shown in its own section.
       // Chemical Sciences Paper-II archive: September 2016 is stored as a separate
       // source-preserving overlay because the main historical JSON predates this session.
       // Do not append questions_sep16_p3.json here; it belongs to Paper-III.
@@ -433,9 +397,6 @@ class PaperIIDataService {
         // archive, but exclude it from the Paper-II paper count/list.
         if (subjectId == 'chemical_sciences') {
           papers.removeWhere((paper) => paper['paper_id'] == 'chemical_sep16_p3');
-        }
-        if (subjectId == 'physical_sciences') {
-          papers.removeWhere((paper) => paper['paper_id'] == 'physical_sep16_p3');
         }
         // Workbench-exported Paper-III papers have their own section (see loadPaperIIIPapers).
         papers.removeWhere((paper) => paper['paper_type'] == 'Paper-III');
@@ -620,14 +581,19 @@ class _SubjectDetailPageState extends State<SubjectDetailPage> {
             child: Row(children: [
               Icon(verified ? Icons.verified_rounded : Icons.info_outline_rounded, color: verified ? const Color(0xFF059669) : const Color(0xFF64748B)),
               const SizedBox(width: 9),
-              Expanded(child: Text(verified ? 'Official GSET source-based subject section' : 'Official source verification in progress', style: const TextStyle(fontSize: 12, fontWeight: FontWeight.w800))),
+              Expanded(child: Text(verified ? 'Official GSET source-based subject section' : _verificationLine([...questions, ...paperIIIQuestions], widget.gu), style: const TextStyle(fontSize: 12, fontWeight: FontWeight.w800))),
             ]),
           )),
           const SizedBox(height: 12),
           Row(children: [
             Expanded(child: _statusCard(Icons.description_rounded, papers.length.toString(), 'Official Papers')),
             const SizedBox(width: 9),
-            Expanded(child: _statusCard(Icons.quiz_rounded, questions.length.toString(), 'Verified Questions')),
+            Expanded(child: Builder(builder: (_) {
+              // Count only records checked against the official paper, so the card never overstates.
+              final checked = questions.where((q) => q['source_verified'] == true).length;
+              final value = checked == questions.length ? '${questions.length}' : '$checked/${questions.length}';
+              return _statusCard(Icons.quiz_rounded, value, 'Verified Questions');
+            })),
           ]),
           const SizedBox(height: 16),
           const Text('Preparation Hub', style: TextStyle(fontSize: 18, fontWeight: FontWeight.w900)),
@@ -687,7 +653,7 @@ class _SubjectDetailPageState extends State<SubjectDetailPage> {
               onStateChanged: _saveState,
             )));
           }),
-          _action(Icons.shuffle_rounded, 'Practice Questions', questions.isEmpty ? 'Verified data pending' : questions.length.toString() + ' verified questions', () => _openTest(practice: true)),
+          _action(Icons.shuffle_rounded, 'Practice Questions', questions.isEmpty ? 'Verified data pending' : questions.length.toString() + ' questions', () => _openTest(practice: true)),
           _action(Icons.timer_rounded, 'Full Length Mock', '100 Questions • 200 Marks', () => _openTest(mock: true)),
           _action(Icons.bookmark_rounded, 'Bookmarks', bookmarks.length.toString() + ' saved', () {
             ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(bookmarks.length.toString() + (widget.gu ? ' questions bookmarked.' : ' questions bookmarked.'))));
@@ -757,7 +723,18 @@ class _UnitWiseTestPageState extends State<UnitWiseTestPage> {
     } catch (_) { if (mounted) setState(() => loadingSyllabus = false); }
   }
 
-  String _unitId(Map<String,dynamic> q) => (q['unit_id'] ?? q['unitId'] ?? '').toString().trim();
+  // Some banks store the unit only as a number (Forensic Science) or as "Unit IV"
+  // (Environmental Sciences, Social Work). Questions held for review stay unassigned.
+  String _unitId(Map<String,dynamic> q) {
+    final id = (q['unit_id'] ?? q['unitId'] ?? '').toString().trim();
+    if ((id.isNotEmpty && id != 'unit_NaN') || q['review_flag'] == true) return id;
+    final number = (q['syllabus_unit_number'] ?? '').toString().trim();
+    if (number.isNotEmpty) return number;
+    const roman = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X'];
+    final label = (q['syllabus_unit'] ?? '').toString().trim();
+    final index = label.startsWith('Unit ') ? roman.indexOf(label.substring(5).trim()) : -1;
+    return index >= 0 ? '${index + 1}' : id;
+  }
   String _unitName(Map<String,dynamic> q) => (q['unit'] ?? q['unit_name'] ?? q['unitName'] ?? '').toString().trim();
 
   // Use explicit unit metadata first, then the question's existing topic label.
@@ -832,6 +809,35 @@ class _UnitWiseTestPageState extends State<UnitWiseTestPage> {
     return widget.questions.where((q)=>!assigned.contains(q['id']?.toString())).toList();
   }
 
+  // Official syllabus topics inside a unit (from each question's syllabus_topic).
+  Map<String,List<Map<String,dynamic>>> _topicsOf(List<Map<String,dynamic>> qs) {
+    final out=<String,List<Map<String,dynamic>>>{};
+    for(final q in qs) {
+      final t=(q['syllabus_topic'] ?? '').toString().trim();
+      if(t.isNotEmpty) out.putIfAbsent(t,()=>[]).add(q);
+    }
+    return out;
+  }
+
+  Future<void> _chooseTopic(BuildContext context,String title,List<Map<String,dynamic>> qs) async {
+    final topics=_topicsOf(qs);
+    if(topics.length<2) return _openUnit(context,title,qs);
+    final names=topics.keys.toList()..sort((a,b)=>topics[b]!.length.compareTo(topics[a]!.length));
+    await showModalBottomSheet(context:context,isScrollControlled:true,showDragHandle:true,builder:(sheet)=>SafeArea(child:ConstrainedBox(
+      constraints:BoxConstraints(maxHeight:MediaQuery.of(sheet).size.height*0.8),
+      child:ListView(shrinkWrap:true,children:[
+        Padding(padding:const EdgeInsets.fromLTRB(16,0,16,8),child:Text(title,style:const TextStyle(fontWeight:FontWeight.w900,fontSize:16))),
+        ListTile(leading:const Icon(Icons.all_inclusive_rounded),
+          title:Text(widget.gu?'આખા Unit નો ટેસ્ટ':'Whole unit test',style:const TextStyle(fontWeight:FontWeight.w800)),
+          subtitle:Text('${qs.length} questions'),
+          onTap:(){Navigator.pop(sheet);_openUnit(context,title,qs);}),
+        const Divider(height:1),
+        for(final t in names) ListTile(leading:const Icon(Icons.menu_book_rounded),title:Text(t),
+          subtitle:Text('${topics[t]!.length} questions'),
+          onTap:(){Navigator.pop(sheet);_openUnit(context,t,topics[t]!);}),
+      ]))));
+  }
+
   Future<void> _openUnit(BuildContext context,String title,List<Map<String,dynamic>> qs) async {
     if(qs.isEmpty) return;
     final selected=[...qs]..shuffle(Random());
@@ -868,7 +874,7 @@ class _UnitWiseTestPageState extends State<UnitWiseTestPage> {
               title:Text(title,style:const TextStyle(fontWeight:FontWeight.w900)),
               subtitle:Text(qs.isEmpty?(widget.gu?'Questions mapping pending':'Question mapping pending'):'${qs.length} questions • ${widget.gu?'ટેસ્ટ શરૂ કરો':'Start test'}'),
               trailing:qs.isEmpty?const Icon(Icons.lock_outline_rounded):const Icon(Icons.chevron_right_rounded),
-              onTap:qs.isEmpty?null:()=>_openUnit(context,title,qs)));
+              onTap:qs.isEmpty?null:()=>_chooseTopic(context,title,qs)));
           }));
   }
 }
@@ -1360,7 +1366,7 @@ class _HomePageState extends State<HomePage> {
           Container(width: 52, height: 52, decoration: BoxDecoration(color: const Color(0xFF5B21B6), borderRadius: BorderRadius.circular(16)), child: const Icon(Icons.school_rounded, color: Colors.white, size: 28)),
           const SizedBox(width: 12),
           Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-            const Text('🎯 GSET Paper-II — 36 Subjects', style: TextStyle(fontSize: 15, fontWeight: FontWeight.w900, color: Color(0xFF312E81))),
+            const Text('🎯 GSET Paper-II — 31 Subjects', style: TextStyle(fontSize: 15, fontWeight: FontWeight.w900, color: Color(0xFF312E81))),
             const SizedBox(height: 3),
             Text(gu ? 'Subject પસંદ કરો • PYQ • Unit Test • Mock Test' : 'Choose Subject • PYQ • Unit Test • Mock Test', style: const TextStyle(fontSize: 11, fontWeight: FontWeight.w700, color: Color(0xFF475569))),
           ])),
@@ -1785,9 +1791,13 @@ class _TestPageState extends State<TestPage> {
   @override void dispose() { timer?.cancel(); super.dispose(); }
 
   Future<void> _resolveVisualAsset() async {
+    final shown = i;
+    void show(String? asset) {
+      if (mounted && i == shown) setState(() => _visualAsset = asset);
+    }
     final explicit = (q['image_asset'] ?? '').toString().trim();
     if (explicit.isNotEmpty) {
-      if (mounted) setState(() => _visualAsset = explicit);
+      show(explicit);
       return;
     }
     final id = (q['id'] ?? '').toString();
@@ -1795,9 +1805,9 @@ class _TestPageState extends State<TestPage> {
     final candidate = 'assets/images/$id.png';
     try {
       await rootBundle.load(candidate);
-      if (mounted) setState(() => _visualAsset = candidate);
+      show(candidate);
     } catch (_) {
-      if (mounted) setState(() => _visualAsset = null);
+      show(null);
     }
   }
 
@@ -1822,8 +1832,10 @@ class _TestPageState extends State<TestPage> {
 
   Future<void> submit() async {
     if (selected == null || submitted) return;
+    // Locked first, so a double tap cannot count the same answer twice.
+    submitted = true;
     answers[i] = selected!; answered = answers.length;
-    final correct = q['answer'] as String;
+    final correct = (q['answer'] ?? 'Z').toString();
     if (!{'Z', 'X'}.contains(correct)) {
       final isRight = selected == correct;
       if (isRight) {
@@ -1834,16 +1846,51 @@ class _TestPageState extends State<TestPage> {
       final topic = (q['topic'] ?? 'General').toString();
       await _recordTopicStat(topic, isRight);
     }
-    setState(() => submitted = true); widget.onStateChanged(b, m);
+    if (mounted) setState(() {});
+    widget.onStateChanged(b, m);
   }
 
   Future<void> _recordTopicStat(String topic, bool correct) async {
+    final prefs = await SharedPreferences.getInstance();
+    final attempts = Map<String, dynamic>.from(jsonDecode(prefs.getString('gset_topic_attempts') ?? '{}'));
+    final rights = Map<String, dynamic>.from(jsonDecode(prefs.getString('gset_topic_correct') ?? '{}'));
+    attempts[topic] = (attempts[topic] ?? 0) + 1;
+    rights[topic] = (rights[topic] ?? 0) + (correct ? 1 : 0);
+    await prefs.setString('gset_topic_attempts', jsonEncode(attempts));
+    await prefs.setString('gset_topic_correct', jsonEncode(rights));
+  }
+
+  /// Opens question [n]. The figure is cleared and looked up again, so a figure
+  /// never stays on screen for a question it does not belong to.
+  void _goTo(int n) {
+    setState(() {
+      i = n;
+      selected = answers[n];
+      submitted = !widget.mock && answers.containsKey(n);
+      _visualAsset = null;
+    });
+    _resolveVisualAsset();
+  }
+
+  void next() {
+    // _goTo keeps an answered question locked, so it cannot be scored again.
+    if (i < widget.data.length - 1) {
+      _goTo(i + 1);
+    } else {
+      _finish();
+    }
+  }
+  Future<void> _finish() async {
+    if (finishing) return;
+    finishing = true;
+    timer?.cancel();
+    // A mock test is scored once, when it is finished.
     if (widget.mock) {
       score = 0;
       m = {...m};
       for (var n = 0; n < widget.data.length; n++) {
         final item = widget.data[n];
-        final correct = item['answer'] as String;
+        final correct = (item['answer'] ?? 'Z').toString();
         final selectedAnswer = answers[n];
         if (!{'Z', 'X'}.contains(correct) && selectedAnswer != null) {
           final isRight = selectedAnswer == correct;
@@ -1856,37 +1903,7 @@ class _TestPageState extends State<TestPage> {
       await widget.onStateChanged(b, m);
     }
     await AppAnalytics.event('test_complete', parameters: {'mode': widget.mock ? 'mock' : (widget.practice ? 'practice' : 'paper'), 'question_count': widget.data.length, 'score': score, 'attempted': answered});
-    final prefs = await SharedPreferences.getInstance();
-    final attempts = Map<String, dynamic>.from(jsonDecode(prefs.getString('gset_topic_attempts') ?? '{}'));
-    final rights = Map<String, dynamic>.from(jsonDecode(prefs.getString('gset_topic_correct') ?? '{}'));
-    attempts[topic] = (attempts[topic] ?? 0) + 1;
-    rights[topic] = (rights[topic] ?? 0) + (correct ? 1 : 0);
-    await prefs.setString('gset_topic_attempts', jsonEncode(attempts));
-    await prefs.setString('gset_topic_correct', jsonEncode(rights));
-  }
-
-  void next() {
-    if (widget.mock) {
-      if (i < widget.data.length - 1) {
-        setState(() { i++; selected = answers[i]; submitted = false; _visualAsset = null; });
-        _resolveVisualAsset();
-      } else {
-        _finish();
-      }
-      return;
-    }
-    if (i < widget.data.length - 1) {
-      setState(() { i++; selected = null; submitted = false; _visualAsset = null; });
-      _resolveVisualAsset();
-    } else {
-      _finish();
-    }
-  }
-  Future<void> _finish() async {
-    if (finishing) return;
-    finishing = true;
-    timer?.cancel();
-    final evaluated = widget.data.where((e) => !{'Z', 'X'}.contains(e['answer'])).length;
+    final evaluated = widget.data.where((e) => !{'Z', 'X'}.contains((e['answer'] ?? 'Z').toString())).length;
     final prefs = await SharedPreferences.getInstance();
     final today = DateTime.now().toIso8601String().substring(0, 10);
     final previousDay = prefs.getString('gset_progress_day') ?? '';
@@ -1905,7 +1922,9 @@ class _TestPageState extends State<TestPage> {
     }
     done = min(10, done + widget.data.length);
     final currentXp = (prefs.getInt('gset_xp') ?? 0) + (score * 10);
-    final totalAttempted = (prefs.getInt('gset_total_attempted') ?? 0) + answered;
+    // Questions without an official answer do not count towards accuracy.
+    final scoredAttempts = answers.keys.where((n) => !{'Z', 'X'}.contains((widget.data[n]['answer'] ?? 'Z').toString())).length;
+    final totalAttempted = (prefs.getInt('gset_total_attempted') ?? 0) + scoredAttempts;
     final totalCorrect = (prefs.getInt('gset_total_correct') ?? 0) + score;
     await prefs.setInt('gset_today_done', done);
     await prefs.setInt('gset_streak', currentStreak);    await prefs.setInt('gset_xp', currentXp);
@@ -1913,13 +1932,13 @@ class _TestPageState extends State<TestPage> {
     await prefs.setInt('gset_total_correct', totalCorrect);
     await FirebaseSync.pushLocal(prefs);
     if (!mounted) return;
-    Navigator.pushReplacement(context, MaterialPageRoute(builder: (_) => ResultPage(title: widget.title, score: score, total: evaluated, attempted: answered, gu: gu, questions: widget.data, answers: answers, bookmarks: b, mistakes: m, onStateChanged: widget.onStateChanged, practice: widget.practice)));
+    Navigator.pushReplacement(context, MaterialPageRoute(builder: (_) => ResultPage(title: widget.title, score: score, total: evaluated, attempted: answered, gu: gu, questions: widget.data, answers: answers, bookmarks: b, mistakes: m, onStateChanged: widget.onStateChanged, practice: widget.practice, mock: widget.mock)));
   }
 
   Future<void> _confirmExit() async { final leave = await showDialog<bool>(context: context, builder: (_) => AlertDialog(title: Text(gu ? 'ટેસ્ટ છોડવી છે?' : 'Leave test?'), content: Text(gu ? 'હાલની ટેસ્ટની પ્રગતિ સાચવવામાં નહીં આવે. શું તમે બહાર નીકળવા માંગો છો?' : 'Current test progress will not be saved. Do you want to leave?'), actions: [TextButton(onPressed: () => Navigator.pop(context, false), child: Text(gu ? 'રહો' : 'Stay')), FilledButton(onPressed: () => Navigator.pop(context, true), child: Text(gu ? 'બહાર નીકળો' : 'Leave'))])); if (leave == true && mounted) Navigator.pop(context); }
 
   @override Widget build(BuildContext context) {
-    final rawOptions = gu ? q['options_gu'] : q['options_en']; final opts = rawOptions is List ? rawOptions.map((e) => e?.toString() ?? '').toList() : <String>[]; final correct = (q['answer'] ?? 'Z').toString(); final notEval = {'Z', 'X'}.contains(correct); final isCorrect = !notEval && selected == correct; final passage = ((gu ? q['passage_gu'] : q['passage_en']) ?? '').toString();
+    final rawOptions = _qOptions(q, gu); final opts = rawOptions is List ? rawOptions.map((e) => e?.toString() ?? '').toList() : <String>[]; final correct = (q['answer'] ?? 'Z').toString(); final notEval = {'Z', 'X'}.contains(correct); final isCorrect = !notEval && selected == correct; final passage = _qText(q, gu, 'passage');
     return PopScope(canPop: false, onPopInvokedWithResult: (didPop, result) { if (!didPop) _confirmExit(); }, child: Scaffold(appBar: AppBar(title: Text('${widget.title} • ${i + 1}/${widget.data.length}'), actions: [IconButton(onPressed: () { setState(() { b.contains(q['id'].toString()) ? b.remove(q['id'].toString()) : b.add(q['id'].toString()); }); widget.onStateChanged(b, m); }, icon: Icon(b.contains(q['id'].toString()) ? Icons.bookmark : Icons.bookmark_border)), IconButton(tooltip: gu ? 'પ્રશ્ન Report કરો' : 'Report Question', onPressed: () => Navigator.push(context, MaterialPageRoute(builder: (_) => FeedbackPage(gu: gu, paper: widget.title, questionId: q['id']?.toString()))), icon: const Icon(Icons.flag_outlined)),
         IconButton(tooltip: gu ? 'English' : 'ગુજરાતી', onPressed: () => setState(() => gu = !gu), icon: const Icon(Icons.translate)), Padding(padding: const EdgeInsets.only(right: 12), child: Center(child: Text(remaining, style: const TextStyle(fontWeight: FontWeight.bold))))]),
       body: Column(children: [
@@ -1939,11 +1958,7 @@ class _TestPageState extends State<TestPage> {
                   label: Text('${n + 1}'),
                   selected: i == n,
                   avatar: attemptedHere ? const Icon(Icons.check, size: 16) : null,
-                  onSelected: (_) => setState(() {
-                    i = n;
-                    selected = answers[n];
-                    submitted = !widget.mock && answers.containsKey(n);
-                  }),
+                  onSelected: (_) => _goTo(n),
                 );
               },
             ),
@@ -1965,8 +1980,13 @@ class _TestPageState extends State<TestPage> {
                 child: Image.asset(_visualAsset!, fit: BoxFit.contain),
               ),
             ),
-          Wrap(spacing: 8, runSpacing: 6, children: [Chip(label: Text(q['topic']?.toString() ?? 'General')), Chip(label: Text(q['difficulty']?.toString() ?? ''))]),
-          const SizedBox(height: 10), Card(child: Padding(padding: const EdgeInsets.all(16), child: MathAwareText(text: (gu ? q['question_gu'] : q['question_en']).toString(), style: Theme.of(context).textTheme.titleLarge?.copyWith(fontWeight: FontWeight.w600, height: 1.35)))),
+          Wrap(spacing: 8, runSpacing: 6, children: [Chip(label: Text(q['topic']?.toString() ?? 'General')), if ((q['syllabus_topic'] ?? '').toString().trim().isNotEmpty && q['syllabus_topic'].toString() != q['topic']?.toString()) Chip(avatar: const Icon(Icons.menu_book_rounded, size: 16), label: Text(q['syllabus_topic'].toString())), if ((q['difficulty'] ?? '').toString().trim().isNotEmpty) Chip(label: Text(q['difficulty'].toString()))]),
+          if (gu && (q['question_gu'] ?? '').toString().trim().isEmpty && (q['question_en'] ?? '').toString().trim().isNotEmpty)
+            Padding(padding: const EdgeInsets.only(top: 10), child: Card(color: const Color(0xFFFFF7E0), child: Padding(padding: const EdgeInsets.all(12), child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: const [
+              Icon(Icons.info_outline_rounded, size: 20, color: Color(0xFF8A6100)), SizedBox(width: 8),
+              Expanded(child: Text('આ પ્રશ્નનું ગુજરાતી લખાણ app માં નથી, એટલે પ્રશ્ન અને વિકલ્પો English માં બતાવ્યા છે.', style: TextStyle(height: 1.35, color: Color(0xFF5C4300)))),
+            ])))),
+          const SizedBox(height: 10), Card(child: Padding(padding: const EdgeInsets.all(16), child: MathAwareText(text: _qText(q, gu, 'question'), style: Theme.of(context).textTheme.titleLarge?.copyWith(fontWeight: FontWeight.w600, height: 1.35)))),
           const SizedBox(height: 12),
           if (opts.isEmpty || opts.every((option) => option.trim().isEmpty)) Card(color: Theme.of(context).colorScheme.errorContainer, child: Padding(padding: const EdgeInsets.all(12), child: Text(gu ? 'આ પ્રશ્નના વિકલ્પોનો ડેટા ઉપલબ્ધ નથી. આ પ્રશ્ન રિવ્યૂ માટે રિપોર્ટ કરો.' : 'Options are missing in this question data. Please report this question for review.'))),
           ...List.generate(opts.length, (j) { final letter = String.fromCharCode(65 + j); final right = letter == correct; final chosen = selected == letter; Color? fill; if (!widget.mock && submitted && right) fill = Colors.green.withValues(alpha: .15); if (!widget.mock && submitted && chosen && !right) fill = Colors.red.withValues(alpha: .15); return Card(color: fill, child: 
@@ -1977,17 +1997,18 @@ class _TestPageState extends State<TestPage> {
           const SizedBox(height: 8),
           if (widget.mock)
             Row(children: [
-              if (i > 0) Expanded(child: OutlinedButton(onPressed: () => setState(() { i--; selected = answers[i]; }), child: Text(gu ? 'પાછળ' : 'Previous'))),
+              if (i > 0) Expanded(child: OutlinedButton(onPressed: () => _goTo(i - 1), child: Text(gu ? 'પાછળ' : 'Previous'))),
               if (i > 0) const SizedBox(width: 8),
               Expanded(child: FilledButton(onPressed: i < widget.data.length - 1 ? next : _finish, child: Text(i == widget.data.length - 1 ? (gu ? 'મોક ટેસ્ટ Submit કરો' : 'Submit Mock Test') : (gu ? 'આગળ' : 'Next')))),
             ])
           else if (!submitted)
             FilledButton.icon(onPressed: selected == null ? null : submit, icon: const Icon(Icons.check), label: Text(gu ? 'જવાબ Submit કરો' : 'Submit Answer')),
           if (submitted && !widget.mock) Card(child: Padding(padding: const EdgeInsets.all(14), child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-            Text(notEval ? (gu ? '⚠️ સત્તાવાર key મુજબ evaluationમાં ગણાતો નથી.' : '⚠️ Not evaluated according to the official key.') : (isCorrect ? (gu ? '✅ સાચો જવાબ' : '✅ Correct') : (gu ? '❌ ખોટો જવાબ' : '❌ Wrong')), style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 16)),
-            if (!notEval) ...[const SizedBox(height: 8), Text('${gu ? 'સાચો જવાબ' : 'Correct Answer'}: $correct'), const Divider(), MathAwareText(text: (gu ? q['explanation_gu'] : q['explanation_en']).toString())],
+            Text(notEval ? _notScoredText(q, gu) : (isCorrect ? (gu ? '✅ સાચો જવાબ' : '✅ Correct') : (gu ? '❌ ખોટો જવાબ' : '❌ Wrong')), style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 16)),
+            if (_unofficialAnswerText(q, gu).isNotEmpty) ...[const SizedBox(height: 8), Text(_unofficialAnswerText(q, gu))],
+            if (!notEval) ...[const SizedBox(height: 8), Text('${gu ? 'સાચો જવાબ' : 'Correct Answer'}: $correct'), if (_qText(q, gu, 'explanation').isNotEmpty) ...[const Divider(), MathAwareText(text: _qText(q, gu, 'explanation'))]],
             if (q['review_flag'] == true) ...[const SizedBox(height: 10), Container(width: double.infinity, padding: const EdgeInsets.all(10), decoration: BoxDecoration(color: Colors.amber.withValues(alpha: .16), borderRadius: BorderRadius.circular(8)), child: Text('⚠️ ${gu ? 'સમીક્ષા નોંધ / Review Note' : 'Review Note'}: ${q['review_note']}'))],
-            const SizedBox(height: 10), Text(gu ? '💡 Exam Tip: ${q['tip_gu']}' : '💡 Exam Tip: ${q['tip_en']}'),
+            if (_qText(q, gu, 'tip').isNotEmpty) ...[const SizedBox(height: 10), Text(_tipText(q, gu, '💡 Exam Tip: '))],
           ]))),
           if (submitted && !widget.mock) FilledButton(onPressed: next, child: Text(i == widget.data.length - 1 ? (gu ? 'પરિણામ જુઓ' : 'View Result') : (gu ? 'આગળ' : 'Next'))),
         ])),
@@ -2026,12 +2047,12 @@ class MistakeBookPage extends StatelessWidget {
                 margin: const EdgeInsets.only(bottom: 8),
                 child: ExpansionTile(
                   leading: const CircleAvatar(child: Icon(Icons.error_outline_rounded)),
-                  title: MathAwareText(text: (gu ? q['question_gu'] : q['question_en']).toString()),
+                  title: MathAwareText(text: _qText(q, gu, 'question')),
                   subtitle: Text((q['topic'] ?? (gu ? 'સામાન્ય' : 'General')).toString()),
                   childrenPadding: const EdgeInsets.fromLTRB(16, 0, 16, 16),
-                  children: [                    MathAwareText(text: (gu ? q['explanation_gu'] : q['explanation_en']).toString(), style: const TextStyle(height: 1.35)),
+                  children: [                    MathAwareText(text: _qText(q, gu, 'explanation'), style: const TextStyle(height: 1.35)),
                     const SizedBox(height: 8),
-                    Text(gu ? '💡 ${q['tip_gu']}' : '💡 ${q['tip_en']}', style: const TextStyle(fontWeight: FontWeight.w700)),
+                    if (_qText(q, gu, 'tip').isNotEmpty) Text(_tipText(q, gu, '💡 '), style: const TextStyle(fontWeight: FontWeight.w700)),
                   ],
                 ),
               )),
@@ -2297,7 +2318,68 @@ class ReviewPage extends StatelessWidget {
   final String title; final List<Map<String, dynamic>> questions; final Map<int, String> answers; final bool gu;
   const ReviewPage({super.key, required this.title, required this.questions, required this.answers, required this.gu});
   @override Widget build(BuildContext context) => Scaffold(appBar: AppBar(title: Text(gu ? 'જવાબોની સમીક્ષા' : 'Answer Review')), body: ListView.builder(padding: const EdgeInsets.all(14), itemCount: questions.length, itemBuilder: (_, i) {
-    final q = questions[i]; final correct = q['answer'] as String; final selected = answers[i]; final notEval = {'Z', 'X'}.contains(correct); final ok = !notEval && selected == correct;
-    return Card(margin: const EdgeInsets.only(bottom: 10), child: ExpansionTile(leading: CircleAvatar(child: Text('${i + 1}')), title: MathAwareText(text: (gu ? q['question_gu'] : q['question_en']).toString()), subtitle: Text(selected == null ? (gu ? 'અનઉત્તરિત' : 'Unanswered') : '${gu ? 'તમારો જવાબ' : 'Your answer'}: $selected • ${notEval ? 'Not evaluated' : (ok ? 'Correct' : 'Wrong')}'), childrenPadding: const EdgeInsets.fromLTRB(16, 0, 16, 16), children: [Text('Correct Answer: ${notEval ? '—' : correct}'), const SizedBox(height: 8), if (!notEval) MathAwareText(text: (gu ? q['explanation_gu'] : q['explanation_en']).toString())]));
+    final q = questions[i]; final correct = (q['answer'] ?? 'Z').toString(); final selected = answers[i]; final notEval = {'Z', 'X'}.contains(correct); final ok = !notEval && selected == correct;
+    return Card(margin: const EdgeInsets.only(bottom: 10), child: ExpansionTile(leading: CircleAvatar(child: Text('${i + 1}')), title: MathAwareText(text: _qText(q, gu, 'question')), subtitle: Text(selected == null ? (gu ? 'અનઉત્તરિત' : 'Unanswered') : '${gu ? 'તમારો જવાબ' : 'Your answer'}: $selected • ${notEval ? 'Not evaluated' : (ok ? 'Correct' : 'Wrong')}'), childrenPadding: const EdgeInsets.fromLTRB(16, 0, 16, 16), children: [Text(notEval ? _notScoredText(q, gu) : 'Correct Answer: $correct'), if (_unofficialAnswerText(q, gu).isNotEmpty) Text(_unofficialAnswerText(q, gu)), if (!notEval && _qText(q, gu, 'explanation').isNotEmpty) ...[const SizedBox(height: 8), MathAwareText(text: _qText(q, gu, 'explanation'))], if (_qText(q, gu, 'tip').isNotEmpty) ...[const SizedBox(height: 8), Text(_tipText(q, gu, '💡 Exam Tip: '), style: const TextStyle(fontWeight: FontWeight.w700))]]));
   }));
+}
+
+/// Why a question is not scored.
+String _notScoredText(Map<String, dynamic> q, bool gu) {
+  if (q['official_key_status'] == 'not_available') {
+    return gu ? '⚠️ આ પ્રશ્નનો સત્તાવાર જવાબ ઉપલબ્ધ નથી, એટલે ગુણમાં ગણાતો નથી.' : '⚠️ Not scored: no official answer is available for this question.';
+  }
+  return gu ? '⚠️ સત્તાવાર key મુજબ evaluationમાં ગણાતો નથી.' : '⚠️ Not evaluated according to the official key.';
+}
+
+/// A worked answer that does not come from GSET, always labelled as not official; '' when there is none.
+String _unofficialAnswerText(Map<String, dynamic> q, bool gu) {
+  final a = (q['unofficial_worked_answer'] ?? '').toString();
+  if (a.isEmpty) return '';
+  return gu ? 'ગણતરીથી મેળવેલો જવાબ (સત્તાવાર નથી): $a' : 'Worked answer (not official): $a';
+}
+
+/// Text of a question field in the chosen language, falling back to the other language; '' when empty.
+/// Options in the chosen language; falls back to the other language when that
+/// list is missing or blank (English-only subjects such as Physical Sciences).
+List<dynamic>? _qOptions(Map<String, dynamic> q, bool gu) {
+  bool filled(dynamic x) => x is List && x.any((e) => (e?.toString() ?? '').trim().isNotEmpty);
+  final first = gu ? q['options_gu'] : q['options_en'];
+  if (filled(first)) return first as List;
+  final other = gu ? q['options_en'] : q['options_gu'];
+  return filled(other) ? other as List : (first is List ? first : null);
+}
+
+String _qText(Map<String, dynamic> q, bool gu, String field) {
+  String v(String k) { final x = q[k]; return x == null ? '' : x.toString().trim(); }
+  final first = v(gu ? '${field}_gu' : '${field}_en');
+  return first.isNotEmpty ? first : v(gu ? '${field}_en' : '${field}_gu');
+}
+
+/// Tip, concept to remember and memory trick, labelled in the language they are written in, which is the
+/// language of the question. A question without a concept keeps the old single line.
+String _tipText(Map<String, dynamic> q, bool gu, String oldLabel) {
+  final tip = _qText(q, gu, 'tip'), concept = _qText(q, gu, 'concept'), trick = _qText(q, gu, 'trick');
+  if (concept.isEmpty) return '$oldLabel$tip';
+  final labels = q['language'] == 'sa'
+      ? ('सङ्केतः', 'स्मरणीयम्', 'स्मरणोपायः')
+      : RegExp(r'[\u0A80-\u0AFF]').hasMatch(tip)
+      ? ('ટિપ', 'યાદ રાખો', 'યાદ રાખવાની રીત')
+      : RegExp(r'[\u0900-\u097F]').hasMatch(tip)
+          ? ('सुझाव', 'याद रखें', 'याद रखने का तरीका')
+          : ('Exam Tip', 'Concept to remember', 'Memory trick');
+  return ['💡 ${labels.$1}: $tip', '📌 ${labels.$2}: $concept', if (trick.isNotEmpty) '🧠 ${labels.$3}: $trick'].join('\n\n');
+}
+
+/// Honest status line for a subject that is not fully source-verified (any subject):
+/// how many answers come from the official final key and how many question texts were matched with the
+/// official paper's own text. Falls back to the old line when the data carries no such fields.
+String _verificationLine(List<Map<String, dynamic>> qs, bool gu) {
+  final withSource = qs.where((q) => q.containsKey('answer_source') || q.containsKey('source_verified')).toList();
+  if (withSource.isEmpty) return 'Official source verification in progress';
+  final keyed = withSource.where((q) => (q['answer_source'] ?? '').toString().startsWith('Official final answer key')).length;
+  final text = withSource.where((q) => q['source_verified'] == true).length;
+  final n = qs.length;
+  return gu
+      ? 'જવાબ: Official final key $keyed/$n • લખાણ મૂળ PDF સાથે મેળવેલું: $text/$n (બાકીની ચકાસણી ચાલુ)'
+      : 'Answers: official final key $keyed/$n • Text matched with the official PDF: $text/$n (checking continues)';
 }

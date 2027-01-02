@@ -1,19 +1,19 @@
-GSET Test Series v1.7
+# GSET Test Series
 
-Flutter source package for the GSET Paper-I test series and Paper-II subject hub.
+Flutter app for the GSET Paper-I test series (1,070 questions, 20 papers) and Paper-II subject banks (31,084 questions, 33 subjects).
 
-Hindi: 800 Paper-II questions across 14 sessions; 300 Paper-III questions kept in a separate archive.
+Three registered subjects have no questions yet because no official papers were supplied: Indian Culture (34), Yoga (35) and Statistics (36). The app hides them.
 
-Gujarati: 500 Paper-II questions across seven sessions. One 100-question session has no supplied answer key and remains unscored. Review flags and pending source proofreads are retained.
+## Status of the data
 
-Build APK: run flutter pub get, then flutter build apk --release. Keep assets and lib folders in place.
+See `reports/subject_verification_matrix.csv` for every subject and `reports/FINAL_MASTER_AUDIT.md` for a summary. Paper-III questions are stored separately and never counted in Paper-II.
 
-Sanskrit: 850 Paper-II questions across 11 sessions. Two official Z answers remain unscored; proofread and syllabus mapping are pending.
+## Checks
 
-History: 500 Paper-II questions across nine sessions; the 75-question August 2017 Paper-III archive is separate. 150 questions are unscored pending key reconciliation. English-only transcription; proofreading and syllabus mapping remain pending.
+- `bash tool/run_all_validators.sh`: structure, counts, duplicates, figures and stored official keys. No network needed.
+- `python3 tool/verify_official_sources.py CODE`: compares a subject with the official GSET PDFs.
+- `flutter test`: loading of every bank, scoring, unscored questions, figures and language fallback.
 
-English: 1200 Paper-II questions across 18 sessions. The supplied Paper-III material contains answer keys for September 2016 and August 2017, but no question text. Four older 50-question sessions are held unscored pending key reconciliation; source proofreading and syllabus review remain incomplete.
+## Build
 
-Psychology: 1300 bilingual Paper-II questions across 19 sessions. All supplied answer keys are attached; 147 questions retain review notes and 72 Gujarati entries need human checking. The 10 unit mappings are provisional (81 low confidence). No Paper-III question text was supplied.
-
-Commerce: 50 bilingual October 2011 Paper-II questions loaded. Q44 has a conflicting Gujarati option transcription and is flagged; the other 1,250 master entries lack complete bilingual text. No official question-to-unit mapping is supplied.
+`flutter pub get`, then `flutter build apk --debug`. The signed release is built by the "Build GSET Android Release" workflow and needs four repository secrets, listed in `reports/ANDROID_RELEASE_GUIDE.md`.

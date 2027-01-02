@@ -3,7 +3,7 @@ from pathlib import Path
 import subprocess
 import fitz
 
-URL = "https://www.gujaratset.ac.in/assets/papers/paperII/dec24/dec2402.pdf"
+URL = "https://gujaratset.ac.in/assets/papers/paperII/dec24/dec2402.pdf"
 OUT = Path("assets/images")
 OUT.mkdir(parents=True, exist_ok=True)
 pdf = Path("/tmp/dec2402_official.pdf")
@@ -17,7 +17,7 @@ subprocess.run(
         "curl", "-L", "--fail", "--retry", "8", "--retry-all-errors",
         "--retry-delay", "5", "--retry-max-time", "900",
         "--connect-timeout", "30", "--max-time", "300",
-        "--insecure", "-o", str(pdf), URL,
+        "-o", str(pdf), URL,
     ],
     check=True,
 )

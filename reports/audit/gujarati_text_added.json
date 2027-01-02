@@ -1,0 +1,684 @@
+{
+ "method": "Gujarati question and options copied from the recovered page images of the official paper. A machine (Tesseract, Gujarati) made a draft; Claude (AI) compared every question with the page and corrected it. Printed spelling is kept. No translation was made. A native reader should still sample it.",
+ "papers": [
+  {
+   "paper": "physical_education_jan02",
+   "subject": "physical_education",
+   "date": "2026-12-28",
+   "questions": 50,
+   "printed_differences": {
+    "9": "Option D: the Gujarati column prints \"stomach\" (જઠર) where the English column prints \"Lever\".",
+    "35": "Option A: the Gujarati column prints \"stomach\" (જઠર) where the English column prints \"Lever\"."
+   }
+  },
+  {
+   "paper": "physical_education_dec02",
+   "subject": "physical_education",
+   "date": "2026-12-28",
+   "questions": 50,
+   "printed_differences": {
+    "6": "The Gujarati question prints \"bone\" (હાડકું) where the English prints \"muscle\"."
+   }
+  },
+  {
+   "paper": "physical_education_dec03",
+   "subject": "physical_education",
+   "date": "2026-12-28",
+   "questions": 50,
+   "printed_differences": {
+    "5": "The English asks where fat is absorbed; the Gujarati asks where fat accumulates (ભરાવો).",
+    "15": "The English asks for the condition NOT related to stress (except); the Gujarati leaves out \"except\"."
+   }
+  },
+  {
+   "paper": "physical_education_jy04",
+   "subject": "physical_education",
+   "date": "2026-12-28",
+   "questions": 50,
+   "printed_differences": {}
+  },
+  {
+   "paper": "physical_education_jy06",
+   "subject": "physical_education",
+   "date": "2026-12-28",
+   "questions": 50,
+   "printed_differences": {
+    "30": "Option A is printed \"નમનિયના\", evidently for \"નમનિયતા\" (flexibility). Kept as printed.",
+    "47": "The Gujarati list is mis-set in print: the words \"સ્ટેડિયમ\" and \"માનસીંહ સ્ટેડિયમ\" of rows (c) and (d) run into rows (3) and (4). They are put back in rows (c) and (d)."
+   }
+  },
+  {
+   "paper": "physical_education_dec08",
+   "subject": "physical_education",
+   "date": "2026-12-28",
+   "questions": 50,
+   "printed_differences": {
+    "2": "The Gujarati prints \"national\" (રાષ્ટ્રિય) philosophy where the English prints \"Naturalism\".",
+    "13": "Option C \"Lumber Region\" is printed as \"abdomen\" (પેટનો ભાગ) in Gujarati.",
+    "32": "Option D \"Emotional Qualities\" is printed as \"spiritual qualities\" (આધ્યાત્મિક ગુણ) in Gujarati."
+   }
+  },
+  {
+   "paper": "physical_education_oct10",
+   "subject": "physical_education",
+   "date": "2026-12-28",
+   "questions": 50,
+   "printed_differences": {
+    "21": "The English asks which quality is least trainable; the Gujarati asks which one is given the least training."
+   }
+  },
+  {
+   "paper": "physical_education_oct11",
+   "subject": "physical_education",
+   "date": "2026-12-28",
+   "questions": 50,
+   "printed_differences": {
+    "34": "Options A and B are swapped: the English prints A Mean, B Median; the Gujarati prints A Median (મધ્યસ્થ), B Mean (મધ્યક).",
+    "45": "Option C \"Persuasiveness\" is printed as \"benevolent\" (પરોપકારી) in Gujarati."
+   }
+  },
+  {
+   "paper": "physical_education_sept13",
+   "subject": "physical_education",
+   "date": "2026-12-28",
+   "questions": 50,
+   "printed_differences": {
+    "49": "Option D \"stakeholders\" is printed as \"trustees\" (ટ્રસ્ટીઓ) in Gujarati."
+   }
+  },
+  {
+   "paper": "physical_education_oct14",
+   "subject": "physical_education",
+   "date": "2026-12-28",
+   "questions": 50,
+   "printed_differences": {}
+  },
+  {
+   "paper": "physical_education_sept16",
+   "subject": "physical_education",
+   "date": "2026-12-28",
+   "questions": 50,
+   "printed_differences": {
+    "16": "The English asks for the \"secondary\" law of learning; the Gujarati prints \"second\" (બીજો) law.",
+    "39": "The Gujarati leaves out \"Who said\"; it prints only the quoted sentence.",
+    "46": "Option B is misprinted in the Gujarati column as \"મૌશલ્ય\"; stored as કૌશલ્ય, as in the other three options."
+   }
+  },
+  {
+   "paper": "physical_education_aug17",
+   "subject": "physical_education",
+   "date": "2026-12-28",
+   "questions": 50,
+   "printed_differences": {
+    "8": "The English asks for the activity where the progression method can NOT be used equally (except); the Gujarati sentence does not say \"except\" clearly.",
+    "14": "Option B \"Service before self\" is printed as \"self-help\" (જાત મદદ) in Gujarati.",
+    "46": "The Gujarati sentence is a loose version of the English definition."
+   }
+  },
+  {
+   "paper": "physical_education_sept18",
+   "subject": "physical_education",
+   "date": "2026-12-28",
+   "questions": 100,
+   "printed_differences": {
+    "15": "The English asks where blood gets \"de-oxygenated\"; the Gujarati asks where blood is purified (શુદ્ધિકરણ), which is the opposite process.",
+    "16": "Option D \"The lungs\" is printed as \"muscle\" (સ્નાયુ) in Gujarati, and muscle is not part of the system either.",
+    "60": "Option D (the keyed answer) says the humidity is LOW in English; the Gujarati only says \"presence of humidity and air\", without \"low\".",
+    "69": "List I prints \"maximum load\" (મહત્તમ) for \"Optimal load\" and \"internal load\" (આંતરિક) for \"Interval load\" in Gujarati.",
+    "71": "Option D \"More than five means\" is printed as \"more than three\" in Gujarati.",
+    "75": "List II (i) \"dispersion\" is printed as \"analysis\" (વિશ્લેષણ) in Gujarati.",
+    "93": "Option D \"Overlapping of Authority\" is printed as \"disregard of authority\" (અવગણના) in Gujarati."
+   }
+  },
+  {
+   "paper": "geography_aug2017",
+   "subject": "geography",
+   "date": "2026-12-28",
+   "questions": 50,
+   "source": "official paper PDF supplied by the owner on 28 December 2026",
+   "printed_differences": {}
+  },
+  {
+   "paper": "geography_sep2016",
+   "subject": "geography",
+   "date": "2026-12-28",
+   "questions": 50,
+   "source": "official paper PDF supplied by the owner on 28 December 2026",
+   "printed_differences": {
+    "1": "The English says the winds blow at a height of 16-20 km; the Gujarati says at a SPEED (ઝડપે) of 16-20 km.",
+    "45": "Option D \"Chorographical maps\" is printed as \"layer-tint maps\" (રંગસ્તર પદ્ધતિ) in Gujarati.",
+    "50": "Option A \"double cropping\" is printed as \"mixed crop\" (મિશ્ર પાક) in Gujarati."
+   }
+  },
+  {
+   "paper": "geography_sep2018",
+   "subject": "geography",
+   "date": "2026-12-28",
+   "questions": 100,
+   "source": "official paper PDF supplied by the owner on 28 December 2026",
+   "printed_differences": {
+    "6": "Options A, C and D compare the two areas the other way round in Gujarati (\"higher in North than in South\", \"higher in non-Hindi than in Hindi states\"), so the wrong statement is not the same one in the two languages.",
+    "34": "The English asks about the NORTH-WESTERN part of South America; the Gujarati prints north-east (ઈશાન).",
+    "43": "The keyed option C is \"Inter Tropical\" in English, but the Gujarati prints આંતરિક (internal) in C and આંતર (inter) in D.",
+    "57": "The English says \"linguistic survey\"; the Gujarati says \"language-based census\".",
+    "60": "The English says enlarged four times \"of its area\"; the Gujarati leaves out \"area\".",
+    "63": "The English asks about moving up IN the troposphere; the Gujarati asks about moving from the troposphere up into the stratosphere. The official answer B (increases) fits the Gujarati question.",
+    "80": "The English asks for the median; the Gujarati prints મધ્યક, which means the mean.",
+    "97": "The English asks about Scheduled TRIBE; the Gujarati prints Scheduled Caste (અનુસૂચિતજાતિ)."
+   }
+  },
+  {
+   "paper": "geography_dec2021",
+   "subject": "geography",
+   "date": "2026-12-28",
+   "questions": 100,
+   "source": "official paper PDF supplied by the owner on 28 December 2026",
+   "printed_differences": {
+    "40": "Book b is \"Geography in the Twentieth Century\" in English and \"Twenty-first Century\" in Gujarati.",
+    "45": "Option A (the keyed answer) says \"increase with the increase in temperature\" in English, but \"increases as temperature falls\" in Gujarati.",
+    "77": "Option B (the keyed answer) says \"an area rather than a line\" in English, but \"an area that is linear in shape\" in Gujarati.",
+    "91": "Option C is turned round in Gujarati: it says \"areal differentiation\" is used for chronology.",
+    "96": "The English asks about \"positivism\"; the Gujarati asks about possibilism (સંભાવનાવાદ)."
+   }
+  },
+  {
+   "paper": "geography_nov2022",
+   "subject": "geography",
+   "date": "2026-12-28",
+   "questions": 100,
+   "source": "official paper PDF supplied by the owner on 28 December 2026",
+   "printed_differences": {
+    "8": "The English asks about \"positivism\"; the Gujarati asks about possibilism (સંભાવનાવાદ).",
+    "30": "Option B \"Unidirectional\" is printed as \"without direction\" (દિશાહીન) in Gujarati.",
+    "64": "The English asks for the LARGEST area; the Gujarati asks for the smallest (સૌથી ઓછો વિસ્તાર).",
+    "68": "The Reason says heavy \"snowfall\" in English and heavy \"rain\" in Gujarati."
+   }
+  },
+  {
+   "paper": "geography_dec2024",
+   "subject": "geography",
+   "date": "2026-12-28",
+   "questions": 100,
+   "source": "official paper PDF supplied by the owner on 28 December 2026",
+   "printed_differences": {
+    "15": "The English asks about the tropopause; the Gujarati asks about the troposphere (ક્ષોભ આવરણ).",
+    "18": "Option A says II explains I in English, and I confirms II in Gujarati.",
+    "43": "Options C \"Fecundity\" and D \"Fertility\" (the keyed answer) are printed the other way round in Gujarati: C ફળદ્રુપતા, D પ્રજનન ક્ષમતા.",
+    "49": "Option A \"Crude birth rate\" is printed as \"net birth rate\" (ચોખ્ખો) in Gujarati.",
+    "76": "Statement II says \"Mediterranean region\" in English and \"mid-latitude region\" in Gujarati.",
+    "85": "The Gujarati prints \"VI (fifth)\"; the English asks for the VI order.",
+    "89": "\"Six orbital planes\" is printed as \"six satellites\" in Gujarati.",
+    "91": "Option C \"Trellis\" is printed as \"tree-shaped\" (વૃક્ષાકાર) in Gujarati.",
+    "95": "Statement i says \"Pig Iron and steel\" in English, but only \"pig iron\" in Gujarati. This can change whether the statement is false."
+   }
+  },
+  {
+   "paper": "geography_nov2025",
+   "subject": "geography",
+   "date": "2026-12-28",
+   "questions": 100,
+   "source": "official paper PDF supplied by the owner on 28 December 2026",
+   "printed_differences": {
+    "16": "Option C \"Cumulonimbus\" (the keyed answer) is printed only as \"cumulus cloud\" (ઢગ વાદળ) in Gujarati.",
+    "18": "The English asks about North-WESTERN Europe; the Gujarati says north-EAST (ઉત્તર-પૂર્વ).",
+    "35": "\"Subtropical\" is printed as \"temperate\" (સમશીતોષ્ણ) in Gujarati.",
+    "71": "Option D \"Water Vapour\" (the keyed answer) is printed as \"evaporation\" (બાષ્પીભવન) in Gujarati.",
+    "80": "\"Geocentric\" is printed as \"geographical centrality\" (ભૌગોલિક મધ્યસ્થતા) in Gujarati.",
+    "96": "The options do not match between the two languages. The keyed answer B is \"Recumbent\" in English but ઉર્ધ્વવળાંક (anticline) in Gujarati; C is \"Anticlinal\" in English but \"horizontal parallel\" in Gujarati."
+   }
+  },
+  {
+   "paper": "geography_nov2023",
+   "subject": "geography",
+   "date": "2026-12-28",
+   "questions": 100,
+   "source": "official paper PDF supplied by the owner on 28 December 2026",
+   "printed_differences": {
+    "3": "Option A \"Blind\" valley is printed as \"dry valley\" (સૂકી ખીણ) in Gujarati.",
+    "9": "Option A \"Block fields\" is printed as \"black plains\" (કાળા મેદાનો) in Gujarati.",
+    "29": "The English asks what ocean BASINS comprise; the Gujarati asks what the sea coast (સમુદ્ર તટ) is made of.",
+    "35": "Option A says \"less than 90% of the normal\" in English and \"90% less than normal\" in Gujarati.",
+    "79": "Statement II is about the cause of the flood of the Nile; the Gujarati leaves out the word \"flood\"."
+   }
+  },
+  {
+   "paper": "physical_education_nov25",
+   "subject": "physical_education",
+   "date": "2026-12-29",
+   "questions": 100,
+   "source": "official paper PDF supplied by the owner on 29 December 2026",
+   "printed_differences": {
+    "51": "The English says vitamin B12; the Gujarati says only vitamin B.",
+    "56": "Option A \"Singing\" is printed as \"fishing\" (માછીમારી) in Gujarati.",
+    "69": "Option C \"Interval\" (the keyed answer) is printed as \"internal\" (આંતરિક) in Gujarati.",
+    "94": "\"Advertising rights, naming rights\" is worded as \"places\" (સ્થળો) in Gujarati.",
+    "99": "Option C \"Spectating\" (the keyed answer) is printed as \"estimate\" (અનુમાન) in Gujarati."
+   }
+  },
+  {
+   "paper": "physical_education_dec24",
+   "subject": "physical_education",
+   "date": "2026-12-29",
+   "questions": 100,
+   "source": "official paper PDF supplied by the owner on 29 December 2026",
+   "printed_differences": {
+    "17": "Options A and B run the opposite way in the two languages: A is \"Lactate to pyruvate\" in English and \"pyruvate to lactate\" in Gujarati; B is \"Glucose to glycogen\" in English and \"glycogen to glucose\" in Gujarati.",
+    "28": "Option B leaves out the word \"lift\" in Gujarati.",
+    "53": "The English asks about first aid for \"shock\"; the Gujarati word આંચકી means a fit (convulsion).",
+    "55": "\"Paired disease\" is printed as \"diseases of the joints\" (સાંધાના રોગો) in Gujarati.",
+    "69": "\"Periodization\" is printed as \"time period\" and \"Talent\" as પ્રતિમા in Gujarati."
+   }
+  },
+  {
+   "paper": "physical_education_nov23",
+   "subject": "physical_education",
+   "date": "2026-12-29",
+   "questions": 100,
+   "source": "official paper PDF supplied by the owner on 29 December 2026",
+   "printed_differences": {
+    "11": "Option D \"Ligaments or Neurons\" is printed only as \"ligaments\" in Gujarati.",
+    "17": "\"Abrasion\" is printed as \"friction\" (ઘર્ષણ) in Gujarati.",
+    "25": "\"Projectile\" is printed as \"equipment\" (સાધન) in Gujarati.",
+    "53": "Option C is \"Strength endurance\" in English but only \"endurance\" (સહનશક્તિ) in Gujarati, so it reads the same as the keyed option D (સહનશીલતા)."
+   }
+  },
+  {
+   "paper": "physical_education_nov22",
+   "subject": "physical_education",
+   "date": "2026-12-29",
+   "questions": 100,
+   "source": "official paper PDF supplied by the owner on 29 December 2026",
+   "printed_differences": {
+    "13": "The English asks which gland secretes adrenaline; the Gujarati only says \"excitatory adrenaline, which is harmful\".",
+    "15": "The English asks about WHITE muscle fibres; the Gujarati leaves out \"white\".",
+    "30": "\"Effleurage\" (a massage stroke) is printed as \"efficiency\" (કાર્યક્ષમતા) in Gujarati.",
+    "75": "Options C \"two feet\" and D \"two legs\" (the keyed answer) are printed as બે પગ and બે ફૂટ in Gujarati, which can be read the other way round."
+   }
+  },
+  {
+   "paper": "physical_education_dec21",
+   "subject": "physical_education",
+   "date": "2026-12-29",
+   "questions": 100,
+   "source": "official paper PDF supplied by the owner on 29 December 2026",
+   "printed_differences": {
+    "4": "\"Play\" is printed as \"drama\" (નાટક) in Gujarati.",
+    "8": "Option B \"Science of movement\" is printed as \"science of recreation\" (મનોરંજન વિજ્ઞાન) in Gujarati.",
+    "18": "The English asks which muscle is joined to bone by tendons; the Gujarati asks what the bundles of collagen fibres joined to bone are called.",
+    "30": "\"Effleurage\" (a massage stroke) is printed as \"efficiency\" (કાર્યક્ષમતા) in Gujarati.",
+    "38": "Option A, the name Heath, is printed as \"health\" (આરોગ્ય) in Gujarati.",
+    "44": "\"Frequent alteration\" is printed as \"frequent attention\" in Gujarati.",
+    "74": "Option C \"Adoptation to load\" is printed as \"adding to the load\" (લોડ માં ઉમેરો) in Gujarati.",
+    "89": "The English asks about the chi-squared test; the Gujarati word printed is \"quarter\" (ચતુર્થાંસ)."
+   }
+  },
+  {
+   "paper": "physical_education_dec19",
+   "subject": "physical_education",
+   "date": "2026-12-29",
+   "questions": 100,
+   "source": "official paper PDF supplied by the owner on 29 December 2026",
+   "printed_differences": {
+    "19": "Option C \"Wrist\" is printed as \"waist\" (કમર) in Gujarati.",
+    "59": "\"Hepatitis\" is printed as \"jaundice\" (કમળો) in Gujarati.",
+    "65": "The English asks where INCOMPLETE recovery is vital; the Gujarati says MAXIMUM recovery is incomplete without it."
+   }
+  },
+  {
+   "paper": "law_dec02",
+   "subject": "law",
+   "date": "2026-12-29",
+   "questions": 50,
+   "printed_differences": {}
+  },
+  {
+   "paper": "law_dec03",
+   "subject": "law",
+   "date": "2026-12-29",
+   "questions": 50,
+   "printed_differences": {
+    "35": "The maxim \"Injuria sine damnum\" (injury without damage) is printed in Gujarati as \"damage without injury\" (હાની વગરનું નુકસાન), which can be read as option A."
+   }
+  },
+  {
+   "paper": "law_jy04",
+   "subject": "law",
+   "date": "2026-12-29",
+   "questions": 50,
+   "printed_differences": {}
+  },
+  {
+   "paper": "law_jy06",
+   "subject": "law",
+   "date": "2026-12-29",
+   "questions": 50,
+   "printed_differences": {
+    "3": "The English prints Article 356; the Gujarati prints 365.",
+    "12": "Options B and C (Holland, Gray) are printed in the opposite order in Gujarati. The keyed answer A is the same in both.",
+    "18": "The English asks about \"lay-off\"; the Gujarati word printed (છટણી) usually means retrenchment, which is option A.",
+    "21": "Option A \"Retrenchment\" (the keyed answer) is printed as કપાત (reduction) and option C \"Lay-off\" as છટણી (retrenchment).",
+    "38": "The English asks about Section 498-A; the Gujarati prints section 498 without the A."
+   }
+  },
+  {
+   "paper": "law_dec08",
+   "subject": "law",
+   "date": "2026-12-29",
+   "questions": 50,
+   "printed_differences": {
+    "13": "\"Deterrent\" is printed as ભાવોત્પાદક (emotive), probably a slip for ભયોત્પાદક."
+   }
+  },
+  {
+   "paper": "law_oct10",
+   "subject": "law",
+   "date": "2026-12-29",
+   "questions": 50,
+   "printed_differences": {
+    "1": "English option D says it can be amended; Gujarati option D says it cannot. The keyed answer C is the same in both.",
+    "31": "English item (i) is communication of acceptance; the Gujarati prints communication of the offer. The order asked for does not change."
+   }
+  },
+  {
+   "paper": "law_oct11",
+   "subject": "law",
+   "date": "2026-12-29",
+   "questions": 50,
+   "printed_differences": {
+    "27": "Option D (the keyed answer) says \"valid\" in English and \"void\" (વ્યર્થ છે) in Gujarati.",
+    "28": "Option A (the keyed answer) says \"unaffected\" in English and \"ineffective\" (બિનઅસરકારક) in Gujarati."
+   }
+  },
+  {
+   "paper": "law_sept13",
+   "subject": "law",
+   "date": "2026-12-29",
+   "questions": 50,
+   "printed_differences": {}
+  },
+  {
+   "paper": "law_oct14",
+   "subject": "law",
+   "date": "2026-12-29",
+   "questions": 50,
+   "printed_differences": {
+    "29": "The English options speak of the promisee (the one who receives the promise); the Gujarati prints promisor (વચનદાતા), also in the keyed option D."
+   }
+  },
+  {
+   "paper": "law_sept16",
+   "subject": "law",
+   "date": "2026-12-29",
+   "questions": 50,
+   "printed_differences": {}
+  },
+  {
+   "paper": "law_aug17",
+   "subject": "law",
+   "date": "2026-12-29",
+   "questions": 50,
+   "printed_differences": {
+    "5": "English says a woman of easy virtue; the Gujarati prints સાદુ ચારિત્ર્ય (simple character).",
+    "26": "List II (ii): English prints Desertion; the Gujarati prints તિરસ્કાર (contempt)."
+   }
+  },
+  {
+   "paper": "law_sept18",
+   "subject": "law",
+   "date": "2026-12-29",
+   "questions": 100,
+   "printed_differences": {
+    "65": "Option A: English says both are incorrect; the Gujarati says both are correct (સાચા છે). The keyed option is B.",
+    "69": "List II (iii): English prints Maharashtra General Kamgar Union; the Gujarati prints મહારાજા."
+   }
+  },
+  {
+   "paper": "law_dec19",
+   "subject": "law",
+   "date": "2026-12-29",
+   "questions": 100,
+   "printed_differences": {
+    "11": "The English says Article 19(1)(a); the Gujarati prints 19(1)(c).",
+    "31": "The English says section 34 IPC; the Gujarati prints section ૩૫."
+   }
+  },
+  {
+   "paper": "law_dec21",
+   "subject": "law",
+   "date": "2026-12-29",
+   "questions": 100,
+   "printed_differences": {
+    "17": "List I (b): English prints Executive Legislation; the Gujarati prints વહિવટી કાયદો (administrative law).",
+    "28": "List II (4): English prints Article 5; the Gujarati prints અનુચ્છેદ ૪."
+   }
+  },
+  {
+   "paper": "law_nov22",
+   "subject": "law",
+   "date": "2026-12-29",
+   "questions": 100,
+   "printed_differences": {
+    "95": "The English asks who makes US federal law; the Gujarati asks who sets up the US federal courts. The keyed answer (Congress) fits both."
+   }
+  },
+  {
+   "paper": "law_nov23",
+   "subject": "law",
+   "date": "2026-12-29",
+   "questions": 100,
+   "printed_differences": {
+    "32": "Option A: English says while he was not in his office; the Gujarati says while he was not in his senses (હોશ)."
+   }
+  },
+  {
+   "paper": "law_dec24",
+   "subject": "law",
+   "date": "2026-12-29",
+   "questions": 100,
+   "printed_differences": {}
+  },
+  {
+   "paper": "law_nov25",
+   "subject": "law",
+   "date": "2026-12-29",
+   "questions": 100,
+   "printed_differences": {
+    "67": "Option (C): English prints \"Valid only if gift of movable property\"; Gujarati prints \"void if the gift is movable property\". The key is (A), so the answer is not affected."
+   }
+  },
+  {
+   "paper": "history_dec03",
+   "subject": "history",
+   "date": "2026-12-29",
+   "questions": 50,
+   "source": "official paper PDF supplied by the owner on 29 December 2026",
+   "printed_differences": {
+    "50": "Option (C): English prints \"Evolution of Species\"; Gujarati prints જીવાસ્મના વિકાસ (evolution of fossils). It is still the option meant by the key, so the answer is not affected."
+   }
+  },
+  {
+   "paper": "history_dec08",
+   "subject": "history",
+   "date": "2026-12-29",
+   "questions": 50,
+   "source": "official paper PDF supplied by the owner on 29 December 2026",
+   "printed_differences": {
+    "49": "The English asks about the \"Annales School\"; the Gujarati prints \"the theory of historical papers\" (ઐતિહાસિક કાગળપત્રો), which does not name the school."
+   }
+  },
+  {
+   "paper": "history_aug17",
+   "subject": "history",
+   "date": "2026-12-29",
+   "questions": 50,
+   "source": "official paper PDF supplied by the owner on 29 December 2026",
+   "printed_differences": {
+    "45": "List II (iii): the book \"Essays in Colonialism\" is printed in Gujarati letters as એજેઝ (Ages). The codes and the answer are not affected."
+   }
+  },
+  {
+   "paper": "history_jul06",
+   "subject": "history",
+   "date": "2026-12-29",
+   "questions": 50,
+   "source": "official paper PDF supplied by the owner on 29 December 2026",
+   "printed_differences": {}
+  },
+  {
+   "paper": "history_dec02",
+   "subject": "history",
+   "date": "2026-12-29",
+   "questions": 50,
+   "source": "official paper PDF supplied by the owner on 29 December 2026",
+   "printed_differences": {}
+  },
+  {
+   "paper": "history_jan02",
+   "subject": "history",
+   "date": "2026-12-29",
+   "questions": 50,
+   "source": "official paper PDF supplied by the owner on 29 December 2026",
+   "printed_differences": {}
+  },
+  {
+   "paper": "history_jul04",
+   "subject": "history",
+   "date": "2026-12-29",
+   "questions": 50,
+   "source": "official paper PDF supplied by the owner on 29 December 2026",
+   "printed_differences": {}
+  },
+  {
+   "paper": "history_dec19",
+   "subject": "history",
+   "date": "2026-12-29",
+   "questions": 100,
+   "source": "official paper PDF supplied by the owner on 29 December 2026",
+   "printed_differences": {
+    "48": "List (iii): English prints \"Birth of son Salim (Emperor Jahangir)\"; Gujarati prints \"birth of Salim, son of Emperor Jahangir\". The dates and codes still give the same answer."
+   }
+  },
+  {
+   "paper": "history_dec21",
+   "subject": "history",
+   "date": "2026-12-29",
+   "questions": 100,
+   "source": "official paper PDF supplied by the owner on 29 December 2026",
+   "printed_differences": {}
+  },
+  {
+   "paper": "history_nov22",
+   "subject": "history",
+   "date": "2026-12-29",
+   "questions": 100,
+   "source": "official paper PDF supplied by the owner on 29 December 2026",
+   "printed_differences": {
+    "4": "English says \"eight collections of the Sangam literature\"; Gujarati prints seven (સાત). The answer is not affected."
+   }
+  },
+  {
+   "paper": "history_nov23",
+   "subject": "history",
+   "date": "2026-12-29",
+   "questions": 100,
+   "source": "official paper PDF supplied by the owner on 29 December 2026",
+   "printed_differences": {
+    "63": "English says capture of the fort of Surat; Gujarati prints the port (બંદર). The answer is not affected."
+   }
+  },
+  {
+   "paper": "history_dec24",
+   "subject": "history",
+   "date": "2026-12-29",
+   "questions": 100,
+   "source": "official paper PDF supplied by the owner on 29 December 2026",
+   "printed_differences": {
+    "25": "Option B: English \"Spies\" is printed in Gujarati as તેજાના (spices). The keyed answer is D, so the answer is not affected.",
+    "62": "Option C: English \"Biography\", Gujarati આત્મકથા (autobiography). The keyed option is the same one, C, in both languages.",
+    "70": "English: Wedderburn's biography of A.O. Hume. Gujarati prints it the other way round (biography of Wedderburn written by Hume). Both languages ask for the same book's year, so the answer is not affected.",
+    "79": "Book title: English \"... Study of Indian History\", Gujarati \"... ઇન્ડીયન સોસાયટી\" (Indian Society). Same year, place and options; the answer is not affected.",
+    "87": "English: \"was set to begin\"; Gujarati: \"broke out\" (ફાટી નીકળ્યો હતો). The dates offered are the same; the answer is not affected."
+   }
+  },
+  {
+   "paper": "history_nov25",
+   "subject": "history",
+   "date": "2026-12-29",
+   "questions": 100,
+   "source": "official paper PDF supplied by the owner on 29 December 2026",
+   "printed_differences": {
+    "46": "Gujarati asks \"Razmnama is a translation of which Persian work\"; English says it is a Persian translation. The options and the answer are the same.",
+    "49": "Option A differs between the languages: English prints \"Decentralization of power\", Gujarati prints સત્તાનું કેન્દ્રીકરણ (centralization of power), which also describes Balban's rule. The official answer is C."
+   }
+  },
+  {
+   "paper": "history_sep16",
+   "subject": "history",
+   "date": "2026-12-29",
+   "questions": 50,
+   "source": "official paper PDF supplied by the owner on 29 December 2026",
+   "printed_differences": {}
+  },
+  {
+   "paper": "social_work_dec2019",
+   "subject": "social_work",
+   "date": "2026-12-29",
+   "questions": 100,
+   "source": "official paper PDF supplied by the owner on 29 December 2026",
+   "printed_differences": {
+    "12": "Reason: English \"Monitoring and evaluation\", Gujarati વિનિમય (exchange) અને મૂલ્યાંકન. The answer is not affected.",
+    "33": "Option B: English \"between consenting but unmarried adults\"; Gujarati prints સંમિત વિના (without consent). The keyed answer is A, so the answer is not affected.",
+    "97": "The two languages ask opposite things: English \"considers community a political entity rather than a social organism\"; Gujarati reads \"a social organism rather than a political entity\". The official answer D fits the English text."
+   }
+  },
+  {
+   "paper": "social_work_dec2021",
+   "subject": "social_work",
+   "date": "2026-12-29",
+   "questions": 100,
+   "source": "official paper PDF supplied by the owner on 29 December 2026",
+   "printed_differences": {
+    "9": "Option B, the keyed answer: English \"Statement I is correct and statement II is not correct\"; Gujarati says statement II is not an explanation / not clear (ની સ્પષ્ટતા નથી).",
+    "27": "List II (iii): English \"Mean\", Gujarati તફાવત (difference). Only code C has c-ii and d-iv, so the answer is not affected.",
+    "28": "Option C, the keyed answer: English \"Ratio scale\"; Gujarati prints સરેરાશ સ્કેલ (average scale)."
+   }
+  },
+  {
+   "paper": "social_work_nov2022",
+   "subject": "social_work",
+   "date": "2026-12-29",
+   "questions": 100,
+   "source": "official paper PDF supplied by the owner on 29 December 2026",
+   "printed_differences": {
+    "38": "Option A: English \"Only 1 and 2\", Gujarati \"ફક્ત (1) અને (4)\". The keyed answer is B, so the answer is not affected.",
+    "44": "Options B and C are printed in the opposite order in Gujarati (B assemble, C association). The keyed answer is D, so the answer is not affected.",
+    "100": "English: the child reads TOP as POT; Gujarati: reads POT as TOP. The answer is not affected."
+   }
+  },
+  {
+   "paper": "social_work_nov2023",
+   "subject": "social_work",
+   "date": "2026-12-29",
+   "questions": 100,
+   "source": "official paper PDF supplied by the owner on 29 December 2026",
+   "printed_differences": {
+    "14": "Option C differs: English \"Commercial agriculture and trade\"; Gujarati prints પરંપરાગત રિવાજો અને દેશી સંસ્કૃતિ, almost the same as the keyed option B, so in Gujarati both B and C look right.",
+    "89": "Option A differs: English \"salary hourly, wage yearly\"; Gujarati says the wage (રોજી) is hourly and the salary (વેતન) yearly, which is the same as the keyed option B. In Gujarati both A and B look right."
+   }
+  },
+  {
+   "paper": "social_work_dec2024",
+   "subject": "social_work",
+   "date": "2026-12-29",
+   "questions": 100,
+   "source": "official paper PDF supplied by the owner on 29 December 2026",
+   "printed_differences": {
+    "11": "Option D, the keyed answer: English \"Habitus\"; Gujarati prints આવાસ (a dwelling), which does not carry the sociological term.",
+    "16": "Option C, the keyed answer: English \"Associative learning\"; Gujarati prints સાથી સાથે મળીને શીખવું (learning together with a companion), which is a different idea.",
+    "49": "Option B, the keyed answer: English \"variances\"; Gujarati prints તફાવત (difference), which is not the statistical term for variance.",
+    "65": "Option B: English \"Generate notifications\", Gujarati સ્તરીકરણને છોડવું (leave stratification). The keyed answer is A, so the answer is not affected.",
+    "94": "Option C: English \"discuss the addiction and its impact\", Gujarati \"discuss family relations\". The keyed answer is C in both languages."
+   }
+  }
+ ]
+}

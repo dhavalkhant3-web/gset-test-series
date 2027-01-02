@@ -1,0 +1,53 @@
+name: Official source check
+
+# Read-only comparison of stored questions and answers with the official GSET
+# PDFs. It never edits or commits question data.
+on:
+  workflow_dispatch:
+    inputs:
+      full_text:
+        description: 'Also compare question text (slow)'
+        type: boolean
+        default: true
+  push:
+    branches:
+      - 'integration/final-31-subject-release'
+    paths:
+      - 'tool/verify_official_sources.py'
+      - 'tool/read_scanned_key.py'
+      - '.github/workflows/official-source-check.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: official-source-check-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    strategy:
+      fail-fast: false
+      max-parallel: 18
+      matrix:
+        code: ['12','16','21','25','26','27','24','20','18','29','28','30','31','32','33','08','04','17','09','10','11','13','14','15','23','01','05','02','03','06','07']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install PDF and OCR tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq poppler-utils tesseract-ocr tesseract-ocr-guj
+          pip install --quiet rapidfuzz opencv-python-headless numpy
+      - name: Compare with official PDFs
+        run: python tool/verify_official_sources.py ${{ matrix.code }} --out official_check ${{ (github.event_name == 'push' || !inputs.full_text) && '--keys-only' || '' }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: official-check-${{ matrix.code }}
+          path: official_check/
+          if-no-files-found: error
+          retention-days: 30

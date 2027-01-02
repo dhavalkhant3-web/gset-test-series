@@ -1,0 +1,6958 @@
+{
+"date": "2026-12-27",
+"source": "reports/official_source_check.json, English text comparison",
+"classes": {
+"stem_not_found": "The machine did not find the question stem on the scanned page",
+"stem_partly_read": "80-91% of the stem was read",
+"codes_or_short_options": "Stem matched; only answer codes, symbols or short options were unreadable",
+"options_out_of_place": "Stem matched; options found elsewhere on the page",
+"option_wording": "Stem matched; one or more options read differently",
+"blank_missing": "No blank in the app text although the sentence contains an option; the printed line must be read"
+},
+"items": {
+"GSET-LIFE04-AUG2017-Q002": [
+"codes_or_short_options",
+98
+],
+"GSET-LIFE04-DEC2002-Q035": [
+"option_wording",
+100
+],
+"GSET-LIFE04-DEC2003-Q006": [
+"codes_or_short_options",
+100
+],
+"GSET-LIFE04-DEC2003-Q027": [
+"codes_or_short_options",
+100
+],
+"GSET-LIFE04-DEC2008-Q018": [
+"option_wording",
+100
+],
+"GSET-LIFE04-DEC2019-Q002": [
+"codes_or_short_options",
+100
+],
+"GSET-LIFE04-DEC2019-Q042": [
+"codes_or_short_options",
+100
+],
+"GSET-LIFE04-DEC2019-Q048": [
+"stem_partly_read",
+91
+],
+"GSET-LIFE04-DEC2019-Q050": [
+"codes_or_short_options",
+96
+],
+"GSET-LIFE04-DEC2019-Q081": [
+"codes_or_short_options",
+94
+],
+"GSET-LIFE04-DEC2019-Q094": [
+"option_wording",
+100
+],
+"GSET-LIFE04-DEC2021-Q005": [
+"codes_or_short_options",
+93
+],
+"GSET-LIFE04-DEC2024-Q003": [
+"stem_partly_read",
+90
+],
+"GSET-LIFE04-DEC2024-Q039": [
+"codes_or_short_options",
+92
+],
+"GSET-LIFE04-JAN2002-Q049": [
+"codes_or_short_options",
+100
+],
+"GSET-LIFE04-JUL2004-Q034": [
+"codes_or_short_options",
+97
+],
+"GSET-LIFE04-JUL2006-Q026": [
+"codes_or_short_options",
+100
+],
+"GSET-LIFE04-NOV2022-Q024": [
+"codes_or_short_options",
+97
+],
+"GSET-LIFE04-NOV2022-Q032": [
+"stem_partly_read",
+82
+],
+"GSET-LIFE04-NOV2022-Q063": [
+"codes_or_short_options",
+100
+],
+"GSET-LIFE04-NOV2022-Q068": [
+"option_wording",
+100
+],
+"GSET-LIFE04-NOV2022-Q079": [
+"codes_or_short_options",
+96
+],
+"GSET-LIFE04-NOV2023-Q084": [
+"codes_or_short_options",
+98
+],
+"GSET-LIFE04-NOV2023-Q094": [
+"codes_or_short_options",
+98
+],
+"GSET-LIFE04-NOV2025-Q008": [
+"codes_or_short_options",
+99
+],
+"GSET-LIFE04-NOV2025-Q050": [
+"codes_or_short_options",
+99
+],
+"GSET-LIFE04-OCT2010-Q008": [
+"codes_or_short_options",
+100
+],
+"GSET-LIFE04-OCT2010-Q011": [
+"codes_or_short_options",
+98
+],
+"GSET-LIFE04-OCT2010-Q016": [
+"codes_or_short_options",
+100
+],
+"GSET-LIFE04-OCT2010-Q017": [
+"codes_or_short_options",
+100
+],
+"GSET-LIFE04-OCT2010-Q026": [
+"codes_or_short_options",
+100
+],
+"GSET-LIFE04-OCT2010-Q032": [
+"codes_or_short_options",
+100
+],
+"GSET-LIFE04-OCT2010-Q033": [
+"codes_or_short_options",
+100
+],
+"GSET-LIFE04-OCT2011-Q003": [
+"stem_not_found",
+68
+],
+"GSET-LIFE04-OCT2011-Q020": [
+"stem_not_found",
+73
+],
+"GSET-LIFE04-OCT2011-Q023": [
+"codes_or_short_options",
+100
+],
+"GSET-LIFE04-OCT2011-Q029": [
+"stem_not_found",
+0
+],
+"GSET-LIFE04-OCT2014-Q017": [
+"option_wording",
+100
+],
+"GSET-LIFE04-OCT2014-Q030": [
+"codes_or_short_options",
+100
+],
+"GSET-LIFE04-OCT2014-Q040": [
+"codes_or_short_options",
+100
+],
+"GSET-LIFE04-OCT2014-Q042": [
+"codes_or_short_options",
+99
+],
+"GSET-LIFE04-OCT2014-Q045": [
+"option_wording",
+100
+],
+"GSET-LIFE04-SEP2013-Q003": [
+"option_wording",
+100
+],
+"GSET-LIFE04-SEP2013-Q018": [
+"codes_or_short_options",
+100
+],
+"GSET-LIFE04-SEP2013-Q036": [
+"codes_or_short_options",
+100
+],
+"GSET-LIFE04-SEP2016-Q007": [
+"codes_or_short_options",
+100
+],
+"GSET-LIFE04-SEP2018-Q032": [
+"stem_partly_read",
+86
+],
+"GSET-LIFE04-SEP2018-Q037": [
+"stem_partly_read",
+87
+],
+"GSET-HIS08-AUG2017-Q016": [
+"stem_not_found",
+65
+],
+"GSET-HIS08-AUG2017-Q018": [
+"stem_not_found",
+70
+],
+"GSET-HIS08-AUG2017-Q025": [
+"stem_not_found",
+73
+],
+"GSET-HIS08-AUG2017-Q035": [
+"stem_not_found",
+62
+],
+"GSET-HIS08-AUG2017-Q037": [
+"stem_not_found",
+69
+],
+"GSET-HIS08-AUG2017-Q045": [
+"stem_not_found",
+64
+],
+"GSET-HIS08-DEC2003-Q008": [
+"option_wording",
+100
+],
+"GSET-HIS08-DEC2003-Q024": [
+"stem_partly_read",
+80
+],
+"GSET-HIS08-DEC2003-Q034": [
+"codes_or_short_options",
+100
+],
+"GSET-HIS08-DEC2003-Q043": [
+"stem_partly_read",
+82
+],
+"GSET-HIS08-DEC2003-Q044": [
+"stem_not_found",
+79
+],
+"GSET-HIS08-DEC2008-Q008": [
+"stem_partly_read",
+90
+],
+"GSET-HIS08-DEC2008-Q009": [
+"stem_partly_read",
+90
+],
+"GSET-HIS08-DEC2008-Q018": [
+"stem_not_found",
+67
+],
+"GSET-HIS08-DEC2008-Q025": [
+"stem_not_found",
+71
+],
+"GSET-HIS08-DEC2008-Q026": [
+"codes_or_short_options",
+94
+],
+"GSET-HIS08-DEC2008-Q031": [
+"stem_not_found",
+73
+],
+"GSET-HIS08-DEC2008-Q032": [
+"stem_not_found",
+71
+],
+"GSET-HIS08-DEC2008-Q033": [
+"codes_or_short_options",
+100
+],
+"GSET-HIS08-DEC2008-Q042": [
+"stem_not_found",
+71
+],
+"GSET-HIS08-DEC2019-Q004": [
+"stem_not_found",
+69
+],
+"GSET-HIS08-DEC2019-Q006": [
+"stem_not_found",
+66
+],
+"GSET-HIS08-DEC2019-Q011": [
+"stem_not_found",
+68
+],
+"GSET-HIS08-DEC2019-Q026": [
+"stem_not_found",
+65
+],
+"GSET-HIS08-DEC2019-Q031": [
+"stem_not_found",
+69
+],
+"GSET-HIS08-DEC2019-Q035": [
+"stem_not_found",
+66
+],
+"GSET-HIS08-DEC2019-Q036": [
+"stem_not_found",
+65
+],
+"GSET-HIS08-DEC2019-Q041": [
+"codes_or_short_options",
+100
+],
+"GSET-HIS08-DEC2019-Q048": [
+"stem_not_found",
+62
+],
+"GSET-HIS08-DEC2019-Q051": [
+"stem_not_found",
+74
+],
+"GSET-HIS08-DEC2019-Q075": [
+"stem_not_found",
+62
+],
+"GSET-HIS08-DEC2019-Q090": [
+"stem_partly_read",
+80
+],
+"GSET-HIS08-DEC2019-Q094": [
+"stem_not_found",
+65
+],
+"GSET-HIS08-DEC2021-Q028": [
+"stem_not_found",
+52
+],
+"GSET-HIS08-DEC2021-Q029": [
+"stem_not_found",
+59
+],
+"GSET-HIS08-DEC2021-Q046": [
+"stem_not_found",
+75
+],
+"GSET-HIS08-DEC2021-Q048": [
+"stem_not_found",
+56
+],
+"GSET-HIS08-DEC2021-Q054": [
+"stem_not_found",
+56
+],
+"GSET-HIS08-DEC2021-Q060": [
+"stem_not_found",
+54
+],
+"GSET-HIS08-DEC2021-Q077": [
+"stem_not_found",
+54
+],
+"GSET-HIS08-DEC2021-Q096": [
+"stem_not_found",
+56
+],
+"GSET-HIS08-DEC2024-Q005": [
+"stem_not_found",
+57
+],
+"GSET-HIS08-DEC2024-Q032": [
+"stem_not_found",
+69
+],
+"GSET-HIS08-DEC2024-Q040": [
+"stem_not_found",
+64
+],
+"GSET-HIS08-DEC2024-Q052": [
+"stem_partly_read",
+83
+],
+"GSET-HIS08-DEC2024-Q067": [
+"stem_not_found",
+64
+],
+"GSET-HIS08-DEC2024-Q069": [
+"option_wording",
+100
+],
+"GSET-HI08-JAN2002-Q025": [
+"stem_partly_read",
+81
+],
+"GSET-HI08-JAN2002-Q029": [
+"codes_or_short_options",
+100
+],
+"GSET-HI08-JAN2002-Q043": [
+"codes_or_short_options",
+99
+],
+"GSET-HI08-JUL2004-Q007": [
+"stem_not_found",
+74
+],
+"GSET-HI08-JUL2004-Q016": [
+"stem_not_found",
+78
+],
+"GSET-HI08-JUL2004-Q021": [
+"codes_or_short_options",
+100
+],
+"GSET-HI08-JUL2004-Q031": [
+"stem_not_found",
+78
+],
+"GSET-HI08-JUL2004-Q042": [
+"stem_partly_read",
+86
+],
+"GSET-HI08-JUL2006-Q013": [
+"stem_not_found",
+62
+],
+"GSET-HI08-JUL2006-Q026": [
+"stem_not_found",
+78
+],
+"GSET-HI08-JUL2006-Q032": [
+"stem_not_found",
+65
+],
+"GSET-HI08-JUL2006-Q034": [
+"stem_partly_read",
+85
+],
+"GSET-HI08-JUL2006-Q037": [
+"stem_not_found",
+69
+],
+"GSET-HIS08-NOV2022-Q018": [
+"stem_not_found",
+57
+],
+"GSET-HIS08-NOV2022-Q025": [
+"stem_not_found",
+67
+],
+"GSET-HIS08-NOV2022-Q055": [
+"stem_not_found",
+53
+],
+"GSET-HIS08-NOV2022-Q060": [
+"stem_not_found",
+53
+],
+"GSET-HIS08-NOV2022-Q083": [
+"stem_not_found",
+52
+],
+"GSET-HIS08-NOV2023-Q040": [
+"stem_not_found",
+55
+],
+"GSET-HIS08-NOV2023-Q072": [
+"stem_not_found",
+62
+],
+"GSET-HIS08-NOV2023-Q074": [
+"stem_not_found",
+57
+],
+"GSET-HIS08-NOV2023-Q080": [
+"stem_not_found",
+56
+],
+"GSET-HIS08-NOV2023-Q084": [
+"stem_not_found",
+61
+],
+"GSET-HIS08-NOV2023-Q093": [
+"stem_not_found",
+52
+],
+"GSET-HIS08-NOV2025-Q018": [
+"stem_not_found",
+54
+],
+"GSET-HIS08-NOV2025-Q020": [
+"stem_not_found",
+57
+],
+"GSET-HIS08-NOV2025-Q027": [
+"stem_not_found",
+56
+],
+"GSET-HIS08-NOV2025-Q028": [
+"stem_not_found",
+57
+],
+"GSET-HIS08-NOV2025-Q037": [
+"stem_not_found",
+61
+],
+"GSET-HIS08-NOV2025-Q038": [
+"option_wording",
+93
+],
+"GSET-HIS08-NOV2025-Q044": [
+"stem_not_found",
+59
+],
+"GSET-HIS08-NOV2025-Q069": [
+"stem_not_found",
+67
+],
+"GSET-HIS08-NOV2025-Q078": [
+"stem_not_found",
+71
+],
+"GSET-HIS08-SEP2016-Q011": [
+"stem_not_found",
+72
+],
+"GSET-HIS08-SEP2016-Q012": [
+"stem_not_found",
+70
+],
+"GSET-HIS08-SEP2016-Q021": [
+"stem_not_found",
+66
+],
+"GSET-HIS08-SEP2016-Q030": [
+"stem_not_found",
+79
+],
+"GSET-SOC09-AUG2017-Q003": [
+"stem_not_found",
+58
+],
+"GSET-SOC09-AUG2017-Q012": [
+"stem_not_found",
+72
+],
+"GSET-SOC09-AUG2017-Q013": [
+"stem_not_found",
+54
+],
+"GSET-SOC09-AUG2017-Q016": [
+"stem_not_found",
+70
+],
+"GSET-SOC09-AUG2017-Q018": [
+"stem_not_found",
+63
+],
+"GSET-SOC09-AUG2017-Q024": [
+"stem_not_found",
+54
+],
+"GSET-SOC09-AUG2017-Q043": [
+"stem_not_found",
+54
+],
+"GSET-SOC09-AUG2017-Q044": [
+"stem_not_found",
+74
+],
+"GSET-SOC09-AUG2017-Q048": [
+"stem_not_found",
+63
+],
+"GSET-SOC09-DEC2002-Q003": [
+"stem_not_found",
+76
+],
+"GSET-SOC09-DEC2002-Q005": [
+"stem_partly_read",
+80
+],
+"GSET-SOC09-DEC2003-Q023": [
+"stem_partly_read",
+80
+],
+"GSET-SOC09-DEC2003-Q026": [
+"stem_not_found",
+78
+],
+"GSET-SOC09-DEC2003-Q027": [
+"stem_not_found",
+77
+],
+"GSET-SOC09-DEC2003-Q028": [
+"stem_not_found",
+73
+],
+"GSET-SOC09-DEC2003-Q036": [
+"stem_not_found",
+73
+],
+"GSET-SOC09-DEC2003-Q039": [
+"stem_not_found",
+73
+],
+"GSET-SOC09-DEC2008-Q027": [
+"stem_not_found",
+65
+],
+"GSET-SOC09-DEC2019-Q015": [
+"stem_not_found",
+66
+],
+"GSET-SOC09-DEC2019-Q033": [
+"stem_not_found",
+67
+],
+"GSET-SOC09-DEC2019-Q034": [
+"stem_not_found",
+66
+],
+"GSET-SOC09-DEC2019-Q042": [
+"stem_not_found",
+71
+],
+"GSET-SOC09-DEC2019-Q045": [
+"stem_not_found",
+62
+],
+"GSET-SOC09-DEC2019-Q049": [
+"codes_or_short_options",
+92
+],
+"GSET-SOC09-DEC2019-Q052": [
+"stem_not_found",
+69
+],
+"GSET-SOC09-DEC2019-Q054": [
+"stem_not_found",
+73
+],
+"GSET-SOC09-DEC2019-Q057": [
+"stem_not_found",
+65
+],
+"GSET-SOC09-DEC2019-Q064": [
+"stem_not_found",
+67
+],
+"GSET-SOC09-DEC2021-Q010": [
+"stem_not_found",
+56
+],
+"GSET-SOC09-DEC2021-Q020": [
+"stem_not_found",
+54
+],
+"GSET-SOC09-DEC2021-Q025": [
+"stem_not_found",
+72
+],
+"GSET-SOC09-DEC2021-Q031": [
+"stem_not_found",
+65
+],
+"GSET-SOC09-DEC2021-Q052": [
+"stem_not_found",
+57
+],
+"GSET-SOC09-DEC2021-Q061": [
+"stem_not_found",
+66
+],
+"GSET-SOC09-DEC2021-Q066": [
+"stem_not_found",
+57
+],
+"GSET-SOC09-DEC2021-Q083": [
+"stem_not_found",
+57
+],
+"GSET-SOC09-DEC2021-Q088": [
+"stem_not_found",
+51
+],
+"GSET-SOC09-DEC2021-Q092": [
+"stem_not_found",
+55
+],
+"GSET-SOC09-DEC2021-Q093": [
+"stem_not_found",
+60
+],
+"GSET-SOC09-DEC2021-Q096": [
+"stem_not_found",
+54
+],
+"GSET-SOC09-DEC2021-Q097": [
+"stem_not_found",
+53
+],
+"GSET-SOC09-DEC2024-Q005": [
+"stem_not_found",
+56
+],
+"GSET-SOC09-DEC2024-Q011": [
+"stem_not_found",
+58
+],
+"GSET-SOC09-DEC2024-Q030": [
+"stem_not_found",
+67
+],
+"GSET-SOC09-DEC2024-Q031": [
+"stem_not_found",
+67
+],
+"GSET-SOC09-DEC2024-Q051": [
+"stem_not_found",
+51
+],
+"GSET-SOC09-DEC2024-Q057": [
+"stem_not_found",
+53
+],
+"GSET-SOC09-DEC2024-Q098": [
+"stem_not_found",
+71
+],
+"GSET-SOC09-JAN2002-Q029": [
+"stem_not_found",
+77
+],
+"GSET-SOC09-JAN2002-Q036": [
+"stem_partly_read",
+80
+],
+"GSET-SOC09-JUL2004-Q021": [
+"stem_partly_read",
+85
+],
+"GSET-SOC09-JUL2004-Q034": [
+"stem_partly_read",
+82
+],
+"GSET-SOC09-JUL2006-Q001": [
+"stem_not_found",
+68
+],
+"GSET-SOC09-JUL2006-Q011": [
+"stem_not_found",
+58
+],
+"GSET-SOC09-JUL2006-Q037": [
+"stem_not_found",
+55
+],
+"GSET-SOC09-JUL2006-Q039": [
+"stem_not_found",
+76
+],
+"GSET-SOC09-JUL2006-Q040": [
+"stem_partly_read",
+81
+],
+"GSET-SOC09-JUL2006-Q041": [
+"stem_not_found",
+66
+],
+"GSET-SOC09-NOV2022-Q011": [
+"stem_not_found",
+55
+],
+"GSET-SOC09-NOV2022-Q033": [
+"stem_not_found",
+55
+],
+"GSET-SOC09-NOV2022-Q088": [
+"stem_not_found",
+52
+],
+"GSET-SOC09-NOV2022-Q098": [
+"stem_not_found",
+50
+],
+"GSET-SOC09-NOV2023-Q005": [
+"stem_not_found",
+54
+],
+"GSET-SOC09-NOV2023-Q011": [
+"stem_not_found",
+57
+],
+"GSET-SOC09-NOV2023-Q031": [
+"stem_partly_read",
+80
+],
+"GSET-SOC09-NOV2023-Q042": [
+"stem_not_found",
+57
+],
+"GSET-SOC09-NOV2023-Q051": [
+"stem_not_found",
+52
+],
+"GSET-SOC09-NOV2023-Q073": [
+"stem_not_found",
+67
+],
+"GSET-SOC09-NOV2023-Q082": [
+"stem_not_found",
+78
+],
+"GSET-SOC09-NOV2025-Q046": [
+"stem_not_found",
+58
+],
+"GSET-SOC09-NOV2025-Q071": [
+"stem_not_found",
+73
+],
+"GSET-SOC09-NOV2025-Q085": [
+"stem_not_found",
+58
+],
+"GSET-SOC09-OCT2010-Q036": [
+"stem_not_found",
+56
+],
+"GSET-SOC09-OCT2010-Q040": [
+"stem_not_found",
+59
+],
+"GSET-SOC09-OCT2011-Q047": [
+"stem_not_found",
+58
+],
+"GSET-SOC09-OCT2011-Q048": [
+"stem_not_found",
+52
+],
+"GSET-SOC09-OCT2014-Q025": [
+"stem_not_found",
+65
+],
+"GSET-SOC09-OCT2014-Q033": [
+"stem_not_found",
+55
+],
+"GSET-SOC09-OCT2014-Q038": [
+"stem_not_found",
+71
+],
+"GSET-SOC09-OCT2014-Q039": [
+"stem_not_found",
+68
+],
+"GSET-SOC09-SEP2013-Q011": [
+"stem_not_found",
+71
+],
+"GSET-SOC09-SEP2013-Q017": [
+"stem_not_found",
+57
+],
+"GSET-SOC09-SEP2013-Q043": [
+"stem_not_found",
+53
+],
+"GSET-SOC09-SEP2016-Q024": [
+"stem_partly_read",
+81
+],
+"GSET-SOC09-SEP2016-Q047": [
+"stem_partly_read",
+80
+],
+"GSET-SOC09-SEP2016-Q049": [
+"stem_not_found",
+54
+],
+"GSET-SOC09-SEP2018-Q007": [
+"stem_not_found",
+69
+],
+"GSET-SOC09-SEP2018-Q013": [
+"stem_not_found",
+71
+],
+"GSET-SOC09-SEP2018-Q029": [
+"stem_not_found",
+65
+],
+"GSET-SOC09-SEP2018-Q036": [
+"stem_not_found",
+70
+],
+"GSET-SOC09-SEP2018-Q055": [
+"stem_not_found",
+71
+],
+"GSET-SOC09-SEP2018-Q061": [
+"stem_not_found",
+67
+],
+"GSET-SOC09-SEP2018-Q071": [
+"stem_not_found",
+72
+],
+"GSET-SOC09-SEP2018-Q080": [
+"stem_not_found",
+62
+],
+"GSET-SOC09-SEP2018-Q088": [
+"stem_partly_read",
+91
+],
+"GSET-SOC09-SEP2018-Q093": [
+"stem_not_found",
+74
+],
+"GSET-SOC09-SEP2018-Q100": [
+"option_wording",
+100
+],
+"GSET-ECO10-AUG17-Q033": [
+"stem_not_found",
+67
+],
+"GSET-ECO10-DEC02-Q012": [
+"codes_or_short_options",
+100
+],
+"GSET-ECO10-DEC02-Q050": [
+"option_wording",
+99
+],
+"GSET-ECO10-DEC03-Q049": [
+"codes_or_short_options",
+100
+],
+"GSET-ECO10-DEC08-Q046": [
+"option_wording",
+100
+],
+"GSET-ECO10-DEC08-Q048": [
+"stem_not_found",
+69
+],
+"GSET-ECO10-DEC08-Q049": [
+"stem_not_found",
+71
+],
+"GSET-ECO10-DEC19-Q031": [
+"stem_not_found",
+69
+],
+"GSET-ECO10-DEC19-Q037": [
+"stem_not_found",
+64
+],
+"GSET-ECO10-DEC19-Q040": [
+"stem_not_found",
+70
+],
+"GSET-ECO10-DEC19-Q044": [
+"stem_not_found",
+0
+],
+"GSET-ECO10-DEC19-Q049": [
+"stem_not_found",
+72
+],
+"GSET-ECO10-DEC19-Q057": [
+"stem_not_found",
+63
+],
+"GSET-ECO10-DEC19-Q088": [
+"stem_not_found",
+65
+],
+"GSET-ECO10-DEC19-Q091": [
+"stem_not_found",
+70
+],
+"GSET-ECO10-DEC19-Q097": [
+"stem_not_found",
+65
+],
+"GSET-ECO10-DEC21-Q020": [
+"stem_not_found",
+68
+],
+"GSET-ECO10-DEC21-Q023": [
+"stem_not_found",
+66
+],
+"GSET-ECO10-DEC21-Q027": [
+"stem_not_found",
+77
+],
+"GSET-ECO10-DEC21-Q031": [
+"stem_not_found",
+72
+],
+"GSET-ECO10-DEC21-Q068": [
+"stem_not_found",
+67
+],
+"GSET-ECO10-DEC21-Q074": [
+"codes_or_short_options",
+98
+],
+"GSET-ECO10-DEC21-Q079": [
+"stem_not_found",
+72
+],
+"GSET-ECO10-DEC21-Q098": [
+"stem_not_found",
+71
+],
+"GSET-ECO10-DEC24-Q002": [
+"stem_partly_read",
+91
+],
+"GSET-ECO10-DEC24-Q003": [
+"stem_not_found",
+68
+],
+"GSET-ECO10-DEC24-Q013": [
+"stem_partly_read",
+81
+],
+"GSET-ECO10-DEC24-Q016": [
+"stem_not_found",
+69
+],
+"GSET-ECO10-DEC24-Q021": [
+"stem_not_found",
+61
+],
+"GSET-ECO10-DEC24-Q026": [
+"stem_not_found",
+76
+],
+"GSET-ECO10-DEC24-Q032": [
+"stem_not_found",
+64
+],
+"GSET-ECO10-DEC24-Q061": [
+"stem_not_found",
+77
+],
+"GSET-ECO10-DEC24-Q083": [
+"stem_not_found",
+73
+],
+"GSET-ECO10-DEC24-Q098": [
+"stem_partly_read",
+83
+],
+"GSET-ECO10-JAN02-Q005": [
+"option_wording",
+100
+],
+"GSET-ECO10-JAN02-Q007": [
+"stem_not_found",
+74
+],
+"GSET-ECO10-JAN02-Q046": [
+"stem_not_found",
+65
+],
+"GSET-ECO10-JAN02-Q047": [
+"codes_or_short_options",
+100
+],
+"GSET-ECO10-JAN02-Q048": [
+"option_wording",
+100
+],
+"GSET-ECO10-JY04-Q007": [
+"stem_not_found",
+68
+],
+"GSET-ECO10-JY04-Q010": [
+"codes_or_short_options",
+100
+],
+"GSET-ECO10-JY04-Q024": [
+"codes_or_short_options",
+100
+],
+"GSET-ECO10-JY06-Q002": [
+"stem_not_found",
+72
+],
+"GSET-ECO10-JY06-Q013": [
+"codes_or_short_options",
+100
+],
+"GSET-ECO10-JY06-Q047": [
+"option_wording",
+100
+],
+"GSET-ECO10-NOV22-Q018": [
+"stem_partly_read",
+82
+],
+"GSET-ECO10-NOV22-Q031": [
+"stem_not_found",
+69
+],
+"GSET-ECO10-NOV22-Q032": [
+"stem_not_found",
+66
+],
+"GSET-ECO10-NOV22-Q074": [
+"stem_not_found",
+76
+],
+"GSET-ECO10-NOV23-Q032": [
+"stem_partly_read",
+81
+],
+"GSET-ECO10-NOV23-Q043": [
+"stem_not_found",
+70
+],
+"GSET-ECO10-NOV23-Q060": [
+"codes_or_short_options",
+100
+],
+"GSET-ECO10-NOV23-Q094": [
+"stem_not_found",
+77
+],
+"GSET-ECO10-NOV25-Q015": [
+"stem_not_found",
+68
+],
+"GSET-ECO10-NOV25-Q034": [
+"stem_not_found",
+67
+],
+"GSET-ECO10-NOV25-Q035": [
+"stem_not_found",
+62
+],
+"GSET-ECO10-NOV25-Q036": [
+"stem_not_found",
+74
+],
+"GSET-ECO10-NOV25-Q037": [
+"stem_not_found",
+64
+],
+"GSET-ECO10-NOV25-Q038": [
+"stem_partly_read",
+80
+],
+"GSET-ECO10-NOV25-Q056": [
+"option_wording",
+100
+],
+"GSET-ECO10-NOV25-Q091": [
+"stem_not_found",
+68
+],
+"GSET-ECO10-OCT10-Q044": [
+"stem_not_found",
+0
+],
+"GSET-ECO10-OCT11-Q004": [
+"stem_not_found",
+57
+],
+"GSET-ECO10-OCT11-Q031": [
+"stem_not_found",
+79
+],
+"GSET-ECO10-OCT11-Q043": [
+"option_wording",
+96
+],
+"GSET-ECO10-OCT11-Q044": [
+"stem_not_found",
+63
+],
+"GSET-ECO10-OCT11-Q050": [
+"codes_or_short_options",
+100
+],
+"GSET-ECO10-OCT14-Q018": [
+"stem_not_found",
+60
+],
+"GSET-ECO10-OCT14-Q031": [
+"stem_not_found",
+72
+],
+"GSET-ECO10-OCT14-Q048": [
+"stem_not_found",
+69
+],
+"GSET-ECO10-SEPT13-Q010": [
+"stem_not_found",
+77
+],
+"GSET-ECO10-SEPT13-Q038": [
+"stem_not_found",
+70
+],
+"GSET-ECO10-SEPT13-Q044": [
+"codes_or_short_options",
+100
+],
+"GSET-ECO10-SEPT13-Q049": [
+"stem_not_found",
+79
+],
+"GSET-ECO10-SEPT13-Q050": [
+"stem_not_found",
+79
+],
+"GSET-ECO10-SEPT16-Q029": [
+"stem_not_found",
+65
+],
+"GSET-ECO10-SEPT16-Q038": [
+"stem_partly_read",
+85
+],
+"GSET-ECO10-SEPT18-Q012": [
+"stem_not_found",
+64
+],
+"GSET-ECO10-SEPT18-Q015": [
+"stem_not_found",
+67
+],
+"GSET-ECO10-SEPT18-Q038": [
+"stem_partly_read",
+82
+],
+"GSET-ECO10-SEPT18-Q068": [
+"stem_partly_read",
+80
+],
+"GSET-ECO10-SEPT18-Q084": [
+"stem_not_found",
+76
+],
+"GSET-ECO10-SEPT18-Q092": [
+"codes_or_short_options",
+100
+],
+"GSET-ECO10-SEPT18-Q099": [
+"stem_not_found",
+68
+],
+"GSET-POLI11-AUG2017-Q008": [
+"stem_not_found",
+55
+],
+"GSET-POLI11-AUG2017-Q011": [
+"stem_not_found",
+56
+],
+"GSET-POLI11-AUG2017-Q016": [
+"stem_not_found",
+56
+],
+"GSET-POLI11-AUG2017-Q017": [
+"stem_not_found",
+71
+],
+"GSET-POLI11-AUG2017-Q018": [
+"stem_not_found",
+70
+],
+"GSET-POLI11-AUG2017-Q020": [
+"stem_not_found",
+55
+],
+"GSET-POLI11-AUG2017-Q026": [
+"stem_not_found",
+54
+],
+"GSET-POLI11-AUG2017-Q028": [
+"stem_not_found",
+55
+],
+"GSET-POLI11-AUG2017-Q031": [
+"stem_not_found",
+70
+],
+"GSET-POLI11-AUG2017-Q042": [
+"stem_not_found",
+56
+],
+"GSET-POLI11-DEC2002-Q050": [
+"stem_not_found",
+72
+],
+"GSET-POLI11-DEC2003-Q001": [
+"stem_partly_read",
+84
+],
+"GSET-POLI11-DEC2003-Q002": [
+"stem_partly_read",
+89
+],
+"GSET-POLI11-DEC2003-Q016": [
+"stem_partly_read",
+86
+],
+"GSET-POLI11-DEC2003-Q032": [
+"stem_partly_read",
+86
+],
+"GSET-POLI11-DEC2003-Q036": [
+"option_wording",
+100
+],
+"GSET-POLI11-DEC2003-Q037": [
+"option_wording",
+100
+],
+"GSET-POLI11-DEC2003-Q039": [
+"option_wording",
+100
+],
+"GSET-POLI11-DEC2003-Q040": [
+"stem_not_found",
+69
+],
+"GSET-POLI11-DEC2003-Q044": [
+"stem_partly_read",
+88
+],
+"GSET-POLI11-DEC2008-Q012": [
+"stem_not_found",
+74
+],
+"GSET-POLI11-DEC2019-Q002": [
+"stem_not_found",
+62
+],
+"GSET-POLI11-DEC2019-Q005": [
+"stem_not_found",
+53
+],
+"GSET-POLI11-DEC2019-Q009": [
+"stem_not_found",
+56
+],
+"GSET-POLI11-DEC2019-Q014": [
+"stem_not_found",
+72
+],
+"GSET-POLI11-DEC2019-Q020": [
+"stem_not_found",
+52
+],
+"GSET-POLI11-DEC2019-Q024": [
+"stem_not_found",
+57
+],
+"GSET-POLI11-DEC2019-Q031": [
+"stem_not_found",
+59
+],
+"GSET-POLI11-DEC2019-Q037": [
+"stem_not_found",
+57
+],
+"GSET-POLI11-DEC2019-Q042": [
+"stem_not_found",
+78
+],
+"GSET-POLI11-DEC2019-Q057": [
+"stem_not_found",
+71
+],
+"GSET-POLI11-DEC2019-Q073": [
+"stem_not_found",
+53
+],
+"GSET-POLI11-DEC2019-Q076": [
+"stem_not_found",
+71
+],
+"GSET-POLI11-DEC2019-Q077": [
+"stem_not_found",
+59
+],
+"GSET-POLI11-DEC2019-Q078": [
+"stem_not_found",
+66
+],
+"GSET-POLI11-DEC2019-Q084": [
+"stem_not_found",
+64
+],
+"GSET-POLI11-DEC2019-Q085": [
+"stem_not_found",
+56
+],
+"GSET-POLI11-DEC2019-Q090": [
+"stem_not_found",
+59
+],
+"GSET-POLI11-DEC2021-Q002": [
+"stem_not_found",
+57
+],
+"GSET-POLI11-DEC2021-Q004": [
+"stem_not_found",
+53
+],
+"GSET-POLI11-DEC2021-Q017": [
+"stem_not_found",
+52
+],
+"GSET-POLI11-DEC2021-Q026": [
+"stem_not_found",
+57
+],
+"GSET-POLI11-DEC2021-Q035": [
+"stem_not_found",
+57
+],
+"GSET-POLI11-DEC2021-Q047": [
+"stem_not_found",
+56
+],
+"GSET-POLI11-DEC2021-Q056": [
+"stem_not_found",
+56
+],
+"GSET-POLI11-DEC2021-Q062": [
+"stem_not_found",
+58
+],
+"GSET-POLI11-DEC2021-Q065": [
+"stem_not_found",
+57
+],
+"GSET-POLI11-DEC2021-Q070": [
+"stem_not_found",
+54
+],
+"GSET-POLI11-DEC2021-Q072": [
+"stem_not_found",
+57
+],
+"GSET-POLI11-DEC2021-Q076": [
+"stem_not_found",
+56
+],
+"GSET-POLI11-DEC2021-Q079": [
+"stem_not_found",
+55
+],
+"GSET-POLI11-DEC2021-Q086": [
+"stem_not_found",
+56
+],
+"GSET-POLI11-DEC2021-Q098": [
+"stem_not_found",
+52
+],
+"GSET-POLI11-DEC2024-Q010": [
+"stem_not_found",
+56
+],
+"GSET-POLI11-DEC2024-Q012": [
+"stem_not_found",
+68
+],
+"GSET-POLI11-DEC2024-Q014": [
+"stem_not_found",
+56
+],
+"GSET-POLI11-DEC2024-Q018": [
+"stem_not_found",
+57
+],
+"GSET-POLI11-DEC2024-Q025": [
+"stem_not_found",
+58
+],
+"GSET-POLI11-DEC2024-Q030": [
+"stem_not_found",
+56
+],
+"GSET-POLI11-DEC2024-Q039": [
+"stem_not_found",
+59
+],
+"GSET-POLI11-DEC2024-Q041": [
+"stem_not_found",
+59
+],
+"GSET-POLI11-DEC2024-Q043": [
+"stem_not_found",
+57
+],
+"GSET-POLI11-DEC2024-Q052": [
+"stem_not_found",
+53
+],
+"GSET-POLI11-DEC2024-Q063": [
+"stem_not_found",
+56
+],
+"GSET-POLI11-DEC2024-Q065": [
+"stem_not_found",
+50
+],
+"GSET-POLI11-DEC2024-Q066": [
+"stem_not_found",
+53
+],
+"GSET-POLI11-DEC2024-Q069": [
+"stem_not_found",
+64
+],
+"GSET-POLI11-DEC2024-Q073": [
+"stem_not_found",
+53
+],
+"GSET-POLI11-DEC2024-Q075": [
+"stem_not_found",
+74
+],
+"GSET-POLI11-DEC2024-Q098": [
+"stem_not_found",
+52
+],
+"GSET-POLI11-DEC2024-Q100": [
+"stem_not_found",
+59
+],
+"GSET-POLI11-JAN2002-Q007": [
+"codes_or_short_options",
+100
+],
+"GSET-POLI11-JAN2002-Q028": [
+"codes_or_short_options",
+100
+],
+"GSET-POLI11-JUL2004-Q004": [
+"stem_partly_read",
+85
+],
+"GSET-POLI11-JUL2006-Q001": [
+"stem_partly_read",
+80
+],
+"GSET-POLI11-JUL2006-Q012": [
+"stem_partly_read",
+81
+],
+"GSET-POLI11-JUL2006-Q031": [
+"stem_not_found",
+55
+],
+"GSET-POLI11-JUL2006-Q038": [
+"stem_not_found",
+48
+],
+"GSET-POLI11-NOV2022-Q002": [
+"stem_not_found",
+57
+],
+"GSET-POLI11-NOV2022-Q004": [
+"stem_not_found",
+56
+],
+"GSET-POLI11-NOV2022-Q005": [
+"stem_not_found",
+62
+],
+"GSET-POLI11-NOV2022-Q007": [
+"stem_not_found",
+60
+],
+"GSET-POLI11-NOV2022-Q017": [
+"stem_not_found",
+59
+],
+"GSET-POLI11-NOV2022-Q022": [
+"stem_not_found",
+57
+],
+"GSET-POLI11-NOV2022-Q026": [
+"stem_not_found",
+56
+],
+"GSET-POLI11-NOV2022-Q033": [
+"stem_not_found",
+54
+],
+"GSET-POLI11-NOV2022-Q040": [
+"stem_not_found",
+58
+],
+"GSET-POLI11-NOV2022-Q045": [
+"stem_not_found",
+57
+],
+"GSET-POLI11-NOV2022-Q050": [
+"stem_not_found",
+53
+],
+"GSET-POLI11-NOV2022-Q053": [
+"stem_not_found",
+76
+],
+"GSET-POLI11-NOV2022-Q084": [
+"stem_not_found",
+54
+],
+"GSET-POLI11-NOV2022-Q086": [
+"stem_not_found",
+55
+],
+"GSET-POLI11-NOV2023-Q005": [
+"stem_not_found",
+57
+],
+"GSET-POLI11-NOV2023-Q007": [
+"stem_not_found",
+57
+],
+"GSET-POLI11-NOV2023-Q018": [
+"stem_not_found",
+54
+],
+"GSET-POLI11-NOV2023-Q023": [
+"stem_not_found",
+56
+],
+"GSET-POLI11-NOV2023-Q030": [
+"stem_not_found",
+54
+],
+"GSET-POLI11-NOV2023-Q034": [
+"stem_not_found",
+55
+],
+"GSET-POLI11-NOV2023-Q047": [
+"stem_not_found",
+56
+],
+"GSET-POLI11-NOV2023-Q059": [
+"stem_not_found",
+72
+],
+"GSET-POLI11-NOV2023-Q061": [
+"stem_not_found",
+54
+],
+"GSET-POLI11-NOV2023-Q069": [
+"stem_not_found",
+54
+],
+"GSET-POLI11-NOV2023-Q074": [
+"stem_not_found",
+59
+],
+"GSET-POLI11-NOV2023-Q075": [
+"stem_partly_read",
+85
+],
+"GSET-POLI11-NOV2023-Q084": [
+"stem_not_found",
+56
+],
+"GSET-POLI11-NOV2023-Q089": [
+"stem_not_found",
+51
+],
+"GSET-POLI11-NOV2023-Q093": [
+"stem_not_found",
+56
+],
+"GSET-POLI11-NOV2025-Q003": [
+"stem_not_found",
+54
+],
+"GSET-POLI11-NOV2025-Q007": [
+"stem_not_found",
+55
+],
+"GSET-POLI11-NOV2025-Q013": [
+"stem_not_found",
+56
+],
+"GSET-POLI11-NOV2025-Q022": [
+"stem_not_found",
+52
+],
+"GSET-POLI11-NOV2025-Q028": [
+"stem_not_found",
+54
+],
+"GSET-POLI11-NOV2025-Q031": [
+"stem_not_found",
+55
+],
+"GSET-POLI11-NOV2025-Q038": [
+"stem_not_found",
+53
+],
+"GSET-POLI11-NOV2025-Q046": [
+"stem_not_found",
+52
+],
+"GSET-POLI11-NOV2025-Q070": [
+"stem_not_found",
+51
+],
+"GSET-POLI11-NOV2025-Q072": [
+"stem_not_found",
+56
+],
+"GSET-POLI11-NOV2025-Q082": [
+"stem_not_found",
+67
+],
+"GSET-POLI11-NOV2025-Q085": [
+"stem_not_found",
+55
+],
+"GSET-POLI11-NOV2025-Q093": [
+"stem_not_found",
+50
+],
+"GSET-POLI11-OCT2010-Q014": [
+"stem_not_found",
+61
+],
+"GSET-POLI11-OCT2010-Q023": [
+"stem_not_found",
+63
+],
+"GSET-POLI11-OCT2011-Q009": [
+"stem_partly_read",
+82
+],
+"GSET-POLI11-OCT2014-Q021": [
+"stem_not_found",
+66
+],
+"GSET-POLI11-OCT2014-Q022": [
+"stem_partly_read",
+82
+],
+"GSET-POLI11-OCT2014-Q026": [
+"stem_not_found",
+55
+],
+"GSET-POLI11-OCT2014-Q040": [
+"stem_not_found",
+62
+],
+"GSET-POLI11-OCT2014-Q042": [
+"stem_not_found",
+69
+],
+"GSET-POLI11-SEP2013-Q015": [
+"stem_not_found",
+53
+],
+"GSET-POLI11-SEP2013-Q016": [
+"stem_not_found",
+56
+],
+"GSET-POLI11-SEP2013-Q021": [
+"stem_not_found",
+56
+],
+"GSET-POLI11-SEP2013-Q027": [
+"stem_not_found",
+66
+],
+"GSET-POLI11-SEP2013-Q030": [
+"stem_not_found",
+58
+],
+"GSET-POLI11-SEP2013-Q036": [
+"stem_not_found",
+57
+],
+"GSET-POLI11-SEP2013-Q038": [
+"stem_not_found",
+55
+],
+"GSET-POLI11-SEP2016-Q016": [
+"stem_not_found",
+71
+],
+"GSET-POLI11-SEP2016-Q034": [
+"stem_not_found",
+54
+],
+"GSET-POLI11-SEP2016-Q046": [
+"stem_not_found",
+56
+],
+"GSET-POLI11-SEP2016-Q049": [
+"stem_not_found",
+63
+],
+"GSET-POLI11-SEP2018-Q007": [
+"stem_not_found",
+65
+],
+"GSET-POLI11-SEP2018-Q014": [
+"stem_not_found",
+64
+],
+"GSET-POLI11-SEP2018-Q018": [
+"codes_or_short_options",
+96
+],
+"GSET-POLI11-SEP2018-Q022": [
+"codes_or_short_options",
+100
+],
+"GSET-POLI11-SEP2018-Q035": [
+"stem_not_found",
+65
+],
+"GSET-POLI11-SEP2018-Q045": [
+"stem_not_found",
+70
+],
+"GSET-POLI11-SEP2018-Q052": [
+"stem_not_found",
+70
+],
+"GSET-POLI11-SEP2018-Q053": [
+"stem_not_found",
+65
+],
+"GSET-POLI11-SEP2018-Q054": [
+"stem_not_found",
+67
+],
+"GSET-POLI11-SEP2018-Q057": [
+"stem_not_found",
+64
+],
+"GSET-POLI11-SEP2018-Q059": [
+"stem_not_found",
+66
+],
+"GSET-POLI11-SEP2018-Q065": [
+"stem_not_found",
+68
+],
+"GSET-POLI11-SEP2018-Q069": [
+"stem_not_found",
+66
+],
+"GSET-POLI11-SEP2018-Q071": [
+"stem_not_found",
+73
+],
+"GSET-POLI11-SEP2018-Q087": [
+"stem_not_found",
+71
+],
+"GSET-POLI11-SEP2018-Q099": [
+"stem_not_found",
+63
+],
+"GSET-ENG12-AUG2017-Q014": [
+"stem_not_found",
+76
+],
+"GSET-ENG12-AUG2017-Q027": [
+"codes_or_short_options",
+97
+],
+"GSET-ENG12-AUG2017-Q035": [
+"stem_not_found",
+79
+],
+"GSET-EN-P2-200312-Q020": [
+"codes_or_short_options",
+100
+],
+"GSET-EN-P2-200312-Q043": [
+"stem_partly_read",
+86
+],
+"GSET-EN-P2-200312-Q046": [
+"stem_not_found",
+74
+],
+"GSET-EN-P2-200312-Q049": [
+"stem_partly_read",
+88
+],
+"GSET-EN-P2-200312-Q050": [
+"option_wording",
+98
+],
+"GSET-ENG12-DEC2008-Q003": [
+"stem_not_found",
+78
+],
+"GSET-ENG12-DEC2008-Q005": [
+"stem_partly_read",
+80
+],
+"GSET-ENG12-DEC2008-Q014": [
+"codes_or_short_options",
+100
+],
+"GSET-ENG12-DEC2008-Q028": [
+"stem_partly_read",
+81
+],
+"GSET-ENG12-DEC2008-Q031": [
+"stem_partly_read",
+87
+],
+"GSET-ENG12-DEC2008-Q035": [
+"stem_not_found",
+74
+],
+"GSET-ENG12-DEC2008-Q046": [
+"stem_not_found",
+67
+],
+"GSET-ENG12-DEC2019-Q001": [
+"option_wording",
+100
+],
+"GSET-ENG12-DEC2019-Q005": [
+"codes_or_short_options",
+100
+],
+"GSET-ENG12-DEC2019-Q007": [
+"stem_not_found",
+75
+],
+"GSET-ENG12-DEC2019-Q019": [
+"stem_not_found",
+77
+],
+"GSET-ENG12-DEC2019-Q021": [
+"stem_not_found",
+71
+],
+"GSET-ENG12-DEC2019-Q054": [
+"option_wording",
+100
+],
+"GSET-ENG12-DEC2019-Q055": [
+"option_wording",
+100
+],
+"GSET-ENG12-DEC2019-Q058": [
+"stem_not_found",
+69
+],
+"GSET-ENG12-DEC2019-Q078": [
+"stem_partly_read",
+90
+],
+"GSET-ENG12-DEC2019-Q087": [
+"stem_partly_read",
+83
+],
+"GSET-ENG12-DEC2019-Q091": [
+"stem_partly_read",
+82
+],
+"GSET-ENG12-DEC2019-Q096": [
+"option_wording",
+100
+],
+"GSET-ENG12-DEC2021-Q004": [
+"stem_not_found",
+79
+],
+"GSET-ENG12-DEC2021-Q072": [
+"stem_partly_read",
+80
+],
+"GSET-ENG12-DEC2024-Q034": [
+"option_wording",
+100
+],
+"GSET-ENG12-JUL2004-Q026": [
+"stem_not_found",
+59
+],
+"GSET-ENG12-JUL2004-Q040": [
+"codes_or_short_options",
+100
+],
+"GSET-ENG12-JUL2004-Q046": [
+"stem_not_found",
+74
+],
+"GSET-ENG12-JUL2004-Q049": [
+"stem_not_found",
+77
+],
+"GSET-ENG12-JUL2006-Q047": [
+"stem_not_found",
+79
+],
+"GSET-ENG12-JUL2006-Q050": [
+"stem_partly_read",
+89
+],
+"GSET-ENG12-NOV2022-Q004": [
+"stem_not_found",
+69
+],
+"GSET-ENG12-NOV2022-Q058": [
+"option_wording",
+100
+],
+"GSET-ENG12-NOV2023-Q081": [
+"stem_not_found",
+74
+],
+"GSET-ENG12-NOV2025-Q052": [
+"codes_or_short_options",
+100
+],
+"GSET-EN-P2-201010-Q050": [
+"option_wording",
+100
+],
+"GSET-ENG12-OCT2011-Q013": [
+"option_wording",
+100
+],
+"GSET-ENG12-OCT2011-Q050": [
+"option_wording",
+100
+],
+"GSET-ENG12-OCT2014-Q012": [
+"option_wording",
+94
+],
+"GSET-ENG12-OCT2014-Q013": [
+"stem_not_found",
+70
+],
+"GSET-ENG12-OCT2014-Q023": [
+"stem_partly_read",
+86
+],
+"GSET-ENG12-OCT2014-Q029": [
+"stem_partly_read",
+80
+],
+"GSET-ENG12-OCT2014-Q043": [
+"stem_not_found",
+78
+],
+"GSET-ENG12-OCT2014-Q046": [
+"stem_not_found",
+71
+],
+"GSET-ENG12-SEP2013-Q023": [
+"option_wording",
+100
+],
+"GSET-ENG12-SEP2013-Q047": [
+"option_wording",
+100
+],
+"GSET-ENG12-SEP2013-Q050": [
+"option_wording",
+100
+],
+"GSET-ENG12-SEP2016-Q033": [
+"stem_partly_read",
+83
+],
+"GSET-ENG12-SEP2018-Q033": [
+"option_wording",
+100
+],
+"GSET-ENG12-SEP2018-Q035": [
+"stem_partly_read",
+90
+],
+"GSET-ENG12-SEP2018-Q036": [
+"stem_not_found",
+77
+],
+"GSET-ENG12-SEP2018-Q045": [
+"option_wording",
+100
+],
+"GSET-ENG12-SEP2018-Q047": [
+"stem_partly_read",
+85
+],
+"GSET-ENG12-SEP2018-Q050": [
+"stem_partly_read",
+81
+],
+"GSET-ENG12-SEP2018-Q065": [
+"stem_partly_read",
+91
+],
+"GSET-ENG12-SEP2018-Q073": [
+"option_wording",
+100
+],
+"GSET-ENG12-SEP2018-Q079": [
+"stem_partly_read",
+91
+],
+"GSET-ENG12-SEP2018-Q083": [
+"stem_not_found",
+71
+],
+"GSET-ENG12-SEP2018-Q085": [
+"stem_not_found",
+75
+],
+"GSET-ENG12-SEP2018-Q088": [
+"stem_partly_read",
+87
+],
+"GSET-ENG12-SEP2018-Q089": [
+"stem_partly_read",
+88
+],
+"GSET-ENG12-SEP2018-Q091": [
+"stem_not_found",
+79
+],
+"GSET-ENG12-SEP2018-Q092": [
+"stem_not_found",
+75
+],
+"GSET-ENG12-SEP2018-Q093": [
+"stem_not_found",
+68
+],
+"GSET-ENG12-SEP2018-Q094": [
+"stem_partly_read",
+84
+],
+"GSET-ENG12-SEP2018-Q095": [
+"stem_partly_read",
+81
+],
+"GSET-ENG12-SEP2018-Q096": [
+"stem_not_found",
+74
+],
+"GSET-EDU13-AUG1713-Q038": [
+"codes_or_short_options",
+100
+],
+"GSET-EDU13-AUG1713-Q039": [
+"stem_not_found",
+69
+],
+"GSET-EDU13-DEC0213-Q025": [
+"stem_not_found",
+78
+],
+"GSET-EDU13-DEC0213-Q048": [
+"codes_or_short_options",
+100
+],
+"GSET-EDU13-DEC1913-Q023": [
+"stem_not_found",
+66
+],
+"GSET-EDU13-DEC1913-Q024": [
+"stem_not_found",
+66
+],
+"GSET-EDU13-DEC1913-Q029": [
+"stem_not_found",
+67
+],
+"GSET-EDU13-DEC1913-Q059": [
+"stem_not_found",
+75
+],
+"GSET-EDU13-DEC1913-Q061": [
+"stem_not_found",
+74
+],
+"GSET-EDU13-DEC1913-Q075": [
+"stem_not_found",
+68
+],
+"GSET-EDU13-DEC1913-Q096": [
+"stem_not_found",
+65
+],
+"GSET-EDU13-DEC2113-Q062": [
+"stem_not_found",
+54
+],
+"GSET-EDU13-DEC2113-Q067": [
+"stem_not_found",
+58
+],
+"GSET-EDU13-DEC2113-Q091": [
+"stem_not_found",
+59
+],
+"GSET-EDU13-DEC2413-Q036": [
+"stem_not_found",
+64
+],
+"GSET-EDU13-DEC2413-Q058": [
+"stem_not_found",
+72
+],
+"GSET-EDU13-DEC2413-Q083": [
+"stem_not_found",
+54
+],
+"GSET-EDU13-JAN0213-Q001": [
+"option_wording",
+100
+],
+"GSET-EDU13-JY0413-Q005": [
+"stem_partly_read",
+80
+],
+"GSET-EDU13-JY0413-Q024": [
+"option_wording",
+96
+],
+"GSET-EDU13-JY0613-Q006": [
+"stem_not_found",
+69
+],
+"GSET-EDU13-NOV2213-Q030": [
+"stem_not_found",
+57
+],
+"GSET-EDU13-NOV2213-Q053": [
+"stem_not_found",
+61
+],
+"GSET-EDU13-NOV2213-Q055": [
+"stem_not_found",
+60
+],
+"GSET-EDU13-NOV2313-Q002": [
+"stem_not_found",
+79
+],
+"GSET-EDU13-NOV2313-Q004": [
+"stem_not_found",
+53
+],
+"GSET-EDU13-NOV2313-Q044": [
+"stem_not_found",
+59
+],
+"GSET-EDU13-NOV2313-Q087": [
+"stem_not_found",
+58
+],
+"GSET-EDU13-NOV2513-Q006": [
+"stem_partly_read",
+86
+],
+"GSET-EDU13-NOV2513-Q010": [
+"stem_not_found",
+60
+],
+"GSET-EDU13-NOV2513-Q025": [
+"stem_not_found",
+62
+],
+"GSET-EDU13-NOV2513-Q029": [
+"stem_not_found",
+57
+],
+"GSET-EDU13-NOV2513-Q092": [
+"stem_not_found",
+58
+],
+"GSET-EDU13-OCT1113-Q028": [
+"stem_not_found",
+72
+],
+"GSET-EDU13-OCT1113-Q029": [
+"stem_partly_read",
+80
+],
+"GSET-EDU13-OCT1113-Q032": [
+"stem_not_found",
+75
+],
+"GSET-EDU13-OCT1113-Q039": [
+"codes_or_short_options",
+100
+],
+"GSET-EDU13-OCT1113-Q042": [
+"stem_not_found",
+67
+],
+"GSET-EDU13-OCT1113-Q043": [
+"stem_not_found",
+71
+],
+"GSET-EDU13-OCT1413-Q046": [
+"stem_not_found",
+72
+],
+"GSET-EDU13-SEPT1313-Q011": [
+"stem_not_found",
+79
+],
+"GSET-EDU13-SEPT1313-Q012": [
+"stem_not_found",
+73
+],
+"GSET-EDU13-SEPT1313-Q048": [
+"stem_partly_read",
+91
+],
+"GSET-EDU13-SEPT1613-Q039": [
+"stem_not_found",
+52
+],
+"GSET-EDU13-SEPT1813-Q009": [
+"stem_not_found",
+70
+],
+"GSET-EDU13-SEPT1813-Q012": [
+"stem_not_found",
+66
+],
+"GSET-EDU13-SEPT1813-Q025": [
+"stem_not_found",
+62
+],
+"GSET-EDU13-SEPT1813-Q033": [
+"stem_not_found",
+71
+],
+"PSYCH-GSET-2002-DEC-P2-Q002": [
+"stem_partly_read",
+84
+],
+"PSYCH-GSET-2002-DEC-P2-Q007": [
+"stem_partly_read",
+85
+],
+"PSYCH-GSET-2002-DEC-P2-Q010": [
+"stem_partly_read",
+85
+],
+"PSYCH-GSET-2002-DEC-P2-Q036": [
+"stem_partly_read",
+85
+],
+"PSYCH-GSET-2002-JAN-P2-Q021": [
+"stem_partly_read",
+80
+],
+"PSYCH-GSET-2002-JAN-P2-Q022": [
+"stem_partly_read",
+83
+],
+"PSYCH-GSET-2002-JAN-P2-Q035": [
+"stem_not_found",
+67
+],
+"PSYCH-GSET-2002-JAN-P2-Q047": [
+"codes_or_short_options",
+100
+],
+"PSYCH-GSET-2003-DEC-P2-Q026": [
+"stem_not_found",
+76
+],
+"PSYCH-GSET-2003-DEC-P2-Q031": [
+"codes_or_short_options",
+100
+],
+"PSYCH-GSET-2006-JUL-P2-Q005": [
+"codes_or_short_options",
+94
+],
+"PSYCH-GSET-2006-JUL-P2-Q012": [
+"stem_not_found",
+62
+],
+"PSYCH-GSET-2008-DEC-P2-Q005": [
+"stem_not_found",
+66
+],
+"PSYCH-GSET-2008-DEC-P2-Q031": [
+"stem_not_found",
+68
+],
+"PSYCH-GSET-2010-OCT-P2-Q002": [
+"stem_not_found",
+58
+],
+"PSYCH-GSET-2010-OCT-P2-Q010": [
+"stem_not_found",
+71
+],
+"PSYCH-GSET-2010-OCT-P2-Q011": [
+"stem_not_found",
+0
+],
+"PSYCH-GSET-2010-OCT-P2-Q030": [
+"stem_not_found",
+64
+],
+"PSYCH-GSET-2010-OCT-P2-Q031": [
+"stem_not_found",
+62
+],
+"PSYCH-GSET-2010-OCT-P2-Q040": [
+"stem_not_found",
+74
+],
+"PSYCH-GSET-2010-OCT-P2-Q041": [
+"stem_not_found",
+69
+],
+"PSYCH-GSET-2011-OCT-P2-Q030": [
+"stem_not_found",
+74
+],
+"PSYCH-GSET-2011-OCT-P2-Q036": [
+"stem_not_found",
+56
+],
+"PSYCH-GSET-2011-OCT-P2-Q040": [
+"stem_partly_read",
+82
+],
+"PSYCH-GSET-2011-OCT-P2-Q041": [
+"stem_not_found",
+56
+],
+"PSYCH-GSET-2011-OCT-P2-Q045": [
+"stem_not_found",
+54
+],
+"PSYCH-GSET-2013-SEP-P2-Q010": [
+"stem_partly_read",
+85
+],
+"PSYCH-GSET-2013-SEP-P2-Q022": [
+"stem_not_found",
+79
+],
+"PSYCH-GSET-2013-SEP-P2-Q046": [
+"stem_not_found",
+56
+],
+"PSYCH-GSET-2013-SEP-P2-Q047": [
+"stem_not_found",
+66
+],
+"PSYCH-GSET-2014-OCT-P2-Q006": [
+"stem_not_found",
+67
+],
+"PSYCH-GSET-2014-OCT-P2-Q025": [
+"stem_not_found",
+79
+],
+"PSYCH-GSET-2014-OCT-P2-Q026": [
+"stem_not_found",
+72
+],
+"PSYCH-GSET-2014-OCT-P2-Q027": [
+"stem_not_found",
+77
+],
+"PSYCH-GSET-2014-OCT-P2-Q040": [
+"stem_not_found",
+68
+],
+"PSYCH-GSET-2014-OCT-P2-Q043": [
+"stem_not_found",
+77
+],
+"PSYCH-GSET-2014-OCT-P2-Q048": [
+"stem_not_found",
+66
+],
+"PSYCH-GSET-2016-SEP-P2-Q004": [
+"stem_not_found",
+55
+],
+"PSYCH-GSET-2016-SEP-P2-Q006": [
+"stem_not_found",
+77
+],
+"PSYCH-GSET-2016-SEP-P2-Q034": [
+"stem_not_found",
+65
+],
+"PSYCH-GSET-2016-SEP-P2-Q044": [
+"stem_not_found",
+74
+],
+"PSYCH-GSET-2017-AUG-P2-Q004": [
+"stem_not_found",
+75
+],
+"PSYCH-GSET-2017-AUG-P2-Q005": [
+"stem_not_found",
+76
+],
+"PSYCH-GSET-2017-AUG-P2-Q007": [
+"stem_not_found",
+65
+],
+"PSYCH-GSET-2017-AUG-P2-Q009": [
+"stem_not_found",
+69
+],
+"PSYCH-GSET-2017-AUG-P2-Q014": [
+"stem_not_found",
+69
+],
+"PSYCH-GSET-2017-AUG-P2-Q015": [
+"stem_not_found",
+74
+],
+"PSYCH-GSET-2017-AUG-P2-Q024": [
+"stem_not_found",
+70
+],
+"PSYCH-GSET-2017-AUG-P2-Q044": [
+"stem_not_found",
+67
+],
+"PSYCH-GSET-2017-AUG-P2-Q047": [
+"stem_not_found",
+62
+],
+"PSYCH-GSET-2018-SEP-P2-Q016": [
+"stem_not_found",
+72
+],
+"PSYCH-GSET-2018-SEP-P2-Q044": [
+"option_wording",
+96
+],
+"PSYCH-GSET-2018-SEP-P2-Q050": [
+"stem_not_found",
+71
+],
+"PSYCH-GSET-2018-SEP-P2-Q052": [
+"stem_not_found",
+73
+],
+"PSYCH-GSET-2018-SEP-P2-Q067": [
+"stem_not_found",
+72
+],
+"PSYCH-GSET-2019-DEC-P2-Q042": [
+"stem_not_found",
+66
+],
+"PSYCH-GSET-2019-DEC-P2-Q044": [
+"stem_not_found",
+74
+],
+"PSYCH-GSET-2021-DEC-P2-Q013": [
+"stem_not_found",
+68
+],
+"PSYCH-GSET-2021-DEC-P2-Q017": [
+"stem_not_found",
+61
+],
+"PSYCH-GSET-2021-DEC-P2-Q053": [
+"stem_not_found",
+65
+],
+"PSYCH-GSET-2021-DEC-P2-Q060": [
+"stem_not_found",
+68
+],
+"PSYCH-GSET-2021-DEC-P2-Q083": [
+"stem_not_found",
+66
+],
+"PSYCH-GSET-2022-NOV-P2-Q080": [
+"stem_not_found",
+68
+],
+"PSYCH-GSET-2024-DEC-P2-Q041": [
+"stem_not_found",
+70
+],
+"PSYCH-GSET-2025-NOV-P2-Q013": [
+"option_wording",
+98
+],
+"PSYCH-GSET-2025-NOV-P2-Q015": [
+"stem_partly_read",
+90
+],
+"PSYCH-GSET-2025-NOV-P2-Q025": [
+"option_wording",
+98
+],
+"PSYCH-GSET-2025-NOV-P2-Q033": [
+"stem_not_found",
+63
+],
+"PSYCH-GSET-2025-NOV-P2-Q034": [
+"stem_not_found",
+62
+],
+"PSYCH-GSET-2025-NOV-P2-Q039": [
+"stem_not_found",
+60
+],
+"PSYCH-GSET-2025-NOV-P2-Q042": [
+"option_wording",
+98
+],
+"PSYCH-GSET-2025-NOV-P2-Q061": [
+"option_wording",
+98
+],
+"PSYCH-GSET-2025-NOV-P2-Q069": [
+"codes_or_short_options",
+100
+],
+"PSYCH-GSET-2025-NOV-P2-Q070": [
+"option_wording",
+96
+],
+"PSYCH-GSET-2025-NOV-P2-Q071": [
+"option_wording",
+98
+],
+"PSYCH-GSET-2025-NOV-P2-Q074": [
+"stem_not_found",
+63
+],
+"PSYCH-GSET-2025-NOV-P2-Q090": [
+"stem_not_found",
+53
+],
+"PSYCH-GSET-2025-NOV-P2-Q096": [
+"option_wording",
+98
+],
+"PSYCH-GSET-2025-NOV-P2-Q098": [
+"stem_not_found",
+69
+],
+"GSET-LIS15-AUG17-Q005": [
+"stem_not_found",
+62
+],
+"GSET-LIS15-AUG17-Q019": [
+"stem_not_found",
+65
+],
+"GSET-LIS15-AUG17-Q033": [
+"stem_not_found",
+64
+],
+"GSET-LIS15-AUG17-Q039": [
+"stem_not_found",
+70
+],
+"GSET-LIS15-AUG17-Q040": [
+"stem_not_found",
+67
+],
+"GSET-LIS15-AUG17-Q046": [
+"stem_not_found",
+62
+],
+"GSET-LIS15-AUG17-Q049": [
+"stem_not_found",
+67
+],
+"GSET-LIS15-DEC02-Q026": [
+"stem_partly_read",
+84
+],
+"GSET-LIS15-DEC02-Q029": [
+"stem_not_found",
+79
+],
+"GSET-LIS15-DEC02-Q034": [
+"stem_not_found",
+68
+],
+"GSET-LIS15-DEC03-Q040": [
+"stem_not_found",
+70
+],
+"GSET-LIS15-DEC03-Q042": [
+"option_wording",
+100
+],
+"GSET-LIS15-DEC08-Q004": [
+"stem_not_found",
+64
+],
+"GSET-LIS15-DEC08-Q016": [
+"stem_not_found",
+63
+],
+"GSET-LIS15-DEC08-Q041": [
+"stem_not_found",
+67
+],
+"GSET-LIS15-DEC08-Q045": [
+"stem_not_found",
+75
+],
+"GSET-LIS15-DEC13-Q003": [
+"stem_not_found",
+71
+],
+"GSET-LIS15-DEC13-Q004": [
+"stem_not_found",
+69
+],
+"GSET-LIS15-DEC13-Q017": [
+"stem_not_found",
+73
+],
+"GSET-LIS15-DEC13-Q018": [
+"stem_not_found",
+57
+],
+"GSET-LIS15-DEC13-Q019": [
+"stem_not_found",
+64
+],
+"GSET-LIS15-DEC13-Q027": [
+"stem_not_found",
+0
+],
+"GSET-LIS15-DEC13-Q028": [
+"stem_not_found",
+0
+],
+"GSET-LIS15-DEC13-Q032": [
+"codes_or_short_options",
+100
+],
+"GSET-LIS15-DEC13-Q039": [
+"option_wording",
+100
+],
+"GSET-LIS15-DEC13-Q043": [
+"stem_not_found",
+61
+],
+"GSET-LIS15-DEC13-Q050": [
+"stem_not_found",
+65
+],
+"GSET-LIS15-DEC19-Q012": [
+"stem_not_found",
+0
+],
+"GSET-LIS15-DEC19-Q013": [
+"stem_not_found",
+74
+],
+"GSET-LIS15-DEC19-Q021": [
+"stem_not_found",
+71
+],
+"GSET-LIS15-DEC19-Q022": [
+"stem_partly_read",
+86
+],
+"GSET-LIS15-DEC19-Q027": [
+"stem_partly_read",
+81
+],
+"GSET-LIS15-DEC19-Q032": [
+"stem_not_found",
+76
+],
+"GSET-LIS15-DEC19-Q033": [
+"stem_not_found",
+75
+],
+"GSET-LIS15-DEC19-Q035": [
+"stem_not_found",
+67
+],
+"GSET-LIS15-DEC19-Q039": [
+"stem_not_found",
+64
+],
+"GSET-LIS15-DEC19-Q040": [
+"stem_not_found",
+69
+],
+"GSET-LIS15-DEC19-Q082": [
+"stem_not_found",
+77
+],
+"GSET-LIS15-DEC19-Q083": [
+"stem_not_found",
+76
+],
+"GSET-LIS15-DEC19-Q084": [
+"stem_not_found",
+73
+],
+"GSET-LIS15-DEC19-Q086": [
+"stem_not_found",
+68
+],
+"GSET-LIS15-DEC19-Q087": [
+"stem_not_found",
+68
+],
+"GSET-LIS15-DEC19-Q088": [
+"stem_not_found",
+64
+],
+"GSET-LIS15-DEC19-Q089": [
+"stem_not_found",
+62
+],
+"GSET-LIS15-DEC19-Q090": [
+"stem_not_found",
+61
+],
+"GSET-LIS15-DEC19-Q091": [
+"stem_not_found",
+68
+],
+"GSET-LIS15-DEC19-Q092": [
+"stem_not_found",
+65
+],
+"GSET-LIS15-DEC19-Q093": [
+"stem_not_found",
+65
+],
+"GSET-LIS15-DEC19-Q094": [
+"stem_not_found",
+63
+],
+"GSET-LIS15-DEC19-Q095": [
+"stem_not_found",
+60
+],
+"GSET-LIS15-DEC19-Q096": [
+"stem_not_found",
+70
+],
+"GSET-LIS15-DEC19-Q097": [
+"stem_not_found",
+68
+],
+"GSET-LIS15-DEC19-Q098": [
+"stem_not_found",
+66
+],
+"GSET-LIS15-DEC19-Q099": [
+"stem_not_found",
+64
+],
+"GSET-LIS15-DEC19-Q100": [
+"stem_not_found",
+62
+],
+"GSET-LIS15-DEC21-Q070": [
+"stem_partly_read",
+82
+],
+"GSET-LIS15-DEC21-Q081": [
+"stem_not_found",
+67
+],
+"GSET-LIS15-DEC21-Q082": [
+"stem_not_found",
+64
+],
+"GSET-LIS15-DEC21-Q090": [
+"stem_not_found",
+73
+],
+"GSET-LIS15-DEC21-Q091": [
+"stem_not_found",
+63
+],
+"GSET-LIS15-DEC21-Q092": [
+"stem_not_found",
+59
+],
+"GSET-LIS15-DEC21-Q093": [
+"stem_not_found",
+65
+],
+"GSET-LIS15-DEC21-Q094": [
+"stem_not_found",
+66
+],
+"GSET-LIS15-DEC21-Q095": [
+"stem_not_found",
+61
+],
+"GSET-LIS15-DEC21-Q096": [
+"stem_partly_read",
+81
+],
+"GSET-LIS15-DEC21-Q097": [
+"stem_not_found",
+66
+],
+"GSET-LIS15-DEC21-Q098": [
+"stem_not_found",
+66
+],
+"GSET-LIS15-DEC21-Q099": [
+"stem_not_found",
+62
+],
+"GSET-LIS15-DEC24-Q080": [
+"stem_not_found",
+60
+],
+"GSET-LIS15-DEC24-Q081": [
+"stem_not_found",
+72
+],
+"GSET-LIS15-DEC24-Q082": [
+"option_wording",
+100
+],
+"GSET-LIS15-DEC24-Q083": [
+"option_wording",
+100
+],
+"GSET-LIS15-DEC24-Q084": [
+"stem_not_found",
+63
+],
+"GSET-LIS15-DEC24-Q090": [
+"option_wording",
+98
+],
+"GSET-LIS15-DEC24-Q091": [
+"stem_not_found",
+59
+],
+"GSET-LIS15-DEC24-Q092": [
+"stem_not_found",
+56
+],
+"GSET-LIS15-DEC24-Q093": [
+"stem_not_found",
+67
+],
+"GSET-LIS15-DEC24-Q094": [
+"stem_not_found",
+56
+],
+"GSET-LIS15-DEC24-Q095": [
+"stem_not_found",
+58
+],
+"GSET-LIS15-DEC24-Q096": [
+"stem_not_found",
+59
+],
+"GSET-LIS15-DEC24-Q097": [
+"stem_not_found",
+60
+],
+"GSET-LIS15-DEC24-Q098": [
+"stem_not_found",
+58
+],
+"GSET-LIS15-DEC24-Q099": [
+"stem_partly_read",
+82
+],
+"GSET-LIS15-DEC24-Q100": [
+"stem_partly_read",
+81
+],
+"GSET-LIS15-JAN02-Q008": [
+"stem_not_found",
+68
+],
+"GSET-LIS15-JAN02-Q020": [
+"stem_not_found",
+72
+],
+"GSET-LIS15-JAN02-Q037": [
+"codes_or_short_options",
+98
+],
+"GSET-LIS15-JAN02-Q038": [
+"stem_partly_read",
+90
+],
+"GSET-LIS15-JAN02-Q041": [
+"stem_not_found",
+63
+],
+"GSET-LIS15-JAN02-Q045": [
+"codes_or_short_options",
+99
+],
+"GSET-LIS15-JAN02-Q047": [
+"stem_partly_read",
+86
+],
+"GSET-LIS15-JY04-Q021": [
+"option_wording",
+100
+],
+"GSET-LIS15-JY04-Q022": [
+"stem_not_found",
+73
+],
+"GSET-LIS15-JY04-Q039": [
+"stem_not_found",
+75
+],
+"GSET-LIS15-JY04-Q043": [
+"stem_partly_read",
+88
+],
+"GSET-LIS15-JY06-Q002": [
+"stem_not_found",
+73
+],
+"GSET-LIS15-JY06-Q008": [
+"stem_partly_read",
+81
+],
+"GSET-LIS15-JY06-Q020": [
+"option_wording",
+100
+],
+"GSET-LIS15-JY06-Q038": [
+"stem_partly_read",
+84
+],
+"GSET-LIS15-NOV22-Q037": [
+"stem_not_found",
+78
+],
+"GSET-LIS15-NOV22-Q090": [
+"stem_not_found",
+58
+],
+"GSET-LIS15-NOV22-Q091": [
+"stem_not_found",
+56
+],
+"GSET-LIS15-NOV22-Q092": [
+"stem_not_found",
+55
+],
+"GSET-LIS15-NOV22-Q093": [
+"stem_not_found",
+63
+],
+"GSET-LIS15-NOV22-Q094": [
+"stem_not_found",
+59
+],
+"GSET-LIS15-NOV22-Q095": [
+"stem_not_found",
+58
+],
+"GSET-LIS15-NOV22-Q096": [
+"stem_not_found",
+56
+],
+"GSET-LIS15-NOV22-Q097": [
+"stem_not_found",
+60
+],
+"GSET-LIS15-NOV22-Q098": [
+"stem_not_found",
+63
+],
+"GSET-LIS15-NOV22-Q099": [
+"stem_not_found",
+59
+],
+"GSET-LIS15-NOV22-Q100": [
+"stem_not_found",
+60
+],
+"GSET-LIS15-NOV23-Q020": [
+"stem_not_found",
+76
+],
+"GSET-LIS15-NOV23-Q081": [
+"stem_not_found",
+62
+],
+"GSET-LIS15-NOV23-Q082": [
+"stem_not_found",
+67
+],
+"GSET-LIS15-NOV23-Q088": [
+"stem_not_found",
+69
+],
+"GSET-LIS15-NOV23-Q089": [
+"stem_not_found",
+70
+],
+"GSET-LIS15-NOV23-Q090": [
+"stem_not_found",
+64
+],
+"GSET-LIS15-NOV23-Q091": [
+"stem_not_found",
+58
+],
+"GSET-LIS15-NOV23-Q092": [
+"stem_not_found",
+60
+],
+"GSET-LIS15-NOV23-Q093": [
+"stem_not_found",
+58
+],
+"GSET-LIS15-NOV23-Q094": [
+"stem_not_found",
+66
+],
+"GSET-LIS15-NOV23-Q095": [
+"stem_not_found",
+55
+],
+"GSET-LIS15-NOV23-Q096": [
+"stem_not_found",
+57
+],
+"GSET-LIS15-NOV23-Q097": [
+"stem_not_found",
+54
+],
+"GSET-LIS15-NOV23-Q098": [
+"stem_not_found",
+58
+],
+"GSET-LIS15-NOV23-Q099": [
+"stem_not_found",
+58
+],
+"GSET-LIS15-NOV23-Q100": [
+"stem_not_found",
+61
+],
+"GSET-LIS15-NOV25-Q056": [
+"stem_not_found",
+64
+],
+"GSET-LIS15-NOV25-Q092": [
+"stem_not_found",
+58
+],
+"GSET-LIS15-NOV25-Q093": [
+"stem_not_found",
+54
+],
+"GSET-LIS15-NOV25-Q094": [
+"stem_not_found",
+53
+],
+"GSET-LIS15-NOV25-Q095": [
+"stem_not_found",
+56
+],
+"GSET-LIS15-NOV25-Q096": [
+"stem_not_found",
+53
+],
+"GSET-LIS15-NOV25-Q097": [
+"stem_not_found",
+59
+],
+"GSET-LIS15-NOV25-Q098": [
+"stem_not_found",
+59
+],
+"GSET-LIS15-NOV25-Q099": [
+"stem_not_found",
+57
+],
+"GSET-LIS15-NOV25-Q100": [
+"stem_not_found",
+58
+],
+"GSET-LIS15-OCT10-Q010": [
+"stem_not_found",
+55
+],
+"GSET-LIS15-OCT10-Q021": [
+"stem_not_found",
+69
+],
+"GSET-LIS15-OCT10-Q026": [
+"stem_not_found",
+59
+],
+"GSET-LIS15-OCT10-Q047": [
+"stem_not_found",
+74
+],
+"GSET-LIS15-OCT11-Q005": [
+"stem_not_found",
+55
+],
+"GSET-LIS15-OCT11-Q025": [
+"stem_not_found",
+0
+],
+"GSET-LIS15-OCT11-Q027": [
+"stem_not_found",
+53
+],
+"GSET-LIS15-OCT14-Q004": [
+"stem_not_found",
+61
+],
+"GSET-LIS15-OCT14-Q015": [
+"stem_not_found",
+66
+],
+"GSET-LIS15-OCT14-Q025": [
+"stem_not_found",
+68
+],
+"GSET-LIS15-SEPT16-Q002": [
+"stem_not_found",
+71
+],
+"GSET-LIS15-SEPT16-Q006": [
+"codes_or_short_options",
+100
+],
+"GSET-LIS15-SEPT16-Q021": [
+"stem_not_found",
+67
+],
+"GSET-LIS15-SEPT16-Q033": [
+"stem_partly_read",
+82
+],
+"GSET-LIS15-SEPT16-Q035": [
+"stem_not_found",
+79
+],
+"GSET-LIS15-SEPT16-Q036": [
+"stem_not_found",
+67
+],
+"GSET-LIS15-SEPT16-Q038": [
+"codes_or_short_options",
+96
+],
+"GSET-LIS15-SEPT18-Q004": [
+"stem_not_found",
+79
+],
+"GSET-LIS15-SEPT18-Q013": [
+"stem_not_found",
+67
+],
+"GSET-LIS15-SEPT18-Q034": [
+"stem_not_found",
+77
+],
+"GSET-LIS15-SEPT18-Q042": [
+"codes_or_short_options",
+99
+],
+"GSET-LIS15-SEPT18-Q045": [
+"stem_not_found",
+61
+],
+"GSET-LIS15-SEPT18-Q054": [
+"stem_not_found",
+70
+],
+"GSET-LIS15-SEPT18-Q055": [
+"stem_not_found",
+66
+],
+"GSET-LIS15-SEPT18-Q056": [
+"stem_not_found",
+63
+],
+"GSET-LIS15-SEPT18-Q057": [
+"stem_not_found",
+64
+],
+"GSET-LIS15-SEPT18-Q058": [
+"stem_not_found",
+57
+],
+"GSET-LIS15-SEPT18-Q059": [
+"stem_not_found",
+65
+],
+"GSET-LIS15-SEPT18-Q060": [
+"stem_not_found",
+63
+],
+"GSET-LIS15-SEPT18-Q061": [
+"stem_not_found",
+61
+],
+"GSET-LIS15-SEPT18-Q062": [
+"stem_not_found",
+64
+],
+"GSET-LIS15-SEPT18-Q063": [
+"stem_not_found",
+62
+],
+"GSET-LIS15-SEPT18-Q064": [
+"stem_not_found",
+59
+],
+"GSET-LIS15-SEPT18-Q065": [
+"stem_not_found",
+60
+],
+"GSET-LIS15-SEPT18-Q066": [
+"stem_not_found",
+60
+],
+"GSET-LIS15-SEPT18-Q067": [
+"stem_not_found",
+61
+],
+"GSET-LIS15-SEPT18-Q068": [
+"stem_not_found",
+57
+],
+"GSET-LIS15-SEPT18-Q069": [
+"stem_not_found",
+60
+],
+"GSET-LIS15-SEPT18-Q070": [
+"stem_not_found",
+56
+],
+"GSET-LIS15-SEPT18-Q071": [
+"stem_not_found",
+65
+],
+"GSET-LIS15-SEPT18-Q072": [
+"stem_not_found",
+61
+],
+"GSET-LIS15-SEPT18-Q073": [
+"stem_not_found",
+57
+],
+"GSET-LIS15-SEPT18-Q074": [
+"stem_partly_read",
+88
+],
+"GSET-LIS15-SEPT18-Q075": [
+"stem_not_found",
+65
+],
+"GSET-LIS15-SEPT18-Q076": [
+"stem_not_found",
+62
+],
+"GSET-LIS15-SEPT18-Q077": [
+"stem_not_found",
+58
+],
+"GSET-LIS15-SEPT18-Q100": [
+"stem_not_found",
+72
+],
+"LAW-GSET-2017-AUG17-P2-Q026": [
+"stem_not_found",
+67
+],
+"LAW-GSET-2017-AUG17-P2-Q029": [
+"stem_not_found",
+71
+],
+"LAW-GSET-2017-AUG17-P2-Q035": [
+"stem_not_found",
+64
+],
+"LAW-GSET-2017-AUG17-P2-Q047": [
+"stem_not_found",
+64
+],
+"LAW-GSET-2002-DEC02-P2-Q026": [
+"stem_partly_read",
+88
+],
+"LAW-GSET-2002-DEC02-P2-Q038": [
+"stem_partly_read",
+90
+],
+"LAW-GSET-2002-DEC02-P2-Q042": [
+"stem_partly_read",
+88
+],
+"LAW-GSET-2003-DEC03-P2-Q023": [
+"option_wording",
+100
+],
+"LAW-GSET-2008-DEC08-P2-Q042": [
+"stem_not_found",
+52
+],
+"LAW-GSET-2008-DEC08-P2-Q048": [
+"stem_not_found",
+67
+],
+"LAW-GSET-2019-DEC19-P2-Q002": [
+"stem_not_found",
+66
+],
+"LAW-GSET-2019-DEC19-P2-Q003": [
+"stem_not_found",
+72
+],
+"LAW-GSET-2019-DEC19-P2-Q005": [
+"stem_not_found",
+78
+],
+"LAW-GSET-2019-DEC19-P2-Q008": [
+"stem_not_found",
+70
+],
+"LAW-GSET-2019-DEC19-P2-Q009": [
+"codes_or_short_options",
+92
+],
+"LAW-GSET-2019-DEC19-P2-Q013": [
+"stem_not_found",
+64
+],
+"LAW-GSET-2019-DEC19-P2-Q016": [
+"stem_not_found",
+63
+],
+"LAW-GSET-2019-DEC19-P2-Q020": [
+"stem_not_found",
+64
+],
+"LAW-GSET-2019-DEC19-P2-Q032": [
+"stem_not_found",
+66
+],
+"LAW-GSET-2019-DEC19-P2-Q037": [
+"stem_not_found",
+69
+],
+"LAW-GSET-2019-DEC19-P2-Q039": [
+"stem_not_found",
+67
+],
+"LAW-GSET-2019-DEC19-P2-Q043": [
+"stem_not_found",
+0
+],
+"LAW-GSET-2019-DEC19-P2-Q059": [
+"stem_not_found",
+64
+],
+"LAW-GSET-2019-DEC19-P2-Q062": [
+"stem_not_found",
+63
+],
+"LAW-GSET-2019-DEC19-P2-Q071": [
+"stem_not_found",
+65
+],
+"LAW-GSET-2019-DEC19-P2-Q073": [
+"stem_not_found",
+66
+],
+"LAW-GSET-2019-DEC19-P2-Q075": [
+"stem_not_found",
+68
+],
+"LAW-GSET-2021-DEC21-P2-Q002": [
+"stem_not_found",
+56
+],
+"LAW-GSET-2021-DEC21-P2-Q005": [
+"stem_not_found",
+52
+],
+"LAW-GSET-2021-DEC21-P2-Q014": [
+"stem_not_found",
+55
+],
+"LAW-GSET-2021-DEC21-P2-Q017": [
+"stem_not_found",
+48
+],
+"LAW-GSET-2021-DEC21-P2-Q028": [
+"stem_not_found",
+48
+],
+"LAW-GSET-2021-DEC21-P2-Q033": [
+"stem_not_found",
+55
+],
+"LAW-GSET-2021-DEC21-P2-Q035": [
+"stem_not_found",
+58
+],
+"LAW-GSET-2021-DEC21-P2-Q057": [
+"stem_not_found",
+54
+],
+"LAW-GSET-2021-DEC21-P2-Q061": [
+"stem_not_found",
+47
+],
+"LAW-GSET-2021-DEC21-P2-Q071": [
+"stem_not_found",
+65
+],
+"LAW-GSET-2024-DEC24-P2-Q005": [
+"stem_not_found",
+52
+],
+"LAW-GSET-2024-DEC24-P2-Q032": [
+"stem_not_found",
+62
+],
+"LAW-GSET-2024-DEC24-P2-Q036": [
+"stem_not_found",
+54
+],
+"LAW-GSET-2024-DEC24-P2-Q047": [
+"stem_not_found",
+51
+],
+"LAW-GSET-2024-DEC24-P2-Q048": [
+"stem_not_found",
+56
+],
+"LAW-GSET-2024-DEC24-P2-Q063": [
+"stem_not_found",
+66
+],
+"LAW-GSET-2024-DEC24-P2-Q072": [
+"stem_not_found",
+54
+],
+"LAW-GSET-2024-DEC24-P2-Q078": [
+"stem_not_found",
+47
+],
+"LAW-GSET-2002-JAN02-P2-Q048": [
+"stem_partly_read",
+83
+],
+"LAW-GSET-2002-JAN02-P2-Q049": [
+"stem_not_found",
+66
+],
+"LAW-GSET-2004-JY04-P2-Q016": [
+"stem_not_found",
+67
+],
+"LAW-GSET-2004-JY04-P2-Q030": [
+"stem_not_found",
+75
+],
+"LAW-GSET-2006-JY06-P2-Q010": [
+"stem_not_found",
+71
+],
+"LAW-GSET-2006-JY06-P2-Q036": [
+"stem_not_found",
+65
+],
+"LAW-GSET-2006-JY06-P2-Q045": [
+"option_wording",
+100
+],
+"LAW-GSET-2022-NOV22-P2-Q002": [
+"stem_not_found",
+54
+],
+"LAW-GSET-2022-NOV22-P2-Q011": [
+"stem_not_found",
+65
+],
+"LAW-GSET-2022-NOV22-P2-Q017": [
+"stem_not_found",
+70
+],
+"LAW-GSET-2022-NOV22-P2-Q020": [
+"stem_not_found",
+60
+],
+"LAW-GSET-2022-NOV22-P2-Q022": [
+"stem_not_found",
+68
+],
+"LAW-GSET-2022-NOV22-P2-Q026": [
+"stem_not_found",
+60
+],
+"LAW-GSET-2022-NOV22-P2-Q030": [
+"stem_not_found",
+65
+],
+"LAW-GSET-2022-NOV22-P2-Q040": [
+"stem_not_found",
+51
+],
+"LAW-GSET-2022-NOV22-P2-Q046": [
+"stem_not_found",
+66
+],
+"LAW-GSET-2022-NOV22-P2-Q057": [
+"stem_not_found",
+51
+],
+"LAW-GSET-2022-NOV22-P2-Q062": [
+"stem_not_found",
+75
+],
+"LAW-GSET-2022-NOV22-P2-Q071": [
+"stem_not_found",
+64
+],
+"LAW-GSET-2022-NOV22-P2-Q075": [
+"stem_not_found",
+63
+],
+"LAW-GSET-2022-NOV22-P2-Q079": [
+"stem_not_found",
+61
+],
+"LAW-GSET-2022-NOV22-P2-Q086": [
+"stem_not_found",
+45
+],
+"LAW-GSET-2022-NOV22-P2-Q090": [
+"stem_not_found",
+77
+],
+"LAW-GSET-2022-NOV22-P2-Q098": [
+"stem_not_found",
+73
+],
+"LAW-GSET-2023-NOV23-P2-Q013": [
+"stem_not_found",
+69
+],
+"LAW-GSET-2023-NOV23-P2-Q014": [
+"stem_not_found",
+67
+],
+"LAW-GSET-2023-NOV23-P2-Q015": [
+"stem_not_found",
+53
+],
+"LAW-GSET-2023-NOV23-P2-Q029": [
+"stem_not_found",
+68
+],
+"LAW-GSET-2023-NOV23-P2-Q037": [
+"stem_not_found",
+62
+],
+"LAW-GSET-2023-NOV23-P2-Q048": [
+"stem_not_found",
+64
+],
+"LAW-GSET-2023-NOV23-P2-Q060": [
+"stem_not_found",
+51
+],
+"LAW-GSET-2023-NOV23-P2-Q061": [
+"stem_not_found",
+54
+],
+"LAW-GSET-2023-NOV23-P2-Q073": [
+"stem_not_found",
+72
+],
+"LAW-GSET-2023-NOV23-P2-Q079": [
+"stem_not_found",
+73
+],
+"LAW-GSET-2025-NOV25-P2-Q006": [
+"stem_not_found",
+50
+],
+"LAW-GSET-2025-NOV25-P2-Q008": [
+"stem_not_found",
+52
+],
+"LAW-GSET-2025-NOV25-P2-Q029": [
+"stem_not_found",
+69
+],
+"LAW-GSET-2025-NOV25-P2-Q037": [
+"stem_not_found",
+49
+],
+"LAW-GSET-2025-NOV25-P2-Q039": [
+"stem_not_found",
+51
+],
+"LAW-GSET-2025-NOV25-P2-Q072": [
+"stem_not_found",
+68
+],
+"LAW-GSET-2025-NOV25-P2-Q080": [
+"stem_not_found",
+73
+],
+"LAW-GSET-2025-NOV25-P2-Q090": [
+"stem_not_found",
+55
+],
+"LAW-GSET-2010-OCT10-P2-Q011": [
+"stem_not_found",
+55
+],
+"LAW-GSET-2010-OCT10-P2-Q031": [
+"stem_not_found",
+63
+],
+"LAW-GSET-2010-OCT10-P2-Q047": [
+"stem_not_found",
+76
+],
+"LAW-GSET-2011-OCT11-P2-Q010": [
+"stem_not_found",
+53
+],
+"LAW-GSET-2011-OCT11-P2-Q012": [
+"option_wording",
+100
+],
+"LAW-GSET-2011-OCT11-P2-Q038": [
+"stem_not_found",
+52
+],
+"LAW-GSET-2011-OCT11-P2-Q043": [
+"stem_not_found",
+49
+],
+"LAW-GSET-2014-OCT14-P2-Q008": [
+"codes_or_short_options",
+100
+],
+"LAW-GSET-2014-OCT14-P2-Q042": [
+"stem_not_found",
+69
+],
+"LAW-GSET-2016-SEPT16-P2-Q043": [
+"stem_not_found",
+70
+],
+"LAW-GSET-2018-SEPT18-P2-Q008": [
+"stem_not_found",
+68
+],
+"LAW-GSET-2018-SEPT18-P2-Q018": [
+"stem_not_found",
+63
+],
+"LAW-GSET-2018-SEPT18-P2-Q036": [
+"stem_not_found",
+67
+],
+"LAW-GSET-2018-SEPT18-P2-Q041": [
+"stem_not_found",
+64
+],
+"LAW-GSET-2018-SEPT18-P2-Q047": [
+"stem_not_found",
+70
+],
+"LAW-GSET-2018-SEPT18-P2-Q069": [
+"stem_not_found",
+63
+],
+"LAW-GSET-2018-SEPT18-P2-Q075": [
+"stem_not_found",
+62
+],
+"LAW-GSET-2018-SEPT18-P2-Q090": [
+"stem_not_found",
+67
+],
+"LAW-GSET-2018-SEPT18-P2-Q097": [
+"stem_not_found",
+70
+],
+"GSET_2003_12_P2_Q001": [
+"option_wording",
+99
+],
+"GSET_2003_12_P2_Q008": [
+"stem_not_found",
+76
+],
+"GSET_2008_12_P2_Q017": [
+"option_wording",
+100
+],
+"GSET_2019_12_P2_Q015": [
+"stem_not_found",
+72
+],
+"GSET_2019_12_P2_Q035": [
+"stem_not_found",
+67
+],
+"GSET_2019_12_P2_Q060": [
+"stem_partly_read",
+87
+],
+"GSET_2019_12_P2_Q086": [
+"codes_or_short_options",
+98
+],
+"GSET_2019_12_P2_Q099": [
+"stem_not_found",
+71
+],
+"GSET_2019_12_P2_Q100": [
+"stem_not_found",
+0
+],
+"GSET_2021_12_P2_Q009": [
+"stem_not_found",
+53
+],
+"GSET_2021_12_P2_Q038": [
+"option_wording",
+100
+],
+"GSET_2021_12_P2_Q061": [
+"stem_not_found",
+54
+],
+"GSET_2021_12_P2_Q073": [
+"stem_not_found",
+67
+],
+"GSET_2024_12_P2_Q027": [
+"stem_not_found",
+57
+],
+"GSET_2024_12_P2_Q031": [
+"stem_not_found",
+55
+],
+"GSET_2024_12_P2_Q034": [
+"stem_not_found",
+58
+],
+"GSET_2024_12_P2_Q044": [
+"stem_not_found",
+58
+],
+"GSET_2024_12_P2_Q050": [
+"stem_not_found",
+72
+],
+"GSET_2024_12_P2_Q071": [
+"stem_partly_read",
+82
+],
+"GSET_2024_12_P2_Q078": [
+"stem_not_found",
+57
+],
+"GSET_2024_12_P2_Q100": [
+"stem_not_found",
+59
+],
+"GSET_2004_07_P2_Q001": [
+"stem_not_found",
+78
+],
+"GSET_2004_07_P2_Q005": [
+"stem_not_found",
+78
+],
+"GSET_2004_07_P2_Q012": [
+"stem_not_found",
+73
+],
+"GSET_2004_07_P2_Q017": [
+"stem_partly_read",
+84
+],
+"GSET_2004_07_P2_Q020": [
+"stem_not_found",
+75
+],
+"GSET_2004_07_P2_Q023": [
+"codes_or_short_options",
+99
+],
+"GSET_2004_07_P2_Q031": [
+"stem_not_found",
+78
+],
+"GSET_2004_07_P2_Q041": [
+"codes_or_short_options",
+99
+],
+"GSET_2022_11_P2_Q022": [
+"stem_not_found",
+71
+],
+"GSET_2022_11_P2_Q025": [
+"codes_or_short_options",
+100
+],
+"GSET_2022_11_P2_Q042": [
+"stem_not_found",
+57
+],
+"GSET_2022_11_P2_Q080": [
+"stem_not_found",
+69
+],
+"GSET_2022_11_P2_Q086": [
+"stem_not_found",
+64
+],
+"GSET_2023_11_P2_Q015": [
+"stem_not_found",
+60
+],
+"GSET_2023_11_P2_Q026": [
+"stem_not_found",
+59
+],
+"GSET_2023_11_P2_Q035": [
+"stem_not_found",
+67
+],
+"GSET_2023_11_P2_Q065": [
+"stem_not_found",
+61
+],
+"GSET_2023_11_P2_Q068": [
+"stem_not_found",
+54
+],
+"GSET_2023_11_P2_Q099": [
+"stem_not_found",
+53
+],
+"GSET_2025_11_P2_Q007": [
+"stem_not_found",
+56
+],
+"GSET_2025_11_P2_Q024": [
+"stem_not_found",
+79
+],
+"GSET_2025_11_P2_Q025": [
+"stem_partly_read",
+80
+],
+"GSET_2025_11_P2_Q032": [
+"stem_not_found",
+57
+],
+"GSET_2025_11_P2_Q041": [
+"stem_not_found",
+59
+],
+"GSET_2025_11_P2_Q050": [
+"stem_partly_read",
+84
+],
+"GSET_2025_11_P2_Q072": [
+"stem_partly_read",
+80
+],
+"GSET_2025_11_P2_Q079": [
+"stem_not_found",
+58
+],
+"GSET_2025_11_P2_Q098": [
+"stem_not_found",
+59
+],
+"GSET_2025_11_P2_Q100": [
+"stem_not_found",
+65
+],
+"GSET_2011_10_P2_Q018": [
+"stem_not_found",
+71
+],
+"GSET_2014_10_P2_Q022": [
+"stem_not_found",
+72
+],
+"GSET_2014_10_P2_Q045": [
+"stem_not_found",
+62
+],
+"GSET_2013_09_P2_Q013": [
+"stem_not_found",
+66
+],
+"GSET_2016_09_P2_Q005": [
+"stem_not_found",
+62
+],
+"GSET_2016_09_P2_Q010": [
+"stem_not_found",
+63
+],
+"GSET_2016_09_P2_Q013": [
+"stem_not_found",
+75
+],
+"GSET_2016_09_P2_Q016": [
+"stem_partly_read",
+83
+],
+"GSET_2016_09_P2_Q019": [
+"stem_not_found",
+67
+],
+"GSET_2016_09_P2_Q040": [
+"stem_not_found",
+64
+],
+"GSET_2016_09_P2_Q042": [
+"stem_not_found",
+64
+],
+"GSET_2018_09_P2_Q006": [
+"stem_partly_read",
+82
+],
+"GSET_2018_09_P2_Q013": [
+"stem_not_found",
+65
+],
+"GSET_2018_09_P2_Q017": [
+"stem_not_found",
+74
+],
+"GSET_2018_09_P2_Q019": [
+"stem_not_found",
+0
+],
+"GSET_2018_09_P2_Q044": [
+"stem_not_found",
+0
+],
+"GSET_2018_09_P2_Q075": [
+"stem_not_found",
+71
+],
+"GSET_2018_09_P2_Q076": [
+"stem_not_found",
+77
+],
+"GSET_2018_09_P2_Q100": [
+"codes_or_short_options",
+100
+],
+"management_aug17_q15": [
+"codes_or_short_options",
+100
+],
+"management_aug17_q20": [
+"stem_partly_read",
+83
+],
+"management_aug17_q34": [
+"option_wording",
+100
+],
+"management_aug17_q35": [
+"stem_partly_read",
+83
+],
+"management_aug17_q36": [
+"stem_partly_read",
+85
+],
+"management_aug17_q37": [
+"stem_partly_read",
+89
+],
+"management_dec19_q30": [
+"stem_partly_read",
+85
+],
+"management_dec19_q31": [
+"codes_or_short_options",
+100
+],
+"management_dec19_q41": [
+"stem_partly_read",
+84
+],
+"management_dec19_q42": [
+"stem_not_found",
+69
+],
+"management_dec19_q63": [
+"stem_partly_read",
+85
+],
+"management_dec21_q85": [
+"option_wording",
+100
+],
+"management_dec24_q47": [
+"codes_or_short_options",
+100
+],
+"management_nov22_q22": [
+"stem_not_found",
+0
+],
+"management_nov22_q25": [
+"option_wording",
+100
+],
+"management_nov25_q43": [
+"option_wording",
+100
+],
+"management_sep16_q9": [
+"stem_not_found",
+68
+],
+"management_sep18_q4": [
+"stem_partly_read",
+86
+],
+"management_sep18_q7": [
+"codes_or_short_options",
+95
+],
+"management_sep18_q12": [
+"stem_partly_read",
+80
+],
+"management_sep18_q28": [
+"stem_not_found",
+51
+],
+"management_sep18_q29": [
+"option_wording",
+92
+],
+"management_sep18_q30": [
+"stem_not_found",
+64
+],
+"management_sep18_q31": [
+"option_wording",
+98
+],
+"management_sep18_q32": [
+"option_wording",
+100
+],
+"management_sep18_q36": [
+"option_wording",
+100
+],
+"management_sep18_q39": [
+"stem_not_found",
+57
+],
+"management_sep18_q40": [
+"option_wording",
+100
+],
+"management_sep18_q41": [
+"option_wording",
+100
+],
+"management_sep18_q42": [
+"option_wording",
+97
+],
+"management_sep18_q43": [
+"option_wording",
+100
+],
+"management_sep18_q44": [
+"codes_or_short_options",
+95
+],
+"management_sep18_q45": [
+"codes_or_short_options",
+98
+],
+"management_sep18_q52": [
+"stem_partly_read",
+83
+],
+"management_sep18_q53": [
+"stem_partly_read",
+91
+],
+"management_sep18_q54": [
+"stem_partly_read",
+87
+],
+"management_sep18_q56": [
+"option_wording",
+95
+],
+"management_sep18_q68": [
+"stem_not_found",
+71
+],
+"management_sep18_q77": [
+"stem_partly_read",
+91
+],
+"management_sep18_q89": [
+"stem_partly_read",
+90
+],
+"management_sep18_q94": [
+"stem_partly_read",
+91
+],
+"management_sep18_q100": [
+"stem_not_found",
+79
+],
+"GSET-ES-201912-Q004": [
+"stem_partly_read",
+80
+],
+"GSET-ES-201912-Q006": [
+"codes_or_short_options",
+100
+],
+"GSET-ES-201912-Q009": [
+"stem_partly_read",
+87
+],
+"GSET-ES-201912-Q030": [
+"codes_or_short_options",
+99
+],
+"GSET-ES-201912-Q035": [
+"stem_not_found",
+79
+],
+"GSET-ES-201912-Q036": [
+"option_wording",
+97
+],
+"GSET-ES-201912-Q051": [
+"stem_not_found",
+73
+],
+"GSET-ES-201912-Q052": [
+"stem_partly_read",
+81
+],
+"GSET-ES-201912-Q054": [
+"option_wording",
+96
+],
+"GSET-ES-201912-Q061": [
+"stem_partly_read",
+91
+],
+"GSET-ES-201912-Q068": [
+"stem_not_found",
+69
+],
+"GSET-ES-201912-Q069": [
+"stem_partly_read",
+90
+],
+"GSET-ES-201912-Q070": [
+"stem_not_found",
+68
+],
+"GSET-ES-201912-Q072": [
+"stem_partly_read",
+83
+],
+"GSET-ES-201912-Q078": [
+"stem_partly_read",
+80
+],
+"GSET-ES-201912-Q079": [
+"stem_not_found",
+76
+],
+"GSET-ES-201912-Q081": [
+"stem_not_found",
+70
+],
+"GSET-ES-201912-Q084": [
+"codes_or_short_options",
+100
+],
+"GSET-ES-201912-Q088": [
+"stem_not_found",
+64
+],
+"GSET-ES-201912-Q090": [
+"stem_partly_read",
+84
+],
+"GSET-ES-201912-Q093": [
+"stem_not_found",
+76
+],
+"GSET-ES-202112-Q004": [
+"option_wording",
+95
+],
+"GSET-ES-202112-Q051": [
+"codes_or_short_options",
+100
+],
+"GSET-ES-202112-Q072": [
+"option_wording",
+100
+],
+"GSET-ES-202112-Q086": [
+"codes_or_short_options",
+98
+],
+"GSET-ES-202112-Q087": [
+"codes_or_short_options",
+99
+],
+"GSET-ES-202112-Q090": [
+"codes_or_short_options",
+100
+],
+"GSET-ES-202412-Q013": [
+"codes_or_short_options",
+100
+],
+"GSET-ES-202412-Q044": [
+"codes_or_short_options",
+100
+],
+"GSET-ES-202412-Q056": [
+"stem_partly_read",
+84
+],
+"GSET-ES-202412-Q058": [
+"stem_partly_read",
+88
+],
+"GSET-ES-202412-Q064": [
+"stem_partly_read",
+81
+],
+"GSET-ES-202412-Q081": [
+"codes_or_short_options",
+98
+],
+"GSET-ES-202412-Q085": [
+"codes_or_short_options",
+100
+],
+"GSET-ES-202412-Q097": [
+"option_wording",
+100
+],
+"GSET-ES-202211-Q004": [
+"option_wording",
+100
+],
+"GSET-ES-202211-Q035": [
+"stem_not_found",
+73
+],
+"GSET-ES-202211-Q071": [
+"option_wording",
+98
+],
+"GSET-ES-202211-Q072": [
+"option_wording",
+100
+],
+"GSET-ES-202211-Q083": [
+"codes_or_short_options",
+100
+],
+"GSET-ES-202211-Q087": [
+"codes_or_short_options",
+99
+],
+"GSET-ES-202211-Q092": [
+"stem_partly_read",
+84
+],
+"GSET-ES-202211-Q093": [
+"stem_not_found",
+79
+],
+"GSET-ES-202311-Q012": [
+"stem_partly_read",
+83
+],
+"GSET-ES-202311-Q015": [
+"codes_or_short_options",
+100
+],
+"GSET-ES-202311-Q028": [
+"stem_partly_read",
+83
+],
+"GSET-ES-202311-Q044": [
+"codes_or_short_options",
+99
+],
+"GSET-ES-202311-Q047": [
+"stem_partly_read",
+82
+],
+"GSET-ES-202311-Q066": [
+"codes_or_short_options",
+95
+],
+"GSET-ES-202311-Q070": [
+"codes_or_short_options",
+100
+],
+"GSET-ES-202311-Q091": [
+"codes_or_short_options",
+100
+],
+"GSET-ES-202511-Q056": [
+"option_wording",
+100
+],
+"GSET-ES-202511-Q065": [
+"option_wording",
+100
+],
+"GSET-ES-202511-Q098": [
+"option_wording",
+98
+],
+"PE-GSET-2017-AUG17-P2-Q003": [
+"stem_not_found",
+65
+],
+"PE-GSET-2017-AUG17-P2-Q004": [
+"stem_not_found",
+60
+],
+"PE-GSET-2017-AUG17-P2-Q013": [
+"stem_not_found",
+65
+],
+"PE-GSET-2017-AUG17-P2-Q042": [
+"stem_not_found",
+49
+],
+"PE-GSET-2017-AUG17-P2-Q045": [
+"stem_not_found",
+71
+],
+"PE-GSET-2017-AUG17-P2-Q050": [
+"stem_not_found",
+67
+],
+"PE-GSET-2002-DEC02-P2-Q010": [
+"codes_or_short_options",
+100
+],
+"PE-GSET-2002-DEC02-P2-Q045": [
+"stem_not_found",
+64
+],
+"PE-GSET-2002-DEC02-P2-Q046": [
+"stem_not_found",
+62
+],
+"PE-GSET-2002-DEC02-P2-Q047": [
+"stem_not_found",
+52
+],
+"PE-GSET-2002-DEC02-P2-Q048": [
+"stem_not_found",
+62
+],
+"PE-GSET-2002-DEC02-P2-Q049": [
+"stem_not_found",
+64
+],
+"PE-GSET-2002-DEC02-P2-Q050": [
+"stem_not_found",
+62
+],
+"PE-GSET-2003-DEC03-P2-Q006": [
+"option_wording",
+100
+],
+"PE-GSET-2003-DEC03-P2-Q046": [
+"stem_not_found",
+69
+],
+"PE-GSET-2003-DEC03-P2-Q047": [
+"stem_not_found",
+73
+],
+"PE-GSET-2003-DEC03-P2-Q048": [
+"stem_not_found",
+64
+],
+"PE-GSET-2003-DEC03-P2-Q049": [
+"stem_not_found",
+54
+],
+"PE-GSET-2003-DEC03-P2-Q050": [
+"stem_not_found",
+56
+],
+"PE-GSET-2008-DEC08-P2-Q037": [
+"stem_not_found",
+65
+],
+"PE-GSET-2008-DEC08-P2-Q047": [
+"stem_partly_read",
+86
+],
+"PE-GSET-2008-DEC08-P2-Q048": [
+"stem_not_found",
+62
+],
+"PE-GSET-2008-DEC08-P2-Q049": [
+"stem_not_found",
+58
+],
+"PE-GSET-2008-DEC08-P2-Q050": [
+"stem_partly_read",
+87
+],
+"PE-GSET-2019-DEC19-P2-Q003": [
+"stem_not_found",
+79
+],
+"PE-GSET-2019-DEC19-P2-Q004": [
+"stem_partly_read",
+86
+],
+"PE-GSET-2019-DEC19-P2-Q006": [
+"stem_not_found",
+73
+],
+"PE-GSET-2019-DEC19-P2-Q007": [
+"stem_not_found",
+66
+],
+"PE-GSET-2019-DEC19-P2-Q015": [
+"stem_not_found",
+67
+],
+"PE-GSET-2019-DEC19-P2-Q017": [
+"stem_not_found",
+75
+],
+"PE-GSET-2019-DEC19-P2-Q018": [
+"stem_not_found",
+68
+],
+"PE-GSET-2019-DEC19-P2-Q031": [
+"stem_not_found",
+66
+],
+"PE-GSET-2019-DEC19-P2-Q032": [
+"stem_not_found",
+74
+],
+"PE-GSET-2019-DEC19-P2-Q035": [
+"stem_not_found",
+70
+],
+"PE-GSET-2019-DEC19-P2-Q036": [
+"stem_not_found",
+71
+],
+"PE-GSET-2019-DEC19-P2-Q043": [
+"stem_not_found",
+68
+],
+"PE-GSET-2019-DEC19-P2-Q045": [
+"stem_not_found",
+67
+],
+"PE-GSET-2019-DEC19-P2-Q062": [
+"stem_not_found",
+71
+],
+"PE-GSET-2019-DEC19-P2-Q069": [
+"stem_not_found",
+66
+],
+"PE-GSET-2019-DEC19-P2-Q070": [
+"stem_not_found",
+60
+],
+"PE-GSET-2019-DEC19-P2-Q081": [
+"stem_not_found",
+72
+],
+"PE-GSET-2019-DEC19-P2-Q083": [
+"stem_not_found",
+64
+],
+"PE-GSET-2019-DEC19-P2-Q084": [
+"stem_not_found",
+70
+],
+"PE-GSET-2019-DEC19-P2-Q085": [
+"stem_not_found",
+68
+],
+"PE-GSET-2019-DEC19-P2-Q091": [
+"stem_partly_read",
+81
+],
+"PE-GSET-2019-DEC19-P2-Q095": [
+"stem_not_found",
+73
+],
+"PE-GSET-2019-DEC19-P2-Q097": [
+"stem_not_found",
+67
+],
+"PE-GSET-2021-DEC21-P2-Q025": [
+"stem_partly_read",
+86
+],
+"PE-GSET-2021-DEC21-P2-Q029": [
+"option_wording",
+100
+],
+"PE-GSET-2021-DEC21-P2-Q040": [
+"stem_not_found",
+57
+],
+"PE-GSET-2021-DEC21-P2-Q041": [
+"stem_not_found",
+70
+],
+"PE-GSET-2021-DEC21-P2-Q045": [
+"stem_not_found",
+64
+],
+"PE-GSET-2021-DEC21-P2-Q047": [
+"option_wording",
+100
+],
+"PE-GSET-2021-DEC21-P2-Q052": [
+"stem_not_found",
+69
+],
+"PE-GSET-2021-DEC21-P2-Q058": [
+"option_wording",
+100
+],
+"PE-GSET-2021-DEC21-P2-Q070": [
+"option_wording",
+100
+],
+"PE-GSET-2021-DEC21-P2-Q074": [
+"option_wording",
+100
+],
+"PE-GSET-2021-DEC21-P2-Q081": [
+"option_wording",
+100
+],
+"PE-GSET-2021-DEC21-P2-Q089": [
+"codes_or_short_options",
+100
+],
+"PE-GSET-2024-DEC24-P2-Q019": [
+"stem_not_found",
+57
+],
+"PE-GSET-2024-DEC24-P2-Q020": [
+"stem_not_found",
+49
+],
+"PE-GSET-2024-DEC24-P2-Q030": [
+"stem_not_found",
+50
+],
+"PE-GSET-2024-DEC24-P2-Q039": [
+"stem_not_found",
+52
+],
+"PE-GSET-2024-DEC24-P2-Q060": [
+"stem_not_found",
+50
+],
+"PE-GSET-2024-DEC24-P2-Q066": [
+"stem_not_found",
+65
+],
+"PE-GSET-2024-DEC24-P2-Q069": [
+"stem_not_found",
+54
+],
+"PE-GSET-2024-DEC24-P2-Q070": [
+"stem_not_found",
+53
+],
+"PE-GSET-2002-JAN02-P2-Q046": [
+"stem_not_found",
+64
+],
+"PE-GSET-2002-JAN02-P2-Q047": [
+"stem_not_found",
+67
+],
+"PE-GSET-2002-JAN02-P2-Q048": [
+"stem_not_found",
+48
+],
+"PE-GSET-2002-JAN02-P2-Q049": [
+"stem_not_found",
+59
+],
+"PE-GSET-2002-JAN02-P2-Q050": [
+"stem_not_found",
+60
+],
+"PE-GSET-2004-JY04-P2-Q009": [
+"codes_or_short_options",
+100
+],
+"PE-GSET-2004-JY04-P2-Q012": [
+"codes_or_short_options",
+100
+],
+"PE-GSET-2004-JY04-P2-Q047": [
+"stem_not_found",
+75
+],
+"PE-GSET-2004-JY04-P2-Q048": [
+"stem_not_found",
+66
+],
+"PE-GSET-2004-JY04-P2-Q049": [
+"stem_not_found",
+64
+],
+"PE-GSET-2004-JY04-P2-Q050": [
+"stem_not_found",
+61
+],
+"PE-GSET-2006-JY06-P2-Q045": [
+"stem_partly_read",
+90
+],
+"PE-GSET-2006-JY06-P2-Q047": [
+"stem_not_found",
+75
+],
+"PE-GSET-2006-JY06-P2-Q048": [
+"stem_not_found",
+60
+],
+"PE-GSET-2006-JY06-P2-Q049": [
+"stem_not_found",
+59
+],
+"PE-GSET-2006-JY06-P2-Q050": [
+"stem_not_found",
+57
+],
+"PE-GSET-2022-NOV22-P2-Q018": [
+"stem_not_found",
+71
+],
+"PE-GSET-2022-NOV22-P2-Q022": [
+"stem_partly_read",
+88
+],
+"PE-GSET-2022-NOV22-P2-Q027": [
+"stem_partly_read",
+91
+],
+"PE-GSET-2022-NOV22-P2-Q055": [
+"stem_not_found",
+71
+],
+"PE-GSET-2022-NOV22-P2-Q090": [
+"codes_or_short_options",
+100
+],
+"PE-GSET-2022-NOV22-P2-Q094": [
+"stem_not_found",
+55
+],
+"PE-GSET-2023-NOV23-P2-Q051": [
+"stem_not_found",
+54
+],
+"PE-GSET-2023-NOV23-P2-Q067": [
+"stem_not_found",
+72
+],
+"PE-GSET-2023-NOV23-P2-Q068": [
+"stem_not_found",
+54
+],
+"PE-GSET-2023-NOV23-P2-Q072": [
+"stem_not_found",
+52
+],
+"PE-GSET-2023-NOV23-P2-Q082": [
+"stem_not_found",
+79
+],
+"PE-GSET-2023-NOV23-P2-Q089": [
+"stem_not_found",
+70
+],
+"PE-GSET-2025-NOV25-P2-Q007": [
+"stem_not_found",
+55
+],
+"PE-GSET-2025-NOV25-P2-Q040": [
+"stem_not_found",
+62
+],
+"PE-GSET-2010-OCT10-P2-Q024": [
+"codes_or_short_options",
+100
+],
+"PE-GSET-2010-OCT10-P2-Q050": [
+"stem_not_found",
+57
+],
+"PE-GSET-2016-SEPT16-P2-Q021": [
+"stem_not_found",
+66
+],
+"PE-GSET-2018-SEPT18-P2-Q003": [
+"stem_not_found",
+74
+],
+"PE-GSET-2018-SEPT18-P2-Q011": [
+"stem_not_found",
+67
+],
+"PE-GSET-2018-SEPT18-P2-Q033": [
+"stem_not_found",
+76
+],
+"PE-GSET-2018-SEPT18-P2-Q035": [
+"stem_not_found",
+68
+],
+"PE-GSET-2018-SEPT18-P2-Q048": [
+"stem_not_found",
+70
+],
+"PE-GSET-2018-SEPT18-P2-Q052": [
+"stem_not_found",
+72
+],
+"PE-GSET-2018-SEPT18-P2-Q055": [
+"stem_not_found",
+68
+],
+"PE-GSET-2018-SEPT18-P2-Q064": [
+"stem_not_found",
+66
+],
+"PE-GSET-2018-SEPT18-P2-Q069": [
+"stem_not_found",
+68
+],
+"PE-GSET-2018-SEPT18-P2-Q075": [
+"stem_not_found",
+73
+],
+"PE-GSET-2018-SEPT18-P2-Q087": [
+"stem_not_found",
+67
+],
+"PE-GSET-2018-SEPT18-P2-Q088": [
+"stem_not_found",
+63
+],
+"PE-GSET-2018-SEPT18-P2-Q089": [
+"stem_not_found",
+78
+],
+"PE-GSET-2018-SEPT18-P2-Q090": [
+"stem_not_found",
+65
+],
+"PE-GSET-2018-SEPT18-P2-Q095": [
+"stem_not_found",
+55
+],
+"PE-GSET-2018-SEPT18-P2-Q100": [
+"stem_not_found",
+61
+],
+"GSET-HOM23-AUG2017-Q020": [
+"stem_not_found",
+75
+],
+"GSET-HOM23-DEC2008-Q050": [
+"codes_or_short_options",
+100
+],
+"GSET-HOM23-DEC2019-Q004": [
+"stem_not_found",
+60
+],
+"GSET-HOM23-DEC2019-Q014": [
+"stem_not_found",
+59
+],
+"GSET-HOM23-DEC2019-Q019": [
+"stem_not_found",
+78
+],
+"GSET-HOM23-DEC2019-Q024": [
+"stem_partly_read",
+83
+],
+"GSET-HOM23-DEC2019-Q028": [
+"stem_not_found",
+77
+],
+"GSET-HOM23-DEC2019-Q033": [
+"stem_not_found",
+52
+],
+"GSET-HOM23-DEC2019-Q044": [
+"stem_not_found",
+74
+],
+"GSET-HOM23-DEC2019-Q054": [
+"stem_not_found",
+52
+],
+"GSET-HOM23-DEC2019-Q072": [
+"stem_not_found",
+65
+],
+"GSET-HOM23-DEC2019-Q074": [
+"stem_not_found",
+63
+],
+"GSET-HOM23-DEC2019-Q084": [
+"stem_partly_read",
+82
+],
+"GSET-HOM23-DEC2019-Q087": [
+"stem_not_found",
+66
+],
+"GSET-HOM23-DEC2019-Q088": [
+"codes_or_short_options",
+97
+],
+"GSET-HOM23-DEC2021-Q014": [
+"stem_partly_read",
+83
+],
+"GSET-HOM23-DEC2021-Q047": [
+"stem_not_found",
+78
+],
+"GSET-HOM23-DEC2021-Q048": [
+"stem_not_found",
+66
+],
+"GSET-HOM23-DEC2024-Q013": [
+"stem_not_found",
+63
+],
+"GSET-HOM23-JUL2004-Q015": [
+"option_wording",
+100
+],
+"GSET-HOM23-JUL2006-Q032": [
+"stem_not_found",
+68
+],
+"GSET-HOM23-NOV2022-Q047": [
+"stem_not_found",
+64
+],
+"GSET-HOM23-NOV2025-Q023": [
+"stem_not_found",
+56
+],
+"GSET-HOM23-NOV2025-Q025": [
+"stem_not_found",
+79
+],
+"GSET-HOM23-NOV2025-Q050": [
+"stem_not_found",
+51
+],
+"GSET-HOM23-NOV2025-Q057": [
+"stem_not_found",
+51
+],
+"GSET-HOM23-NOV2025-Q091": [
+"stem_not_found",
+51
+],
+"GSET-HOM23-OCT2014-Q042": [
+"stem_not_found",
+70
+],
+"GSET-HOM23-SEP2013-Q010": [
+"stem_partly_read",
+91
+],
+"GSET-HOM23-SEP2016-Q002": [
+"codes_or_short_options",
+100
+],
+"GSET-HOM23-SEP2018-Q004": [
+"stem_not_found",
+74
+],
+"GSET-HOM23-SEP2018-Q005": [
+"stem_not_found",
+71
+],
+"GSET-HOM23-SEP2018-Q007": [
+"stem_not_found",
+76
+],
+"GSET-HOM23-SEP2018-Q008": [
+"stem_not_found",
+69
+],
+"GSET-HOM23-SEP2018-Q013": [
+"stem_not_found",
+64
+],
+"GSET-HOM23-SEP2018-Q015": [
+"stem_not_found",
+76
+],
+"GSET-HOM23-SEP2018-Q016": [
+"stem_partly_read",
+91
+],
+"GSET-HOM23-SEP2018-Q017": [
+"stem_partly_read",
+83
+],
+"GSET-HOM23-SEP2018-Q023": [
+"stem_not_found",
+68
+],
+"GSET-HOM23-SEP2018-Q030": [
+"stem_partly_read",
+81
+],
+"GSET-HOM23-SEP2018-Q032": [
+"stem_not_found",
+76
+],
+"GSET-HOM23-SEP2018-Q039": [
+"stem_partly_read",
+82
+],
+"GSET-HOM23-SEP2018-Q044": [
+"stem_not_found",
+79
+],
+"GSET-HOM23-SEP2018-Q046": [
+"stem_not_found",
+71
+],
+"GSET-HOM23-SEP2018-Q048": [
+"stem_not_found",
+67
+],
+"GSET-HOM23-SEP2018-Q049": [
+"stem_not_found",
+67
+],
+"GSET-HOM23-SEP2018-Q050": [
+"option_wording",
+96
+],
+"GSET-HOM23-SEP2018-Q056": [
+"stem_not_found",
+77
+],
+"GSET-HOM23-SEP2018-Q057": [
+"stem_partly_read",
+81
+],
+"GSET-HOM23-SEP2018-Q059": [
+"stem_not_found",
+72
+],
+"GSET-HOM23-SEP2018-Q060": [
+"stem_not_found",
+68
+],
+"GSET-HOM23-SEP2018-Q068": [
+"stem_partly_read",
+87
+],
+"GSET-HOM23-SEP2018-Q084": [
+"stem_not_found",
+65
+],
+"GSET-HOM23-SEP2018-Q085": [
+"stem_not_found",
+67
+],
+"GSET-GE24-AUG2017-Q016": [
+"stem_not_found",
+65
+],
+"GSET-GE24-AUG2017-Q028": [
+"stem_not_found",
+64
+],
+"GSET-GE24-AUG2017-Q035": [
+"stem_not_found",
+57
+],
+"GSET-GE24-AUG2017-Q038": [
+"stem_not_found",
+59
+],
+"GSET-GE24-AUG2017-Q048": [
+"stem_not_found",
+63
+],
+"GSET-GE24-DEC2021-Q012": [
+"stem_partly_read",
+86
+],
+"GSET-GE24-DEC2021-Q038": [
+"stem_not_found",
+58
+],
+"GSET-GE24-DEC2021-Q040": [
+"stem_not_found",
+57
+],
+"GSET-GE24-DEC2021-Q041": [
+"stem_not_found",
+59
+],
+"GSET-GE24-DEC2021-Q042": [
+"stem_not_found",
+57
+],
+"GSET-GE24-DEC2021-Q047": [
+"stem_not_found",
+62
+],
+"GSET-GE24-DEC2021-Q049": [
+"stem_not_found",
+61
+],
+"GSET-GE24-DEC2021-Q055": [
+"stem_not_found",
+64
+],
+"GSET-GE24-DEC2021-Q056": [
+"stem_not_found",
+57
+],
+"GSET-GE24-DEC2021-Q063": [
+"stem_not_found",
+54
+],
+"GSET-GE24-DEC2021-Q070": [
+"stem_not_found",
+59
+],
+"GSET-GE24-DEC2021-Q079": [
+"stem_not_found",
+63
+],
+"GSET-GE24-DEC2021-Q080": [
+"stem_not_found",
+56
+],
+"GSET-GE24-DEC2021-Q082": [
+"stem_not_found",
+55
+],
+"GSET-GE24-DEC2021-Q087": [
+"stem_not_found",
+60
+],
+"GSET-GE24-DEC2021-Q090": [
+"stem_not_found",
+60
+],
+"GSET-GE24-DEC2021-Q095": [
+"stem_not_found",
+59
+],
+"GSET-GE24-DEC2021-Q098": [
+"stem_not_found",
+56
+],
+"GSET-GE24-DEC2024-Q036": [
+"stem_not_found",
+71
+],
+"GSET-GE24-DEC2024-Q067": [
+"stem_not_found",
+74
+],
+"GSET-GE24-DEC2024-Q080": [
+"codes_or_short_options",
+100
+],
+"GSET-GE24-NOV2022-Q003": [
+"stem_not_found",
+74
+],
+"GSET-GE24-NOV2022-Q004": [
+"stem_not_found",
+74
+],
+"GSET-GE24-NOV2022-Q012": [
+"stem_not_found",
+58
+],
+"GSET-GE24-NOV2022-Q014": [
+"stem_not_found",
+50
+],
+"GSET-GE24-NOV2022-Q015": [
+"stem_not_found",
+61
+],
+"GSET-GE24-NOV2022-Q035": [
+"stem_not_found",
+71
+],
+"GSET-GE24-NOV2022-Q054": [
+"stem_not_found",
+62
+],
+"GSET-GE24-NOV2022-Q055": [
+"stem_not_found",
+57
+],
+"GSET-GE24-NOV2022-Q060": [
+"stem_not_found",
+59
+],
+"GSET-GE24-NOV2022-Q061": [
+"stem_not_found",
+61
+],
+"GSET-GE24-NOV2022-Q067": [
+"stem_not_found",
+55
+],
+"GSET-GE24-NOV2022-Q069": [
+"stem_not_found",
+58
+],
+"GSET-GE24-NOV2022-Q079": [
+"stem_not_found",
+59
+],
+"GSET-GE24-NOV2022-Q092": [
+"stem_not_found",
+73
+],
+"GSET-GE24-NOV2022-Q100": [
+"stem_not_found",
+58
+],
+"GSET-GE24-NOV2023-Q018": [
+"stem_not_found",
+65
+],
+"GSET-GE24-NOV2023-Q031": [
+"option_wording",
+100
+],
+"GSET-GE24-NOV2023-Q038": [
+"stem_not_found",
+56
+],
+"GSET-GE24-NOV2023-Q053": [
+"stem_not_found",
+75
+],
+"GSET-GE24-NOV2023-Q068": [
+"stem_not_found",
+73
+],
+"GSET-GE24-NOV2025-Q008": [
+"stem_partly_read",
+80
+],
+"GSET-GE24-NOV2025-Q020": [
+"stem_not_found",
+50
+],
+"GSET-GE24-NOV2025-Q036": [
+"stem_not_found",
+61
+],
+"GSET-GE24-NOV2025-Q049": [
+"stem_not_found",
+55
+],
+"GSET-GE24-NOV2025-Q054": [
+"stem_not_found",
+63
+],
+"GSET-GE24-NOV2025-Q081": [
+"stem_not_found",
+61
+],
+"GSET-GE24-NOV2025-Q092": [
+"stem_not_found",
+57
+],
+"GSET-GE24-NOV2025-Q100": [
+"stem_not_found",
+63
+],
+"GSET-GE24-SEP2016-Q034": [
+"codes_or_short_options",
+99
+],
+"GSET-GE24-SEP2016-Q047": [
+"codes_or_short_options",
+100
+],
+"GSET-GE24-SEP2018-Q020": [
+"stem_not_found",
+69
+],
+"GSET-GE24-SEP2018-Q037": [
+"stem_not_found",
+70
+],
+"GSET-GE24-SEP2018-Q042": [
+"stem_partly_read",
+89
+],
+"GSET-GE24-SEP2018-Q045": [
+"stem_not_found",
+76
+],
+"GSET-GE24-SEP2018-Q047": [
+"stem_not_found",
+66
+],
+"GSET-GE24-SEP2018-Q050": [
+"stem_not_found",
+67
+],
+"GSET-GE24-SEP2018-Q051": [
+"stem_not_found",
+75
+],
+"GSET-GE24-SEP2018-Q052": [
+"stem_partly_read",
+91
+],
+"GSET-GE24-SEP2018-Q055": [
+"stem_not_found",
+69
+],
+"GSET-GE24-SEP2018-Q056": [
+"stem_not_found",
+69
+],
+"GSET-GE24-SEP2018-Q057": [
+"stem_not_found",
+78
+],
+"GSET-GE24-SEP2018-Q058": [
+"stem_not_found",
+65
+],
+"GSET-GE24-SEP2018-Q085": [
+"stem_not_found",
+69
+],
+"GSET-GE24-SEP2018-Q098": [
+"stem_not_found",
+70
+],
+"GSET-SW25-DEC2019-Q003": [
+"stem_not_found",
+67
+],
+"GSET-SW25-DEC2019-Q008": [
+"stem_not_found",
+69
+],
+"GSET-SW25-DEC2019-Q010": [
+"stem_not_found",
+53
+],
+"GSET-SW25-DEC2019-Q014": [
+"stem_not_found",
+68
+],
+"GSET-SW25-DEC2019-Q015": [
+"codes_or_short_options",
+98
+],
+"GSET-SW25-DEC2019-Q022": [
+"stem_not_found",
+67
+],
+"GSET-SW25-DEC2019-Q031": [
+"stem_not_found",
+67
+],
+"GSET-SW25-DEC2019-Q032": [
+"stem_partly_read",
+85
+],
+"GSET-SW25-DEC2019-Q035": [
+"stem_not_found",
+72
+],
+"GSET-SW25-DEC2019-Q044": [
+"stem_partly_read",
+80
+],
+"GSET-SW25-DEC2019-Q065": [
+"stem_not_found",
+71
+],
+"GSET-SW25-DEC2019-Q079": [
+"stem_not_found",
+70
+],
+"GSET-SW25-DEC2019-Q083": [
+"stem_not_found",
+74
+],
+"GSET-SW25-DEC2021-Q021": [
+"stem_not_found",
+62
+],
+"GSET-SW25-DEC2021-Q027": [
+"stem_not_found",
+62
+],
+"GSET-SW25-DEC2021-Q049": [
+"stem_not_found",
+65
+],
+"GSET-SW25-DEC2024-Q004": [
+"stem_not_found",
+57
+],
+"GSET-SW25-NOV2022-Q015": [
+"stem_not_found",
+49
+],
+"GSET-SW25-NOV2022-Q021": [
+"stem_not_found",
+70
+],
+"GSET-SW25-NOV2022-Q032": [
+"stem_partly_read",
+81
+],
+"GSET-SW25-NOV2023-Q001": [
+"stem_not_found",
+74
+],
+"GSET-SW25-NOV2023-Q051": [
+"stem_not_found",
+68
+],
+"GSET-SW25-NOV2023-Q052": [
+"stem_not_found",
+78
+],
+"GSET-SW25-NOV2025-Q038": [
+"stem_not_found",
+58
+],
+"GSET-ENV26-DEC2024-Q008": [
+"codes_or_short_options",
+92
+],
+"GSET-ENV26-DEC2024-Q051": [
+"codes_or_short_options",
+100
+],
+"GSET-ENV26-DEC2024-Q018": [
+"codes_or_short_options",
+100
+],
+"GSET-ENV26-DEC2024-Q023": [
+"option_wording",
+100
+],
+"GSET-ENV26-DEC2024-Q026": [
+"codes_or_short_options",
+100
+],
+"GSET-ENV26-DEC2024-Q045": [
+"codes_or_short_options",
+100
+],
+"GSET-ENV26-DEC2024-Q054": [
+"codes_or_short_options",
+100
+],
+"GSET-ENV26-DEC2024-Q061": [
+"codes_or_short_options",
+98
+],
+"GSET-ENV26-DEC2024-Q068": [
+"option_wording",
+100
+],
+"GSET-ENV26-DEC2024-Q074": [
+"codes_or_short_options",
+99
+],
+"GSET-ENV26-DEC2024-Q076": [
+"codes_or_short_options",
+100
+],
+"GSET-ENV26-DEC2024-Q097": [
+"codes_or_short_options",
+100
+],
+"GSET-ENV26-NOV2023-Q003": [
+"codes_or_short_options",
+98
+],
+"GSET-ENV26-NOV2023-Q007": [
+"codes_or_short_options",
+100
+],
+"GSET-ENV26-NOV2023-Q014": [
+"option_wording",
+100
+],
+"GSET-ENV26-NOV2023-Q020": [
+"stem_not_found",
+0
+],
+"GSET-ENV26-NOV2023-Q030": [
+"option_wording",
+98
+],
+"GSET-ENV26-NOV2023-Q052": [
+"option_wording",
+97
+],
+"GSET-ENV26-NOV2023-Q056": [
+"codes_or_short_options",
+100
+],
+"GSET-ENV26-NOV2023-Q059": [
+"codes_or_short_options",
+100
+],
+"GSET-ENV26-NOV2023-Q073": [
+"option_wording",
+98
+],
+"GSET-ENV26-NOV2023-Q079": [
+"option_wording",
+98
+],
+"GSET-ENV26-NOV2023-Q082": [
+"codes_or_short_options",
+100
+],
+"GSET-ENV26-NOV2023-Q087": [
+"codes_or_short_options",
+100
+],
+"GSET-ENV26-NOV2025-Q008": [
+"option_wording",
+96
+],
+"GSET-ENV26-NOV2025-Q068": [
+"option_wording",
+100
+],
+"GSET-ENV26-NOV2025-Q099": [
+"option_wording",
+97
+],
+"GSET-ENV26-NOV2025-Q004": [
+"codes_or_short_options",
+97
+],
+"GSET-ENV26-NOV2025-Q007": [
+"option_wording",
+97
+],
+"GSET-ENV26-NOV2025-Q024": [
+"codes_or_short_options",
+94
+],
+"GSET-ENV26-NOV2025-Q026": [
+"codes_or_short_options",
+98
+],
+"GSET-ENV26-NOV2025-Q034": [
+"codes_or_short_options",
+100
+],
+"GSET-ENV26-NOV2025-Q045": [
+"option_wording",
+98
+],
+"GSET-ENV26-NOV2025-Q054": [
+"codes_or_short_options",
+100
+],
+"GSET-ENV26-NOV2025-Q062": [
+"codes_or_short_options",
+100
+],
+"GSET-ENV26-NOV2025-Q010": [
+"codes_or_short_options",
+97
+],
+"GSET-ENV26-NOV2025-Q011": [
+"option_wording",
+93
+],
+"GSET-ENV26-NOV2025-Q012": [
+"option_wording",
+100
+],
+"GSET-ENV26-NOV2025-Q013": [
+"stem_partly_read",
+91
+],
+"GSET-ENV26-NOV2025-Q087": [
+"codes_or_short_options",
+100
+],
+"GSET-FS27-DEC2024-Q013": [
+"stem_not_found",
+0
+],
+"GSET-FS27-DEC2024-Q072": [
+"codes_or_short_options",
+100
+],
+"GSET-FS27-DEC2024-Q078": [
+"codes_or_short_options",
+100
+],
+"GSET-FS27-NOV2023-Q007": [
+"stem_not_found",
+73
+],
+"GSET-FS27-NOV2023-Q048": [
+"codes_or_short_options",
+100
+],
+"GSET-FS27-NOV2023-Q054": [
+"codes_or_short_options",
+100
+],
+"GSET-FS27-NOV2023-Q078": [
+"stem_partly_read",
+80
+],
+"GSET-FS27-NOV2023-Q079": [
+"stem_not_found",
+77
+],
+"GSET-FS27-NOV2023-Q081": [
+"stem_not_found",
+78
+],
+"GSET-FS27-NOV2025-Q083": [
+"option_wording",
+100
+],
+"GSET_28_DECEMBER2024_001": [
+"option_wording",
+100
+],
+"GSET_28_DECEMBER2024_005": [
+"option_wording",
+100
+],
+"GSET_28_DECEMBER2024_006": [
+"option_wording",
+100
+],
+"GSET_28_DECEMBER2024_007": [
+"codes_or_short_options",
+100
+],
+"GSET_28_DECEMBER2024_008": [
+"codes_or_short_options",
+100
+],
+"GSET_28_DECEMBER2024_009": [
+"codes_or_short_options",
+100
+],
+"GSET_28_DECEMBER2024_010": [
+"codes_or_short_options",
+100
+],
+"GSET_28_DECEMBER2024_011": [
+"stem_partly_read",
+85
+],
+"GSET_28_DECEMBER2024_012": [
+"option_wording",
+100
+],
+"GSET_28_DECEMBER2024_013": [
+"codes_or_short_options",
+100
+],
+"GSET_28_DECEMBER2024_015": [
+"codes_or_short_options",
+100
+],
+"GSET_28_DECEMBER2024_016": [
+"option_wording",
+100
+],
+"GSET_28_DECEMBER2024_017": [
+"stem_partly_read",
+80
+],
+"GSET_28_DECEMBER2024_018": [
+"option_wording",
+100
+],
+"GSET_28_DECEMBER2024_038": [
+"codes_or_short_options",
+100
+],
+"GSET_28_DECEMBER2024_062": [
+"codes_or_short_options",
+100
+],
+"GSET_28_DECEMBER2024_064": [
+"stem_partly_read",
+89
+],
+"GSET_28_DECEMBER2024_067": [
+"stem_not_found",
+74
+],
+"GSET_28_DECEMBER2024_093": [
+"codes_or_short_options",
+100
+],
+"GSET_28_DECEMBER2024_095": [
+"option_wording",
+96
+],
+"GSET_28_DECEMBER2024_096": [
+"option_wording",
+100
+],
+"GSET_28_NOVEMBER2023_001": [
+"option_wording",
+100
+],
+"GSET_28_NOVEMBER2023_002": [
+"stem_not_found",
+0
+],
+"GSET_28_NOVEMBER2023_008": [
+"option_wording",
+100
+],
+"GSET_28_NOVEMBER2023_018": [
+"option_wording",
+98
+],
+"GSET_28_NOVEMBER2023_024": [
+"option_wording",
+100
+],
+"GSET_28_NOVEMBER2023_028": [
+"stem_not_found",
+60
+],
+"GSET_28_NOVEMBER2023_029": [
+"stem_not_found",
+54
+],
+"GSET_28_NOVEMBER2023_030": [
+"stem_not_found",
+56
+],
+"GSET_28_NOVEMBER2023_033": [
+"option_wording",
+92
+],
+"GSET_28_NOVEMBER2023_038": [
+"option_wording",
+97
+],
+"GSET_28_NOVEMBER2023_046": [
+"stem_not_found",
+0
+],
+"GSET_28_NOVEMBER2023_053": [
+"option_wording",
+100
+],
+"GSET_28_NOVEMBER2023_054": [
+"option_wording",
+100
+],
+"GSET_28_NOVEMBER2023_057": [
+"stem_not_found",
+0
+],
+"GSET_28_NOVEMBER2023_059": [
+"option_wording",
+100
+],
+"GSET_28_NOVEMBER2023_061": [
+"codes_or_short_options",
+98
+],
+"GSET_28_NOVEMBER2023_067": [
+"option_wording",
+96
+],
+"GSET_28_NOVEMBER2023_070": [
+"option_wording",
+100
+],
+"GSET_28_NOVEMBER2023_073": [
+"codes_or_short_options",
+100
+],
+"GSET_28_NOVEMBER2023_075": [
+"codes_or_short_options",
+100
+],
+"GSET_28_NOVEMBER2023_076": [
+"option_wording",
+98
+],
+"GSET_28_NOVEMBER2023_077": [
+"stem_not_found",
+67
+],
+"GSET_28_NOVEMBER2023_078": [
+"codes_or_short_options",
+100
+],
+"GSET_28_NOVEMBER2023_079": [
+"option_wording",
+93
+],
+"GSET_28_NOVEMBER2023_080": [
+"codes_or_short_options",
+100
+],
+"GSET_28_NOVEMBER2023_085": [
+"stem_not_found",
+0
+],
+"GSET_28_NOVEMBER2023_086": [
+"option_wording",
+97
+],
+"GSET_28_NOVEMBER2023_087": [
+"option_wording",
+100
+],
+"GSET_28_NOVEMBER2023_088": [
+"codes_or_short_options",
+100
+],
+"GSET_28_NOVEMBER2023_089": [
+"stem_partly_read",
+80
+],
+"GSET_28_NOVEMBER2023_095": [
+"option_wording",
+100
+],
+"GSET_28_NOVEMBER2025_011": [
+"option_wording",
+100
+],
+"GSET_28_NOVEMBER2025_014": [
+"stem_not_found",
+63
+],
+"GSET_28_NOVEMBER2025_032": [
+"stem_not_found",
+71
+],
+"GSET_28_NOVEMBER2025_036": [
+"stem_not_found",
+76
+],
+"GSET_28_NOVEMBER2025_048": [
+"stem_partly_read",
+84
+],
+"GSET_28_NOVEMBER2025_056": [
+"stem_not_found",
+0
+],
+"GSET_28_NOVEMBER2025_058": [
+"stem_not_found",
+74
+],
+"GSET_28_NOVEMBER2025_085": [
+"stem_not_found",
+73
+],
+"GSET_28_NOVEMBER2025_091": [
+"codes_or_short_options",
+100
+],
+"GSET_28_NOVEMBER2025_098": [
+"stem_not_found",
+66
+],
+"GSET_29_DEC24_003": [
+"stem_not_found",
+77
+],
+"GSET_29_DEC24_022": [
+"option_wording",
+100
+],
+"GSET_29_DEC24_024": [
+"codes_or_short_options",
+100
+],
+"GSET_29_DEC24_029": [
+"stem_partly_read",
+89
+],
+"GSET_29_DEC24_049": [
+"option_wording",
+100
+],
+"GSET_29_DEC24_054": [
+"codes_or_short_options",
+100
+],
+"GSET_29_DEC24_063": [
+"codes_or_short_options",
+95
+],
+"GSET_29_DEC24_070": [
+"option_wording",
+96
+],
+"GSET_29_DEC24_083": [
+"stem_not_found",
+78
+],
+"GSET_29_NOV23_003": [
+"stem_partly_read",
+81
+],
+"GSET_29_NOV23_006": [
+"codes_or_short_options",
+98
+],
+"GSET_29_NOV23_010": [
+"codes_or_short_options",
+100
+],
+"GSET_29_NOV23_013": [
+"codes_or_short_options",
+100
+],
+"GSET_29_NOV23_014": [
+"option_wording",
+98
+],
+"GSET_29_NOV23_029": [
+"stem_partly_read",
+89
+],
+"GSET_29_NOV23_032": [
+"codes_or_short_options",
+100
+],
+"GSET_29_NOV23_040": [
+"codes_or_short_options",
+100
+],
+"GSET_29_NOV23_053": [
+"codes_or_short_options",
+100
+],
+"GSET_29_NOV23_058": [
+"codes_or_short_options",
+100
+],
+"GSET_29_NOV23_083": [
+"stem_partly_read",
+80
+],
+"GSET_29_NOV23_086": [
+"codes_or_short_options",
+100
+],
+"GSET_29_NOV25_025": [
+"stem_not_found",
+72
+],
+"GSET_29_NOV25_026": [
+"stem_not_found",
+70
+],
+"GSET_29_NOV25_046": [
+"stem_partly_read",
+90
+],
+"GSET_29_NOV25_058": [
+"stem_partly_read",
+90
+],
+"GSET_29_NOV25_069": [
+"stem_partly_read",
+88
+],
+"GSET_29_NOV25_072": [
+"stem_not_found",
+66
+],
+"GSET_29_NOV25_073": [
+"codes_or_short_options",
+100
+],
+"GSET_29_NOV25_074": [
+"codes_or_short_options",
+100
+],
+"GSET_29_NOV25_075": [
+"codes_or_short_options",
+100
+],
+"GSET_29_NOV25_076": [
+"codes_or_short_options",
+98
+],
+"GSET_29_NOV25_078": [
+"option_wording",
+95
+],
+"GSET_29_NOV25_080": [
+"option_wording",
+100
+],
+"GSET_29_NOV25_082": [
+"stem_partly_read",
+84
+],
+"GSET_29_NOV25_095": [
+"stem_partly_read",
+81
+],
+"GSET_29_NOV25_096": [
+"stem_partly_read",
+88
+],
+"GSET_29_NOV25_097": [
+"stem_partly_read",
+90
+],
+"GSET_29_NOV25_099": [
+"stem_not_found",
+78
+],
+"GSET_30_DEC24_042": [
+"stem_not_found",
+58
+],
+"GSET_30_DEC24_045": [
+"codes_or_short_options",
+94
+],
+"GSET_30_DEC24_050": [
+"stem_not_found",
+69
+],
+"GSET_30_DEC24_052": [
+"stem_not_found",
+66
+],
+"GSET_30_DEC24_076": [
+"stem_not_found",
+70
+],
+"GSET_30_DEC24_077": [
+"stem_not_found",
+69
+],
+"GSET_30_DEC24_078": [
+"stem_not_found",
+64
+],
+"GSET_30_DEC24_079": [
+"stem_not_found",
+65
+],
+"GSET_30_DEC24_081": [
+"stem_not_found",
+74
+],
+"GSET_30_DEC24_086": [
+"stem_not_found",
+73
+],
+"GSET_30_DEC24_087": [
+"stem_not_found",
+64
+],
+"GSET_30_DEC24_088": [
+"stem_not_found",
+78
+],
+"GSET_30_DEC24_061": [
+"stem_not_found",
+64
+],
+"GSET_30_DEC24_062": [
+"stem_not_found",
+58
+],
+"GSET_30_DEC24_063": [
+"stem_not_found",
+52
+],
+"GSET_30_DEC24_064": [
+"stem_not_found",
+53
+],
+"GSET_30_DEC24_065": [
+"stem_not_found",
+54
+],
+"GSET_30_DEC24_066": [
+"stem_not_found",
+56
+],
+"GSET_30_DEC24_067": [
+"stem_not_found",
+58
+],
+"GSET_30_DEC24_068": [
+"stem_not_found",
+57
+],
+"GSET_30_DEC24_069": [
+"stem_not_found",
+52
+],
+"GSET_30_DEC24_070": [
+"stem_not_found",
+54
+],
+"GSET_30_DEC24_071": [
+"stem_not_found",
+53
+],
+"GSET_30_DEC24_072": [
+"stem_not_found",
+52
+],
+"GSET_30_DEC24_073": [
+"stem_not_found",
+53
+],
+"GSET_30_DEC24_074": [
+"stem_not_found",
+49
+],
+"GSET_30_DEC24_075": [
+"stem_not_found",
+50
+],
+"GSET_30_NOV23_046": [
+"stem_partly_read",
+89
+],
+"GSET_30_NOV23_047": [
+"stem_not_found",
+71
+],
+"GSET_30_NOV23_049": [
+"stem_not_found",
+71
+],
+"GSET_30_NOV23_052": [
+"stem_not_found",
+61
+],
+"GSET_30_NOV23_054": [
+"stem_partly_read",
+89
+],
+"GSET_30_NOV23_032": [
+"stem_not_found",
+76
+],
+"GSET_30_NOV23_061": [
+"stem_not_found",
+55
+],
+"GSET_30_NOV23_062": [
+"stem_not_found",
+55
+],
+"GSET_30_NOV23_063": [
+"stem_not_found",
+54
+],
+"GSET_30_NOV23_064": [
+"stem_not_found",
+52
+],
+"GSET_30_NOV23_065": [
+"stem_not_found",
+51
+],
+"GSET_30_NOV23_066": [
+"stem_not_found",
+59
+],
+"GSET_30_NOV23_067": [
+"stem_not_found",
+47
+],
+"GSET_30_NOV23_068": [
+"stem_not_found",
+58
+],
+"GSET_30_NOV23_069": [
+"stem_not_found",
+53
+],
+"GSET_30_NOV23_070": [
+"stem_not_found",
+55
+],
+"GSET_30_NOV23_071": [
+"stem_not_found",
+48
+],
+"GSET_30_NOV23_072": [
+"stem_not_found",
+48
+],
+"GSET_30_NOV23_073": [
+"stem_not_found",
+49
+],
+"GSET_30_NOV23_074": [
+"stem_not_found",
+53
+],
+"GSET_30_NOV23_075": [
+"stem_not_found",
+60
+],
+"GSET_30_NOV23_076": [
+"stem_not_found",
+67
+],
+"GSET_30_NOV23_077": [
+"stem_not_found",
+66
+],
+"GSET_30_NOV23_078": [
+"stem_not_found",
+72
+],
+"GSET_30_NOV23_079": [
+"stem_not_found",
+69
+],
+"GSET_30_NOV23_080": [
+"stem_not_found",
+69
+],
+"GSET_30_NOV23_086": [
+"stem_not_found",
+63
+],
+"GSET_30_NOV23_087": [
+"stem_not_found",
+57
+],
+"GSET_30_NOV23_088": [
+"stem_not_found",
+57
+],
+"GSET_30_NOV23_089": [
+"stem_not_found",
+74
+],
+"GSET_30_NOV23_090": [
+"stem_not_found",
+62
+],
+"GSET_30_NOV23_097": [
+"stem_not_found",
+70
+],
+"GSET_30_NOV25_028": [
+"stem_not_found",
+65
+],
+"GSET_30_NOV25_029": [
+"stem_not_found",
+66
+],
+"GSET_30_NOV25_030": [
+"stem_not_found",
+67
+],
+"GSET_30_NOV25_035": [
+"stem_not_found",
+55
+],
+"GSET_30_NOV25_049": [
+"stem_not_found",
+54
+],
+"GSET_30_NOV25_050": [
+"stem_not_found",
+64
+],
+"GSET_30_NOV25_051": [
+"stem_not_found",
+50
+],
+"GSET_30_NOV25_052": [
+"stem_not_found",
+59
+],
+"GSET_30_NOV25_053": [
+"stem_not_found",
+57
+],
+"GSET_30_NOV25_086": [
+"stem_not_found",
+72
+],
+"GSET_30_NOV25_099": [
+"stem_not_found",
+63
+],
+"GSET_30_NOV25_100": [
+"stem_not_found",
+56
+],
+"GSET_31_DEC24_010": [
+"stem_not_found",
+61
+],
+"GSET_31_DEC24_016": [
+"stem_not_found",
+65
+],
+"GSET_31_DEC24_035": [
+"stem_not_found",
+56
+],
+"GSET_31_DEC24_036": [
+"stem_not_found",
+56
+],
+"GSET_31_DEC24_037": [
+"stem_not_found",
+70
+],
+"GSET_31_DEC24_038": [
+"stem_not_found",
+58
+],
+"GSET_31_DEC24_039": [
+"stem_not_found",
+53
+],
+"GSET_31_DEC24_040": [
+"stem_not_found",
+52
+],
+"GSET_31_DEC24_041": [
+"stem_not_found",
+57
+],
+"GSET_31_DEC24_054": [
+"stem_not_found",
+66
+],
+"GSET_31_DEC24_063": [
+"stem_not_found",
+56
+],
+"GSET_31_DEC24_064": [
+"stem_not_found",
+57
+],
+"GSET_31_DEC24_065": [
+"stem_not_found",
+60
+],
+"GSET_31_DEC24_066": [
+"stem_not_found",
+57
+],
+"GSET_31_DEC24_084": [
+"stem_not_found",
+59
+],
+"GSET_31_DEC24_088": [
+"stem_not_found",
+52
+],
+"GSET_31_DEC24_089": [
+"stem_not_found",
+63
+],
+"GSET_31_DEC24_090": [
+"stem_not_found",
+65
+],
+"GSET_31_DEC24_091": [
+"stem_not_found",
+55
+],
+"GSET_31_DEC24_099": [
+"option_wording",
+100
+],
+"GSET_31_NOV23_035": [
+"stem_not_found",
+53
+],
+"GSET_31_NOV23_036": [
+"stem_not_found",
+50
+],
+"GSET_31_NOV23_037": [
+"stem_not_found",
+57
+],
+"GSET_31_NOV23_038": [
+"stem_not_found",
+57
+],
+"GSET_31_NOV23_039": [
+"stem_not_found",
+61
+],
+"GSET_31_NOV23_040": [
+"stem_not_found",
+56
+],
+"GSET_31_NOV23_041": [
+"stem_not_found",
+57
+],
+"GSET_31_NOV23_042": [
+"stem_not_found",
+57
+],
+"GSET_31_NOV23_063": [
+"stem_not_found",
+59
+],
+"GSET_31_NOV23_064": [
+"stem_not_found",
+52
+],
+"GSET_31_NOV23_065": [
+"stem_not_found",
+56
+],
+"GSET_31_NOV23_066": [
+"stem_not_found",
+59
+],
+"GSET_31_NOV23_088": [
+"stem_not_found",
+54
+],
+"GSET_31_NOV23_089": [
+"stem_not_found",
+55
+],
+"GSET_31_NOV23_090": [
+"stem_not_found",
+56
+],
+"GSET_31_NOV23_091": [
+"stem_not_found",
+57
+],
+"GSET_31_NOV25_010": [
+"stem_not_found",
+77
+],
+"GSET_31_NOV25_013": [
+"stem_not_found",
+72
+],
+"GSET_31_NOV25_014": [
+"stem_not_found",
+64
+],
+"GSET_31_NOV25_023": [
+"stem_not_found",
+61
+],
+"GSET_31_NOV25_031": [
+"stem_not_found",
+55
+],
+"GSET_31_NOV25_032": [
+"stem_not_found",
+56
+],
+"GSET_31_NOV25_033": [
+"stem_not_found",
+55
+],
+"GSET_31_NOV25_034": [
+"stem_not_found",
+53
+],
+"GSET_31_NOV25_035": [
+"stem_not_found",
+54
+],
+"GSET_31_NOV25_036": [
+"stem_not_found",
+52
+],
+"GSET_31_NOV25_037": [
+"stem_not_found",
+55
+],
+"GSET_31_NOV25_038": [
+"stem_not_found",
+54
+],
+"GSET_31_NOV25_039": [
+"stem_not_found",
+52
+],
+"GSET_31_NOV25_040": [
+"stem_not_found",
+55
+],
+"GSET_31_NOV25_049": [
+"stem_not_found",
+66
+],
+"GSET_31_NOV25_058": [
+"stem_not_found",
+67
+],
+"GSET_31_NOV25_081": [
+"stem_not_found",
+63
+],
+"GSET_31_NOV25_082": [
+"stem_not_found",
+55
+],
+"GSET_31_NOV25_083": [
+"stem_partly_read",
+83
+],
+"GSET_31_NOV25_084": [
+"stem_partly_read",
+80
+],
+"GSET_31_NOV25_085": [
+"stem_not_found",
+63
+],
+"GSET_31_NOV25_086": [
+"stem_not_found",
+53
+],
+"GSET_31_NOV25_087": [
+"stem_not_found",
+53
+],
+"GSET_31_NOV25_088": [
+"stem_not_found",
+60
+],
+"GSET_31_NOV25_089": [
+"stem_not_found",
+59
+],
+"GSET_31_NOV25_090": [
+"stem_not_found",
+53
+],
+"GSET_31_NOV25_098": [
+"stem_not_found",
+65
+],
+"public_administration_dec24_q27": [
+"codes_or_short_options",
+100
+],
+"public_administration_dec24_q68": [
+"codes_or_short_options",
+100
+],
+"public_administration_nov23_q66": [
+"stem_not_found",
+75
+],
+"public_administration_nov23_q67": [
+"stem_partly_read",
+83
+],
+"public_administration_nov23_q68": [
+"stem_partly_read",
+83
+],
+"public_administration_nov23_q69": [
+"stem_not_found",
+75
+],
+"public_administration_nov23_q70": [
+"stem_not_found",
+76
+],
+"public_administration_nov23_q71": [
+"stem_not_found",
+75
+],
+"public_administration_nov23_q72": [
+"stem_not_found",
+71
+],
+"public_administration_nov23_q73": [
+"stem_not_found",
+78
+],
+"public_administration_nov23_q74": [
+"stem_not_found",
+79
+],
+"public_administration_nov23_q75": [
+"stem_not_found",
+74
+],
+"visual_art_dec24_q27": [
+"option_wording",
+100
+],
+"visual_art_dec24_q45": [
+"codes_or_short_options",
+100
+],
+"visual_art_dec24_q46": [
+"codes_or_short_options",
+100
+],
+"visual_art_dec24_q56": [
+"stem_not_found",
+73
+],
+"visual_art_dec24_q57": [
+"stem_not_found",
+70
+],
+"visual_art_dec24_q58": [
+"stem_not_found",
+68
+],
+"visual_art_dec24_q59": [
+"stem_not_found",
+74
+],
+"visual_art_dec24_q60": [
+"stem_not_found",
+77
+],
+"visual_art_dec24_q61": [
+"stem_not_found",
+77
+],
+"visual_art_dec24_q62": [
+"stem_not_found",
+74
+],
+"visual_art_dec24_q63": [
+"stem_not_found",
+68
+],
+"visual_art_dec24_q64": [
+"stem_not_found",
+78
+],
+"visual_art_dec24_q65": [
+"stem_not_found",
+75
+],
+"visual_art_nov23_q21": [
+"option_wording",
+100
+],
+"visual_art_nov23_q22": [
+"stem_not_found",
+64
+],
+"visual_art_nov23_q23": [
+"stem_not_found",
+76
+],
+"visual_art_nov23_q24": [
+"stem_not_found",
+77
+],
+"visual_art_nov23_q56": [
+"stem_not_found",
+67
+],
+"visual_art_nov23_q57": [
+"stem_not_found",
+75
+],
+"visual_art_nov23_q58": [
+"stem_not_found",
+71
+],
+"visual_art_nov23_q59": [
+"stem_not_found",
+72
+],
+"visual_art_nov23_q60": [
+"stem_not_found",
+77
+],
+"visual_art_nov23_q61": [
+"stem_not_found",
+76
+],
+"visual_art_nov23_q62": [
+"stem_not_found",
+72
+],
+"visual_art_nov23_q63": [
+"stem_not_found",
+77
+],
+"visual_art_nov23_q64": [
+"stem_not_found",
+77
+],
+"visual_art_nov23_q65": [
+"stem_not_found",
+74
+],
+"visual_art_nov23_q81": [
+"stem_partly_read",
+90
+],
+"visual_art_nov23_q97": [
+"option_wording",
+100
+],
+"visual_art_nov25_q8": [
+"stem_not_found",
+74
+],
+"visual_art_nov25_q13": [
+"stem_partly_read",
+80
+],
+"visual_art_nov25_q16": [
+"stem_not_found",
+76
+],
+"visual_art_nov25_q19": [
+"stem_not_found",
+75
+],
+"visual_art_nov25_q23": [
+"stem_not_found",
+79
+],
+"visual_art_nov25_q26": [
+"stem_not_found",
+76
+],
+"visual_art_nov25_q28": [
+"stem_not_found",
+76
+],
+"visual_art_nov25_q30": [
+"stem_not_found",
+79
+],
+"visual_art_nov25_q32": [
+"stem_partly_read",
+85
+],
+"visual_art_nov25_q36": [
+"option_wording",
+100
+],
+"visual_art_nov25_q39": [
+"stem_partly_read",
+81
+],
+"visual_art_nov25_q44": [
+"stem_not_found",
+72
+],
+"visual_art_nov25_q45": [
+"stem_not_found",
+74
+],
+"visual_art_nov25_q56": [
+"stem_not_found",
+78
+],
+"visual_art_nov25_q57": [
+"stem_not_found",
+75
+],
+"visual_art_nov25_q64": [
+"codes_or_short_options",
+99
+],
+"visual_art_nov25_q69": [
+"stem_partly_read",
+83
+],
+"visual_art_nov25_q74": [
+"stem_not_found",
+78
+],
+"visual_art_nov25_q75": [
+"stem_not_found",
+77
+],
+"visual_art_nov25_q76": [
+"stem_not_found",
+66
+],
+"visual_art_nov25_q77": [
+"stem_not_found",
+77
+],
+"management_nov25_q2": [
+"blank_missing",
+100
+],
+"management_nov25_q30": [
+"blank_missing",
+100
+],
+"management_nov25_q35": [
+"blank_missing",
+100
+],
+"management_nov25_q75": [
+"blank_missing",
+100
+]
+}
+}

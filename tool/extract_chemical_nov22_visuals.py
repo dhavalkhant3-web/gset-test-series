@@ -8,7 +8,7 @@ import urllib.request
 import urllib.error
 import fitz
 
-URL = "https://www.gujaratset.ac.in/assets/papers/paperII/nov22/nov2203.pdf"
+URL = "https://gujaratset.ac.in/assets/papers/paperII/nov22/nov2203.pdf"
 OUT = Path("assets/images")
 PAGES = list(range(20, 31))
 

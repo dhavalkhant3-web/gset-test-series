@@ -18,7 +18,7 @@ EXPECTED_OPTIONS_32 = [
 EXPECTED_OPTIONS_86 = [
     "Cubic", "Tetragonal", "Orthogonal", "Monoclinic"
 ]
-EXPECTED_32 = "Listed below are the Maxwell's equations of electrodynamics. If magnetic monopoles exist, which of these equations have to be modified? I. ∇×H⃗ = J⃗ + ∂D⃗/∂t II. ∇×E⃗ = −∂B⃗/∂t III. ∇·D⃗ = ρ IV. ∇·B⃗ = 0"
+EXPECTED_32 = "Listed below are the Maxwell's equations of electrodynamics. If magnetic monopoles exist, which of these equations have to be modified? I. ∇×\\(\\vec{H}\\) = \\(\\vec{J}\\) + ∂\\(\\vec{D}\\)/∂t II. ∇×\\(\\vec{E}\\) = −∂\\(\\vec{B}\\)/∂t III. ∇·\\(\\vec{D}\\) = ρ IV. ∇·\\(\\vec{B}\\) = 0"
 EXPECTED_86 = "If the primitives a ≠ b ≠ c and interfacial angles α ≠ β ≠ γ ≠ 90°, then it belongs to the following crystal system:"
 
 def fail(message):

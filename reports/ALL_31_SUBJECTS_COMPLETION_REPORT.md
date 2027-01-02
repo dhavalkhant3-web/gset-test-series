@@ -1,0 +1,42 @@
+# All 31 subjects
+
+"Clean" means no open item of any kind. "Text to compare" is wording that the machine could not match with the scan; most are tables and symbols. "Unit open" adds provisional, missing and expert-pending units.
+
+| Code | Subject | Questions | Clean | Key matched | Flags | Text to compare | Not proofread by eye | Unit open | Outside syllabus | Gujarati missing |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Mathematical Sciences | 1,436 | 1,224 | 1,300 | 212 | not run | 0 | 0 | 0 | - |
+| 02 | Physical Sciences | 1,300 | 1,279 | 1,300 | 21 | not run | 0 | 0 | 0 | - |
+| 03 | Chemical Sciences | 1,300 | 1,292 | 1,300 | 8 | 0 | 0 | 0 | 0 | - |
+| 04 | Life Sciences | 1,300 | 1,223 | 1,300 | 9 | 48 | 0 | 21 | 0 | - |
+| 05 | Hindi | 1,300 | 429 | 1,300 | 20 | not run | 0 | 863 | 0 | - |
+| 06 | Gujarati | 1,300 | 1,167 | 1,300 | 19 | not run | 0 | 116 | 0 | - |
+| 07 | Sanskrit | 850 | 831 | 850 | 19 | not run | 0 | 0 | 0 | - |
+| 08 | History | 1,000 | 923 | 1,000 | 32 | 0 | 0 | 24 | 25 | 0 |
+| 09 | Sociology | 1,300 | 1,213 | 1,300 | 61 | 28 | 0 | 0 | 0 | 0 |
+| 10 | Economics | 1,300 | 1,210 | 1,300 | 54 | 37 | 0 | 0 | 0 | 0 |
+| 11 | Political Science | 1,300 | 1,255 | 1,300 | 27 | 20 | 0 | 0 | 0 | 0 |
+| 12 | English | 1,300 | 775 | 1,300 | 33 | 1 | 0 | 500 | 0 | - |
+| 13 | Education | 1,300 | 1,228 | 1,300 | 39 | 35 | 0 | 0 | 0 | 0 |
+| 14 | Psychology | 1,300 | 57 | 1,300 | 81 | 41 | 0 | 1,241 | 0 | 0 |
+| 15 | Library & Information Science | 1,300 | 1,227 | 1,300 | 44 | 31 | 0 | 0 | 0 | 0 |
+| 16 | Law | 1,300 | 0 | 1,300 | 121 | 0 | 0 | 1,231 | 69 | 0 |
+| 17 | Commerce | 1,300 | 1,241 | 1,300 | 37 | 16 | 0 | 0 | 6 | 0 |
+| 18 | Management | 800 | 0 | 800 | 29 | 10 | 0 | 800 | 0 | - |
+| 19 | Computer Science & Applications | 1,298 | 0 | 1,298 | 0 | 0 | 0 | 1,298 | 0 | - |
+| 20 | Earth Sciences | 600 | 588 | 600 | 3 | 9 | 0 | 0 | 0 | - |
+| 21 | Physical Education | 1,300 | 0 | 1,300 | 86 | 0 | 0 | 1,300 | 0 | 0 |
+| 22 | Philosophy | 700 | 0 | 700 | 48 | 0 | 0 | 700 | 0 | 0 |
+| 23 | Home Science | 1,200 | 1,127 | 1,200 | 57 | 17 | 0 | 0 | 0 | 0 |
+| 24 | Geography | 700 | 646 | 700 | 54 | 0 | 0 | 0 | 0 | 0 |
+| 25 | Social Work | 600 | 564 | 600 | 31 | 0 | 0 | 5 | 0 | 0 |
+| 26 | Environmental Sciences | 300 | 286 | 300 | 11 | 0 | 0 | 3 | 0 | - |
+| 27 | Forensic Science | 300 | 196 | 300 | 9 | 4 | 0 | 94 | 0 | - |
+| 28 | Hindu Studies | 300 | 265 | 300 | 35 | 0 | 0 | 8 | 0 | 0 |
+| 29 | Indian Knowledge System | 300 | 300 | 300 | 0 | 0 | 0 | 0 | 0 | - |
+| 30 | Music | 300 | 147 | 300 | 153 | 0 | 0 | 138 | 0 | 0 |
+| 31 | Performing Art - Dance/Drama/Theatre | 300 | 294 | 300 | 0 | 0 | 0 | 2 | 4 | 0 |
+| 32 | Public Administration | 300 | 272 | 300 | 28 | 0 | 0 | 0 | 0 | - |
+| 33 | Visual Art | 300 | 281 | 300 | 14 | 0 | 14 | 5 | 0 | - |
+|  | **Total** | 31,084 | 21,540 | 30,948 | 1395 | 297 | 14 | 8,349 | 104 | 0 |
+
+Hidden until official papers are supplied: Indian Culture (34), Yoga (35), Statistics (36).

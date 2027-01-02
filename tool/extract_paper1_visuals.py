@@ -62,7 +62,7 @@ def download(url, dest):
     cmd = [
         "curl", "-L", "--fail", "--retry", "8", "--retry-all-errors",
         "--retry-delay", "5", "--connect-timeout", "30", "--max-time", "300",
-        "--insecure", "-o", str(dest), url,
+        "-o", str(dest), url,
     ]
     subprocess.run(cmd, check=True)
 

@@ -1,0 +1,56 @@
+# Progress by subject
+
+Built by `tool/build_master_reports.py` from the question banks and `reports/audit/`. Do not edit by hand.
+
+**Complete** means no review flag, no open syllabus unit, no missing Gujarati and no text that still needs a look at the page. **Partial** means the subject works in the app but has open items.
+
+| Code | Subject | Papers | Questions | Marked compared with print | Answers matching the key | Gujarati missing | Units open | Flags | PDFs needed | Status |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 24 | Geography | 8 | 700 | 700 | 700 | 0 | 0 | 54 | 0 | Partial |
+| 25 | Social Work | 6 | 600 | 600 | 600 | 0 | 5 | 31 | 0 | Partial |
+| 07 | Sanskrit | 11 | 850 | 850 | 850 | 0 | 0 | 19 | 0 | Partial |
+| 06 | Gujarati | 19 | 1,300 | 1,300 | 1,300 | 0 | 116 | 19 | 0 | Partial |
+| 08 | History | 14 | 1,000 | 1,000 | 1,000 | 0 | 24 | 32 | 0 | Partial |
+| 27 | Forensic Science | 3 | 300 | 300 | 300 | 0 | 94 | 9 | 0 | Partial |
+| 26 | Environmental Sciences | 3 | 300 | 300 | 300 | 0 | 3 | 11 | 0 | Partial |
+| 01 | Mathematical Sciences | 19 | 1,436 | 1,436 | 1,300 | 0 | 0 | 212 | 0 | Partial |
+| 02 | Physical Sciences | 19 | 1,300 | 1,300 | 1,300 | 0 | 0 | 21 | 0 | Partial |
+| 03 | Chemical Sciences | 19 | 1,300 | 1,300 | 1,300 | 0 | 0 | 8 | 0 | Partial |
+| 04 | Life Sciences | 19 | 1,300 | 1,300 | 1,300 | 0 | 21 | 9 | 0 | Partial |
+| 05 | Hindi | 19 | 1,300 | 1,300 | 1,300 | 0 | 863 | 20 | 0 | Partial |
+| 09 | Sociology | 19 | 1,300 | 1,300 | 1,300 | 0 | 0 | 61 | 0 | Partial |
+| 10 | Economics | 19 | 1,300 | 1,300 | 1,300 | 0 | 0 | 54 | 0 | Partial |
+| 11 | Political Science | 19 | 1,300 | 1,300 | 1,300 | 0 | 0 | 27 | 0 | Partial |
+| 12 | English | 19 | 1,300 | 1,300 | 1,300 | 0 | 500 | 33 | 0 | Partial |
+| 13 | Education | 19 | 1,300 | 1,300 | 1,300 | 0 | 0 | 39 | 0 | Partial |
+| 14 | Psychology | 19 | 1,300 | 1,300 | 1,300 | 0 | 1,241 | 81 | 0 | Partial |
+| 15 | Library & Information Science | 19 | 1,300 | 1,300 | 1,300 | 0 | 0 | 44 | 0 | Partial |
+| 16 | Law | 19 | 1,300 | 1,300 | 1,300 | 0 | 1,231 | 121 | 0 | Partial |
+| 17 | Commerce | 19 | 1,300 | 1,300 | 1,300 | 0 | 0 | 37 | 0 | Partial |
+| 18 | Management | 9 | 800 | 800 | 800 | 0 | 800 | 29 | 0 | Partial |
+| 19 | Computer Science & Applications | 19 | 1,298 | 1,298 | 1,298 | 0 | 1,298 | 0 | 0 | Partial |
+| 20 | Earth Sciences | 6 | 600 | 600 | 600 | 0 | 0 | 3 | 0 | Partial |
+| 21 | Physical Education | 19 | 1,300 | 1,300 | 1,300 | 0 | 1,300 | 86 | 0 | Partial |
+| 22 | Philosophy | 8 | 700 | 700 | 700 | 0 | 700 | 48 | 0 | Partial |
+| 23 | Home Science | 17 | 1,200 | 1,200 | 1,200 | 0 | 0 | 57 | 0 | Partial |
+| 28 | Hindu Studies | 3 | 300 | 300 | 300 | 0 | 8 | 35 | 0 | Partial |
+| 29 | Indian Knowledge System | 3 | 300 | 300 | 300 | 0 | 0 | 0 | 0 | Complete |
+| 30 | Music | 3 | 300 | 300 | 300 | 0 | 138 | 153 | 0 | Partial |
+| 31 | Performing Art - Dance/Drama/Theatre | 3 | 300 | 300 | 300 | 0 | 2 | 0 | 0 | Partial |
+| 32 | Public Administration | 3 | 300 | 300 | 300 | 0 | 0 | 28 | 0 | Partial |
+| 33 | Visual Art | 3 | 300 | 286 | 300 | 0 | 5 | 14 | 0 | Partial |
+|  | **Total** | 426 | 31,084 | 31,070 | 30,948 | 0 | 8,349 | 1,395 | 0 | 1 complete |
+
+Computer Science & Applications and Philosophy came as finished files from the owner on 28 December 2026. On 29 December the owner sent the official papers and final keys. All 1,998 answers agree, and the text was compared with the papers.
+
+Blocked, no bank: Indian Culture (34), Yoga (35), Statistics (36).
+
+## How far to trust "marked compared with print"
+
+The mark comes from several rounds of work and is not equally strong.
+
+- English 1,050, Law 1,300 and Physical Education 1,300: every page was compared on 28 December 2026.
+- Chemical Sciences: all 1,300 questions were compared with the printed page, on whole papers sent by the owner and on stored crops. 242 needed a correction, some with a wrong option or a different question.
+- Computer Science and Philosophy: every word was compared with a machine reading of the official papers, and every difference was looked at.
+- Mathematics, Physics, Hindi, Gujarati and Sanskrit (6,186 questions): a machine compared the answers with the keys, but not the question text.
+- The other subjects: the text was also matched by machine with the scans; 297 questions could not be matched, which is not a confirmed error.

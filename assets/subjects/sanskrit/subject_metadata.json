@@ -1,13 +1,13 @@
 {
   "subjectName": "Sanskrit",
   "subjectCode": "07",
-  "status": "INCOMPLETE_PENDING_REVIEW",
+  "status": "COMPLETE_WITH_REVIEW_NOTES",
   "papers_loaded": 11,
   "questions_loaded": 850,
-  "review_flagged": 33,
+  "review_flagged": 18,
   "non_evaluated_Z_questions": 2,
-  "source_review": "All 850 transcriptions need human proofreading; no independent Devanagari OCR pass was available. Two questions have official Z keys and are not scored.",
-  "key_status": "Dec 2002, 2003 and 2008 keys are not labelled final; remaining supplied question sessions have final or corrected keys as recorded per question.",
-  "syllabus_mapping": "No official Sanskrit syllabus supplied; unit mappings are not assigned.",
-  "coverage_note": "The consolidated staging bank contains 850 questions across 11 sessions. Separate key-only sessions that have no question text are not included in the app bank."
+  "source_review": "All 850 questions compared with the official scans and keys. Vedic accent marks are not reproduced. Two questions have an official Z key and are not scored.",
+  "key_status": "Dec 2002, 2003 and 2008 keys are published without the word final; the other sessions have final or corrected keys.",
+  "syllabus_mapping": "All questions placed in the 10 official syllabus units by content.",
+  "coverage_note": "850 questions across 11 sessions. Official papers of other sessions (2002-2018) are not yet in the bank."
 }

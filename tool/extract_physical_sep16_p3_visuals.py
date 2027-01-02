@@ -5,7 +5,7 @@ import fitz
 from PIL import Image
 import io
 
-URL="https://www.gujaratset.ac.in/assets/papers/paperIII/sept16/sept16p302.pdf"
+URL="https://gujaratset.ac.in/assets/papers/paperIII/sept16/sept16p302.pdf"
 OUT=Path("assets/images")
 OUT.mkdir(parents=True,exist_ok=True)
 pdf=Path("/tmp/sept16p302.pdf")

@@ -4,9 +4,9 @@ from __future__ import annotations
 import json, re, ssl, urllib.request
 from pathlib import Path
 
-BASE = "https://www.gujaratset.ac.in/assets"
-OLD_PAPERS = "https://www.gujaratset.ac.in/oldpap"
-ANSWER_KEYS = "https://www.gujaratset.ac.in/anskey"
+BASE = "https://gujaratset.ac.in/assets"
+OLD_PAPERS = "https://gujaratset.ac.in/oldpap"
+ANSWER_KEYS = "https://gujaratset.ac.in/anskey"
 SUBJECTS_FILE = Path("assets/subjects/subjects.json")
 OUT_FILE = Path("assets/subjects/archive_manifest.json")
 
@@ -31,7 +31,7 @@ STEMS = {
 }
 
 def fetch(url):
-    ctx=ssl._create_unverified_context()
+    ctx=ssl.create_default_context()
     req=urllib.request.Request(url,headers={"User-Agent":"gset-test-series-archive-discovery/1.0"})
     with urllib.request.urlopen(req,timeout=90,context=ctx) as r:
         return r.read().decode("utf-8","ignore")

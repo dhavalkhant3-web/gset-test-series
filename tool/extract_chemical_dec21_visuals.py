@@ -9,7 +9,7 @@ from pathlib import Path
 import subprocess
 import fitz
 
-URL = "https://www.gujaratset.ac.in/assets/papers/paperII/dec21/dec2103.pdf"
+URL = "https://gujaratset.ac.in/assets/papers/paperII/dec21/dec2103.pdf"
 OUT = Path("assets/images")
 PDF = Path("build/chemical_dec21/dec2103.pdf")
 OUT.mkdir(parents=True, exist_ok=True)
@@ -42,7 +42,7 @@ download_ok = False
 for attempt in range(3):
     try:
         run(["curl","-L","--fail","--retry","8","--retry-all-errors","--retry-delay","5",
-             "--connect-timeout","60","--max-time","360","--insecure","-o",str(PDF),URL])
+             "--connect-timeout","60","--max-time","360","-o",str(PDF),URL])
         download_ok = PDF.exists() and PDF.stat().st_size > 1000
         if download_ok:
             break

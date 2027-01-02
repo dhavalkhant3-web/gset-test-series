@@ -5,7 +5,7 @@ import time
 import urllib.request
 import fitz
 
-URL = "https://www.gujaratset.ac.in/assets/papers/paperII/nov25/nov2503.pdf"
+URL = "https://gujaratset.ac.in/assets/papers/paperII/nov25/nov2503.pdf"
 OUT = Path("assets/images")
 PAGES = [12, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30]
 

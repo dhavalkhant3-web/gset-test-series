@@ -3,12 +3,12 @@
 from pathlib import Path
 import re, subprocess, fitz
 
-URL="https://www.gujaratset.ac.in/assets/papers/paperII/aug17/aug1703.pdf"
+URL="https://gujaratset.ac.in/assets/papers/paperII/aug17/aug1703.pdf"
 PDF=Path("build/chemical_aug17/aug1703.pdf")
 OUT=Path("assets/images")
 SOURCE_PAGES={34:12,35:13,39:14,43:15,44:16}
 OUT.mkdir(parents=True,exist_ok=True); PDF.parent.mkdir(parents=True,exist_ok=True)
-subprocess.run(["curl","-L","--fail","--retry","5","--retry-delay","5","--connect-timeout","30","--max-time","300","--insecure","-o",str(PDF),URL],check=True)
+subprocess.run(["curl","-L","--fail","--retry","5","--retry-delay","5","--connect-timeout","30","--max-time","300","-o",str(PDF),URL],check=True)
 
 def qy(page,n):
     p=re.compile(rf"^\s*{n}\s*[\.\)]\s*")

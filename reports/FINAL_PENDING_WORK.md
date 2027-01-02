@@ -1,0 +1,38 @@
+# Pending work
+
+## Only you can do
+
+| Item | What is needed |
+| --- | --- |
+| Phone test | `PHONE_TESTING_CHECKLIST.md` |
+| 14 Law questions checked against the print | Compare the images in `evidence/law_unclear` with the app text and confirm |
+| Three hidden subjects | Official papers, final keys and syllabus |
+| Signed build | Four secrets, see `ANDROID_RELEASE_GUIDE.md` |
+| Updates of PR #22 | Turn them off in the tool that pushes them |
+| Merge | Your approval of PR #33 |
+
+## A subject expert has to decide
+
+Sheets to fill in: `EXPERT_REVIEW_GUIDE.md`.
+
+| Item | Questions |
+| --- | --- |
+| Official key looks doubtful | 837 |
+| Mathematics without an official answer | 136 |
+| Second content review: Public Administration 28, Music 126, Hindu Studies 9 | 163 |
+| Syllabus unit doubtful | 420 |
+| No syllabus unit | 34 |
+| Syllabus unit read by Claude, to confirm | 7,895 |
+| Outside the current syllabus: keep or not | 104 |
+| Answer has changed since the exam date | 10 |
+
+## Work that can continue
+
+| Item | Questions |
+| --- | --- |
+| Questions without an exam tip, see `TIPS_STATUS.md` | 0 |
+| Wording not matched by machine | 297 |
+| Gujarati and English differ, or Gujarati is unclear | 167 |
+| Print, scan or other notes | 76 |
+
+Groups overlap; one question can be in several.

@@ -1,7 +1,7 @@
 name: gset_test_series
 description: GSET Paper-I bilingual series with 36-subject Paper-II banks.
 publish_to: 'none'
-version: 1.11.0+11
+version: 1.104.0+106
 
 environment:
   sdk: '>=3.4.0 <4.0.0'
@@ -15,6 +15,10 @@ dependencies:
   firebase_auth: ^6.7.0
   cloud_firestore: ^6.2.0
   firebase_analytics: ^12.6.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
 
 flutter:
   uses-material-design: true
@@ -42,5 +46,24 @@ flutter:
     - assets/subjects/commerce/
     - assets/subjects/psychology/
     - assets/subjects/history/
+    - assets/subjects/environmental_sciences/
+    - assets/subjects/forensic_science/
+    - assets/subjects/geography/
+    - assets/subjects/hindu_studies/
+    - assets/subjects/music/
+    - assets/subjects/social_work/
+    - assets/subjects/sociology/
+    - assets/subjects/home_science/
+    - assets/subjects/political_science/
+    - assets/subjects/education/
+    - assets/subjects/economics/
+    - assets/subjects/library_information_science/
+    - assets/subjects/management/
+    - assets/subjects/earth_sciences/
+    - assets/subjects/computer_science_applications/
+    - assets/subjects/computer_science_applications/figures/
+    - assets/subjects/law/
+    - assets/subjects/physical_education/
+    - assets/subjects/philosophy/
     - assets/json/
     - assets/subjects/visual_art/figures/

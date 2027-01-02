@@ -1,0 +1,398 @@
+{
+ "questions": 31084,
+ "without_open_items": 21540,
+ "open": {
+  "review_flag:dated_answer": 10,
+  "review_flag:gujarati_differs_or_unclear": 171,
+  "review_flag:independent_review_pending": 163,
+  "review_flag:no_official_answer": 136,
+  "review_flag:not_evaluated_by_official_key": 2,
+  "review_flag:official_key_doubtful": 837,
+  "review_flag:other_note": 33,
+  "review_flag:print_or_scan_problem": 43,
+  "syllabus_unit:content_reviewed": 7895,
+  "syllabus_unit:outside": 104,
+  "syllabus_unit:pending": 34,
+  "syllabus_unit:provisional": 420,
+  "text_not_machine_matched:codes_or_short_options": 62,
+  "text_not_machine_matched:option_wording": 29,
+  "text_not_machine_matched:stem_not_found": 166,
+  "text_not_machine_matched:stem_partly_read": 40,
+  "text_not_proofread_by_eye": 14
+ },
+ "subjects": {
+  "01": {
+   "subject": "Mathematical Sciences",
+   "questions": 1436,
+   "without_open_items": 1224,
+   "open": {
+    "review_flag:no_official_answer": 136,
+    "review_flag:official_key_doubtful": 76
+   }
+  },
+  "02": {
+   "subject": "Physical Sciences",
+   "questions": 1300,
+   "without_open_items": 1279,
+   "open": {
+    "review_flag:official_key_doubtful": 18,
+    "review_flag:print_or_scan_problem": 3
+   }
+  },
+  "03": {
+   "subject": "Chemical Sciences",
+   "questions": 1300,
+   "without_open_items": 1292,
+   "open": {
+    "review_flag:gujarati_differs_or_unclear": 3,
+    "review_flag:official_key_doubtful": 4,
+    "review_flag:print_or_scan_problem": 1
+   }
+  },
+  "04": {
+   "subject": "Life Sciences",
+   "questions": 1300,
+   "without_open_items": 1223,
+   "open": {
+    "review_flag:official_key_doubtful": 9,
+    "syllabus_unit:provisional": 21,
+    "text_not_machine_matched:codes_or_short_options": 33,
+    "text_not_machine_matched:option_wording": 7,
+    "text_not_machine_matched:stem_not_found": 3,
+    "text_not_machine_matched:stem_partly_read": 5
+   }
+  },
+  "05": {
+   "subject": "Hindi",
+   "questions": 1300,
+   "without_open_items": 429,
+   "open": {
+    "review_flag:official_key_doubtful": 20,
+    "syllabus_unit:content_reviewed": 853,
+    "syllabus_unit:provisional": 10
+   }
+  },
+  "06": {
+   "subject": "Gujarati",
+   "questions": 1300,
+   "without_open_items": 1167,
+   "open": {
+    "review_flag:official_key_doubtful": 17,
+    "review_flag:print_or_scan_problem": 2,
+    "syllabus_unit:provisional": 116
+   }
+  },
+  "07": {
+   "subject": "Sanskrit",
+   "questions": 850,
+   "without_open_items": 831,
+   "open": {
+    "review_flag:official_key_doubtful": 18,
+    "review_flag:other_note": 1
+   }
+  },
+  "08": {
+   "subject": "History",
+   "questions": 1000,
+   "without_open_items": 923,
+   "open": {
+    "review_flag:gujarati_differs_or_unclear": 2,
+    "review_flag:official_key_doubtful": 28,
+    "review_flag:other_note": 2,
+    "syllabus_unit:outside": 25,
+    "syllabus_unit:provisional": 24
+   }
+  },
+  "09": {
+   "subject": "Sociology",
+   "questions": 1300,
+   "without_open_items": 1213,
+   "open": {
+    "review_flag:gujarati_differs_or_unclear": 12,
+    "review_flag:not_evaluated_by_official_key": 1,
+    "review_flag:official_key_doubtful": 48,
+    "text_not_machine_matched:stem_not_found": 22,
+    "text_not_machine_matched:stem_partly_read": 6
+   }
+  },
+  "10": {
+   "subject": "Economics",
+   "questions": 1300,
+   "without_open_items": 1210,
+   "open": {
+    "review_flag:official_key_doubtful": 54,
+    "text_not_machine_matched:codes_or_short_options": 8,
+    "text_not_machine_matched:option_wording": 4,
+    "text_not_machine_matched:stem_not_found": 22,
+    "text_not_machine_matched:stem_partly_read": 3
+   }
+  },
+  "11": {
+   "subject": "Political Science",
+   "questions": 1300,
+   "without_open_items": 1255,
+   "open": {
+    "review_flag:dated_answer": 8,
+    "review_flag:gujarati_differs_or_unclear": 3,
+    "review_flag:official_key_doubtful": 14,
+    "review_flag:print_or_scan_problem": 2,
+    "text_not_machine_matched:codes_or_short_options": 2,
+    "text_not_machine_matched:stem_not_found": 13,
+    "text_not_machine_matched:stem_partly_read": 5
+   }
+  },
+  "12": {
+   "subject": "English",
+   "questions": 1300,
+   "without_open_items": 775,
+   "open": {
+    "review_flag:official_key_doubtful": 25,
+    "review_flag:print_or_scan_problem": 8,
+    "syllabus_unit:content_reviewed": 483,
+    "syllabus_unit:provisional": 17,
+    "text_not_machine_matched:codes_or_short_options": 1
+   }
+  },
+  "13": {
+   "subject": "Education",
+   "questions": 1300,
+   "without_open_items": 1228,
+   "open": {
+    "review_flag:official_key_doubtful": 39,
+    "text_not_machine_matched:codes_or_short_options": 2,
+    "text_not_machine_matched:option_wording": 2,
+    "text_not_machine_matched:stem_not_found": 28,
+    "text_not_machine_matched:stem_partly_read": 3
+   }
+  },
+  "14": {
+   "subject": "Psychology",
+   "questions": 1300,
+   "without_open_items": 57,
+   "open": {
+    "review_flag:gujarati_differs_or_unclear": 19,
+    "review_flag:official_key_doubtful": 62,
+    "syllabus_unit:content_reviewed": 1226,
+    "syllabus_unit:provisional": 15,
+    "text_not_machine_matched:codes_or_short_options": 3,
+    "text_not_machine_matched:option_wording": 1,
+    "text_not_machine_matched:stem_not_found": 29,
+    "text_not_machine_matched:stem_partly_read": 8
+   }
+  },
+  "15": {
+   "subject": "Library & Information Science",
+   "questions": 1300,
+   "without_open_items": 1227,
+   "open": {
+    "review_flag:official_key_doubtful": 44,
+    "text_not_machine_matched:codes_or_short_options": 2,
+    "text_not_machine_matched:option_wording": 3,
+    "text_not_machine_matched:stem_not_found": 21,
+    "text_not_machine_matched:stem_partly_read": 5
+   }
+  },
+  "16": {
+   "subject": "Law",
+   "questions": 1300,
+   "without_open_items": 0,
+   "open": {
+    "review_flag:gujarati_differs_or_unclear": 7,
+    "review_flag:official_key_doubtful": 73,
+    "review_flag:other_note": 27,
+    "review_flag:print_or_scan_problem": 14,
+    "syllabus_unit:content_reviewed": 1228,
+    "syllabus_unit:outside": 69,
+    "syllabus_unit:provisional": 3
+   }
+  },
+  "17": {
+   "subject": "Commerce",
+   "questions": 1300,
+   "without_open_items": 1241,
+   "open": {
+    "review_flag:gujarati_differs_or_unclear": 5,
+    "review_flag:official_key_doubtful": 31,
+    "review_flag:other_note": 1,
+    "syllabus_unit:outside": 6,
+    "text_not_machine_matched:codes_or_short_options": 1,
+    "text_not_machine_matched:option_wording": 3,
+    "text_not_machine_matched:stem_not_found": 12
+   }
+  },
+  "18": {
+   "subject": "Management",
+   "questions": 800,
+   "without_open_items": 0,
+   "open": {
+    "review_flag:dated_answer": 2,
+    "review_flag:official_key_doubtful": 26,
+    "review_flag:print_or_scan_problem": 1,
+    "syllabus_unit:content_reviewed": 761,
+    "syllabus_unit:provisional": 39,
+    "text_not_machine_matched:codes_or_short_options": 2,
+    "text_not_machine_matched:option_wording": 2,
+    "text_not_machine_matched:stem_not_found": 3,
+    "text_not_machine_matched:stem_partly_read": 3
+   }
+  },
+  "19": {
+   "subject": "Computer Science & Applications",
+   "questions": 1298,
+   "without_open_items": 0,
+   "open": {
+    "syllabus_unit:content_reviewed": 1280,
+    "syllabus_unit:pending": 18
+   }
+  },
+  "20": {
+   "subject": "Earth Sciences",
+   "questions": 600,
+   "without_open_items": 588,
+   "open": {
+    "review_flag:official_key_doubtful": 3,
+    "text_not_machine_matched:codes_or_short_options": 4,
+    "text_not_machine_matched:option_wording": 5
+   }
+  },
+  "21": {
+   "subject": "Physical Education",
+   "questions": 1300,
+   "without_open_items": 0,
+   "open": {
+    "review_flag:gujarati_differs_or_unclear": 22,
+    "review_flag:official_key_doubtful": 64,
+    "syllabus_unit:content_reviewed": 1274,
+    "syllabus_unit:provisional": 26
+   }
+  },
+  "22": {
+   "subject": "Philosophy",
+   "questions": 700,
+   "without_open_items": 0,
+   "open": {
+    "review_flag:gujarati_differs_or_unclear": 32,
+    "review_flag:official_key_doubtful": 14,
+    "review_flag:print_or_scan_problem": 2,
+    "syllabus_unit:content_reviewed": 700
+   }
+  },
+  "23": {
+   "subject": "Home Science",
+   "questions": 1200,
+   "without_open_items": 1127,
+   "open": {
+    "review_flag:gujarati_differs_or_unclear": 1,
+    "review_flag:not_evaluated_by_official_key": 1,
+    "review_flag:official_key_doubtful": 53,
+    "review_flag:other_note": 1,
+    "review_flag:print_or_scan_problem": 1,
+    "text_not_machine_matched:codes_or_short_options": 2,
+    "text_not_machine_matched:option_wording": 1,
+    "text_not_machine_matched:stem_not_found": 12,
+    "text_not_machine_matched:stem_partly_read": 2
+   }
+  },
+  "24": {
+   "subject": "Geography",
+   "questions": 700,
+   "without_open_items": 646,
+   "open": {
+    "review_flag:gujarati_differs_or_unclear": 17,
+    "review_flag:official_key_doubtful": 37
+   }
+  },
+  "25": {
+   "subject": "Social Work",
+   "questions": 600,
+   "without_open_items": 564,
+   "open": {
+    "review_flag:gujarati_differs_or_unclear": 8,
+    "review_flag:official_key_doubtful": 22,
+    "review_flag:print_or_scan_problem": 1,
+    "syllabus_unit:provisional": 5
+   }
+  },
+  "26": {
+   "subject": "Environmental Sciences",
+   "questions": 300,
+   "without_open_items": 286,
+   "open": {
+    "review_flag:official_key_doubtful": 10,
+    "review_flag:other_note": 1,
+    "syllabus_unit:provisional": 3
+   }
+  },
+  "27": {
+   "subject": "Forensic Science",
+   "questions": 300,
+   "without_open_items": 196,
+   "open": {
+    "review_flag:official_key_doubtful": 9,
+    "syllabus_unit:content_reviewed": 89,
+    "syllabus_unit:provisional": 5,
+    "text_not_machine_matched:codes_or_short_options": 2,
+    "text_not_machine_matched:option_wording": 1,
+    "text_not_machine_matched:stem_not_found": 1
+   }
+  },
+  "28": {
+   "subject": "Hindu Studies",
+   "questions": 300,
+   "without_open_items": 265,
+   "open": {
+    "review_flag:gujarati_differs_or_unclear": 18,
+    "review_flag:independent_review_pending": 9,
+    "review_flag:official_key_doubtful": 5,
+    "review_flag:print_or_scan_problem": 3,
+    "syllabus_unit:provisional": 8
+   }
+  },
+  "29": {
+   "subject": "Indian Knowledge System",
+   "questions": 300,
+   "without_open_items": 300,
+   "open": {}
+  },
+  "30": {
+   "subject": "Music",
+   "questions": 300,
+   "without_open_items": 147,
+   "open": {
+    "review_flag:gujarati_differs_or_unclear": 22,
+    "review_flag:independent_review_pending": 126,
+    "review_flag:print_or_scan_problem": 5,
+    "syllabus_unit:content_reviewed": 1,
+    "syllabus_unit:pending": 14,
+    "syllabus_unit:provisional": 123
+   }
+  },
+  "31": {
+   "subject": "Performing Art - Dance/Drama/Theatre",
+   "questions": 300,
+   "without_open_items": 294,
+   "open": {
+    "syllabus_unit:outside": 4,
+    "syllabus_unit:pending": 2
+   }
+  },
+  "32": {
+   "subject": "Public Administration",
+   "questions": 300,
+   "without_open_items": 272,
+   "open": {
+    "review_flag:independent_review_pending": 28
+   }
+  },
+  "33": {
+   "subject": "Visual Art",
+   "questions": 300,
+   "without_open_items": 281,
+   "open": {
+    "review_flag:official_key_doubtful": 14,
+    "syllabus_unit:provisional": 5,
+    "text_not_proofread_by_eye": 14
+   }
+  }
+ }
+}

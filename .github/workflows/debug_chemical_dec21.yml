@@ -17,7 +17,7 @@ jobs:
       - name: Download official Dec 2021 Chemical Sciences paper
         run: |
           mkdir -p build/chemical_dec21
-          curl -L --fail --retry 5 --retry-delay 5 --connect-timeout 30 --max-time 300 --insecure -o build/chemical_dec21/dec2103.pdf https://www.gujaratset.ac.in/assets/papers/paperII/dec21/dec2103.pdf
+          curl -L --fail --retry 5 --retry-delay 5 --connect-timeout 30 --max-time 300 -o build/chemical_dec21/dec2103.pdf https://gujaratset.ac.in/assets/papers/paperII/dec21/dec2103.pdf
           pdfinfo build/chemical_dec21/dec2103.pdf | head -20
       - name: Render and OCR official PDF
         run: |

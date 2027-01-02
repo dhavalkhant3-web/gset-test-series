@@ -1,0 +1,51 @@
+{
+ "19": {
+  "subject": "Computer Science & Applications",
+  "file": "Computer_Science_19_1298_questions.zip",
+  "sha256": "1895c0ad7a6880278e19394aa4c229d4e602bec027e42b84c21556a12c7f0d38",
+  "received": "2026-12-28",
+  "made_by": "GSET Workbench 1.14.24",
+  "questions": 1298,
+  "papers": 19,
+  "figures": 27,
+  "left_out": [
+   "October 2014 Q19",
+   "August 2017 Q19"
+  ],
+  "states": "Every answer is the official final key; text read page by page twice.",
+  "checked_here": [
+   "1,298 unique IDs, 4 different options each, no gaps except the two left out",
+   "all 27 figures looked at against their questions",
+   "no question needs a figure that is missing",
+   "all 1,298 questions read in short form for the syllabus unit: 17 moved, 18 fit no unit name clearly and stay open",
+   "answers against the official final keys sent by the owner on 29 December 2026: 1,298 of 1,298 agree",
+   "text of all 1,298 questions against the 19 official papers: word by word against a machine reading, every difference looked at; about 60 questions with formulas and figures read by eye. No correction was needed"
+  ],
+  "not_checked_here": [],
+  "answers_matching": 1298,
+  "checked_on": "2026-12-29"
+ },
+ "22": {
+  "subject": "Philosophy",
+  "file": "philosophy22_package_1.zip",
+  "sha256": "c12404d91604020afc6479208e149ba7cb6039f68b318c1bb86a8992acbd1e1c",
+  "received": "2026-12-28",
+  "questions": 700,
+  "papers": 8,
+  "figures": 0,
+  "left_out": [],
+  "missing_paper": "December 2019 (14th GSET)",
+  "states": "Every page read by eye in both languages; every answer from the official final key.",
+  "checked_here": [
+   "700 unique IDs, 4 different options each in both languages, no gaps",
+   "answers against the package's own copy of the 8 final keys: 700 of 700",
+   "15 stray marks or words left by machine reading removed from the English text, 5 line-break hyphens joined",
+   "528 questions with a unit set by keyword were read again; 71 moved to another unit",
+   "answers against the official final keys sent by the owner on 29 December 2026: 700 of 700 agree",
+   "text of all 700 questions in both languages against the 8 official papers: word by word against two machine readings, every difference looked at, about 120 questions read by eye. Spelling set to the print in 47 questions"
+  ],
+  "not_checked_here": [],
+  "answers_matching": 700,
+  "checked_on": "2026-12-29"
+ }
+}
