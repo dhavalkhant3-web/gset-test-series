@@ -32,7 +32,7 @@ COMPLETED: done. VERIFIED: done and checked by a test or a source. PENDING: can 
 | App fixes | VERIFIED | 21 of 21 tests passed on commit `631b60ad` |
 | Paper-reading tool | COMPLETED | `tool/paper_to_json.py`; drafts only |
 | Paper-I unchanged, Paper-III kept out | VERIFIED | |
-| Commit upload, new tests and new APK | VERIFIED | Debug APK 1.97.0 from [run 53267249457](https://github.com/dhavalkhant3-web/gset-test-series/actions/runs/53267249457) |
+| Commit upload, new tests and new APK | VERIFIED | Debug APK 1.98.0 from [run 53279312862](https://github.com/dhavalkhant3-web/gset-test-series/actions/runs/53279312862) |
 | Geography check, run 52220028853 | NEEDS HUMAN REVIEW | Belongs to PR #22, not to this branch. One bookkeeping field is unset there; see `reports/AUTOMATED_TEST_REPORT.md` |
 | PR #22 daily updates | BLOCKED | Pushed by an outside tool from the owner's account |
 | Phone test | NEEDS HUMAN REVIEW | Not done |

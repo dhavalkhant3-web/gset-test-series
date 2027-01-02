@@ -4,12 +4,12 @@ Status: **WAITING FOR OWNER DEVICE TEST.** Nothing here has been tested on a rea
 
 | Item | Value |
 | --- | --- |
-| Version | 1.97.0+99 |
-| Commit | `ae9f47104c4a248d9d190d6c6b585b9457a1913d` |
-| Build run | [53267249457](https://github.com/dhavalkhant3-web/gset-test-series/actions/runs/53267249457) |
-| Download | [gset-test-series-debug-apk](https://github.com/dhavalkhant3-web/gset-test-series/actions/runs/53267249457/artifacts/18452459604) (128 MB zip, GitHub sign-in needed) |
-| APK size | 208,625,759 bytes |
-| SHA-256 | `16e92ac51801d07afbe0a6cfb73951fa9091a35dadb3702e8c96cbe1cee999ea` |
+| Version | 1.98.0+100 |
+| Commit | `1886a649853311ea5f96bf6f7a32a971ddbece3d` |
+| Build run | [53279312862](https://github.com/dhavalkhant3-web/gset-test-series/actions/runs/53279312862) |
+| Download | [gset-test-series-debug-apk](https://github.com/dhavalkhant3-web/gset-test-series/actions/runs/53279312862/artifacts/18458920352) (128 MB zip, GitHub sign-in needed) |
+| APK size | 208,625,899 bytes |
+| SHA-256 | `3208c13a707247f5c218b56bed82336d3f84f68bc2b2d74bc05561fdf5ffd218` |
 | Expires | 1 February 2027 |
 
 ## Install
