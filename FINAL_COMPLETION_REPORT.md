@@ -12,13 +12,13 @@
 8. **Figures:** all linked files exist; no question marked with a figure lacks it.
 9. **Languages:** every Gujarati text known to be printed in the official papers is in the app. Papers printed without Gujarati, such as Hindu Studies November 2023, show English.
 10. **Duplicates:** no duplicate question IDs.
-11. **Tests:** 10 of 10 validators pass on the current data. 22 of 22 app tests passed on `7d33f379`.
-12. **GitHub Actions:** all 8 runs passed on `7d33f379`. The failed Geography run 52220028853 belongs to PR #22; see `reports/AUTOMATED_TEST_REPORT.md`.
-13. **Debug APK:** version 1.101.0 (103) from `7d33f379`, 208,627,207 bytes, SHA-256 `ac15165434fd841f74ee271e80d1a33f994edb356d8c059cc217302eb86db72b`. The build log confirms the version. The previous build was 1.100.0 (102) from `9411b988`.
+11. **Tests:** 10 of 10 validators pass on the current data. 22 of 22 app tests passed on `605ae682`.
+12. **GitHub Actions:** all 8 runs passed on `605ae682`. The failed Geography run 52220028853 belongs to PR #22; see `reports/AUTOMATED_TEST_REPORT.md`.
+13. **Debug APK:** version 1.102.0 (104) from `605ae682`, 208,627,099 bytes, SHA-256 `86356d2077aabb1f6825d888c315f42643335e06f87029d5fa7bcf88ecc235d2`. The build log confirms the version. The previous build was 1.101.0 (103) from `7d33f379`.
 14. **Signed APK and AAB:** not built.
 15. **Unresolved:** `reports/FINAL_PENDING_WORK.md`.
-16. **Content commit:** `7d33f3799ee4760bd3d594cfa78461468259e39f`. Later commits change reports only.
-17. **Artifact:** [debug APK 1.101.0](https://github.com/dhavalkhant3-web/gset-test-series/actions/runs/53293667519/artifacts/18462964580), expires 1 February 2027.
+16. **Content commit:** `605ae682ec779f40cc0fcd12915f05814b0e1b57`. Later commits change reports only.
+17. **Artifact:** [debug APK 1.102.0](https://github.com/dhavalkhant3-web/gset-test-series/actions/runs/53296010595/artifacts/18464353436), expires 1 February 2027.
 
 ## Reports by topic
 
