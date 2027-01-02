@@ -76,14 +76,14 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 
 ## Sociology (09)
 
-- Look at the printed page for 54 questions whose text the machine could not match.
+- Look at the printed page for 28 questions whose text the machine could not match.
 - 48 official keys that look wrong.
 - 12 questions where Gujarati differs or is unclear.
 - 1 questions the key drops, with a note.
 
 ## Economics (10)
 
-- Look at the printed page for 44 questions whose text the machine could not match.
+- Look at the printed page for 37 questions whose text the machine could not match.
 - 54 official keys that look wrong.
 
 ## Political Science (11)
@@ -104,12 +104,12 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 
 ## Education (13)
 
-- Look at the printed page for 48 questions whose text the machine could not match.
+- Look at the printed page for 35 questions whose text the machine could not match.
 - 39 official keys that look wrong.
 
 ## Psychology (14)
 
-- Look at the printed page for 55 questions whose text the machine could not match.
+- Look at the printed page for 41 questions whose text the machine could not match.
 - 62 official keys that look wrong.
 - 19 questions where Gujarati differs or is unclear.
 - 15 doubtful syllabus units.
@@ -132,7 +132,7 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 
 ## Commerce (17)
 
-- Look at the printed page for 35 questions whose text the machine could not match.
+- Look at the printed page for 16 questions whose text the machine could not match.
 - 31 official keys that look wrong.
 - 5 questions where Gujarati differs or is unclear.
 - 1 other notes.

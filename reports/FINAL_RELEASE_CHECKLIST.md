@@ -1,6 +1,6 @@
 # Final release checklist
 
-**Not ready for public release.** State on 30 December 2026, version 1.101.0 (103).
+**Not ready for public release.** State on 30 December 2026, version 1.102.0 (104).
 
 | Gate | State |
 | --- | --- |

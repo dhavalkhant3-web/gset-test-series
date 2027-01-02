@@ -1,6 +1,6 @@
 {
  "questions": 31084,
- "without_open_items": 21474,
+ "without_open_items": 21540,
  "open": {
   "review_flag:dated_answer": 10,
   "review_flag:gujarati_differs_or_unclear": 171,
@@ -14,10 +14,10 @@
   "syllabus_unit:outside": 104,
   "syllabus_unit:pending": 34,
   "syllabus_unit:provisional": 420,
-  "text_not_machine_matched:codes_or_short_options": 68,
+  "text_not_machine_matched:codes_or_short_options": 65,
   "text_not_machine_matched:option_wording": 31,
-  "text_not_machine_matched:stem_not_found": 237,
-  "text_not_machine_matched:stem_partly_read": 53,
+  "text_not_machine_matched:stem_not_found": 169,
+  "text_not_machine_matched:stem_partly_read": 45,
   "text_not_proofread_by_eye": 14
  },
  "subjects": {
@@ -106,25 +106,25 @@
   "09": {
    "subject": "Sociology",
    "questions": 1300,
-   "without_open_items": 1189,
+   "without_open_items": 1213,
    "open": {
     "review_flag:gujarati_differs_or_unclear": 12,
     "review_flag:not_evaluated_by_official_key": 1,
     "review_flag:official_key_doubtful": 48,
-    "text_not_machine_matched:stem_not_found": 45,
-    "text_not_machine_matched:stem_partly_read": 9
+    "text_not_machine_matched:stem_not_found": 22,
+    "text_not_machine_matched:stem_partly_read": 6
    }
   },
   "10": {
    "subject": "Economics",
    "questions": 1300,
-   "without_open_items": 1203,
+   "without_open_items": 1210,
    "open": {
     "review_flag:official_key_doubtful": 54,
-    "text_not_machine_matched:codes_or_short_options": 9,
+    "text_not_machine_matched:codes_or_short_options": 8,
     "text_not_machine_matched:option_wording": 4,
-    "text_not_machine_matched:stem_not_found": 26,
-    "text_not_machine_matched:stem_partly_read": 5
+    "text_not_machine_matched:stem_not_found": 22,
+    "text_not_machine_matched:stem_partly_read": 3
    }
   },
   "11": {
@@ -156,19 +156,19 @@
   "13": {
    "subject": "Education",
    "questions": 1300,
-   "without_open_items": 1215,
+   "without_open_items": 1228,
    "open": {
     "review_flag:official_key_doubtful": 39,
-    "text_not_machine_matched:codes_or_short_options": 3,
+    "text_not_machine_matched:codes_or_short_options": 2,
     "text_not_machine_matched:option_wording": 2,
-    "text_not_machine_matched:stem_not_found": 39,
-    "text_not_machine_matched:stem_partly_read": 4
+    "text_not_machine_matched:stem_not_found": 28,
+    "text_not_machine_matched:stem_partly_read": 3
    }
   },
   "14": {
    "subject": "Psychology",
    "questions": 1300,
-   "without_open_items": 53,
+   "without_open_items": 57,
    "open": {
     "review_flag:gujarati_differs_or_unclear": 19,
     "review_flag:official_key_doubtful": 62,
@@ -176,7 +176,7 @@
     "syllabus_unit:provisional": 15,
     "text_not_machine_matched:codes_or_short_options": 3,
     "text_not_machine_matched:option_wording": 1,
-    "text_not_machine_matched:stem_not_found": 43,
+    "text_not_machine_matched:stem_not_found": 29,
     "text_not_machine_matched:stem_partly_read": 8
    }
   },
@@ -209,16 +209,15 @@
   "17": {
    "subject": "Commerce",
    "questions": 1300,
-   "without_open_items": 1223,
+   "without_open_items": 1241,
    "open": {
     "review_flag:gujarati_differs_or_unclear": 5,
     "review_flag:official_key_doubtful": 31,
     "review_flag:other_note": 1,
     "syllabus_unit:outside": 6,
-    "text_not_machine_matched:codes_or_short_options": 2,
+    "text_not_machine_matched:codes_or_short_options": 1,
     "text_not_machine_matched:option_wording": 3,
-    "text_not_machine_matched:stem_not_found": 28,
-    "text_not_machine_matched:stem_partly_read": 2
+    "text_not_machine_matched:stem_not_found": 12
    }
   },
   "18": {

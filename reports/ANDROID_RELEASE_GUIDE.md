@@ -1,6 +1,6 @@
 # Android release guide
 
-App ID `com.dhaval.gsettestseries`, version 1.101.0 (build 103).
+App ID `com.dhaval.gsettestseries`, version 1.102.0 (build 104).
 
 No signed APK or AAB exists for this version. The workflow stops if a signing secret is missing.
 
@@ -16,7 +16,7 @@ No signed APK or AAB exists for this version. The workflow stops if a signing se
 6. Note the SHA-256 of both files, install the signed APK on a phone and test it again.
 7. Upload the AAB to an internal test track before the public release.
 
-## Release notes draft, 1.101.0
+## Release notes draft, 1.102.0
 
 - 33 Paper-II subjects with 31,084 previous-year questions
 - New: Law and Physical Education
