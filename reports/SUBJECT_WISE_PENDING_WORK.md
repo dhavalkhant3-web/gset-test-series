@@ -42,7 +42,6 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 
 ## Environmental Sciences (26)
 
-- Look at the printed page for 40 questions whose text the machine could not match.
 - 10 official keys that look wrong.
 - 1 other notes.
 - 3 doubtful syllabus units.
@@ -183,7 +182,6 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 
 ## Hindu Studies (28)
 
-- Look at the printed page for 31 questions whose text the machine could not match.
 - 18 questions where Gujarati differs or is unclear.
 - 9 questions waiting for a second content review.
 - 5 official keys that look wrong.

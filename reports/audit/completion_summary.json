@@ -1,6 +1,6 @@
 {
  "questions": 31084,
- "without_open_items": 21149,
+ "without_open_items": 21216,
  "open": {
   "review_flag:dated_answer": 10,
   "review_flag:gujarati_differs_or_unclear": 171,
@@ -14,10 +14,10 @@
   "syllabus_unit:outside": 104,
   "syllabus_unit:pending": 34,
   "syllabus_unit:provisional": 420,
-  "text_not_machine_matched:codes_or_short_options": 139,
-  "text_not_machine_matched:option_wording": 71,
-  "text_not_machine_matched:stem_not_found": 481,
-  "text_not_machine_matched:stem_partly_read": 98,
+  "text_not_machine_matched:codes_or_short_options": 105,
+  "text_not_machine_matched:option_wording": 48,
+  "text_not_machine_matched:stem_not_found": 472,
+  "text_not_machine_matched:stem_partly_read": 93,
   "text_not_proofread_by_eye": 14
  },
  "subjects": {
@@ -319,15 +319,11 @@
   "26": {
    "subject": "Environmental Sciences",
    "questions": 300,
-   "without_open_items": 248,
+   "without_open_items": 286,
    "open": {
     "review_flag:official_key_doubtful": 10,
     "review_flag:other_note": 1,
-    "syllabus_unit:provisional": 3,
-    "text_not_machine_matched:codes_or_short_options": 24,
-    "text_not_machine_matched:option_wording": 14,
-    "text_not_machine_matched:stem_not_found": 1,
-    "text_not_machine_matched:stem_partly_read": 1
+    "syllabus_unit:provisional": 3
    }
   },
   "27": {
@@ -347,17 +343,13 @@
   "28": {
    "subject": "Hindu Studies",
    "questions": 300,
-   "without_open_items": 236,
+   "without_open_items": 265,
    "open": {
     "review_flag:gujarati_differs_or_unclear": 18,
     "review_flag:independent_review_pending": 9,
     "review_flag:official_key_doubtful": 5,
     "review_flag:print_or_scan_problem": 3,
-    "syllabus_unit:provisional": 8,
-    "text_not_machine_matched:codes_or_short_options": 10,
-    "text_not_machine_matched:option_wording": 9,
-    "text_not_machine_matched:stem_not_found": 8,
-    "text_not_machine_matched:stem_partly_read": 4
+    "syllabus_unit:provisional": 8
    }
   },
   "29": {

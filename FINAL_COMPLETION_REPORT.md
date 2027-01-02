@@ -32,7 +32,7 @@
 
 ## Next action
 
-The Gujarati is complete, and Chemistry, Computer Science and Philosophy are compared with the papers. Next: the 789 texts the machine could not match, the expert sheets, the phone test and signing.
+The Gujarati is complete, and Chemistry, Computer Science and Philosophy are compared with the papers. Next: the 718 texts the machine could not match, the expert sheets, the phone test and signing.
 
 ## Paper-reading tool
 
