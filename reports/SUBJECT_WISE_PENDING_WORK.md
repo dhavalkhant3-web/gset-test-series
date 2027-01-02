@@ -77,19 +77,19 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 
 ## Sociology (09)
 
-- Look at the printed page for 97 questions whose text the machine could not match.
+- Look at the printed page for 54 questions whose text the machine could not match.
 - 48 official keys that look wrong.
 - 12 questions where Gujarati differs or is unclear.
 - 1 questions the key drops, with a note.
 
 ## Economics (10)
 
-- Look at the printed page for 84 questions whose text the machine could not match.
+- Look at the printed page for 44 questions whose text the machine could not match.
 - 54 official keys that look wrong.
 
 ## Political Science (11)
 
-- Look at the printed page for 155 questions whose text the machine could not match.
+- Look at the printed page for 43 questions whose text the machine could not match.
 - 14 official keys that look wrong.
 - 8 answers that changed since the exam.
 - 3 questions where Gujarati differs or is unclear.
@@ -97,7 +97,7 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 
 ## English (12)
 
-- Look at the printed page for 13 questions whose text the machine could not match.
+- Look at the printed page for 1 questions whose text the machine could not match.
 - 25 official keys that look wrong.
 - 8 print or scan problems.
 - 17 doubtful syllabus units.
@@ -110,7 +110,7 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 
 ## Psychology (14)
 
-- Look at the printed page for 79 questions whose text the machine could not match.
+- Look at the printed page for 55 questions whose text the machine could not match.
 - 62 official keys that look wrong.
 - 19 questions where Gujarati differs or is unclear.
 - 15 doubtful syllabus units.

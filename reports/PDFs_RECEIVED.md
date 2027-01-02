@@ -113,3 +113,7 @@ Geography (24): one question file (JSON) for November 2025. All 100 answers agre
 
 
 Chemical Sciences (03): the other 14 question papers with their final keys, 19 papers in all. Computer Science & Applications (19): 19 papers, 19 final keys and the syllabus. Philosophy (22): 8 papers, 8 final keys and the syllabus. Used to compare all 3,298 answers (all agree) and all texts. The files are not stored in the repository.
+
+## Sent by the owner on 2 January 2027
+
+Sociology (09): 4 papers and 4 final keys. Economics (10): 5 papers; the second copies sent with them are the papers again, not keys. Political Science (11): 8 papers and 8 final keys. English (12): December 2019 with its key. Psychology (14): August 2017 and November 2025 with their keys. Used to read 231 questions on the printed page whose wording the machine could not match, and to compare the answers of 1,300 questions with the keys a second time (all agree). The files are not stored in the repository.

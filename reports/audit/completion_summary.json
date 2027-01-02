@@ -1,6 +1,6 @@
 {
  "questions": 31084,
- "without_open_items": 20753,
+ "without_open_items": 20961,
  "open": {
   "review_flag:dated_answer": 10,
   "review_flag:gujarati_differs_or_unclear": 171,
@@ -14,10 +14,10 @@
   "syllabus_unit:outside": 104,
   "syllabus_unit:pending": 34,
   "syllabus_unit:provisional": 420,
-  "text_not_machine_matched:codes_or_short_options": 155,
-  "text_not_machine_matched:option_wording": 103,
-  "text_not_machine_matched:stem_not_found": 843,
-  "text_not_machine_matched:stem_partly_read": 141,
+  "text_not_machine_matched:codes_or_short_options": 148,
+  "text_not_machine_matched:option_wording": 85,
+  "text_not_machine_matched:stem_not_found": 652,
+  "text_not_machine_matched:stem_partly_read": 126,
   "text_not_proofread_by_eye": 14
  },
  "subjects": {
@@ -106,57 +106,51 @@
   "09": {
    "subject": "Sociology",
    "questions": 1300,
-   "without_open_items": 1146,
+   "without_open_items": 1189,
    "open": {
     "review_flag:gujarati_differs_or_unclear": 12,
     "review_flag:not_evaluated_by_official_key": 1,
     "review_flag:official_key_doubtful": 48,
-    "text_not_machine_matched:codes_or_short_options": 1,
-    "text_not_machine_matched:option_wording": 1,
-    "text_not_machine_matched:stem_not_found": 85,
-    "text_not_machine_matched:stem_partly_read": 10
+    "text_not_machine_matched:stem_not_found": 45,
+    "text_not_machine_matched:stem_partly_read": 9
    }
   },
   "10": {
    "subject": "Economics",
    "questions": 1300,
-   "without_open_items": 1164,
+   "without_open_items": 1203,
    "open": {
     "review_flag:official_key_doubtful": 54,
-    "text_not_machine_matched:codes_or_short_options": 11,
-    "text_not_machine_matched:option_wording": 7,
-    "text_not_machine_matched:stem_not_found": 57,
-    "text_not_machine_matched:stem_partly_read": 9
+    "text_not_machine_matched:codes_or_short_options": 9,
+    "text_not_machine_matched:option_wording": 4,
+    "text_not_machine_matched:stem_not_found": 26,
+    "text_not_machine_matched:stem_partly_read": 5
    }
   },
   "11": {
    "subject": "Political Science",
    "questions": 1300,
-   "without_open_items": 1120,
+   "without_open_items": 1232,
    "open": {
     "review_flag:dated_answer": 8,
     "review_flag:gujarati_differs_or_unclear": 3,
     "review_flag:official_key_doubtful": 14,
     "review_flag:print_or_scan_problem": 2,
-    "text_not_machine_matched:codes_or_short_options": 4,
-    "text_not_machine_matched:option_wording": 3,
-    "text_not_machine_matched:stem_not_found": 137,
-    "text_not_machine_matched:stem_partly_read": 11
+    "text_not_machine_matched:codes_or_short_options": 2,
+    "text_not_machine_matched:stem_not_found": 36,
+    "text_not_machine_matched:stem_partly_read": 5
    }
   },
   "12": {
    "subject": "English",
    "questions": 1300,
-   "without_open_items": 763,
+   "without_open_items": 775,
    "open": {
     "review_flag:official_key_doubtful": 25,
     "review_flag:print_or_scan_problem": 8,
     "syllabus_unit:content_reviewed": 483,
     "syllabus_unit:provisional": 17,
-    "text_not_machine_matched:codes_or_short_options": 2,
-    "text_not_machine_matched:option_wording": 4,
-    "text_not_machine_matched:stem_not_found": 4,
-    "text_not_machine_matched:stem_partly_read": 3
+    "text_not_machine_matched:codes_or_short_options": 1
    }
   },
   "13": {
@@ -174,16 +168,16 @@
   "14": {
    "subject": "Psychology",
    "questions": 1300,
-   "without_open_items": 51,
+   "without_open_items": 53,
    "open": {
     "review_flag:gujarati_differs_or_unclear": 19,
     "review_flag:official_key_doubtful": 62,
     "syllabus_unit:content_reviewed": 1226,
     "syllabus_unit:provisional": 15,
-    "text_not_machine_matched:codes_or_short_options": 4,
-    "text_not_machine_matched:option_wording": 8,
-    "text_not_machine_matched:stem_not_found": 58,
-    "text_not_machine_matched:stem_partly_read": 9
+    "text_not_machine_matched:codes_or_short_options": 3,
+    "text_not_machine_matched:option_wording": 1,
+    "text_not_machine_matched:stem_not_found": 43,
+    "text_not_machine_matched:stem_partly_read": 8
    }
   },
   "15": {
