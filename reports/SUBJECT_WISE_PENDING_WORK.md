@@ -88,7 +88,7 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 
 ## Political Science (11)
 
-- Look at the printed page for 35 questions whose text the machine could not match.
+- Look at the printed page for 20 questions whose text the machine could not match.
 - 14 official keys that look wrong.
 - 8 answers that changed since the exam.
 - 3 questions where Gujarati differs or is unclear.
@@ -117,7 +117,7 @@ Built by `tool/build_master_reports.py` from the question banks and `reports/aud
 
 ## Library & Information Science (15)
 
-- Look at the printed page for 58 questions whose text the machine could not match.
+- Look at the printed page for 31 questions whose text the machine could not match.
 - 44 official keys that look wrong.
 
 ## Law (16)
